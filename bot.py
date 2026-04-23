@@ -2,7 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 import telegram
 
-TOKEN = ***REDACTED***
+TOKEN = "***REDACTED***"
 CHAT_ID = "1648839639"
 
 KEYWORDS = {
