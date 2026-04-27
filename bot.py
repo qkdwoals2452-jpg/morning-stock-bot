@@ -1,8 +1,9 @@
 import requests
 from bs4 import BeautifulSoup
 import telegram
+import os
 
-TOKEN = "***REDACTED***"
+TOKEN = TOKEN = os.getenv("TELEGRAM_TOKEN")
 CHAT_ID = "1648839639"
 
 KEYWORDS = {
