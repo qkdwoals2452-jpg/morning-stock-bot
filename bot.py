@@ -1,6 +1,6 @@
 import requests
 import xml.etree.ElementTree as ET
-import json
+import jso
 from datetime import datetime
 
 TOKEN = "***REDACTED***"
