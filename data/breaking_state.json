@@ -4074,6 +4074,75 @@
         "message": "🔎 ORION 후속 검증 · 2차\n\n신협, 사회연대경제기업에 2376억 대출 공급…특화 금융상품 확대\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
         "delivery_key": "50ab537dc735b5d4948c"
       }
+    },
+    {
+      "id": "22891c03a11e917f",
+      "seen_at": "2026-11-30T02:21:30.919110+00:00",
+      "event": {
+        "event_title": "라이콤, 레이저 대공무기 ‘천광’ 양산 수주…작년 매출 31% 규모",
+        "event_key": "라이콤_CONTRACT_11250a7fc9e8",
+        "event_subject_key": "라이콤_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "summary",
+              "text": "광통신 부품 전문기업 라이콤(388790)이 LIG디펜스앤에어로스페이스(LIG D&A)와 55억원 규모의 레이저 대공무기 블록-I(Block-I) ‘천광’용 레이저 모듈 공급계약을 체결했다고 30일 밝혔다.라이콤 CI.(사진=라이콤)천광은 드론과 무인기 위협에 대응하기 위해 국내 독자 기술로 개발된 레이저 대공무기다. 2024년 12월 세계 최초로 전력화...",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "라이콤, 레이저 대공무기 ‘천광’ 양산 수주…작년 매출 31% 규모",
+            "summary": "광통신 부품 전문기업 라이콤(388790)이 LIG디펜스앤에어로스페이스(LIG D&A)와 55억원 규모의 레이저 대공무기 블록-I(Block-I) ‘천광’용 레이저 모듈 공급계약을 체결했다고 30일 밝혔다.라이콤 CI.(사진=라이콤)천광은 드론과 무인기 위협에 대응하기 위해 국내 독자 기술로 개발된 레이저 대공무기다. 2024년 12월 세계 최초로 전력화...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02187766645650968",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-11-30T11:17:47+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
