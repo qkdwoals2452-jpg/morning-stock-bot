@@ -3929,6 +3929,161 @@
         "delivery_key": "1cc842ad6f5422d218b0",
         "message_id": 2690
       }
+    },
+    {
+      "id": "09a55e2d3c0b6cf6",
+      "seen_at": "2026-11-30T05:39:05.043552+00:00",
+      "event": {
+        "event_title": "라이콤, LIG D&A와 55억 레이저 모듈 공급계약",
+        "event_key": "라이콤_CONTRACT_81f720a74dc1",
+        "event_subject_key": "라이콤_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:5500000000"
+          ],
+          "counterparties": [
+            "d&a"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "라이콤, LIG D&A와 55억 레이저 모듈 공급계약",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "라이콤, LIG D&A와 55억 레이저 모듈 공급계약",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/2026113089726",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-11-30T13:51:21+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "e742690a638aec83",
+      "seen_at": "2026-11-30T05:39:05.043552+00:00",
+      "event": {
+        "event_title": "스카이랩스, 카트 오투 공급 계약 기간 연장…49억 규모 유지",
+        "event_key": "스카이랩스_CONTRACT_71c3088349b1",
+        "event_subject_key": "스카이랩스_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:4900000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "스카이랩스, 카트 오투 공급 계약 기간 연장…49억 규모 유지",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "스카이랩스(386380)가 반지형 산소포화도 측정기 ‘카트 오투(CART O2)’ 공급계약과 관련해 고객사 요청에 따라 계약기간을 12월까지 연장했다고 30일 밝혔다.스카이랩스 CI.(사진=스카이랩스)이번 계약 변경은 기존 반지형 산소포화도 측정기 중심의 단일 제품 공급에서 실시간 데이터 모니터링이 가능한 디스플레이까지 포함하는 통합 모니터링 솔루션으로 ...",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "스카이랩스, 카트 오투 공급 계약 기간 연장…49억 규모 유지",
+            "summary": "스카이랩스(386380)가 반지형 산소포화도 측정기 ‘카트 오투(CART O2)’ 공급계약과 관련해 고객사 요청에 따라 계약기간을 12월까지 연장했다고 30일 밝혔다.스카이랩스 CI.(사진=스카이랩스)이번 계약 변경은 기존 반지형 산소포화도 측정기 중심의 단일 제품 공급에서 실시간 데이터 모니터링이 가능한 디스플레이까지 포함하는 통합 모니터링 솔루션으로 ...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02679766645650968",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-11-30T14:30:56+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
