@@ -4064,7 +4064,8 @@
         ]
       },
       "notice": {
-        "phase": "ready"
+        "phase": "sending",
+        "delivery_key": "056ff1d1802bf5940c1e"
       },
       "analysis": {
         "phase": "ready",
