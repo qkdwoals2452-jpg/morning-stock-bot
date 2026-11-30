@@ -4080,8 +4080,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "e979171afeeb4defd2c0"
+        "phase": "sent",
+        "delivery_key": "e979171afeeb4defd2c0",
+        "message_id": 2693
       },
       "analysis": {
         "phase": "ready",
