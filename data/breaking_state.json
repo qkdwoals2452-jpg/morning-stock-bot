@@ -4005,7 +4005,8 @@
       },
       "analysis": {
         "phase": "ready",
-        "attempts": 2
+        "attempts": 3,
+        "message": "🔎 ORION 후속 검증 · 2차\n\n라이콤, LIG D&amp;A와 55억 레이저 모듈 공급계약\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다."
       }
     },
     {
