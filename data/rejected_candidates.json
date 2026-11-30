@@ -1470,7 +1470,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-27",
+          "close": 339000.0,
+          "return_pct": 2.8832
+        }
+      },
       "base_date": "2026-11-26",
       "base_close": 329500.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
@@ -1505,7 +1511,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-27",
+          "close": 10770.0,
+          "return_pct": 3.1609
+        }
+      },
       "base_date": "2026-11-26",
       "base_close": 10440.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
@@ -1530,10 +1542,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-11-27",
+      "base_close": 299500.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -1555,10 +1570,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-11-27",
+      "base_close": 6380.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -1583,6 +1601,34 @@
       "high_52w": 184000.0,
       "high_52w_gap": -73.34
     },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-11-27",
+      "base_close": 55800.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-11-30",
+      "078930",
+      "finance_model",
+      "금융업 전용 재무 검증 미지원으로 보류"
+    ],
+    "name": "GS",
+    "code": "078930",
+    "decision_at": "2026-11-30T12:57:43.212917+09:00",
+    "recorded_at": "2026-11-30T12:57:43.212917+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance_model",
+    "reason": "금융업 전용 재무 검증 미지원으로 보류",
+    "evidence": {},
     "provenance": {
       "source": "runtime_analysis"
     },
