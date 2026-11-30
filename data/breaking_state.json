@@ -4081,17 +4081,17 @@
   },
   "initialized_at": "2026-10-23T00:40:39.561269+00:00",
   "last_poll": {
-    "started_at": "2026-11-30T01:05:48.633651+00:00",
-    "previous_started_at": "2026-11-30T01:00:48.533648+00:00",
+    "started_at": "2026-11-30T01:10:48.733738+00:00",
+    "previous_started_at": "2026-11-30T01:05:48.633651+00:00",
     "start_gap_seconds": 300.1,
-    "completed_at": "2026-11-30T01:06:29.815646+00:00",
-    "collected": 394,
-    "new": 0,
+    "completed_at": "2026-11-30T01:12:17.771422+00:00",
+    "collected": 395,
+    "new": 1,
     "baseline": 0,
-    "notices": 0,
-    "analyses": 0,
+    "notices": 1,
+    "analyses": 1,
     "pending": 0,
-    "uncertain": 11
+    "uncertain": 12
   },
   "kakao_source": {}
 }
