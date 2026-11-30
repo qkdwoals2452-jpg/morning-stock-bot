@@ -3860,6 +3860,75 @@
         "delivery_key": "321eae8eebbd9a23c366",
         "message_id": 2705
       }
+    },
+    {
+      "id": "9b2453c1a7d5da44",
+      "seen_at": "2026-11-30T23:48:05.196020+00:00",
+      "event": {
+        "event_title": "가온전선, 美 데이터센터 배전케이블 '540억' 추가 수주",
+        "event_key": "가온전선_CONTRACT_5a8a5adedbaa",
+        "event_subject_key": "가온전선_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:54000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "가온전선, 美 데이터센터 배전케이블 '540억' 추가 수주",
+            "summary": "가온전선이 미국 인공지능(AI) 데이터센터 전력 인프라 수요 확대에 힘입어 현지 사업 확대에 속도를 내고 있다.가온전선은 미국 자회사 LSCUS가 현지 대형 AI 데이터센터 프로젝트에 4000만달러(약 540억원) 규모의 중압(MV) 배전케이블을 공급한다고 1일 밝혔다.해당 케이블은 발전소와 약 300㎿급 AI 데이터센터 캠퍼스를 연결하는 전력망에 사용된...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01935206645674256",
+            "market": "KR",
+            "source": "이데일리_기업",
+            "origin_publisher": "",
+            "published_at": "2026-12-01T08:42:22+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": [
+          "데이터센터",
+          "전력",
+          "냉각"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
