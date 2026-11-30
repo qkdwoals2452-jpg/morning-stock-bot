@@ -4010,6 +4010,73 @@
         "delivery_key": "d591ccd206a99fb2230f",
         "message_id": 2709
       }
+    },
+    {
+      "id": "720de99eef4e55e0",
+      "seen_at": "2026-11-30T23:58:06.082957+00:00",
+      "event": {
+        "event_title": "삼성D, '모니터계의 명품' 日 에이조에  QD-OLED 공급…B2B 공략",
+        "event_key": "삼성D_CONTRACT_034ec263c0d8",
+        "event_subject_key": "삼성D_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "에이조"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "삼성D, '모니터계의 명품' 日 에이조에  QD-OLED 공급…B2B 공략",
+            "summary": "삼성디스플레이가 ‘모니터계의 명품’으로 불리는 일본 에이조(EIZO)에 퀀텀닷 유기발광다이오드(QD-OLED) 패널을 공급한다. 삼성디스플레이의 QD-OLED가 탑재된 에이조(EIZO) 컬러엣지 라인업 최초의 자발광 모니터 'CG3200X' (사진=삼성디스플레이)삼성디스플레이는 에이조의 프리미엄 모니터 라인업인 ‘컬러엣지(ColorEdge)’의 신제품 ‘...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01977846645674256",
+            "market": "KR",
+            "source": "이데일리_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-01T08:53:37+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": [
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
