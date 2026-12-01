@@ -4228,6 +4228,78 @@
         "delivery_key": "aa95c08463eaf55c1133",
         "message_id": 2715
       }
+    },
+    {
+      "id": "e991a308ed4e7144",
+      "seen_at": "2026-12-01T02:09:30.246464+00:00",
+      "event": {
+        "event_title": "SCL사이언스, 파키스탄 지혈제 시장 공략…‘이노씰’ 3년 독점 공급 계약",
+        "event_key": "SCL사이언스_CONTRACT_00e9dc6de2df",
+        "event_subject_key": "SCL사이언스_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "SCL사이언스, 파키스탄 지혈제 시장 공략…‘이노씰’ 3년 독점 공급 계약",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "SCL사이언스, 파키스탄 지혈제 시장 공략…‘이노씰’ 3년 독점 공급 계약",
+            "summary": "SCL사이언스(246960)가 연간 65만건 이상의 혈관 시술이 이뤄지는 파키스탄 의료기기 시장에 본격 진출한다. 현지 임상에서 확인한 지혈 성능을 앞세워 주요 심혈관 전문병원과 공공의료 조달시장을 공략한다는 전략이다.SCL사이언스가 자체 개발한 4등급 체내 흡수성 지혈제 '이노씰 플러스 디엘(InnoSEAL Plus DL).SCL사이언스는 지난달 30일...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02646966645674256",
+            "market": "KR",
+            "source": "이데일리_기업",
+            "origin_publisher": "",
+            "published_at": "2026-12-01T11:07:02+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
