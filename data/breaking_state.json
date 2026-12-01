@@ -4366,6 +4366,97 @@
         "delivery_key": "33a21ac73417a06b031c",
         "message_id": 2727
       }
+    },
+    {
+      "id": "420e83f8e7046d5b",
+      "seen_at": "2026-12-01T06:34:33.068780+00:00",
+      "event": {
+        "event_title": "그래피, 메가젠임플란트와 150억원 규모 치과용 제품 공급계약",
+        "event_key": "그래피_CONTRACT_12a685edeba5",
+        "event_subject_key": "그래피_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:15000000000"
+          ],
+          "counterparties": [
+            "메가젠임플란트"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "그래피, 메가젠임플란트와 150억원 규모 치과용 제품 공급계약",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "그래피(318060)는 메가젠임플란트와 150억원 규모의 치과용 디지털 장비와 3D 프린팅 관련 제품 공급·유통 계약을 체결했다고 1일 공시했다.계약금액은 지난해 연결 기준 매출액 205억원)의 73.05%에 해당한다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약기간은 지난달 30일부터 2029년 11월 30일까지 3년간이다.",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "공급지역은 계약상 판매 제한 지역을 제외한 전 세계다....",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "그래피, 메가젠임플란트와 150억원 규모 치과용 제품 공급계약",
+            "summary": "그래피(318060)는 메가젠임플란트와 150억원 규모의 치과용 디지털 장비와 3D 프린팅 관련 제품 공급·유통 계약을 체결했다고 1일 공시했다.계약금액은 지난해 연결 기준 매출액 205억원)의 73.05%에 해당한다. 계약기간은 지난달 30일부터 2029년 11월 30일까지 3년간이다. 공급지역은 계약상 판매 제한 지역을 제외한 전 세계다....",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03568646645674256",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-01T15:27:02+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
