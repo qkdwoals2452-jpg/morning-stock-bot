@@ -4361,7 +4361,8 @@
         "money_flow": []
       },
       "notice": {
-        "phase": "ready"
+        "phase": "sending",
+        "delivery_key": "2c0cdf890bfd091ad27d"
       },
       "analysis": {
         "phase": "ready",
