@@ -4755,8 +4755,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "fd4e2107ec700faf3c96"
+        "phase": "sent",
+        "delivery_key": "fd4e2107ec700faf3c96",
+        "message_id": 2751
       },
       "analysis": {
         "phase": "ready",
