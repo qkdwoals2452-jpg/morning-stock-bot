@@ -4145,6 +4145,212 @@
         "delivery_key": "e5967ae5dcccac22ce9a",
         "message_id": 2721
       }
+    },
+    {
+      "id": "e3a5ca087b8e01d0",
+      "seen_at": "2026-12-01T05:59:33.027470+00:00",
+      "event": {
+        "event_title": "버려지는 열로 전기 더 만든다…SNT에너지, 645억 설비 수주",
+        "event_key": "설비_CONTRACT_99481fde7ad9",
+        "event_subject_key": "설비_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:64500000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "버려지는 열로 전기 더 만든다…SNT에너지, 645억 설비 수주",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/202612012002i",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-01T14:52:03+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "38decf23bfa2aed0",
+      "seen_at": "2026-12-01T05:59:33.027470+00:00",
+      "event": {
+        "event_title": "세미파이브, 280억 규모 맞춤형 반도체 개발 수주",
+        "event_key": "세미파이브_CONTRACT_97ce24cb7fe7",
+        "event_subject_key": "세미파이브_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:28000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "세미파이브, 280억 규모 맞춤형 반도체 개발 수주",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/202612012004i",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-01T14:49:19+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": [
+          "반도체"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "c961114ad3e5f722",
+      "seen_at": "2026-12-01T05:59:33.027470+00:00",
+      "event": {
+        "event_title": "韓·日, 100억달러 통화스와프 3년 연장 계약 체결",
+        "event_key": "연장_CONTRACT_84e3fefc1257",
+        "event_subject_key": "연장_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "USD:10000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "韓·日, 100억달러 통화스와프 3년 연장 계약 체결",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "韓·日, 100억달러 통화스와프 3년 연장 계약 체결",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/202612011744i",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-01T14:01:19+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
