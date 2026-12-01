@@ -4912,6 +4912,75 @@
         "delivery_key": "8191da5d4a77bfc930bb",
         "message_id": 2756
       }
+    },
+    {
+      "id": "2a1ce3293f4c57dd",
+      "seen_at": "2026-12-01T19:13:17.145075+00:00",
+      "event": {
+        "event_title": "MYCPE ONE Acquires AssureOne, AI-First Tech Platform for CPA and Accounting Firms",
+        "event_key": "mycpe_one_M&A_47bcce80d974",
+        "event_subject_key": "mycpe_one_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "MYCPE ONE Acquires AssureOne, AI-First Tech Platform for CPA and Accounting Firms",
+            "summary": "Founder and CEO Shalin Parikh brings talent and technology under one partner SUGAR LAND, Texas, Dec. 1, 2026 /PRNewswire/ -- MYCPE ONE, a partner to more than 3,000 CPA and accounting firms across the US and Canada, has acquired AssureOne, an AI-first tech platform for practice...",
+            "link": "https://www.prnewswire.com/news-releases/mycpe-one-acquires-assureone-ai-first-tech-platform-for-cpa-and-accounting-firms-302954439.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-01T19:06:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": [
+          "AI"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
