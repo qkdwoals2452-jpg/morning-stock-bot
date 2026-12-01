@@ -4680,6 +4680,71 @@
         "delivery_key": "16b4fb78e3f910290f6e",
         "message_id": 2748
       }
+    },
+    {
+      "id": "e65dfdcdc9ab5f09",
+      "seen_at": "2026-12-01T15:22:01.290922+00:00",
+      "event": {
+        "event_title": "NIO Sinks 7% on Weak Fourth-Quarter Outlook Despite Third-Quarter Earnings Beat",
+        "event_key": "nio_sinks_EARNINGS_f1f1fd1634a5",
+        "event_subject_key": "nio_sinks_EARNINGS",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "EARNINGS",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "실제 실적 수치·결과 확인",
+        "event_score": 70,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "NIO Sinks 7% on Weak Fourth-Quarter Outlook Despite Third-Quarter Earnings Beat",
+            "summary": "Key TakeawaysNIO shares fell 7% today on weak fourth-quarter revenue guidance, despite a third-quarter beat. The guidance implies December deliveries well short of NIO’s 40,000-a-month goal.",
+            "link": "https://www.tikr.com/blog/nio-sinks-7-on-weak-fourth-quarter-outlook-despite-third-quarter-earnings-beat?ref=yahoofinance&tlnk=yf-261201-4vj8v5hr&.tsrc=rss",
+            "market": "US",
+            "source": "YahooFinance",
+            "origin_publisher": "",
+            "published_at": "2026-12-01T15:08:00+00:00",
+            "event_score_raw": 70,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:EARNINGS",
+              "실제 실적·가이던스 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:EARNINGS",
+          "실제 실적·가이던스 변화",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
