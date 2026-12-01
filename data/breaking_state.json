@@ -4676,6 +4676,91 @@
         "delivery_key": "ba321b95b87f38552c58",
         "message_id": 2750
       }
+    },
+    {
+      "id": "52558011552f0b31",
+      "seen_at": "2026-12-01T15:52:01.999772+00:00",
+      "event": {
+        "event_title": "[美특징주]비코, 빅테크와 AI 전력 공급 특허 계약 체결...주가 12%↑",
+        "event_key": "특허_CONTRACT_31406d9fb5c0",
+        "event_subject_key": "특허_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "빅테크"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "[美특징주]비코, 빅테크와 AI 전력 공급 특허 계약 체결...주가 12%↑",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "전력 반도체 및 전력 솔루션 기업 비코(VICR)는 대형 하이퍼스케일러와 추가 특허 라이선스 계약을 체결했다고 1일(현지시간) 밝혔다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "월가에서는 이번 계약이 비코의 로열티 수익 확대는 물론, 경쟁사를 상대로 진행 중인 특허 침해 소송에서도 유리하게 작용할 것으로 평가했다.비코는 대형 하이퍼스케일러에 자사의 수직 전력 공급(Vertical Power Del...",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "[美특징주]비코, 빅테크와 AI 전력 공급 특허 계약 체결...주가 12%↑",
+            "summary": "전력 반도체 및 전력 솔루션 기업 비코(VICR)는 대형 하이퍼스케일러와 추가 특허 라이선스 계약을 체결했다고 1일(현지시간) 밝혔다. 월가에서는 이번 계약이 비코의 로열티 수익 확대는 물론, 경쟁사를 상대로 진행 중인 특허 침해 소송에서도 유리하게 작용할 것으로 평가했다.비코는 대형 하이퍼스케일러에 자사의 수직 전력 공급(Vertical Power Del...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01115206645674584",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-02T00:48:24+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "AI",
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
