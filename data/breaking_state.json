@@ -4154,6 +4154,75 @@
         "delivery_key": "a1989a61df415771f93b",
         "message_id": 2713
       }
+    },
+    {
+      "id": "ea4013be83d2606e",
+      "seen_at": "2026-12-01T01:43:07.417694+00:00",
+      "event": {
+        "event_title": "If I Only Had $1,000 to Invest Right Now, Here's What I'd Do With It in Today's Market",
+        "event_key": "if_i_CAPEX_56bdc5c181d5",
+        "event_subject_key": "if_i_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "USD:1000"
+          ],
+          "counterparties": [
+            "it"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "투자 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "If I Only Had $1,000 to Invest Right Now, Here's What I'd Do With It in Today's Market",
+            "summary": "One ETF spreads a $1,000 bet across all S&P 500 stocks.",
+            "link": "https://www.fool.com/investing/2026/11/30/if-only-had-1000-to-invest-right-now-what-id-do-with-it-todays-market/?.tsrc=rss",
+            "market": "US",
+            "source": "YahooFinance",
+            "origin_publisher": "",
+            "published_at": "2026-12-01T01:31:49+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "실제 투자·CAPEX·생산능력 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "실제 투자·CAPEX·생산능력 변화",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
