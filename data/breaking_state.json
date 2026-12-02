@@ -5150,6 +5150,182 @@
         "delivery_key": "b0cb779c3699046edc0f",
         "message_id": 2766
       }
+    },
+    {
+      "id": "419f74c938ba6a0e",
+      "seen_at": "2026-12-02T04:40:54.875319+00:00",
+      "event": {
+        "event_title": "알톤, 71억 규모 공급계약 체결",
+        "event_key": "알톤_CONTRACT_9cd1733b950f",
+        "event_subject_key": "알톤_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:7100000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "알톤, 71억 규모 공급계약 체결",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "알톤(123750)은 모빌리티 플랫폼 회사와 70억 9680만원 규모의 전기자전거등 공급계약을 체결했다고 2일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약기간은 2027년 4월19일까지다.",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "계약 상대방은 영업기밀 비공개 요청에 따라 계약 종료시까지 공시 유보된다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "알톤, 71억 규모 공급계약 체결",
+            "summary": "알톤(123750)은 모빌리티 플랫폼 회사와 70억 9680만원 규모의 전기자전거등 공급계약을 체결했다고 2일 공시했다. 이는 최근 매출액 대비 22.07%에 해당한다. 계약기간은 2027년 4월19일까지다. 계약 상대방은 영업기밀 비공개 요청에 따라 계약 종료시까지 공시 유보된다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03011046645674584",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-02T13:36:22+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "c5f211f8312e5639",
+      "seen_at": "2026-12-02T04:40:54.875319+00:00",
+      "event": {
+        "event_title": "삼양컴텍, 수출형 K2전차사업 물품공급계약 체결",
+        "event_key": "삼양컴텍_CONTRACT_68cbf3f294fc",
+        "event_subject_key": "삼양컴텍_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "삼양컴텍, 수출형 K2전차사업 물품공급계약 체결",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "삼양컴텍(484590)은 현대로템과 수출형 K2전차사업 물품공급계약을 체결했다고 2일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약기간은 오는 2029년 9월30일까지다.",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "계약 규모는 2025년도 매출액의 10% 이상이지만 계약 금액은 경영상 비밀유지 필요로 인해 계약 종료시까지 공시 유보된다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "삼양컴텍, 수출형 K2전차사업 물품공급계약 체결",
+            "summary": "삼양컴텍(484590)은 현대로템과 수출형 K2전차사업 물품공급계약을 체결했다고 2일 공시했다. 계약기간은 오는 2029년 9월30일까지다. 계약 규모는 2025년도 매출액의 10% 이상이지만 계약 금액은 경영상 비밀유지 필요로 인해 계약 종료시까지 공시 유보된다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03004486645674584",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-02T13:34:21+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
