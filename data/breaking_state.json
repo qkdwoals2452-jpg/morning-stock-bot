@@ -5499,6 +5499,75 @@
         "delivery_key": "a74299930feb8181c9a2",
         "message_id": 2790
       }
+    },
+    {
+      "id": "194a2f5a2dd4e692",
+      "seen_at": "2026-12-02T11:02:16.052045+00:00",
+      "event": {
+        "event_title": "Cognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration",
+        "event_key": "cognizant_M&A_34cd5584a349",
+        "event_subject_key": "cognizant_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Cognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration",
+            "summary": "Acquisition of a leading dedicated U.S. third-party administrator of long-term care insurance adding a multi-line provider of insurance technology and administration services with approximately 2.5 million policies under management Combination is expected to bring together illumifin's...",
+            "link": "https://www.prnewswire.com/news-releases/cognizant-acquires-illumifin-extending-its-ai-builder-strategy-into-agentic-operations-for-long-term-care-and-insurance-administration-302954828.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-02T11:00:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": [
+          "AI"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
