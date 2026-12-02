@@ -6304,6 +6304,88 @@
         "delivery_key": "8a51b3fe51184da7f1c5",
         "message_id": 2809
       }
+    },
+    {
+      "id": "bab658c1aae6606d",
+      "seen_at": "2026-12-02T15:35:44.651059+00:00",
+      "event": {
+        "event_title": "PointFive Signs Business Plan Agreement with AWS to Bring AI and Cloud Cost Management Solutions to Global Enterprises",
+        "event_key": "pointfive_signs_CONTRACT_19b9f50649f5",
+        "event_subject_key": "pointfive_signs_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "aws"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "PointFive Signs Business Plan Agreement with AWS to Bring AI and Cloud Cost Management Solutions to Global Enterprises",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "Agreement spans go-to-market, marketing and engineering, to bring PointFive OS and TokenShift to global enterprise customers LAS VEGAS, Dec. 2, 2026 /PRNewswire/ -- PointFive, the infrastructure efficiency company trusted by global enterprises including Expedia, United Airlines, Fanatics,...",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "PointFive Signs Business Plan Agreement with AWS to Bring AI and Cloud Cost Management Solutions to Global Enterprises",
+            "summary": "Agreement spans go-to-market, marketing and engineering, to bring PointFive OS and TokenShift to global enterprise customers LAS VEGAS, Dec. 2, 2026 /PRNewswire/ -- PointFive, the infrastructure efficiency company trusted by global enterprises including Expedia, United Airlines, Fanatics,...",
+            "link": "https://www.prnewswire.com/news-releases/pointfive-signs-business-plan-agreement-with-aws-to-bring-ai-and-cloud-cost-management-solutions-to-global-enterprises-302955640.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-02T15:30:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약 체결 문장 확인",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약 체결 문장 확인",
+          "US"
+        ],
+        "money_flow": [
+          "AI"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
