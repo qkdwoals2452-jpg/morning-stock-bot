@@ -5322,8 +5322,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "f507a360d6bd51587288"
+        "phase": "sent",
+        "delivery_key": "f507a360d6bd51587288",
+        "message_id": 2768
       },
       "analysis": {
         "phase": "ready",
