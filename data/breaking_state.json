@@ -5486,10 +5486,11 @@
         "message_id": 2773
       },
       "analysis": {
-        "phase": "sending",
+        "phase": "sent",
         "attempts": 0,
         "message": "🔎 ORION 후속 검증 · 2차\n\n휴톰, 홍콩 대학병원에 수술 지원 솔루션 공급…글로벌 상업화 첫발\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "8bd5c52566311ac36fab"
+        "delivery_key": "8bd5c52566311ac36fab",
+        "message_id": 2775
       }
     },
     {
