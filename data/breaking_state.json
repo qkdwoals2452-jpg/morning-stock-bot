@@ -5350,6 +5350,71 @@
         "delivery_key": "e073d9b710ed6c74656e",
         "message_id": 2784
       }
+    },
+    {
+      "id": "7c4a5f981a6471c5",
+      "seen_at": "2026-12-02T09:52:14.726080+00:00",
+      "event": {
+        "event_title": "ASSA ABLOY Completes Gunnebo Acquisition, Acquires Rocky Mountain Hardware - Nasdaq",
+        "event_key": "assa_abloy_M&A_8624fcccfadf",
+        "event_subject_key": "assa_abloy_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "ASSA ABLOY Completes Gunnebo Acquisition, Acquires Rocky Mountain Hardware - Nasdaq",
+            "summary": "ASSA ABLOY Completes Gunnebo Acquisition, Acquires Rocky Mountain Hardware Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjdhN3NTOUJhT3FwUUplTnUtMkF0eWZqOWZvRW9tMlpRNDdVQlRYbUJVeFE4b09hZ2lCNWt1Q3JSRjhMdml5c2w5UDVpYVM4QWFuTGFscnI5UURJbXFDVS1BUlNmOGlZNHNObVFHRjc5aXNFWHR5Y21ZcHVKejNzSUVzRDVkdl9UQ3lGalpXLWJVX0Z2V0FZMGRFYl8tQWJxUkJxbXpUWTY?oc=5",
+            "market": "US",
+            "source": "Nasdaq_GoogleRSS",
+            "origin_publisher": "Nasdaq",
+            "published_at": "2026-12-02T08:04:00+00:00",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
