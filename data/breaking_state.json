@@ -6224,8 +6224,10 @@
         "message_id": 2805
       },
       "analysis": {
-        "phase": "ready",
-        "attempts": 1
+        "phase": "sending",
+        "attempts": 1,
+        "message": "🔎 ORION 후속 검증 · 2차\n\nGEP ACQUIRES PURECODE AI ENGINEERING TEAM TO STRENGTHEN R&amp;D FOR ITS AI-NATIVE PROCUREMENT AND SUPPLY CHAIN PLATFORM, QUANTUM INTELLIGENCE\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 인수 사건: 피인수기업·거래 상대방의 국내 상장사 연결 근거가 확보되지 않았습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
+        "delivery_key": "55b204143015040cf206"
       }
     }
   ],
