@@ -6528,8 +6528,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "05365ff40ad160b12cab"
+        "phase": "sent",
+        "delivery_key": "05365ff40ad160b12cab",
+        "message_id": 2814
       },
       "analysis": {
         "phase": "ready",
