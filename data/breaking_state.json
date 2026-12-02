@@ -5420,6 +5420,157 @@
         "delivery_key": "bc1ce160c61ba952dd06",
         "message_id": 2772
       }
+    },
+    {
+      "id": "39df6b330a2148e3",
+      "seen_at": "2026-12-02T05:15:55.807152+00:00",
+      "event": {
+        "event_title": "휴톰, 홍콩 대학병원에 수술 지원 솔루션 공급…글로벌 상업화 첫발",
+        "event_key": "휴톰_CONTRACT_e8b2e5aec1db",
+        "event_subject_key": "휴톰_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "대학병원"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "휴톰, 홍콩 대학병원에 수술 지원 솔루션 공급…글로벌 상업화 첫발",
+            "summary": "의료 디지털 수술 내비게이션 전문기업 휴톰이 홍콩 대학병원에 수술 계획 지원 솔루션을 공급하며 글로벌 상업화에 속도를 내고 있다고 2일 밝혔다.휴톰 CI.(사진=휴톰)휴톰은 홍콩 의과대학 부속병원에 수술 계획 지원 솔루션 ‘RUS(Reshaping and Unraveling Surgery)’ 서버 장비 공급과 시스템 구축을 완료했다. 해당 병원은 세계 대...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03178326645674584",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-02T14:11:14+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": [
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "5bb2d9c15ac4732e",
+      "seen_at": "2026-12-02T05:15:55.807152+00:00",
+      "event": {
+        "event_title": "서진시스템, 1303억원 규모 ESS 공급계약 체결",
+        "event_key": "서진시스템_CONTRACT_91dc838eeb01",
+        "event_subject_key": "서진시스템_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:130300000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "서진시스템, 1303억원 규모 ESS 공급계약 체결",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "서진시스템(178320)은 에스케이온과 1303억2619만원 규모의 ESS 공급계약을 체결했다고 2일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약기간은 오는 2027년 10월1일까지다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "서진시스템, 1303억원 규모 ESS 공급계약 체결",
+            "summary": "서진시스템(178320)은 에스케이온과 1303억2619만원 규모의 ESS 공급계약을 체결했다고 2일 공시했다. 이는 최근 매출액 대비 12.22%에 해당한다. 계약기간은 오는 2027년 10월1일까지다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03168486645674584",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-02T14:10:35+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
