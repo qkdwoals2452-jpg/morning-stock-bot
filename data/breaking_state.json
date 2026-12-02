@@ -5733,16 +5733,16 @@
   },
   "initialized_at": "2026-10-23T00:40:39.561269+00:00",
   "last_poll": {
-    "started_at": "2026-12-02T12:51:37.179585+00:00",
-    "previous_started_at": "2026-12-02T12:46:37.079484+00:00",
-    "start_gap_seconds": 300.1,
-    "completed_at": "2026-12-02T12:52:20.520754+00:00",
-    "collected": 617,
+    "started_at": "2026-12-02T12:56:37.264836+00:00",
+    "previous_started_at": "2026-12-02T12:51:37.179585+00:00",
+    "start_gap_seconds": 300.09,
+    "completed_at": "2026-12-02T12:57:24.333472+00:00",
+    "collected": 642,
     "new": 0,
     "baseline": 0,
     "notices": 0,
     "analyses": 1,
-    "pending": 1,
+    "pending": 0,
     "uncertain": 12
   },
   "kakao_source": {}
