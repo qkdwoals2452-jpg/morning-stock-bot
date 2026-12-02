@@ -6391,6 +6391,73 @@
         "delivery_key": "6681424fe3c05e04629b",
         "message_id": 2811
       }
+    },
+    {
+      "id": "799ddd0586f521d9",
+      "seen_at": "2026-12-02T15:45:44.011857+00:00",
+      "event": {
+        "event_title": "Aria Care Partners Acquires Dental Service Line of SenovaCare",
+        "event_key": "aria_care_M&A_26e27636b615",
+        "event_subject_key": "aria_care_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Aria Care Partners Acquires Dental Service Line of SenovaCare",
+            "summary": "OVERLAND PARK, Kan., Dec. 2, 2026 /PRNewswire/ -- Aria Care Partners, a leading provider of dental, vision, audiology, and podiatry services as well as affordable insurance solutions for skilled nursing facility (SNF) residents, announced that it has acquired the dental division of...",
+            "link": "https://www.prnewswire.com/news-releases/aria-care-partners-acquires-dental-service-line-of-senovacare-302955600.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-02T15:43:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
