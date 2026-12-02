@@ -4986,6 +4986,73 @@
         "delivery_key": "4bf74a1e9cda1f19b328",
         "message_id": 2758
       }
+    },
+    {
+      "id": "ffb28aaa7005d079",
+      "seen_at": "2026-12-02T00:09:33.499886+00:00",
+      "event": {
+        "event_title": "Singapore Airlines to Invest Up to $940.7M in Struggling Air India",
+        "event_key": "singapore_airlines_CAPEX_3424798cd0e7",
+        "event_subject_key": "singapore_airlines_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "USD:940.7"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "투자 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Singapore Airlines to Invest Up to $940.7M in Struggling Air India",
+            "summary": "The investment is part of Air India’s efforts to raise up to $3.24 billion, from its two shareholders, Tata Sons and Singapore Airlines.",
+            "link": "https://www.wsj.com/business/airlines/singapore-airlines-to-invest-up-to-940-7m-in-struggling-air-india-98921a2e?mod=pls_whats_news_us_business_f",
+            "market": "US",
+            "source": "WSJ_Business",
+            "origin_publisher": "",
+            "published_at": "2026-12-02T00:02:00+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "실제 투자·CAPEX·생산능력 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "실제 투자·CAPEX·생산능력 변화",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
