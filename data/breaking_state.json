@@ -6463,6 +6463,77 @@
         "delivery_key": "d7e1863e700ff0818037",
         "message_id": 2813
       }
+    },
+    {
+      "id": "b84bac6555f5d60f",
+      "seen_at": "2026-12-02T17:05:44.996624+00:00",
+      "event": {
+        "event_title": "Google Invests $17 Billion in Georgia Data Center Campus",
+        "event_key": "google_CAPEX_0ef7264f2358",
+        "event_subject_key": "google_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "USD:17000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "투자 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Google Invests $17 Billion in Georgia Data Center Campus",
+            "summary": "Alphabet Inc.’s Google plans to invest $17 billion in a new data center campus in Georgia, expanding its footprint in the state as technology companies pour billions into infrastructure to support artificial intelligence.",
+            "link": "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center",
+            "market": "US",
+            "source": "Bloomberg_Tech",
+            "origin_publisher": "",
+            "published_at": "2026-12-02T16:40:29+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "실제 투자·CAPEX·생산능력 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "실제 투자·CAPEX·생산능력 변화",
+          "US"
+        ],
+        "money_flow": [
+          "데이터센터",
+          "전력",
+          "냉각"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
