@@ -5423,6 +5423,71 @@
         "delivery_key": "5c54d209f8b7c418bfd1",
         "message_id": 2782
       }
+    },
+    {
+      "id": "7e449875d5474dc5",
+      "seen_at": "2026-12-02T09:05:58.911883+00:00",
+      "event": {
+        "event_title": "TotalEnergies to Acquire Assets of Insolvent German Solar Firm",
+        "event_key": "totalenergies_to_M&A_13f9f874f29d",
+        "event_subject_key": "totalenergies_to_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "TotalEnergies to Acquire Assets of Insolvent German Solar Firm",
+            "summary": "TotalEnergies SE agreed to acquire assets of insolvent German solar farm and battery-storage developer Enerparc AG, further expanding in Europe’s biggest power market as part of its diversification into electricity.",
+            "link": "https://www.bloomberg.com/news/articles/2026-12-02/totalenergies-to-acquire-assets-of-insolvent-german-solar-firm",
+            "market": "US",
+            "source": "Bloomberg_Tech",
+            "origin_publisher": "",
+            "published_at": "2026-12-02T08:47:40+00:00",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
