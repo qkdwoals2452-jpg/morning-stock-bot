@@ -6539,6 +6539,77 @@
         "delivery_key": "341d943aa17a132e4789",
         "message_id": 2815
       }
+    },
+    {
+      "id": "464e340939b4401b",
+      "seen_at": "2026-12-02T19:06:57.647884+00:00",
+      "event": {
+        "event_title": "Waymo signs multiyear AMD deal for autonomous driving compute",
+        "event_key": "amd_CONTRACT_3873d17ae360",
+        "event_subject_key": "amd_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "summary",
+              "text": "Under the agreement, Waymo will use AMD technologies, including high-performance x86 embedded processor cores, across its autonomous vehicle compute platform.",
+              "state": "planned"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Waymo signs multiyear AMD deal for autonomous driving compute",
+            "summary": "Under the agreement, Waymo will use AMD technologies, including high-performance x86 embedded processor cores, across its autonomous vehicle compute platform.",
+            "link": "https://www.just-auto.com/news/waymo-signs-multiyear-amd-deal/?.tsrc=rss",
+            "market": "US",
+            "source": "YahooFinance",
+            "origin_publisher": "",
+            "published_at": "2026-12-02T18:35:12+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약 체결 문장 확인",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약 체결 문장 확인",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
