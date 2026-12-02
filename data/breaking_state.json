@@ -6153,6 +6153,75 @@
         "phase": "ready",
         "attempts": 1
       }
+    },
+    {
+      "id": "e2fa188704800b40",
+      "seen_at": "2026-12-02T14:42:18.733558+00:00",
+      "event": {
+        "event_title": "GEP ACQUIRES PURECODE AI ENGINEERING TEAM TO STRENGTHEN R&D FOR ITS AI-NATIVE PROCUREMENT AND SUPPLY CHAIN PLATFORM, QUANTUM INTELLIGENCE",
+        "event_key": "gep_M&A_7d851c859c78",
+        "event_subject_key": "gep_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "GEP ACQUIRES PURECODE AI ENGINEERING TEAM TO STRENGTHEN R&D FOR ITS AI-NATIVE PROCUREMENT AND SUPPLY CHAIN PLATFORM, QUANTUM INTELLIGENCE",
+            "summary": "Specialized team brings deep expertise in intelligent AI agents, context engineering and AI-assisted development to GEP's global R&D organization CLARK, N.J., Dec. 2, 2026 /PRNewswire/ -- GEP, a leading provider of AI-powered procurement and supply chain platforms and services to Fortune...",
+            "link": "https://www.prnewswire.com/news-releases/gep-acquires-purecode-ai-engineering-team-to-strengthen-rd-for-its-ai-native-procurement-and-supply-chain-platform-quantum-intelligence-302955571.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-02T14:38:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": [
+          "AI"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
