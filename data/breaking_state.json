@@ -5212,8 +5212,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "3711c7018d19e9079370"
+        "phase": "sent",
+        "delivery_key": "3711c7018d19e9079370",
+        "message_id": 2763
       },
       "analysis": {
         "phase": "ready",
