@@ -5567,9 +5567,10 @@
         "message_id": 2791
       },
       "analysis": {
-        "phase": "ready",
+        "phase": "sending",
         "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nCognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다."
+        "message": "🔎 ORION 후속 검증 · 2차\n\nCognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
+        "delivery_key": "7b92d280483be72824e3"
       }
     }
   ],
