@@ -6070,7 +6070,8 @@
         ]
       },
       "notice": {
-        "phase": "ready"
+        "phase": "sending",
+        "delivery_key": "e4b94a352516bbd12ec5"
       },
       "analysis": {
         "phase": "ready",
