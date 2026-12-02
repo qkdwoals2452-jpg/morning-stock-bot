@@ -6070,8 +6070,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "e4b94a352516bbd12ec5"
+        "phase": "sent",
+        "delivery_key": "e4b94a352516bbd12ec5",
+        "message_id": 2801
       },
       "analysis": {
         "phase": "ready",
