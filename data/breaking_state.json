@@ -6216,8 +6216,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "05c85b3376c6bb904efd"
+        "phase": "sent",
+        "delivery_key": "05c85b3376c6bb904efd",
+        "message_id": 2805
       },
       "analysis": {
         "phase": "ready",
