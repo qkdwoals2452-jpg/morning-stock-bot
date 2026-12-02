@@ -5726,6 +5726,146 @@
         "delivery_key": "08c7861129dbf7c72797",
         "message_id": 2796
       }
+    },
+    {
+      "id": "3e96ea2bb473c7d9",
+      "seen_at": "2026-12-02T13:07:16.957395+00:00",
+      "event": {
+        "event_title": "HaslerRail acquires Trimble Nexala Railway Asset Solutions Business expanding its digital railway solutions portfolio",
+        "event_key": "haslerrail_M&A_6c5d9d8d7099",
+        "event_subject_key": "haslerrail_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "HaslerRail acquires Trimble Nexala Railway Asset Solutions Business expanding its digital railway solutions portfolio",
+            "summary": "Strategic acquisition strengthens HaslerRail's capabilities in digital fleet management, remote diagnostics and predictive maintenance, further advancing its position as an integrated railway technology partner. BERN, Switzerland, Dec. 2, 2026 /PRNewswire/ -- HaslerRail AG, a leading...",
+            "link": "https://www.prnewswire.com/news-releases/haslerrail-acquires-trimble-nexala-railway-asset-solutions-business-expanding-its-digital-railway-solutions-portfolio-302955338.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-02T13:00:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "ca966e0538c2bb7b",
+      "seen_at": "2026-12-02T13:07:16.957395+00:00",
+      "event": {
+        "event_title": "Eleven Signs Five-Year Agreement as Accor's Global Partner for the Wi-Fi portal product \"Wi-Fi for ALL\"",
+        "event_key": "eleven_signs_CONTRACT_7882a0de9613",
+        "event_subject_key": "eleven_signs_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "Eleven Signs Five-Year Agreement as Accor's Global Partner for the Wi-Fi portal product \"Wi-Fi for ALL\"",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Eleven Signs Five-Year Agreement as Accor's Global Partner for the Wi-Fi portal product \"Wi-Fi for ALL\"",
+            "summary": "ElevenOS is deployed across Accor brands worldwide, turning the guest network into a loyalty enrollment channel at thousands of hotels globally LAS VEGAS, Dec. 2, 2026 /PRNewswire/ -- Eleven, the leading provider of guest Wi-Fi management and connectivity software for the global...",
+            "link": "https://www.prnewswire.com/news-releases/eleven-signs-five-year-agreement-as-accors-global-partner-for-the-wi-fi-portal-product-wi-fi-for-all-302954930.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-02T13:02:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약 체결 문장 확인",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약 체결 문장 확인",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
