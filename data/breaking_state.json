@@ -6713,7 +6713,8 @@
         "money_flow": []
       },
       "notice": {
-        "phase": "ready"
+        "phase": "sending",
+        "delivery_key": "1d65fdc2fed076a36540"
       },
       "analysis": {
         "phase": "ready",
