@@ -6615,6 +6615,71 @@
         "delivery_key": "3d0b94dde9fe7213c7b5",
         "message_id": 2818
       }
+    },
+    {
+      "id": "53685af9db59582f",
+      "seen_at": "2026-12-03T00:23:14.522803+00:00",
+      "event": {
+        "event_title": "LG이노텍, 글로벌 결제 솔루션社에 차세대 IC기판 공급",
+        "event_key": "LG이노텍_CONTRACT_6c2ada6d3a06",
+        "event_subject_key": "LG이노텍_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "LG이노텍, 글로벌 결제 솔루션社에 차세대 IC기판 공급",
+            "summary": "LG이노텍(011070)이 글로벌 결제솔루션사에 차세대 스마트 IC 기판을 공급한다. 친환경 소재를 적용한 차세대 반도체 기판 양산에 돌입하며 글로벌 스마트카드 시장 공략을 본격화한다.LG이노텍 차세대 스마트 IC 기판 ‘에코노바(ECONOVA)’ (사진=LG 이노텍)LG이노텍은 글로벌 결제·보안 솔루션 전문기업인 프랑스 아이데미아 시큐어 트랜잭션즈에 차...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02063126645674912",
+            "market": "KR",
+            "source": "이데일리_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-03T09:16:01+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": [
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
