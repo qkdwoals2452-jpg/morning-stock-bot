@@ -20,10 +20,29 @@
       "note": "Retrospectively restored from the contemporaneous runtime log; not a recommendation."
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-06",
+          "close": 960000.0,
+          "return_pct": -2.9323
+        },
+        "3": {
+          "date": "2026-11-10",
+          "close": 967000.0,
+          "return_pct": -2.2245
+        },
+        "5": {
+          "date": "2026-11-12",
+          "close": 902000.0,
+          "return_pct": -8.7968
+        }
+      },
+      "base_date": "2026-11-05",
+      "base_close": 989000.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -47,10 +66,29 @@
       "note": "Retrospectively restored from the contemporaneous runtime log; not a recommendation."
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-06",
+          "close": 6000.0,
+          "return_pct": 0.5025
+        },
+        "3": {
+          "date": "2026-11-10",
+          "close": 6050.0,
+          "return_pct": 1.34
+        },
+        "5": {
+          "date": "2026-11-12",
+          "close": 5850.0,
+          "return_pct": -2.0101
+        }
+      },
+      "base_date": "2026-11-05",
+      "base_close": 5970.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -74,10 +112,29 @@
       "note": "Retrospectively restored from the contemporaneous runtime log; not a recommendation."
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-06",
+          "close": 1549.0,
+          "return_pct": -0.0645
+        },
+        "3": {
+          "date": "2026-11-10",
+          "close": 1882.0,
+          "return_pct": 21.4194
+        },
+        "5": {
+          "date": "2026-11-12",
+          "close": 1800.0,
+          "return_pct": 16.129
+        }
+      },
+      "base_date": "2026-11-05",
+      "base_close": 1550.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     },
     "finance_repair_review": {
       "reviewed_at": "2026-11-12T15:31:04.440169+09:00",
@@ -121,10 +178,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-16",
+          "close": 95000.0,
+          "return_pct": 0.4228
+        },
+        "3": {
+          "date": "2026-11-18",
+          "close": 92200.0,
+          "return_pct": -2.537
+        },
+        "5": {
+          "date": "2026-11-20",
+          "close": 88200.0,
+          "return_pct": -6.7653
+        }
+      },
+      "base_date": "2026-11-13",
+      "base_close": 94600.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -146,10 +222,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-16",
+          "close": 73100.0,
+          "return_pct": -1.0825
+        },
+        "3": {
+          "date": "2026-11-18",
+          "close": 74000.0,
+          "return_pct": 0.1353
+        },
+        "5": {
+          "date": "2026-11-20",
+          "close": 69200.0,
+          "return_pct": -6.3599
+        }
+      },
+      "base_date": "2026-11-13",
+      "base_close": 73900.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -171,10 +266,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-16",
+          "close": 20400.0,
+          "return_pct": -4.4496
+        },
+        "3": {
+          "date": "2026-11-18",
+          "close": 20350.0,
+          "return_pct": -4.6838
+        },
+        "5": {
+          "date": "2026-11-20",
+          "close": 18960.0,
+          "return_pct": -11.1944
+        }
+      },
+      "base_date": "2026-11-13",
+      "base_close": 21350.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -203,10 +317,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-16",
+          "close": 4640.0,
+          "return_pct": -3.0303
+        },
+        "3": {
+          "date": "2026-11-18",
+          "close": 4600.0,
+          "return_pct": -3.8662
+        },
+        "5": {
+          "date": "2026-11-20",
+          "close": 4685.0,
+          "return_pct": -2.0899
+        }
+      },
+      "base_date": "2026-11-13",
+      "base_close": 4785.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -228,10 +361,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-16",
+          "close": 8490.0,
+          "return_pct": 0.5924
+        },
+        "3": {
+          "date": "2026-11-18",
+          "close": 8390.0,
+          "return_pct": -0.5924
+        },
+        "5": {
+          "date": "2026-11-20",
+          "close": 8490.0,
+          "return_pct": 0.5924
+        }
+      },
+      "base_date": "2026-11-13",
+      "base_close": 8440.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -253,10 +405,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-16",
+          "close": 1789.0,
+          "return_pct": 1.8793
+        },
+        "3": {
+          "date": "2026-11-18",
+          "close": 1835.0,
+          "return_pct": 4.4989
+        },
+        "5": {
+          "date": "2026-11-20",
+          "close": 1772.0,
+          "return_pct": 0.9112
+        }
+      },
+      "base_date": "2026-11-13",
+      "base_close": 1756.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -278,10 +449,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-16",
+          "close": 1775.0,
+          "return_pct": -2.7397
+        },
+        "3": {
+          "date": "2026-11-18",
+          "close": 1700.0,
+          "return_pct": -6.8493
+        },
+        "5": {
+          "date": "2026-11-20",
+          "close": 1706.0,
+          "return_pct": -6.5205
+        }
+      },
+      "base_date": "2026-11-13",
+      "base_close": 1825.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -303,10 +493,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-16",
+          "close": 6700.0,
+          "return_pct": -7.967
+        },
+        "3": {
+          "date": "2026-11-18",
+          "close": 6800.0,
+          "return_pct": -6.5934
+        },
+        "5": {
+          "date": "2026-11-20",
+          "close": 6080.0,
+          "return_pct": -16.4835
+        }
+      },
+      "base_date": "2026-11-13",
+      "base_close": 7280.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -328,10 +537,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-16",
+          "close": 3685.0,
+          "return_pct": -9.6814
+        },
+        "3": {
+          "date": "2026-11-18",
+          "close": 3700.0,
+          "return_pct": -9.3137
+        },
+        "5": {
+          "date": "2026-11-20",
+          "close": 3390.0,
+          "return_pct": -16.9118
+        }
+      },
+      "base_date": "2026-11-13",
+      "base_close": 4080.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -392,10 +620,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-17",
+          "close": 445000.0,
+          "return_pct": -3.7838
+        },
+        "3": {
+          "date": "2026-11-19",
+          "close": 428500.0,
+          "return_pct": -7.3514
+        },
+        "5": {
+          "date": "2026-11-23",
+          "close": 396000.0,
+          "return_pct": -14.3784
+        }
+      },
+      "base_date": "2026-11-16",
+      "base_close": 462500.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -417,10 +664,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-17",
+          "close": 1577.0,
+          "return_pct": -8.4204
+        },
+        "3": {
+          "date": "2026-11-19",
+          "close": 1575.0,
+          "return_pct": -8.5366
+        },
+        "5": {
+          "date": "2026-11-23",
+          "close": 1590.0,
+          "return_pct": -7.6655
+        }
+      },
+      "base_date": "2026-11-16",
+      "base_close": 1722.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -442,10 +708,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-17",
+          "close": 2865.0,
+          "return_pct": 0.5263
+        },
+        "3": {
+          "date": "2026-11-19",
+          "close": 2900.0,
+          "return_pct": 1.7544
+        },
+        "5": {
+          "date": "2026-11-23",
+          "close": 2910.0,
+          "return_pct": 2.1053
+        }
+      },
+      "base_date": "2026-11-16",
+      "base_close": 2850.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -474,10 +759,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-17",
+          "close": 1288.0,
+          "return_pct": 3.3708
+        },
+        "3": {
+          "date": "2026-11-19",
+          "close": 1282.0,
+          "return_pct": 2.8892
+        },
+        "5": {
+          "date": "2026-11-23",
+          "close": 1179.0,
+          "return_pct": -5.3772
+        }
+      },
+      "base_date": "2026-11-16",
+      "base_close": 1246.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -499,10 +803,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-17",
+          "close": 6990.0,
+          "return_pct": 1.5988
+        },
+        "3": {
+          "date": "2026-11-19",
+          "close": 6680.0,
+          "return_pct": -2.907
+        },
+        "5": {
+          "date": "2026-11-23",
+          "close": 6370.0,
+          "return_pct": -7.4128
+        }
+      },
+      "base_date": "2026-11-16",
+      "base_close": 6880.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -531,10 +854,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-17",
+          "close": 30350.0,
+          "return_pct": -4.2587
+        },
+        "3": {
+          "date": "2026-11-19",
+          "close": 31900.0,
+          "return_pct": 0.6309
+        },
+        "5": {
+          "date": "2026-11-23",
+          "close": 28000.0,
+          "return_pct": -11.6719
+        }
+      },
+      "base_date": "2026-11-16",
+      "base_close": 31700.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -556,10 +898,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-17",
+          "close": 1122.0,
+          "return_pct": 0.0
+        },
+        "3": {
+          "date": "2026-11-19",
+          "close": 1122.0,
+          "return_pct": 0.0
+        },
+        "5": {
+          "date": "2026-11-23",
+          "close": 1588.0,
+          "return_pct": 41.533
+        }
+      },
+      "base_date": "2026-11-16",
+      "base_close": 1122.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -588,10 +949,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-18",
+          "close": 31500.0,
+          "return_pct": 3.7891
+        },
+        "3": {
+          "date": "2026-11-20",
+          "close": 29350.0,
+          "return_pct": -3.2949
+        },
+        "5": {
+          "date": "2026-11-24",
+          "close": 31700.0,
+          "return_pct": 4.4481
+        }
+      },
+      "base_date": "2026-11-17",
+      "base_close": 30350.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -613,10 +993,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-18",
+          "close": 12060.0,
+          "return_pct": 2.2034
+        },
+        "3": {
+          "date": "2026-11-20",
+          "close": 11980.0,
+          "return_pct": 1.5254
+        },
+        "5": {
+          "date": "2026-11-24",
+          "close": 12430.0,
+          "return_pct": 5.339
+        }
+      },
+      "base_date": "2026-11-17",
+      "base_close": 11800.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -638,10 +1037,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-18",
+          "close": 2490.0,
+          "return_pct": 3.75
+        },
+        "3": {
+          "date": "2026-11-20",
+          "close": 2380.0,
+          "return_pct": -0.8333
+        },
+        "5": {
+          "date": "2026-11-24",
+          "close": 2535.0,
+          "return_pct": 5.625
+        }
+      },
+      "base_date": "2026-11-17",
+      "base_close": 2400.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -670,10 +1088,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-18",
+          "close": 4275.0,
+          "return_pct": 1.7857
+        },
+        "3": {
+          "date": "2026-11-20",
+          "close": 4065.0,
+          "return_pct": -3.2143
+        },
+        "5": {
+          "date": "2026-11-24",
+          "close": 3990.0,
+          "return_pct": -5.0
+        }
+      },
+      "base_date": "2026-11-17",
+      "base_close": 4200.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -695,10 +1132,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-18",
+          "close": 49500.0,
+          "return_pct": -2.9412
+        },
+        "3": {
+          "date": "2026-11-20",
+          "close": 45500.0,
+          "return_pct": -10.7843
+        },
+        "5": {
+          "date": "2026-11-24",
+          "close": 45000.0,
+          "return_pct": -11.7647
+        }
+      },
+      "base_date": "2026-11-17",
+      "base_close": 51000.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -727,10 +1183,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-19",
+          "close": 885000.0,
+          "return_pct": 9.2593
+        },
+        "3": {
+          "date": "2026-11-23",
+          "close": 778000.0,
+          "return_pct": -3.9506
+        },
+        "5": {
+          "date": "2026-11-25",
+          "close": 755000.0,
+          "return_pct": -6.7901
+        }
+      },
+      "base_date": "2026-11-18",
+      "base_close": 810000.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -752,10 +1227,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-19",
+          "close": 196900.0,
+          "return_pct": 1.1299
+        },
+        "3": {
+          "date": "2026-11-23",
+          "close": 177500.0,
+          "return_pct": -8.8341
+        },
+        "5": {
+          "date": "2026-11-25",
+          "close": 170700.0,
+          "return_pct": -12.3267
+        }
+      },
+      "base_date": "2026-11-18",
+      "base_close": 194700.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -777,10 +1271,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-19",
+          "close": 1575.0,
+          "return_pct": -0.8811
+        },
+        "3": {
+          "date": "2026-11-23",
+          "close": 1590.0,
+          "return_pct": 0.0629
+        },
+        "5": {
+          "date": "2026-11-25",
+          "close": 1600.0,
+          "return_pct": 0.6923
+        }
+      },
+      "base_date": "2026-11-18",
+      "base_close": 1589.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -802,10 +1315,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-19",
+          "close": 1183000.0,
+          "return_pct": 3.4091
+        },
+        "3": {
+          "date": "2026-11-23",
+          "close": 1085000.0,
+          "return_pct": -5.1573
+        },
+        "5": {
+          "date": "2026-11-25",
+          "close": 1030000.0,
+          "return_pct": -9.965
+        }
+      },
+      "base_date": "2026-11-18",
+      "base_close": 1144000.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -834,10 +1366,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-20",
+          "close": 42100.0,
+          "return_pct": -6.4444
+        },
+        "3": {
+          "date": "2026-11-24",
+          "close": 43200.0,
+          "return_pct": -4.0
+        },
+        "5": {
+          "date": "2026-11-26",
+          "close": 41400.0,
+          "return_pct": -8.0
+        }
+      },
+      "base_date": "2026-11-19",
+      "base_close": 45000.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -916,10 +1467,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-27",
+          "close": 339000.0,
+          "return_pct": 2.8832
+        },
+        "3": {
+          "date": "2026-12-01",
+          "close": 343000.0,
+          "return_pct": 4.0971
+        },
+        "5": {
+          "date": "2026-12-03",
+          "close": 355500.0,
+          "return_pct": 7.8907
+        }
+      },
+      "base_date": "2026-11-26",
+      "base_close": 329500.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -948,10 +1518,29 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-27",
+          "close": 10770.0,
+          "return_pct": 3.1609
+        },
+        "3": {
+          "date": "2026-12-01",
+          "close": 11380.0,
+          "return_pct": 9.0038
+        },
+        "5": {
+          "date": "2026-12-03",
+          "close": 11910.0,
+          "return_pct": 14.0805
+        }
+      },
+      "base_date": "2026-11-26",
+      "base_close": 10440.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -973,10 +1562,24 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-30",
+          "close": 306500.0,
+          "return_pct": 2.3372
+        },
+        "3": {
+          "date": "2026-12-02",
+          "close": 327000.0,
+          "return_pct": 9.182
+        }
+      },
+      "base_date": "2026-11-27",
+      "base_close": 299500.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -998,10 +1601,24 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-30",
+          "close": 6490.0,
+          "return_pct": 1.7241
+        },
+        "3": {
+          "date": "2026-12-02",
+          "close": 6520.0,
+          "return_pct": 2.1944
+        }
+      },
+      "base_date": "2026-11-27",
+      "base_close": 6380.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -1030,10 +1647,24 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-11-30",
+          "close": 58000.0,
+          "return_pct": 3.9427
+        },
+        "3": {
+          "date": "2026-12-02",
+          "close": 62200.0,
+          "return_pct": 11.4695
+        }
+      },
+      "base_date": "2026-11-27",
+      "base_close": 55800.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -1055,10 +1686,24 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-01",
+          "close": 76100.0,
+          "return_pct": 6.4336
+        },
+        "3": {
+          "date": "2026-12-03",
+          "close": 82700.0,
+          "return_pct": 15.6643
+        }
+      },
+      "base_date": "2026-11-30",
+      "base_close": 71500.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -1080,10 +1725,19 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-02",
+          "close": 9330.0,
+          "return_pct": -8.5294
+        }
+      },
+      "base_date": "2026-12-01",
+      "base_close": 10200.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -1105,10 +1759,19 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-02",
+          "close": 2955.0,
+          "return_pct": 4.2328
+        }
+      },
+      "base_date": "2026-12-01",
+      "base_close": 2835.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -1132,6 +1795,41 @@
       "ma120": null,
       "high_52w": null,
       "high_52w_gap": null
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-03",
+      "base_close": 55500.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-04",
+      "009540",
+      "chart",
+      "120일선 아래"
+    ],
+    "name": "HD한국조선해양",
+    "code": "009540",
+    "decision_at": "2026-12-04T07:01:21.912957+09:00",
+    "recorded_at": "2026-12-04T07:01:21.912957+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "120일선 아래",
+    "evidence": {
+      "price_date": "2026-12-03",
+      "price_source": "YAHOO_REGULAR_CLOSE",
+      "current": 252500.0,
+      "ma120": 322116.67,
+      "high_52w": 488000.0,
+      "high_52w_gap": -48.26
     },
     "provenance": {
       "source": "runtime_analysis"
