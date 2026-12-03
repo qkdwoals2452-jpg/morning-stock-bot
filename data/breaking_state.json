@@ -6431,6 +6431,79 @@
         "delivery_key": "d8ff8c5957085edaf5c8",
         "message_id": 2828
       }
+    },
+    {
+      "id": "4b1fdd42cd416bc7",
+      "seen_at": "2026-12-03T07:34:35.091224+00:00",
+      "event": {
+        "event_title": "HD한국조선해양, LNG운반선 3척 수주…9892억원 규모",
+        "event_key": "HD한국조선해양_CONTRACT_057643ffdb56",
+        "event_subject_key": "HD한국조선해양_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:989200000000"
+          ],
+          "counterparties": [],
+          "products": [
+            "lng_carrier"
+          ],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "summary",
+              "text": "HD현대가 액화천연가스(LNG)운반선과 액화석유가스(LPG)운반선을 잇따라 수주하며 고부가가치 선박 시장에서 입지를 강화하고 있다.HD현대의 조선 부문 중간지주사인 HD한국조선해양은 아시아 소재 선사와 9892억원 규모의 17만4000㎥급 LNG운반선 3척에 대한 건조 계약을 체결했다고 3일 공시했다.이들 선박은 전남 영암군 HD현대삼호에서 건조해 203...",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "HD한국조선해양, LNG운반선 3척 수주…9892억원 규모",
+            "summary": "HD현대가 액화천연가스(LNG)운반선과 액화석유가스(LPG)운반선을 잇따라 수주하며 고부가가치 선박 시장에서 입지를 강화하고 있다.HD현대의 조선 부문 중간지주사인 HD한국조선해양은 아시아 소재 선사와 9892억원 규모의 17만4000㎥급 LNG운반선 3척에 대한 건조 계약을 체결했다고 3일 공시했다.이들 선박은 전남 영암군 HD현대삼호에서 건조해 203...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03863846645674912",
+            "market": "KR",
+            "source": "이데일리_기업",
+            "origin_publisher": "",
+            "published_at": "2026-12-03T16:28:47+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
