@@ -110,6 +110,39 @@ class PreNewsActivityTests(unittest.TestCase):
     def test_future_reference_is_not_known_at_assessment(self):
         self.assertEqual(analyze_pre_news_activity(bars(), CUTOFF, '2026-09-01T08:00:00+09:00')['status'], 'reference_not_yet_available')
 
+    def test_invalid_explicit_assessment_cannot_produce_normal_activity(self):
+        data = bars()
+        original = copy.deepcopy(data)
+        for assessed in ['', False, 0, 0.0, [], {}, 'bad']:
+            with self.subTest(assessed=assessed):
+                result = analyze_pre_news_activity(data, CUTOFF, assessed)
+                self.assertEqual(result['status'], 'invalid_timestamp')
+                self.assertIsNone(result['volume_ratio'])
+                self.assertIsNone(result['estimated_value_ratio'])
+                self.assertEqual(result['score_effect'], 0)
+        self.assertEqual(data, original)
+
+    def test_invalid_assessment_stops_before_history_fetch_or_cache_use(self):
+        cache = {('032940', '2026-09-01'): (bars(), None)}
+        original = copy.deepcopy(cache)
+        with patch('pre_news_activity_engine.fetch_daily_activity', return_value=(bars(), None)) as fetch:
+            for assessed in ['', False, 0, 0.0, [], {}, 'bad']:
+                with self.subTest(assessed=assessed):
+                    result = get_pre_news_activity({'code': '032940'}, connection(), assessed, cache)
+                    self.assertEqual(result['status'], 'invalid_timestamp')
+                    self.assertIsNone(result['volume_ratio'])
+                    self.assertEqual(result['score_effect'], 0)
+            fetch.assert_not_called()
+        self.assertEqual(cache, original)
+
+    def test_default_live_clock_and_valid_historical_assessment_remain_supported(self):
+        for result in [analyze_pre_news_activity(bars(), CUTOFF),
+                       analyze_pre_news_activity(bars(), CUTOFF, None), self.analyze(bars())]:
+            self.assertEqual(result['status'], 'ok')
+            self.assertEqual(result['volume_ratio'], 2)
+            self.assertEqual(result['last_session_date'], '2026-09-01')
+            self.assertEqual(result['score_effect'], 0)
+
     def test_invalid_window_configuration_does_not_fetch(self):
         for size in [0, -1, True, 2.5]:
             self.assertEqual(self.analyze(bars(), baseline_sessions=size)['status'], 'invalid_window')

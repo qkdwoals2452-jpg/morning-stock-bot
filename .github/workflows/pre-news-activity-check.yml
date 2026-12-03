@@ -2,7 +2,8 @@ name: ORION Pre News Activity Check
 
 on:
   push:
-    branches: [orion-pre-news-flow-fix]
+    branches: [main, orion-pre-news-flow-fix]
+    paths: [pre_news_activity_engine.py, main.py, backtest_engine.py, test_pre_news_activity.py, test_event_analysis_route.py, .github/workflows/pre-news-activity-check.yml]
   pull_request:
     paths: [pre_news_activity_engine.py, main.py, backtest_engine.py, test_pre_news_activity.py, test_event_analysis_route.py, .github/workflows/pre-news-activity-check.yml]
   workflow_dispatch:

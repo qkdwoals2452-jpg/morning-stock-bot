@@ -46,7 +46,7 @@ def unavailable(status, **fields):
 
 def analyze_pre_news_activity(rows, cutoff_at, as_of=None, baseline_sessions=20, recent_sessions=5):
     cutoff, _ = parse_timestamp(cutoff_at)
-    assessed, _ = parse_timestamp(as_of or datetime.now(timezone.utc))
+    assessed, _ = parse_timestamp(datetime.now(timezone.utc) if as_of is None else as_of)
     if cutoff is None or assessed is None:
         return unavailable("invalid_timestamp")
     metadata = {"reference_at": cutoff.isoformat(), "analysis_as_of": assessed.isoformat()}
@@ -133,7 +133,7 @@ def fetch_daily_activity(code, cutoff_at, cache=None):
 
 
 def get_pre_news_activity(stock, connection, as_of=None, cache=None):
-    assessed, _ = parse_timestamp(as_of or datetime.now(timezone.utc))
+    assessed, _ = parse_timestamp(datetime.now(timezone.utc) if as_of is None else as_of)
     if assessed is None:
         return unavailable("invalid_timestamp")
     if not isinstance(connection, dict) or not connection.get("pass"):
