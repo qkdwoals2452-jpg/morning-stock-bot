@@ -6621,6 +6621,92 @@
         "delivery_key": "fa73e471dea66a050f24",
         "message_id": 2824
       }
+    },
+    {
+      "id": "ac95631b18169224",
+      "seen_at": "2026-12-03T02:48:17.179757+00:00",
+      "event": {
+        "event_title": "지투파워, 한전과 227억 규모 ESS 공급계약…역대 최대 수주",
+        "event_key": "지투파워_CONTRACT_b3e40a45bfde",
+        "event_subject_key": "지투파워_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:22700000000"
+          ],
+          "counterparties": [
+            "한전"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "지투파워, 한전과 227억 규모 ESS 공급계약…역대 최대 수주",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "스마트그리드 전문기업 지투파워(388050)가 한국전력공사와 227억원 규모의 에너지저장장치(ESS) 공급계약을 체결했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "회사의 ESS 사업 부문에서 역대 최대 규모의 수주로, 공공 전력망을 비롯해 신재생에너지 연계 ESS 시장으로 사업 확대에 나선다는 계획이다.지투파워는 한국전력공사와 논공변전소 전력계통 안정화를 위한 ESS 기자재 공급계약을 체결했다...",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "지투파워, 한전과 227억 규모 ESS 공급계약…역대 최대 수주",
+            "summary": "스마트그리드 전문기업 지투파워(388050)가 한국전력공사와 227억원 규모의 에너지저장장치(ESS) 공급계약을 체결했다. 회사의 ESS 사업 부문에서 역대 최대 규모의 수주로, 공공 전력망을 비롯해 신재생에너지 연계 ESS 시장으로 사업 확대에 나선다는 계획이다.지투파워는 한국전력공사와 논공변전소 전력계통 안정화를 위한 ESS 기자재 공급계약을 체결했다...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02820806645674912",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-03T11:41:29+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
