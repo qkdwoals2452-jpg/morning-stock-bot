@@ -6570,6 +6570,142 @@
         "delivery_key": "6e53d406a8331e965acd",
         "message_id": 2838
       }
+    },
+    {
+      "id": "de6611288baf298f",
+      "seen_at": "2026-12-03T16:02:21.323614+00:00",
+      "event": {
+        "event_title": "Aprio Acquires Firley, Moran, Freer & Eassa, Expanding Industry Capabilities and Entering Energy Market",
+        "event_key": "aprio_M&A_e97426a75e6c",
+        "event_subject_key": "aprio_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Aprio Acquires Firley, Moran, Freer & Eassa, Expanding Industry Capabilities and Entering Energy Market",
+            "summary": "Combination strengthens Aprio's presence across Real Estate, Construction, and Financial Services while adding an established Power Generation practice Summary: Aprio acquires Firley, Moran, Freer & Eassa, CPA, P.C., strengthening its capabilities across Real Estate, Construction, and...",
+            "link": "https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-03T16:00:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "b7a47a32c32cdcd2",
+      "seen_at": "2026-12-03T16:02:21.323614+00:00",
+      "event": {
+        "event_title": "Fullcast Acquires Zilliant and Unveils AI-Native Revenue Platform Strategy",
+        "event_key": "fullcast_M&A_f496b156a412",
+        "event_subject_key": "fullcast_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Fullcast Acquires Zilliant and Unveils AI-Native Revenue Platform Strategy",
+            "summary": "Fullcast's largest acquisition to date brings B2B pricing and CPQ to its go-to-market platform and gives Zilliant customers the option to stay on their current software or move to Fullcast's AI-native platform. SALT LAKE CITY, Dec. 3, 2026 /PRNewswire/ -- Fullcast today announced it has...",
+            "link": "https://www.prnewswire.com/news-releases/fullcast-acquires-zilliant-and-unveils-ai-native-revenue-platform-strategy-302956044.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-03T16:00:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": [
+          "AI"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
