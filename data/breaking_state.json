@@ -6498,6 +6498,73 @@
         "delivery_key": "1fa05000cbeb9fdb291f",
         "message_id": 2836
       }
+    },
+    {
+      "id": "4882ed4ed62fccef",
+      "seen_at": "2026-12-03T15:46:00.068387+00:00",
+      "event": {
+        "event_title": "If I Had $9,000 to Invest Today, These Are the 3 Stocks I’d Consider",
+        "event_key": "if_i_CAPEX_bed7a5ac4c9b",
+        "event_subject_key": "if_i_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "USD:9000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "투자 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "If I Had $9,000 to Invest Today, These Are the 3 Stocks I’d Consider",
+            "summary": "All three AI giants trade below where they started the year, yet their businesses keep accelerating. One of them carries a far wider range of outcomes than the others, and a leadership shake-up adds a twist worth knowing before you invest.",
+            "link": "https://247wallst.com/investing/2026/12/03/if-i-had-9000-to-invest-today-these-are-the-3-stocks-id-consider/?.tsrc=rss",
+            "market": "US",
+            "source": "YahooFinance",
+            "origin_publisher": "",
+            "published_at": "2026-12-03T15:33:23+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "실제 투자·CAPEX·생산능력 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "실제 투자·CAPEX·생산능력 변화",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
