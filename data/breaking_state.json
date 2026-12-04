@@ -6865,6 +6865,73 @@
         "delivery_key": "556e6f715e60bc00038a",
         "message_id": 2852
       }
+    },
+    {
+      "id": "f5ed9ada8d6ebe3e",
+      "seen_at": "2026-12-04T06:52:36.113216+00:00",
+      "event": {
+        "event_title": "졸스, 프라이스스마트에 K-뷰티 공급 추진…아이허브 이어 유통망 확대",
+        "event_key": "졸스_CONTRACT_54b7ba896c29",
+        "event_subject_key": "졸스_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "프라이스스마트"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "졸스, 프라이스스마트에 K-뷰티 공급 추진…아이허브 이어 유통망 확대",
+            "summary": "글로벌 K-뷰티 유통 전문기업 졸스(018700)가 미국 종속법인 뷰티브릿지(Beauty Bridge)를 통해 글로벌 회원제 창고형 할인점 프라이스스마트(PriceSmart)에 국내 화장품 및 뷰티 제품 공급을 추진한다고 4일 밝혔다.프라이스스마트는 미국 캘리포니아주 샌디에이고에 본사를 둔 나스닥 상장 유통기업이다. 중남미와 카리브해 지역을 중심으로 59...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03404646645675240",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-04T15:43:56+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": [
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
