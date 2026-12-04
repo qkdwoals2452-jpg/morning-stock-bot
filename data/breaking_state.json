@@ -7013,7 +7013,8 @@
         ]
       },
       "notice": {
-        "phase": "ready"
+        "phase": "sending",
+        "delivery_key": "5e574cb916a56219194e"
       },
       "analysis": {
         "phase": "ready",
