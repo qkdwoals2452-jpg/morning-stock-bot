@@ -7100,10 +7100,11 @@
         "message_id": 2860
       },
       "analysis": {
-        "phase": "sending",
+        "phase": "sent",
         "attempts": 3,
         "message": "🔎 ORION 후속 검증 · 2차\n\nTalentech acquires Jobylon to strengthen its enterprise offering and accelerate growth in the Nordics and Benelux\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "949235ff2795597e0d89"
+        "delivery_key": "949235ff2795597e0d89",
+        "message_id": 2861
       }
     }
   ],
