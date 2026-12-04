@@ -6797,6 +6797,69 @@
         "delivery_key": "e9b958f86a254e4c33ed",
         "message_id": 2849
       }
+    },
+    {
+      "id": "12849046370036e8",
+      "seen_at": "2026-12-04T06:42:36.331432+00:00",
+      "event": {
+        "event_title": "11월 선박 수주 주춤…韓 조선은 누계 수주 26% ↑",
+        "event_key": "선박_CONTRACT_69f45455db44",
+        "event_subject_key": "선박_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "11월 선박 수주 주춤…韓 조선은 누계 수주 26% ↑",
+            "summary": "올해 들어 전세계 선박 발주가 지난해보다 60% 가까이 늘어난 가운데 한국 조선업계도 한국 조선업계는 전년 동기보다 26%나 늘어난 누적 수주 실적을 내고 있다. 신조선가가 5년 전보다 20% 이상 높은 수준을 유지하며 일감과 수익성을 함께 챙기는 흐름이 이어지고 있다.4일 영국의 조선·해운 시황 전문기관 클락슨리서치에서 집계한 11월 전세계 선박 수주량...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03348886645675240",
+            "market": "KR",
+            "source": "이데일리_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-04T15:34:45+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
