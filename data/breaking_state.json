@@ -7013,8 +7013,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "5e574cb916a56219194e"
+        "phase": "sent",
+        "delivery_key": "5e574cb916a56219194e",
+        "message_id": 2853
       },
       "analysis": {
         "phase": "ready",
