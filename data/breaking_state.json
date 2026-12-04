@@ -7097,8 +7097,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "c18333814fdaef6635c8"
+        "phase": "sent",
+        "delivery_key": "c18333814fdaef6635c8",
+        "message_id": 2855
       },
       "analysis": {
         "phase": "ready",
