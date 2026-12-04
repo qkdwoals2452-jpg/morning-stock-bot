@@ -6644,6 +6644,84 @@
         "delivery_key": "d9b0e9e26e97974efb1e",
         "message_id": 2844
       }
+    },
+    {
+      "id": "0a570350d8547163",
+      "seen_at": "2026-12-04T05:37:35.362107+00:00",
+      "event": {
+        "event_title": "Guardforce AI Co., Limited Signs Agreement to Subscribe for 60% Interest of Leyo and Completes Muyan AI Companion Robot Prototype - Nasdaq",
+        "event_key": "guardforce_ai_CONTRACT_cac068cac2a4",
+        "event_subject_key": "guardforce_ai_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "Guardforce AI Co., Limited Signs Agreement to Subscribe for 60% Interest of Leyo and Completes Muyan AI Companion Robot Prototype - Nasdaq",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "Guardforce AI Co., Limited Signs Agreement to Subscribe for 60% Interest of Leyo and Completes Muyan AI Companion Robot Prototype Nasdaq",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Guardforce AI Co., Limited Signs Agreement to Subscribe for 60% Interest of Leyo and Completes Muyan AI Companion Robot Prototype - Nasdaq",
+            "summary": "Guardforce AI Co., Limited Signs Agreement to Subscribe for 60% Interest of Leyo and Completes Muyan AI Companion Robot Prototype Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMktGZlBIYlJKX0lsOHBqbmhxbnNEVjlrVFJpLWk0RTY3ZnlGZVpEOHN0Z0duTV9xVUhJdG9SMF95MzRxMXFDMmotSUpmMnlHQ1h2eHA1TDhQME9LdVJZeHVXODNMRGpabWd4MVgwbTg2Q0tISVhZNGlhMGlRTVpMd3VmX3JYZUJEMS1qR2dPcXVIVHpXSjdJVzdBWV9YQzdVelp2aktvUXNISmljQWE2LWtCdzJxWGVlTlVsbTdwRQ?oc=5",
+            "market": "US",
+            "source": "Nasdaq_GoogleRSS",
+            "origin_publisher": "Nasdaq",
+            "published_at": "2026-12-04T05:18:00+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약 체결 문장 확인",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약 체결 문장 확인",
+          "US"
+        ],
+        "money_flow": [
+          "AI"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
