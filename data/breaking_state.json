@@ -7170,7 +7170,8 @@
         "money_flow": []
       },
       "notice": {
-        "phase": "ready"
+        "phase": "sending",
+        "delivery_key": "50de317c3ceda6bf75ab"
       },
       "analysis": {
         "phase": "ready",
