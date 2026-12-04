@@ -7170,8 +7170,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "c6faced130fdd8ac0f9b"
+        "phase": "sent",
+        "delivery_key": "c6faced130fdd8ac0f9b",
+        "message_id": 2862
       },
       "analysis": {
         "phase": "ready",
