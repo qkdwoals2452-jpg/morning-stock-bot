@@ -7314,8 +7314,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "515c09925e0d017eea0c"
+        "phase": "sent",
+        "delivery_key": "515c09925e0d017eea0c",
+        "message_id": 2868
       },
       "analysis": {
         "phase": "ready",
