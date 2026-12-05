@@ -7314,7 +7314,8 @@
         ]
       },
       "notice": {
-        "phase": "ready"
+        "phase": "sending",
+        "delivery_key": "515c09925e0d017eea0c"
       },
       "analysis": {
         "phase": "ready",
