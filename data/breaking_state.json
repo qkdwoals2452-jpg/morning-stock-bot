@@ -7253,6 +7253,73 @@
         "delivery_key": "d861c21a3453c59ff789",
         "message_id": 2867
       }
+    },
+    {
+      "id": "5e594a9adeb24817",
+      "seen_at": "2026-12-05T01:42:47.447716+00:00",
+      "event": {
+        "event_title": "If You're a Young Investor Looking to Invest in AI, Here Are 2 Stocks to Hold for the Next 5 Years - Nasdaq",
+        "event_key": "if_you_CAPEX_6f255f007823",
+        "event_subject_key": "if_you_CAPEX",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "투자 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "If You're a Young Investor Looking to Invest in AI, Here Are 2 Stocks to Hold for the Next 5 Years - Nasdaq",
+            "summary": "If You're a Young Investor Looking to Invest in AI, Here Are 2 Stocks to Hold for the Next 5 Years Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlRoZFFEcThZTzl5MVEyRURza2ptN2tNWHVxM3hnOEUzRHRnMENoeUlDRnRsSEhMa2xjR0Q2X2FHNTNFdl9waVFlTjg2NjNHRnNSSG5weEJYMnd4U1hpYl83TG1nNFFhQkk0VWtOZmxaOU5Ib3RUTl9rNjlRX0dyZng3QTNJV3RJTEJ6TTdfWnN3RFBDUjF5RHJtNVZmOTQyTU1HajdLbE5kUzdDMlE?oc=5",
+            "market": "US",
+            "source": "Nasdaq_GoogleRSS",
+            "origin_publisher": "Nasdaq",
+            "published_at": "2026-12-05T01:14:00+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "실제 투자·CAPEX·생산능력 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "실제 투자·CAPEX·생산능력 변화",
+          "US"
+        ],
+        "money_flow": [
+          "AI"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
