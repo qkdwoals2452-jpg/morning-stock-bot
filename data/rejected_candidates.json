@@ -1575,6 +1575,11 @@
           "date": "2026-12-02",
           "close": 327000.0,
           "return_pct": 9.182
+        },
+        "5": {
+          "date": "2026-12-04",
+          "close": 307500.0,
+          "return_pct": 2.6711
         }
       },
       "base_date": "2026-11-27",
@@ -1614,6 +1619,11 @@
           "date": "2026-12-02",
           "close": 6520.0,
           "return_pct": 2.1944
+        },
+        "5": {
+          "date": "2026-12-04",
+          "close": 6330.0,
+          "return_pct": -0.7837
         }
       },
       "base_date": "2026-11-27",
@@ -1660,6 +1670,11 @@
           "date": "2026-12-02",
           "close": 62200.0,
           "return_pct": 11.4695
+        },
+        "5": {
+          "date": "2026-12-04",
+          "close": 62500.0,
+          "return_pct": 12.0072
         }
       },
       "base_date": "2026-11-27",
@@ -1733,6 +1748,11 @@
           "date": "2026-12-02",
           "close": 9330.0,
           "return_pct": -8.5294
+        },
+        "3": {
+          "date": "2026-12-04",
+          "close": 8940.0,
+          "return_pct": -12.3529
         }
       },
       "base_date": "2026-12-01",
@@ -1765,6 +1785,11 @@
       "checkpoints": {
         "1": {
           "date": "2026-12-02",
+          "close": 2955.0,
+          "return_pct": 4.2328
+        },
+        "3": {
+          "date": "2026-12-04",
           "close": 2955.0,
           "return_pct": 4.2328
         }
@@ -1803,7 +1828,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-04",
+          "close": 53000.0,
+          "return_pct": -4.5045
+        }
+      },
       "base_date": "2026-12-03",
       "base_close": 55500.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
@@ -1831,6 +1862,34 @@
       "high_52w": 488000.0,
       "high_52w_gap": -48.26
     },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-04",
+      "base_close": 242500.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-06",
+      "000660",
+      "policy",
+      "대형주·지주사 참고용 제외"
+    ],
+    "name": "SK하이닉스",
+    "code": "000660",
+    "decision_at": "2026-12-06T12:43:11.182928+09:00",
+    "recorded_at": "2026-12-06T12:43:11.182928+09:00",
+    "decision": "rejected_or_held",
+    "stage": "policy",
+    "reason": "대형주·지주사 참고용 제외",
+    "evidence": {},
     "provenance": {
       "source": "runtime_analysis"
     },
