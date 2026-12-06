@@ -7464,8 +7464,10 @@
         "message_id": 2880
       },
       "analysis": {
-        "phase": "ready",
-        "attempts": 0
+        "phase": "sending",
+        "attempts": 0,
+        "message": "🔎 ORION 후속 검증 · 2차\n\n초대형 IPO에 자사주 매입도 급감…美 증시 주식 공급 과잉 경고\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
+        "delivery_key": "5c2991d5d197489b11f1"
       }
     }
   ],
