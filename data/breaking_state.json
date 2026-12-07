@@ -7535,10 +7535,11 @@
         "message_id": 2890
       },
       "analysis": {
-        "phase": "sending",
+        "phase": "sent",
         "attempts": 3,
         "message": "🔎 ORION 후속 검증 · 2차\n\n한·오만 경협위 10년 만에 재개…원유·가스 공급 협력 강화\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "3de8f3298aadec9258fe"
+        "delivery_key": "3de8f3298aadec9258fe",
+        "message_id": 2897
       }
     },
     {
