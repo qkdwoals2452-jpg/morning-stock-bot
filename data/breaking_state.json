@@ -8050,8 +8050,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "52c774ba04cd4779e618"
+        "phase": "sent",
+        "delivery_key": "52c774ba04cd4779e618",
+        "message_id": 2901
       },
       "analysis": {
         "phase": "ready",
