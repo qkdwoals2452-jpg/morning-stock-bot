@@ -8131,8 +8131,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "7864e20bccd71a9c1463"
+        "phase": "sent",
+        "delivery_key": "7864e20bccd71a9c1463",
+        "message_id": 2905
       },
       "analysis": {
         "phase": "ready",
