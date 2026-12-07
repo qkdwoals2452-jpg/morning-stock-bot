@@ -8374,6 +8374,93 @@
         "delivery_key": "1a90ada9c5373232dd32",
         "message_id": 2919
       }
+    },
+    {
+      "id": "6c9058f191a752c7",
+      "seen_at": "2026-12-07T20:19:05.319587+00:00",
+      "event": {
+        "event_title": "FOFO Signs Up to US$5.0 Million Embodied AI Data Agreement with Nasdaq-Listed U Power, Taking Its Embodied AI Data Contracts to Up to US$8.0 Million in One Week",
+        "event_key": "fofo_signs_CONTRACT_94dddc923980",
+        "event_subject_key": "fofo_signs_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "USD:5000000",
+            "USD:8000000"
+          ],
+          "counterparties": [
+            "nasdaq"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "FOFO Signs Up to US$5.0 Million Embodied AI Data Agreement with Nasdaq-Listed U Power, Taking Its Embodied AI Data Contracts to Up to US$8.0 Million in One Week",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": " US$1.5 million firm, scheduled for delivery on or before January 29, 2027 Highlights Up to US$5.0 Million, US$1.5 Million Firm: HF Helios has signed a binding Embodied AI Data Purchase Agreement with U Power...",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "FOFO Signs Up to US$5.0 Million Embodied AI Data Agreement with Nasdaq-Listed U Power, Taking Its Embodied AI Data Contracts to Up to US$8.0 Million in One Week",
+            "summary": "HF Helios to supply robot training data for automated EV battery swapping; US$1.5 million firm, scheduled for delivery on or before January 29, 2027 Highlights Up to US$5.0 Million, US$1.5 Million Firm: HF Helios has signed a binding Embodied AI Data Purchase Agreement with U Power...",
+            "link": "https://www.prnewswire.com/news-releases/fofo-signs-up-to-us5-0-million-embodied-ai-data-agreement-with-nasdaq-listed-u-power-taking-its-embodied-ai-data-contracts-to-up-to-us8-0-million-in-one-week-302959208.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-07T20:15:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약 체결 문장 확인",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약 체결 문장 확인",
+          "US"
+        ],
+        "money_flow": [
+          "AI",
+          "전력",
+          "변압기"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
