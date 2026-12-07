@@ -7789,10 +7789,11 @@
         "message_id": 2893
       },
       "analysis": {
-        "phase": "sending",
+        "phase": "sent",
         "attempts": 3,
         "message": "🔎 ORION 후속 검증 · 2차\n\n파라텍, 베트남 푸꾸옥 국제공항 확장 공사에 소방 설비 공급\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "0df98533fb375cc21514"
+        "delivery_key": "0df98533fb375cc21514",
+        "message_id": 2900
       }
     },
     {
