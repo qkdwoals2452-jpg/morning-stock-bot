@@ -8050,7 +8050,8 @@
         ]
       },
       "notice": {
-        "phase": "ready"
+        "phase": "sending",
+        "delivery_key": "52c774ba04cd4779e618"
       },
       "analysis": {
         "phase": "ready",
