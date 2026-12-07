@@ -7231,6 +7231,73 @@
         "delivery_key": "5c2991d5d197489b11f1",
         "message_id": 2881
       }
+    },
+    {
+      "id": "857a696edc7add0a",
+      "seen_at": "2026-12-07T06:01:18.588627+00:00",
+      "event": {
+        "event_title": "SNT에너지, 올해만 6번째 수주...560억원 규모 신호남복합발전소 기자재 공급",
+        "event_key": "SNT에너지_CONTRACT_bb942450794c",
+        "event_subject_key": "SNT에너지_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:56000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "SNT에너지, 올해만 6번째 수주...560억원 규모 신호남복합발전소 기자재 공급",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/202612074084i",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-07T14:14:41+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": [
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
