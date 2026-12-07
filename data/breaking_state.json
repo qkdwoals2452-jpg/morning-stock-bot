@@ -8302,6 +8302,73 @@
         "delivery_key": "ae959e645c785f690617",
         "message_id": 2917
       }
+    },
+    {
+      "id": "d43a357c0c4d19fe",
+      "seen_at": "2026-12-07T17:24:03.523204+00:00",
+      "event": {
+        "event_title": "GrayMatter Acquires Guardian Manufacturing, Expanding Industrial Automation and Aerospace Expertise",
+        "event_key": "graymatter_M&A_59af6a762a03",
+        "event_subject_key": "graymatter_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "GrayMatter Acquires Guardian Manufacturing, Expanding Industrial Automation and Aerospace Expertise",
+            "summary": "Guardian, powered by GrayMatter, connects decades of controls execution with a broader industrial intelligence platform PITTSBURGH and COCOA, Fla., Dec. 7, 2026 /PRNewswire/ -- GrayMatter, an industrial technology and digital transformation company, today announced the acquisition of...",
+            "link": "https://www.prnewswire.com/news-releases/graymatter-acquires-guardian-manufacturing-expanding-industrial-automation-and-aerospace-expertise-302959418.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-07T17:18:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
