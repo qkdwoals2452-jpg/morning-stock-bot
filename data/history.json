@@ -677,5 +677,11 @@
         "recorded_at": "2026-12-06T12:43:10.998560+09:00",
         "date_timezone": "Asia/Seoul",
         "results": []
+    },
+    {
+        "date": "2026-12-07",
+        "recorded_at": "2026-12-07T12:59:54.582594+09:00",
+        "date_timezone": "Asia/Seoul",
+        "results": []
     }
 ]
