@@ -8145,6 +8145,75 @@
         "delivery_key": "753bff014405724461c4",
         "message_id": 2909
       }
+    },
+    {
+      "id": "cc317b82bbe50685",
+      "seen_at": "2026-12-07T11:32:37.415961+00:00",
+      "event": {
+        "event_title": "Damos acquires TrueHorizon AI to drive the future of AI-powered commerce",
+        "event_key": "damos_M&A_f2eee27424fa",
+        "event_subject_key": "damos_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Damos acquires TrueHorizon AI to drive the future of AI-powered commerce",
+            "summary": "Datmos and TrueHorizon AI join forces with a goal of reaching $100 million in revenue within five years WHITEFISH, Mont., Dec. 7, 2026 /PRNewswire/ -- Datmos, a North American leader in commerce technology, data, artificial intelligence and digital experiences, and U.S.-based TrueHorizon...",
+            "link": "https://www.prnewswire.com/news-releases/damos-acquires-truehorizon-ai-to-drive-the-future-of-ai-powered-commerce-302958428.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-07T11:30:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": [
+          "AI"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
