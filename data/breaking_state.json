@@ -7972,6 +7972,90 @@
         "phase": "ready",
         "attempts": 0
       }
+    },
+    {
+      "id": "0e7503626cea6c5f",
+      "seen_at": "2026-12-07T08:46:20.931846+00:00",
+      "event": {
+        "event_title": "이니텍, 40억 규모 전산개발업무 위탁계약 체결",
+        "event_key": "이니텍_CONTRACT_c49f1c475e68",
+        "event_subject_key": "이니텍_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:4000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "이니텍, 40억 규모 전산개발업무 위탁계약 체결",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "이니텍(053350)은 신영증권과 40억3149만원 규모의 전산개발업무 위탁계약을 체결했다고 7일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약기간은 오는 2031년 10월31일까지다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "이니텍, 40억 규모 전산개발업무 위탁계약 체결",
+            "summary": "이니텍(053350)은 신영증권과 40억3149만원 규모의 전산개발업무 위탁계약을 체결했다고 7일 공시했다. 이는 최근 매출액 대비 12.29%에 해당한다. 계약기간은 오는 2031년 10월31일까지다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03703126645676224",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-07T17:39:41+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
