@@ -8374,6 +8374,73 @@
         "delivery_key": "841cff8e3b86011378b1",
         "message_id": 2915
       }
+    },
+    {
+      "id": "653165e1f057e4cf",
+      "seen_at": "2026-12-07T14:27:40.283667+00:00",
+      "event": {
+        "event_title": "Saudi Wealth Fund Logistics Champion to Invest Over $13 Billion",
+        "event_key": "saudi_wealth_CAPEX_79a411c13b65",
+        "event_subject_key": "saudi_wealth_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "USD:13000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "투자 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Saudi Wealth Fund Logistics Champion to Invest Over $13 Billion",
+            "summary": "Saudi Arabia’s wealth fund is launching a logistics company to attract investment and integrate the kingdom’s ports and transport infrastructure, as the regional conflict continues to disrupt trade routes.",
+            "link": "https://www.bloomberg.com/news/articles/2026-12-07/saudi-wealth-fund-logistics-champion-to-invest-over-13-billion",
+            "market": "US",
+            "source": "Bloomberg_Markets",
+            "origin_publisher": "",
+            "published_at": "2026-12-07T14:20:26+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "실제 투자·CAPEX·생산능력 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "실제 투자·CAPEX·생산능력 변화",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
