@@ -8208,8 +8208,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "ce4d55326945889667af"
+        "phase": "sent",
+        "delivery_key": "ce4d55326945889667af",
+        "message_id": 2910
       },
       "analysis": {
         "phase": "ready",
