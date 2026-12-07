@@ -8074,16 +8074,16 @@
   },
   "initialized_at": "2026-10-23T00:40:39.561269+00:00",
   "last_poll": {
-    "started_at": "2026-12-07T08:55:41.287955+00:00",
-    "previous_started_at": "2026-12-07T08:50:41.280786+00:00",
-    "start_gap_seconds": 300.01,
-    "completed_at": "2026-12-07T08:56:29.469489+00:00",
+    "started_at": "2026-12-07T09:00:41.359960+00:00",
+    "previous_started_at": "2026-12-07T08:55:41.287955+00:00",
+    "start_gap_seconds": 300.07,
+    "completed_at": "2026-12-07T09:01:28.338323+00:00",
     "collected": 502,
     "new": 0,
     "baseline": 0,
     "notices": 0,
-    "analyses": 2,
-    "pending": 1,
+    "analyses": 1,
+    "pending": 0,
     "uncertain": 19
   },
   "kakao_source": {}
