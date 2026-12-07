@@ -8455,8 +8455,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "e5a15ecc25e2cddd42fc"
+        "phase": "sent",
+        "delivery_key": "e5a15ecc25e2cddd42fc",
+        "message_id": 2920
       },
       "analysis": {
         "phase": "ready",
