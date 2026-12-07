@@ -7376,6 +7376,572 @@
         "phase": "ready",
         "attempts": 2
       }
+    },
+    {
+      "id": "7c6844909041422c",
+      "seen_at": "2026-12-07T07:56:19.909669+00:00",
+      "event": {
+        "event_title": "테스, SK하이닉스와 184억 규모 공급계약 체결",
+        "event_key": "테스_CONTRACT_7f2c1fe4348f",
+        "event_subject_key": "테스_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:18400000000"
+          ],
+          "counterparties": [
+            "sk하이닉스"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "테스, SK하이닉스와 184억 규모 공급계약 체결",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "테스(095610)는 SK하이닉스와 184억원 규모의 반도체 제조장비 공급계약을 체결했다고 7일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약기간은 오는 2027년 5월31일까지다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "테스, SK하이닉스와 184억 규모 공급계약 체결",
+            "summary": "테스(095610)는 SK하이닉스와 184억원 규모의 반도체 제조장비 공급계약을 체결했다고 7일 공시했다. 이는 최근 매출액 대비 5.24%에 해당한다. 계약기간은 오는 2027년 5월31일까지다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03371846645676224",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-07T16:41:51+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "19347d8b9308886e",
+      "seen_at": "2026-12-07T07:56:19.909669+00:00",
+      "event": {
+        "event_title": "한·오만 경협위 10년 만에 재개…원유·가스 공급 협력 강화",
+        "event_key": "10_CONTRACT_5efc7bdc415c",
+        "event_subject_key": "10_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "만"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "한·오만 경협위 10년 만에 재개…원유·가스 공급 협력 강화",
+            "summary": "한국과 오만이 10년 만에 경제협력위원회를 열고 공급망 교란에 대비해 원유·가스 공급 협력을 강화하기로 했다. 호르무즈 해협 바깥에 있는 오만을 대체 운송 경로로 이용하는 수요가 늘어난 가운데, 양국은 해운협정 체결 협의에 속도를 내고 스마트 항만 개발도 모색한다.사진=연합뉴스김정관 산업통상부 장관과 까이스 빈 모하메드 알 유세프 오만 경제특구자유구역청(...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03148806645676224",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-07T16:05:03+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": [
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "099400ba298ac775",
+      "seen_at": "2026-12-07T07:56:19.909669+00:00",
+      "event": {
+        "event_title": "스튜디오드래곤, 넷플릭스와 ‘하렘의 남자들’ 제작·공급 계약",
+        "event_key": "스튜디오드래곤_CONTRACT_9a0ad1c7d8e0",
+        "event_subject_key": "스튜디오드래곤_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "넷플릭스"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "스튜디오드래곤, 넷플릭스와 ‘하렘의 남자들’ 제작·공급 계약",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "스튜디오드래곤(253450)은 넷플릭스(Netflix Worldwide Entertainment, LLC)와 오리지널 콘텐츠 ‘하렘의 남자들’ 제작·공급 계약을 체결했다고 7일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약기간은 지난 4일부터 2031년 12월 3일까지다.",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "계약금액은 상대방의 영업기밀 보호 요청에 따라 공개하지 않았다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "스튜디오드래곤, 넷플릭스와 ‘하렘의 남자들’ 제작·공급 계약",
+            "summary": "스튜디오드래곤(253450)은 넷플릭스(Netflix Worldwide Entertainment, LLC)와 오리지널 콘텐츠 ‘하렘의 남자들’ 제작·공급 계약을 체결했다고 7일 공시했다. 계약기간은 지난 4일부터 2031년 12월 3일까지다. 계약금액은 상대방의 영업기밀 보호 요청에 따라 공개하지 않았다. 공시 유보기한은 2031년 12월 3일까지다. 스...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02686326645676224",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-07T14:55:47+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "829c5b31ed053b6d",
+      "seen_at": "2026-12-07T07:56:19.909669+00:00",
+      "event": {
+        "event_title": "인스웨이브, 39억 규모 공급계약 체결",
+        "event_key": "인스웨이브_CONTRACT_ee303f3e44de",
+        "event_subject_key": "인스웨이브_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:3900000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "인스웨이브, 39억 규모 공급계약 체결",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "인스웨이브(450520)는 코스콤과 39억500만원 규모의 시장감시시스템 고도화를 위한 개발용역 및 SW도입 공급계약을 체결했다고 7일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약기간은 오는 2028년 4월25일까지다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "인스웨이브, 39억 규모 공급계약 체결",
+            "summary": "인스웨이브(450520)는 코스콤과 39억500만원 규모의 시장감시시스템 고도화를 위한 개발용역 및 SW도입 공급계약을 체결했다고 7일 공시했다. 이는 최근 매출액 대비 10.02%에 해당한다. 계약기간은 오는 2028년 4월25일까지다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02653526645676224",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-07T14:47:35+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "8dc5591192bf7bde",
+      "seen_at": "2026-12-07T07:56:19.909669+00:00",
+      "event": {
+        "event_title": "파라텍, 베트남 푸꾸옥 국제공항 확장 공사에 소방 설비 공급",
+        "event_key": "파라텍_CONTRACT_0b1fc7769062",
+        "event_subject_key": "파라텍_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "공사"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "파라텍, 베트남 푸꾸옥 국제공항 확장 공사에 소방 설비 공급",
+            "summary": "종합 소방 솔루션 기업 파라텍(033540)이 내년 아시아태평양경제협력체(APEC) 정상회의 개최지인 베트남 푸꾸옥 국제공항 확장 공사에 소방 설비를 공급한다고 7일 밝혔다.파라텍 CI.(사진=파라텍)파라텍은 푸꾸옥 국제공항 확장 공사를 비롯해 베트남에 진출한 국내 대기업의 주요 사업장에도 소방 설비를 공급하고 있다. 이에 따라 베트남 매출도 전년 대비 ...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02423926645676224",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-07T13:49:51+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": [
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "ca4fd2af26c19c83",
+      "seen_at": "2026-12-07T07:56:19.909669+00:00",
+      "event": {
+        "event_title": "코닉오토메이션, 110억 규모 공급 계약 체결",
+        "event_key": "코닉오토메이션_CONTRACT_7d7f14e3df96",
+        "event_subject_key": "코닉오토메이션_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:11000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "코닉오토메이션, 110억 규모 공급 계약 체결",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "코닉오토메이션(391710)은 110억원 규모의 반도체 클린 물류 자동화 시스템 공급 계약을 체결했다고 7일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약기간은 오는 2028년 4월3일까지다.",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "계약 상대방은 영업비밀 보호요청에 따라 계약 종료시까지 공시 유보된다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "코닉오토메이션, 110억 규모 공급 계약 체결",
+            "summary": "코닉오토메이션(391710)은 110억원 규모의 반도체 클린 물류 자동화 시스템 공급 계약을 체결했다고 7일 공시했다. 이는 최근 매출액 대비 36.5%에 해당한다. 계약기간은 오는 2028년 4월3일까지다. 계약 상대방은 영업비밀 보호요청에 따라 계약 종료시까지 공시 유보된다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02053286645676224",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-07T11:04:04+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "cf3426a9aa83e846",
+      "seen_at": "2026-12-07T07:56:19.909669+00:00",
+      "event": {
+        "event_title": "파이버프로, 55억 규모 공급계약 체결",
+        "event_key": "파이버프로_CONTRACT_0f099cb6f592",
+        "event_subject_key": "파이버프로_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:5500000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "파이버프로, 55억 규모 공급계약 체결",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "파이버프로(368770)는 아랍에미리트의 할콘 시스템스(Halcon Systems L.L.C)와 55억2619만원 규모의 관성측정장치(IMU) 공급계약을 체결했다고 7일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약기간은 오는 2027년 6월30일까지다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "파이버프로, 55억 규모 공급계약 체결",
+            "summary": "파이버프로(368770)는 아랍에미리트의 할콘 시스템스(Halcon Systems L.L.C)와 55억2619만원 규모의 관성측정장치(IMU) 공급계약을 체결했다고 7일 공시했다. 이는 최근 매출액 대비 12.71%에 해당한다. 계약기간은 오는 2027년 6월30일까지다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02043446645676224",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-07T11:01:26+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
