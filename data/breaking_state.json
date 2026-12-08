@@ -7932,17 +7932,17 @@
   },
   "initialized_at": "2026-10-23T00:40:39.561269+00:00",
   "last_poll": {
-    "started_at": "2026-12-08T06:31:13.113611+00:00",
-    "previous_started_at": "2026-12-08T06:26:13.016143+00:00",
-    "start_gap_seconds": 300.1,
-    "completed_at": "2026-12-08T06:31:53.921923+00:00",
-    "collected": 599,
+    "started_at": "2026-12-08T06:41:13.313007+00:00",
+    "previous_started_at": "2026-12-08T06:31:13.113611+00:00",
+    "start_gap_seconds": 600.2,
+    "completed_at": "2026-12-08T06:41:54.769125+00:00",
+    "collected": 597,
     "new": 0,
     "baseline": 0,
     "notices": 0,
     "analyses": 0,
     "pending": 0,
-    "uncertain": 19
+    "uncertain": 20
   },
   "kakao_source": {}
 }
