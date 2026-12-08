@@ -1714,6 +1714,11 @@
           "date": "2026-12-03",
           "close": 82700.0,
           "return_pct": 15.6643
+        },
+        "5": {
+          "date": "2026-12-07",
+          "close": 89000.0,
+          "return_pct": 24.4755
         }
       },
       "base_date": "2026-11-30",
@@ -1753,6 +1758,11 @@
           "date": "2026-12-04",
           "close": 8940.0,
           "return_pct": -12.3529
+        },
+        "5": {
+          "date": "2026-12-08",
+          "close": 9240.0,
+          "return_pct": -9.4118
         }
       },
       "base_date": "2026-12-01",
@@ -1792,6 +1802,11 @@
           "date": "2026-12-04",
           "close": 2955.0,
           "return_pct": 4.2328
+        },
+        "5": {
+          "date": "2026-12-08",
+          "close": 2795.0,
+          "return_pct": -1.4109
         }
       },
       "base_date": "2026-12-01",
@@ -1833,6 +1848,11 @@
           "date": "2026-12-04",
           "close": 53000.0,
           "return_pct": -4.5045
+        },
+        "3": {
+          "date": "2026-12-08",
+          "close": 55900.0,
+          "return_pct": 0.7207
         }
       },
       "base_date": "2026-12-03",
@@ -1869,7 +1889,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-07",
+          "close": 252000.0,
+          "return_pct": 3.9175
+        }
+      },
       "base_date": "2026-12-04",
       "base_close": 242500.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
@@ -1898,6 +1924,97 @@
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
       "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-08",
+      "388790",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "라이콤",
+    "code": "388790",
+    "decision_at": "2026-12-08T17:05:39.114930+09:00",
+    "recorded_at": "2026-12-08T17:05:39.114930+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-08",
+      "base_close": 3480.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-08",
+      "010140",
+      "chart",
+      "120일선 아래"
+    ],
+    "name": "삼성중공업",
+    "code": "010140",
+    "decision_at": "2026-12-08T17:05:39.114930+09:00",
+    "recorded_at": "2026-12-08T17:05:39.114930+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "120일선 아래",
+    "evidence": {
+      "price_date": "2026-12-08",
+      "price_source": "YAHOO_REGULAR_CLOSE",
+      "current": 15970.0,
+      "ma120": 19962.08,
+      "high_52w": 35350.0,
+      "high_52w_gap": -54.82
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-08",
+      "base_close": 15970.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-08",
+      "044780",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "에이치케이",
+    "code": "044780",
+    "decision_at": "2026-12-08T17:05:39.114930+09:00",
+    "recorded_at": "2026-12-08T17:05:39.114930+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-08",
+      "base_close": 1284.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   }
 ]
