@@ -830,84 +830,6 @@
       }
     },
     {
-      "id": "64320298b757ddfa",
-      "seen_at": "2026-12-01T07:50:45.481744+00:00",
-      "event": {
-        "event_title": "럭스코, 국내 조선 3사에 선박용 전력기자재 8종 독점 공급",
-        "event_key": "럭스코_CONTRACT_0ef239ccf606",
-        "event_subject_key": "럭스코_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [
-            "3사"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "summary",
-              "text": "IBKS제24호스팩과 합병을 추진 중인 럭스코가 국내 대표 전력기기 기업과 연간 단가계약을 체결하고 국내 주요 조선 3사에 선박용 전력기자재를 공급하고 있다고 1일 밝혔다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "럭스코, 국내 조선 3사에 선박용 전력기자재 8종 독점 공급",
-            "summary": "IBKS제24호스팩과 합병을 추진 중인 럭스코가 국내 대표 전력기기 기업과 연간 단가계약을 체결하고 국내 주요 조선 3사에 선박용 전력기자재를 공급하고 있다고 1일 밝혔다. 럭스코 CI.(사진=럭스코)공급 품목은 저압 전력설비에 적용되는 핵심 전력기자재와 선박 유지보수에 필요한 예비품(Spare Part)용 제품 등으로, 특히 저압 전력설비에 적용되는 핵...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04021286645674256",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-01T16:43:31+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": [
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "e978ada8c2ac1ff00827",
-        "message_id": 2734
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n럭스코, 국내 조선 3사에 선박용 전력기자재 8종 독점 공급\n\n분석 종목 1개 / 검증 통과 0개\n최종 검증 조건을 통과한 종목이 없습니다.\n• IBKS제24호스팩 (469480): 기업명·키워드 언급만으로 사건 당사자 관계를 확인할 수 없음\n• IBKS제24호스팩 (469480): 기업명·키워드 언급만으로 사건 당사자 관계를 확인할 수 없음\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "9e441fd3084bdd4eaf85",
-        "message_id": 2735
-      }
-    },
-    {
       "id": "d8d58c76d919725d",
       "seen_at": "2026-12-01T09:10:46.309610+00:00",
       "event": {
@@ -7848,6 +7770,76 @@
       "notice": {
         "phase": "sending",
         "delivery_key": "2e8c1c509deb6ebbee15"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "8c7b628666c19f5e",
+      "seen_at": "2026-12-08T07:53:10.033869+00:00",
+      "event": {
+        "event_title": "AFC Invests $306 Million in African Power Developer Gridworks",
+        "event_key": "afc_CAPEX_9987895710b8",
+        "event_subject_key": "afc_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "USD:306000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "투자 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "AFC Invests $306 Million in African Power Developer Gridworks",
+            "summary": "Africa Finance Corp. is investing $306 million in electricity developer Gridworks Development Partners LLP, to help fund the construction and expansion of transmission and distribution networks across the continent.",
+            "link": "https://www.bloomberg.com/news/articles/2026-12-08/afc-invests-306-million-in-african-power-developer-gridworks",
+            "market": "US",
+            "source": "Bloomberg_Markets",
+            "origin_publisher": "",
+            "published_at": "2026-12-08T07:38:39+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "실제 투자·CAPEX·생산능력 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "실제 투자·CAPEX·생산능력 변화",
+          "US"
+        ],
+        "money_flow": [
+          "전력",
+          "변압기"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
       },
       "analysis": {
         "phase": "ready",
