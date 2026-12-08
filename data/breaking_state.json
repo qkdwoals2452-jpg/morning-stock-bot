@@ -8373,8 +8373,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "28eacf77496bbb4a7b58"
+        "phase": "sent",
+        "delivery_key": "28eacf77496bbb4a7b58",
+        "message_id": 2928
       },
       "analysis": {
         "phase": "ready",
