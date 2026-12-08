@@ -7558,6 +7558,73 @@
         "delivery_key": "3763855417797a2b0a16",
         "message_id": 2935
       }
+    },
+    {
+      "id": "274dd90083c09d6f",
+      "seen_at": "2026-12-08T13:34:23.076182+00:00",
+      "event": {
+        "event_title": "PFG Marketing Acquires ThinkWork Creative, Adding Rapid Packaging Prototyping and Commercial Print Management to Its Full-Service Marketing Offering",
+        "event_key": "pfg_marketing_M&A_dbcb546837d5",
+        "event_subject_key": "pfg_marketing_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "PFG Marketing Acquires ThinkWork Creative, Adding Rapid Packaging Prototyping and Commercial Print Management to Its Full-Service Marketing Offering",
+            "summary": "New Jersey creative agency, a 20-year specialist in packaging prototypes, sales samples and specialty packaging, now operates as a PFG subsidiary BOONTON, N.J., Dec. 8, 2026 /PRNewswire/ -- PFG Marketing (Position for Growth LLC), a full-service marketing firm serving agriculture,...",
+            "link": "https://www.prnewswire.com/news-releases/pfg-marketing-acquires-thinkwork-creative-adding-rapid-packaging-prototyping-and-commercial-print-management-to-its-full-service-marketing-offering-302959414.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-08T13:32:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
