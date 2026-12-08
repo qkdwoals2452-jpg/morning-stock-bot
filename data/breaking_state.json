@@ -7556,6 +7556,73 @@
         "delivery_key": "cb3a05c29bb7d96a1dc4",
         "message_id": 2939
       }
+    },
+    {
+      "id": "aac5786ab668465b",
+      "seen_at": "2026-12-08T15:20:58.848938+00:00",
+      "event": {
+        "event_title": "TPG, CPPIB Agree to Buy ParetoHealth in $6.5 Billion Deal",
+        "event_key": "tpg_cppib_M&A_b87ee69a754c",
+        "event_subject_key": "tpg_cppib_M&A",
+        "event_facts": {
+          "amounts": [
+            "USD:6500000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "TPG, CPPIB Agree to Buy ParetoHealth in $6.5 Billion Deal",
+            "summary": "TPG Inc. and the Canada Pension Plan Investment Board agreed to acquire healthcare benefits company ParetoHealth.",
+            "link": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth",
+            "market": "US",
+            "source": "Bloomberg_Markets",
+            "origin_publisher": "",
+            "published_at": "2026-12-07T18:47:11+00:00",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
