@@ -7396,6 +7396,73 @@
         "phase": "ready",
         "attempts": 1
       }
+    },
+    {
+      "id": "fec4cb31ede73269",
+      "seen_at": "2026-12-08T21:37:21.033275+00:00",
+      "event": {
+        "event_title": "Dotwork Acquires LaunchNotes to Make Enterprise Decisions Stick",
+        "event_key": "dotwork_M&A_1f671bd92c9b",
+        "event_subject_key": "dotwork_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Dotwork Acquires LaunchNotes to Make Enterprise Decisions Stick",
+            "summary": "LaunchNotes founders join Dotwork's leadership team in the company's second acquisition this quarter. GEORGETOWN, Texas, Dec. 8, 2026 /PRNewswire/ -- Dotwork, an AI-native enterprise operating platform, today announced it has acquired LaunchNotes, the product communication and...",
+            "link": "https://www.prnewswire.com/news-releases/dotwork-acquires-launchnotes-to-make-enterprise-decisions-stick-302961107.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-08T21:33:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
