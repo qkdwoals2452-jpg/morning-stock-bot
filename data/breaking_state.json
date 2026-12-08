@@ -7248,6 +7248,71 @@
         "delivery_key": "555f65c45745f3f54e64",
         "message_id": 2941
       }
+    },
+    {
+      "id": "46225e72bdd14eaf",
+      "seen_at": "2026-12-08T20:22:20.266088+00:00",
+      "event": {
+        "event_title": "Manhattan West Announces Investment in Blue Origin’s Landmark Series A",
+        "event_key": "manhattan_west_CAPEX_122af712fac7",
+        "event_subject_key": "manhattan_west_CAPEX",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Manhattan West Announces Investment in Blue Origin’s Landmark Series A",
+            "summary": "LOS ANGELES, December 08, 2026--Manhattan West, an independent investment management firm, today announced its participation in Blue Origin’s inaugural Series A, joining Fidelity Management & Research Company, Franklin Templeton, Goldman Sachs Asset Management, JP Morgan Chase Strategic Investment Group, Khosla Ventures, Nvidia, Open AI, Amazon and Accel in the company’s landmark capital raise.",
+            "link": "https://finance.yahoo.com/small-business/articles/manhattan-west-announces-investment-blue-201300602.html?.tsrc=rss",
+            "market": "US",
+            "source": "YahooFinance",
+            "origin_publisher": "",
+            "published_at": "2026-12-08T20:13:00+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "실제 투자·CAPEX·생산능력 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "실제 투자·CAPEX·생산능력 변화",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
