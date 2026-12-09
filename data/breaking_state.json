@@ -6708,6 +6708,140 @@
         "delivery_key": "5a24462c4b517a854cbe",
         "message_id": 2958
       }
+    },
+    {
+      "id": "abd1e0ea4061d558",
+      "seen_at": "2026-12-09T10:15:06.602699+00:00",
+      "event": {
+        "event_title": "Quest Global acquires Torino Design, an Italy-based mobility design and engineering company",
+        "event_key": "quest_global_M&A_161de6d08fa5",
+        "event_subject_key": "quest_global_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Quest Global acquires Torino Design, an Italy-based mobility design and engineering company",
+            "summary": "The acquisition adds concept design, vehicle styling, design, engineering feasibility, and prototyping expertise to Quest Global's automotive portfolio BANGALORE, India, Dec. 9, 2026 /PRNewswire/ -- Quest Global Limited today announced the acquisition of Torino Design, an Italy-based...",
+            "link": "https://www.prnewswire.com/news-releases/quest-global-acquires-torino-design-an-italy-based-mobility-design-and-engineering-company-302961868.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-09T10:10:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "263e5e1447a189d9",
+      "seen_at": "2026-12-09T10:15:06.602699+00:00",
+      "event": {
+        "event_title": "Quest Global acquires Torino Design, an Italy-based mobility design and engineering company",
+        "event_key": "quest_global_M&A_2eb19ef7a24e",
+        "event_subject_key": "quest_global_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Quest Global acquires Torino Design, an Italy-based mobility design and engineering company",
+            "summary": "The acquisition adds concept design, vehicle styling, design, engineering feasibility, and prototyping expertise to Quest Global's automotive portfolio BANGALORE, India, Dec. 9, 2026 /PRNewswire/ -- Quest Global Limited today announced the acquisition of Torino Design, an Italy-based...",
+            "link": "https://www.prnewswire.com/news-releases/quest-global-acquires-torino-design-an-italy-based-mobility-design-and-engineering-company-302961864.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-09T10:07:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
