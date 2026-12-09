@@ -6670,6 +6670,75 @@
         "delivery_key": "f32e78f66233c12f2593",
         "message_id": 2981
       }
+    },
+    {
+      "id": "27b55aa4401e405a",
+      "seen_at": "2026-12-09T23:44:14.755365+00:00",
+      "event": {
+        "event_title": "Fed Raises Interest Rates and Signals More To Come",
+        "event_key": "fed_FOMC_68dd61cd26bb",
+        "event_subject_key": "fed_FOMC",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "FOMC",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 정책·생산 행동 확인",
+        "event_score": 95,
+        "event_grade": "S",
+        "articles": [
+          {
+            "title": "Fed Raises Interest Rates and Signals More To Come",
+            "summary": "US Treasuries rallied after the Federal Reserve raised its benchmark interest rate and signaled more increases to come, boosting traders’ confidence in the central bank’s determination to bring down inflation. Jon Ferro, Lisa Abramowicz and Tom Keene host a special edition of “Bloomberg Surveillance: The Fed Decides.” (Source: Bloomberg)",
+            "link": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-surveillance-the-fed-decides-12-9-2026-video",
+            "market": "US",
+            "source": "Bloomberg_Markets",
+            "origin_publisher": "",
+            "published_at": "2026-12-09T22:53:35+00:00",
+            "event_score_raw": 95,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:FOMC",
+              "실제 미국 통화정책·금리 결정",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:FOMC",
+          "실제 미국 통화정책·금리 결정",
+          "US"
+        ],
+        "money_flow": [
+          "금리",
+          "환율",
+          "은행"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
