@@ -6618,17 +6618,17 @@
   },
   "initialized_at": "2026-10-23T00:40:39.561269+00:00",
   "last_poll": {
-    "started_at": "2026-12-09T15:10:47.662083+00:00",
-    "previous_started_at": "2026-12-09T15:05:47.561992+00:00",
-    "start_gap_seconds": 300.1,
-    "completed_at": "2026-12-09T15:11:30.399301+00:00",
-    "collected": 514,
+    "started_at": "2026-12-09T15:20:47.740066+00:00",
+    "previous_started_at": "2026-12-09T15:10:47.662083+00:00",
+    "start_gap_seconds": 600.08,
+    "completed_at": "2026-12-09T15:21:29.528999+00:00",
+    "collected": 515,
     "new": 0,
     "baseline": 0,
     "notices": 0,
-    "analyses": 1,
-    "pending": 1,
-    "uncertain": 21
+    "analyses": 0,
+    "pending": 0,
+    "uncertain": 22
   },
   "kakao_source": {}
 }
