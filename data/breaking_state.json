@@ -6834,6 +6834,73 @@
         "delivery_key": "a9bfd06f8c93e0f3bdf0",
         "message_id": 2970
       }
+    },
+    {
+      "id": "fd24eb2172b14dae",
+      "seen_at": "2026-12-09T14:01:26.212630+00:00",
+      "event": {
+        "event_title": "Arcessio Acquires Castor Technologies' Patented Manufacturability IP to Reduce Mechanical Part Costs",
+        "event_key": "arcessio_M&A_b0b9a81021e6",
+        "event_subject_key": "arcessio_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Arcessio Acquires Castor Technologies' Patented Manufacturability IP to Reduce Mechanical Part Costs",
+            "summary": "Acquisition brings eight years of engineering technology development into Arcessio's AI-powered platform to help manufacturers identify design efficiencies and lower production costs OAKLAND, Calif., Dec. 9, 2026 /PRNewswire/ -- Arcessio, developer of an intelligent cost reduction...",
+            "link": "https://www.prnewswire.com/news-releases/arcessio-acquires-castor-technologies-patented-manufacturability-ip-to-reduce-mechanical-part-costs-302961076.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-09T14:00:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "실제 인수·합병 사건",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "실제 인수·합병 사건",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
