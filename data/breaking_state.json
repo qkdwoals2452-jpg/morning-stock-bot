@@ -6769,8 +6769,9 @@
         "money_flow": []
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "a4b4665ab0d717138a33"
+        "phase": "sent",
+        "delivery_key": "a4b4665ab0d717138a33",
+        "message_id": 2959
       },
       "analysis": {
         "phase": "ready",
