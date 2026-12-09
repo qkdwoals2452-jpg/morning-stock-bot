@@ -1042,82 +1042,6 @@
       }
     },
     {
-      "id": "464e340939b4401b",
-      "seen_at": "2026-12-02T19:06:57.647884+00:00",
-      "event": {
-        "event_title": "Waymo signs multiyear AMD deal for autonomous driving compute",
-        "event_key": "amd_CONTRACT_3873d17ae360",
-        "event_subject_key": "amd_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "summary",
-              "text": "Under the agreement, Waymo will use AMD technologies, including high-performance x86 embedded processor cores, across its autonomous vehicle compute platform.",
-              "state": "planned"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "Waymo signs multiyear AMD deal for autonomous driving compute",
-            "summary": "Under the agreement, Waymo will use AMD technologies, including high-performance x86 embedded processor cores, across its autonomous vehicle compute platform.",
-            "link": "https://www.just-auto.com/news/waymo-signs-multiyear-amd-deal/?.tsrc=rss",
-            "market": "US",
-            "source": "YahooFinance",
-            "origin_publisher": "",
-            "published_at": "2026-12-02T18:35:12+00:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약 체결 문장 확인",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약 체결 문장 확인",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "1958bcae762ef50ad06d",
-        "message_id": 2817
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nWaymo signs multiyear AMD deal for autonomous driving compute\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 기사에서 설비투자·생산·공급 지출 근거를 확인하지 못했습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "3d0b94dde9fe7213c7b5",
-        "message_id": 2818
-      }
-    },
-    {
       "id": "53685af9db59582f",
       "seen_at": "2026-12-03T00:23:14.522803+00:00",
       "event": {
@@ -6453,6 +6377,144 @@
         "message": "🔎 ORION 후속 검증 · 2차\n\nAlphabet Stocks Edge Higher as Google Signs First On-Premises Quantum Deal With MIT\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 기사에서 설비투자·생산·공급 지출 근거를 확인하지 못했습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
         "delivery_key": "942722398c4ddaefc6b2",
         "message_id": 2975
+      }
+    },
+    {
+      "id": "21ac5f33359b29dd",
+      "seen_at": "2026-12-09T19:07:51.444866+00:00",
+      "event": {
+        "event_title": "Fed Raises Rates, Projects Two Additional Hikes in 2027",
+        "event_key": "fed_FOMC_e3e37910a787",
+        "event_subject_key": "fed_FOMC",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "FOMC",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 정책·생산 행동 확인",
+        "event_score": 95,
+        "event_grade": "S",
+        "articles": [
+          {
+            "title": "Fed Raises Rates, Projects Two Additional Hikes in 2027",
+            "summary": "Federal Reserve officials raised interest rates by a quarter percentage point and penciled in an additional 50 basis points of increases in 2027, signaling a growing sense of urgency among policymakers in their push to curb inflation.",
+            "link": "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027",
+            "market": "US",
+            "source": "Bloomberg_Markets",
+            "origin_publisher": "",
+            "published_at": "2026-12-09T19:00:01+00:00",
+            "event_score_raw": 95,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:FOMC",
+              "실제 미국 통화정책·금리 결정",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:FOMC",
+          "실제 미국 통화정책·금리 결정",
+          "US"
+        ],
+        "money_flow": [
+          "금리",
+          "환율",
+          "은행"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "4d970c36c74c570b",
+      "seen_at": "2026-12-09T19:07:51.444866+00:00",
+      "event": {
+        "event_title": "Fed raises rates for second time in 2026 in bid to tame inflation",
+        "event_key": "fed_FOMC_82cf0f5a7ac3",
+        "event_subject_key": "fed_FOMC",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "FOMC",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 정책·생산 행동 확인",
+        "event_score": 95,
+        "event_grade": "S",
+        "articles": [
+          {
+            "title": "Fed raises rates for second time in 2026 in bid to tame inflation",
+            "summary": "Decision defies Donald Trump’s calls for central bank to slash borrowing costs",
+            "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+            "market": "US",
+            "source": "FT_International",
+            "origin_publisher": "",
+            "published_at": "2026-12-09T17:59:42+00:00",
+            "event_score_raw": 95,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:FOMC",
+              "실제 미국 통화정책·금리 결정",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:FOMC",
+          "실제 미국 통화정책·금리 결정",
+          "US"
+        ],
+        "money_flow": [
+          "금리",
+          "환율",
+          "은행"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
       }
     }
   ],
