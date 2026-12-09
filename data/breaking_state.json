@@ -6376,6 +6376,79 @@
         "message": "🔎 ORION 후속 검증 · 2차\n\nHelium Ventures Acquires Leen, the Unified API for Security Data\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
         "delivery_key": "90aad4480c64784c8e33"
       }
+    },
+    {
+      "id": "ac832b5dd0f2d017",
+      "seen_at": "2026-12-09T18:42:50.636430+00:00",
+      "event": {
+        "event_title": "Alphabet Stocks Edge Higher as Google Signs First On-Premises Quantum Deal With MIT",
+        "event_key": "alphabet_CONTRACT_fa6e28eec06f",
+        "event_subject_key": "alphabet_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "mit"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "summary",
+              "text": "The multi-year agreement puts a Google-operated system in MIT's new Quantum Systems Laboratory, with installation starting in 2027 and pricing undisclosed.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Alphabet Stocks Edge Higher as Google Signs First On-Premises Quantum Deal With MIT",
+            "summary": "The multi-year agreement puts a Google-operated system in MIT's new Quantum Systems Laboratory, with installation starting in 2027 and pricing undisclosed.",
+            "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-stocks-edge-higher-google-181105958.html?.tsrc=rss",
+            "market": "US",
+            "source": "YahooFinance",
+            "origin_publisher": "",
+            "published_at": "2026-12-09T18:11:05+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약 체결 문장 확인",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약 체결 문장 확인",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
