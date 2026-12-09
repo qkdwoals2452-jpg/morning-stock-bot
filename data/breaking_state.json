@@ -6712,6 +6712,71 @@
         "delivery_key": "ac2d7a163c5b9ac85221",
         "message_id": 2947
       }
+    },
+    {
+      "id": "8344f16455f0976b",
+      "seen_at": "2026-12-09T07:15:08.633435+00:00",
+      "event": {
+        "event_title": "India’s Big Firms Have Cash but Lack Places to Invest, S&P Says",
+        "event_key": "india_s_CAPEX_8d54d030b2a0",
+        "event_subject_key": "india_s_CAPEX",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "투자 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "India’s Big Firms Have Cash but Lack Places to Invest, S&P Says",
+            "summary": "India’s biggest companies have plenty of money to fund their next phase of growth without relying heavily on debt but the larger struggle is finding sufficient and diverse investment opportunities, according to S&P Global Ratings.",
+            "link": "https://www.bloomberg.com/news/articles/2026-12-09/india-companies-cash-invest-sp-global-ratings",
+            "market": "US",
+            "source": "Bloomberg_Markets",
+            "origin_publisher": "",
+            "published_at": "2026-12-09T06:46:26+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "실제 투자·CAPEX·생산능력 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "실제 투자·CAPEX·생산능력 변화",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
