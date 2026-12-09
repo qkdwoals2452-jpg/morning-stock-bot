@@ -6546,6 +6546,73 @@
         "delivery_key": "53c1934e44bb873b92ef",
         "message_id": 2962
       }
+    },
+    {
+      "id": "172631086a1bcf8a",
+      "seen_at": "2026-12-09T13:11:25.403917+00:00",
+      "event": {
+        "event_title": "NexPhase Capital Announces Investment in Right Side Up",
+        "event_key": "nexphase_capital_CAPEX_025e53c243ed",
+        "event_subject_key": "nexphase_capital_CAPEX",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "NexPhase Capital Announces Investment in Right Side Up",
+            "summary": "Company Welcomes First Outside Capital to Accelerate Growth and Expand Marketing Solutions to Meet Evolving Client Needs NEW YORK, Dec. 9, 2026 /PRNewswire/ -- NexPhase Capital, LP (\"NexPhase\" or \"NPC\"), a sector-specialized and operationally driven lower middle-market private equity...",
+            "link": "https://www.prnewswire.com/news-releases/nexphase-capital-announces-investment-in-right-side-up-302962033.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-09T13:00:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "실제 투자·CAPEX·생산능력 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "실제 투자·CAPEX·생산능력 변화",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
