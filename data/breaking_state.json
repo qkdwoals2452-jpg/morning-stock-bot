@@ -6900,10 +6900,11 @@
         "message_id": 2971
       },
       "analysis": {
-        "phase": "sending",
+        "phase": "sent",
         "attempts": 3,
         "message": "🔎 ORION 후속 검증 · 2차\n\nArcessio Acquires Castor Technologies&#x27; Patented Manufacturability IP to Reduce Mechanical Part Costs\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "157a1284d520bd8f8f38"
+        "delivery_key": "157a1284d520bd8f8f38",
+        "message_id": 2972
       }
     }
   ],
