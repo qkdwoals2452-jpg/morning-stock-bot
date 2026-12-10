@@ -6557,6 +6557,81 @@
         "delivery_key": "b5e2141952e26770d148",
         "message_id": 2993
       }
+    },
+    {
+      "id": "d4daf30dc36d8ced",
+      "seen_at": "2026-12-10T08:05:45.852948+00:00",
+      "event": {
+        "event_title": "Factorial acquires Kenjo and Agyn to bring AI to German industry and launches the Factorial AI Lab",
+        "event_key": "factorial_M&A_42b233327d3b",
+        "event_subject_key": "factorial_M&A",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "summary",
+              "text": "Factorial has signed an agreement to acquire Kenjo, the Berlin-born HR software company founded by Spanish entrepreneurs David Padilla and Gonzalo Abruna.",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Factorial acquires Kenjo and Agyn to bring AI to German industry and launches the Factorial AI Lab",
+            "summary": "Factorial has signed an agreement to acquire Kenjo, the Berlin-born HR software company founded by Spanish entrepreneurs David Padilla and Gonzalo Abruna. Kenjo serves around 1,100 customers, mostly in industrial sectors such as logistics and manufacturing. The deal increases Factorial's...",
+            "link": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-10T08:00:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "기업 인수·합병 거래 계약 체결 확인(거래 종결은 별도)",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "기업 인수·합병 거래 계약 체결 확인(거래 종결은 별도)",
+          "US"
+        ],
+        "money_flow": [
+          "AI"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
