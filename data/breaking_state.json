@@ -1116,78 +1116,6 @@
       }
     },
     {
-      "id": "01ad6d94ee5a2c07",
-      "seen_at": "2026-12-03T13:45:58.449192+00:00",
-      "event": {
-        "event_title": "Parks Associates: Home Security Shifts to Video-First Systems, with 53% of Newly Acquired Systems Including Cameras",
-        "event_key": "parks_associates_M&A_6e506a7fda49",
-        "event_subject_key": "parks_associates_M&A",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "M&A",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 인수·합병 근거 확인",
-        "event_score": 85,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "Parks Associates: Home Security Shifts to Video-First Systems, with 53% of Newly Acquired Systems Including Cameras",
-            "summary": "CONNECTIONS™ Summit sessions feature latest innovations in the connected home PLANO, Texas, Dec. 3, 2026 /PRNewswire/ -- Parks Associates' Home Security in Transition: The Future of Protection, a research study of 8,000 US internet households, reveals a significant transformation in the...",
-            "link": "https://www.prnewswire.com/news-releases/parks-associates-home-security-shifts-to-video-first-systems-with-53-of-newly-acquired-systems-including-cameras-302956304.html",
-            "market": "US",
-            "source": "PRNewswire_Tech",
-            "origin_publisher": "PR Newswire Association LLC.",
-            "published_at": "2026-12-03T13:40:00+00:00",
-            "publication_verified_by": "Publisher_RSS",
-            "content_kind": "distributed_press_release",
-            "event_score_raw": 85,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:M&A",
-              "실제 인수·합병 사건",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:M&A",
-          "실제 인수·합병 사건",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "cd156a0feb7759f7f445",
-        "message_id": 2835
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nParks Associates: Home Security Shifts to Video-First Systems, with 53% of Newly Acquired Systems Including Cameras\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 인수 사건: 피인수기업·거래 상대방의 국내 상장사 연결 근거가 확보되지 않았습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "1fa05000cbeb9fdb291f",
-        "message_id": 2836
-      }
-    },
-    {
       "id": "4882ed4ed62fccef",
       "seen_at": "2026-12-03T15:46:00.068387+00:00",
       "event": {
@@ -7004,6 +6932,90 @@
         "message": "🔎 ORION 후속 검증 · 2차\n\nFF Robotics (FFR) Completes First Industrial Ecosystem Order and Delivery of All New Futurist Ultra to Hodge Industrial Technologies and Signs FF Par Agreement\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 기사에서 설비투자·생산·공급 지출 근거를 확인하지 못했습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
         "delivery_key": "d2164464430a07ac0cf6",
         "message_id": 3013
+      }
+    },
+    {
+      "id": "6e10c4971eb8f6b7",
+      "seen_at": "2026-12-10T13:48:17.203250+00:00",
+      "event": {
+        "event_title": "Standard Model Biomedicine Signs Multi-Year Agreement with Leading Global Cancer Center to Power AI World Models that Explore the Deep Genome, Predict Disease Progression and Response to Therapy",
+        "event_key": "standard_model_CONTRACT_2f802a383a31",
+        "event_subject_key": "standard_model_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "leading global cancer center"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "Standard Model Biomedicine Signs Multi-Year Agreement with Leading Global Cancer Center to Power AI World Models that Explore the Deep Genome, Predict Disease Progression and Response to Therapy",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "Multi-year agreement gives Standard Model access to de-identified clinical and medical imaging data to train world models that model disease progression, explore how genetic alterations relate to clinical progression and predict tumor evolution PHILADELPHIA, Dec. 10, 2026 /PRNewswire/ --...",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Standard Model Biomedicine Signs Multi-Year Agreement with Leading Global Cancer Center to Power AI World Models that Explore the Deep Genome, Predict Disease Progression and Response to Therapy",
+            "summary": "Multi-year agreement gives Standard Model access to de-identified clinical and medical imaging data to train world models that model disease progression, explore how genetic alterations relate to clinical progression and predict tumor evolution PHILADELPHIA, Dec. 10, 2026 /PRNewswire/ --...",
+            "link": "https://www.prnewswire.com/news-releases/standard-model-biomedicine-signs-multi-year-agreement-with-leading-global-cancer-center-to-power-ai-world-models-that-explore-the-deep-genome-predict-disease-progression-and-response-to-therapy-302962924.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-10T13:44:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약 체결 문장 확인",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약 체결 문장 확인",
+          "US"
+        ],
+        "money_flow": [
+          "AI",
+          "전력",
+          "변압기"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
       }
     }
   ],
