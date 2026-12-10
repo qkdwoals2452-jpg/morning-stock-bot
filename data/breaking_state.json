@@ -6566,6 +6566,86 @@
         "delivery_key": "5e413d43f662fcdfd354",
         "message_id": 2985
       }
+    },
+    {
+      "id": "4e24f215d9ea1d13",
+      "seen_at": "2026-12-10T02:04:16.407786+00:00",
+      "event": {
+        "event_title": "Nexpu's Kingwin Technology Signs $900,000 Agreement With Proudmind Venture Technology - Nasdaq",
+        "event_key": "nexpu_s_CONTRACT_0d0b30f43838",
+        "event_subject_key": "nexpu_s_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "USD:900000"
+          ],
+          "counterparties": [
+            "proudmind venture technology"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "Nexpu's Kingwin Technology Signs $900,000 Agreement With Proudmind Venture Technology - Nasdaq",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "Nexpu's Kingwin Technology Signs $900,000 Agreement With Proudmind Venture Technology Nasdaq",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "Nexpu's Kingwin Technology Signs $900,000 Agreement With Proudmind Venture Technology - Nasdaq",
+            "summary": "Nexpu's Kingwin Technology Signs $900,000 Agreement With Proudmind Venture Technology Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaXlsT1RoV3ZxelVKRkNaM3haVnJ3QW5uYnNxVmFtbXFoaEtMTmtSN1paZ0xpWHBIaFBraERwMmtmR09KZXhSTFFsT1NiX0lscEI0MVU0R1RmTTR0V1dqWHMzdG4yMy10ZjM5THVab2c2Sm9fQXZCdEdrZUR4eTZxdEEyOWdFcnpXcE1wcEFMQWRxZE5ZZDhSczA2Q0xSVzJFaWg5YTYzdWR6aWdWZHc?oc=5",
+            "market": "US",
+            "source": "Nasdaq_GoogleRSS",
+            "origin_publisher": "Nasdaq",
+            "published_at": "2026-12-09T19:13:00+00:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약 체결 문장 확인",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약 체결 문장 확인",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
