@@ -6696,8 +6696,9 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "delivery_key": "024453783e7284f62213"
+        "phase": "sent",
+        "delivery_key": "024453783e7284f62213",
+        "message_id": 2992
       },
       "analysis": {
         "phase": "ready",
