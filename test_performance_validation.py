@@ -74,6 +74,30 @@ class PerformanceValidationTests(unittest.TestCase):
     def test_different_completion_dates_conflict(self):
         self.assertEqual(self.report([record(), record(checkpoint_dates={'result_5d': '2026-09-10'})])['count'], 0)
 
+    def test_same_return_with_conflicting_start_prices_is_not_a_duplicate_vote(self):
+        rows = [record(12, start_price=100), record(12, start_price=200)]
+        before = copy.deepcopy(rows)
+        report = self.report(rows)
+        self.assertEqual(report['count'], 0)
+        self.assertIsNone(report['average'])
+        self.assertEqual(report['excluded']['conflicting_duplicate_group'], 2)
+        self.assertEqual(rows, before)
+
+    def test_matching_start_prices_still_deduplicate_and_expose_return_basis(self):
+        result = self.report([record(12, start_price=100), record(12, start_price=100.0)])
+        self.assertEqual(result['count'], 1)
+        self.assertEqual(result['excluded']['duplicate_rows'], 1)
+        self.assertEqual(result['samples'][0]['start_price'], 100)
+        self.assertEqual(result['average'], 12)
+
+    def test_conflicting_price_basis_cannot_unlock_learning_sample_threshold(self):
+        rows = [record(12, (date(2026, 9, 1) - timedelta(days=i)).isoformat(), start_price=start)
+                for i in range(5) for start in (100, 200)]
+        result = self.score(rows)
+        self.assertEqual(result['sample_count'], 0)
+        self.assertEqual(result['score'], 0)
+        self.assertEqual(result['excluded']['conflicting_duplicate_group'], 10)
+
     def test_invalid_return_and_start_price_are_excluded(self):
         for value in [True, float('nan'), float('inf'), '10', -101]:
             with self.subTest(value=value):
