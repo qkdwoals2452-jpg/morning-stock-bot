@@ -6844,6 +6844,157 @@
         "delivery_key": "1e561b2801531eab62a0",
         "message_id": 3009
       }
+    },
+    {
+      "id": "95f9c2ff069c3f96",
+      "seen_at": "2026-12-10T13:33:17.771695+00:00",
+      "event": {
+        "event_title": "MySize (Nasdaq: MYSZ) Signs Definitive Agreement to Acquire Guardian Autonomy Solutions, Entering Autonomous and Unmanned Systems Market",
+        "event_key": "mysize_nasdaq_CONTRACT_223ba96bc7ad",
+        "event_subject_key": "mysize_nasdaq_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "MySize (Nasdaq: MYSZ) Signs Definitive Agreement to Acquire Guardian Autonomy Solutions, Entering Autonomous and Unmanned Systems Market",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": " share consideration tied to milestones and capped at 19.99% Agreement contemplates at least five technology collaboration agreements, with an initial focus on remote and unmanned applications Retired U.S.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "MySize (Nasdaq: MYSZ) Signs Definitive Agreement to Acquire Guardian Autonomy Solutions, Entering Autonomous and Unmanned Systems Market",
+            "summary": "Strategic investor to contribute at least $800,000 in cash to Guardian; share consideration tied to milestones and capped at 19.99% Agreement contemplates at least five technology collaboration agreements, with an initial focus on remote and unmanned applications Retired U.S. Army...",
+            "link": "https://www.prnewswire.com/news-releases/mysize-nasdaq-mysz-signs-definitive-agreement-to-acquire-guardian-autonomy-solutions-entering-autonomous-and-unmanned-systems-market-302963372.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-10T13:30:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약 체결 문장 확인",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약 체결 문장 확인",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
+    },
+    {
+      "id": "a7803f6898621042",
+      "seen_at": "2026-12-10T13:33:17.771695+00:00",
+      "event": {
+        "event_title": "FF Robotics (FFR) Completes First Industrial Ecosystem Order and Delivery of All New Futurist Ultra to Hodge Industrial Technologies and Signs FF Par Agreement",
+        "event_key": "ff_robotics_CONTRACT_73ddccbf8ed7",
+        "event_subject_key": "ff_robotics_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "FF Robotics (FFR) Completes First Industrial Ecosystem Order and Delivery of All New Futurist Ultra to Hodge Industrial Technologies and Signs FF Par Agreement",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "FF Robotics (FFR) Completes First Industrial Ecosystem Order and Delivery of All New Futurist Ultra to Hodge Industrial Technologies and Signs FF Par Agreement",
+            "summary": "FFR completed its first industrial ecosystem order and delivered its flagship full-size humanoid robot, All New Futurist Ultra, to Hodge Industrial Technologies, which is also FFR's first delivery in the State of Georgia. FFR and Hodge Industrial Technologies also signed an FF Par...",
+            "link": "https://www.prnewswire.com/news-releases/ff-robotics-ffr-completes-first-industrial-ecosystem-order-and-delivery-of-all-new-futurist-ultra-to-hodge-industrial-technologies-and-signs-ff-par-agreement-302962643.html",
+            "market": "US",
+            "source": "PRNewswire_Tech",
+            "origin_publisher": "PR Newswire Association LLC.",
+            "published_at": "2026-12-10T13:30:00+00:00",
+            "publication_verified_by": "Publisher_RSS",
+            "content_kind": "distributed_press_release",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약 체결 문장 확인",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약 체결 문장 확인",
+          "US"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
