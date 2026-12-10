@@ -6759,22 +6759,22 @@
   },
   "initialized_at": "2026-10-23T00:40:39.561269+00:00",
   "last_poll": {
-    "started_at": "2026-12-10T22:01:54.099607+00:00",
-    "previous_started_at": "2026-12-10T22:00:28.267514+00:00",
-    "start_gap_seconds": 85.83,
-    "completed_at": "2026-12-10T22:02:37.489152+00:00",
-    "collected": 558,
+    "started_at": "2026-12-10T22:06:54.189943+00:00",
+    "previous_started_at": "2026-12-10T22:01:54.099607+00:00",
+    "start_gap_seconds": 300.09,
+    "completed_at": "2026-12-10T22:07:35.999489+00:00",
+    "collected": 554,
     "new": 0,
     "baseline": 0,
     "notices": 0,
     "analyses": 0,
     "pending": 0,
     "uncertain": 20,
-    "recovered": 24,
+    "recovered": 0,
     "recovery": {
-      "stalled": 20,
-      "retried": 1,
-      "failed": 3
+      "stalled": 0,
+      "retried": 0,
+      "failed": 0
     }
   },
   "kakao_source": {}
