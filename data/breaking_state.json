@@ -6560,6 +6560,75 @@
         "delivery_key": "2d05804f09647620cc9b",
         "message_id": 2987
       }
+    },
+    {
+      "id": "a0ebf81e390debd4",
+      "seen_at": "2026-12-10T04:25:42.582416+00:00",
+      "event": {
+        "event_title": "Fed Raises Rates, Warsh Downplays Stock Market Focus in Policy Shift",
+        "event_key": "fed_FOMC_128a1629890f",
+        "event_subject_key": "fed_FOMC",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "FOMC",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 정책·생산 행동 확인",
+        "event_score": 95,
+        "event_grade": "S",
+        "articles": [
+          {
+            "title": "Fed Raises Rates, Warsh Downplays Stock Market Focus in Policy Shift",
+            "summary": "When Kevin Warsh, the chairman of the Federal Reserve, declared Wednesday that he isn’t all that focused on swings in the stock market, it sent a clear message to many on Wall Street: Don’t count on the Fed to prop up share prices.",
+            "link": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put",
+            "market": "US",
+            "source": "Bloomberg_Markets",
+            "origin_publisher": "",
+            "published_at": "2026-12-10T01:14:46+00:00",
+            "event_score_raw": 95,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:FOMC",
+              "실제 미국 통화정책·금리 결정",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:FOMC",
+          "실제 미국 통화정책·금리 결정",
+          "US"
+        ],
+        "money_flow": [
+          "금리",
+          "환율",
+          "은행"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
