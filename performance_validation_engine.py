@@ -64,11 +64,12 @@ def completed_performance(records, as_of=None, horizon=5):
         groups[(recommended.isoformat(), code)].append({
             'code': code, 'name': record.get('name', ''), 'date': recommended.isoformat(),
             'completed_date': completed.isoformat(), 'observed_at': observed.isoformat(),
-            'return': value, 'horizon': horizon})
+            'return': value, 'horizon': horizon, 'start_price': start})
     samples = []
     for key in sorted(groups):
         group = groups[key]
-        if len({(row['completed_date'], row['return']) for row in group}) != 1:
+        # Equal percentages do not reconcile conflicting reference-price bases.
+        if len({(row['completed_date'], row['return'], row['start_price']) for row in group}) != 1:
             excluded['conflicting_duplicate_group'] += len(group)
             continue
         # 같은 종목·추천일이 여러 테마에 등장해도 성과는 한 번만 센다.
