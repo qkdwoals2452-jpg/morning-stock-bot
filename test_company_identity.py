@@ -54,7 +54,7 @@ class CompanyIdentityTests(unittest.TestCase):
         a = {'title': '삼성重, LNG 운반선 2척 수주 계약 체결'}
         self.assertEqual(build_analysis_routes(build_events([a]), [], STOCKS, [], 3), [])
 
-    def test_both_actors_reach_finance_and_retain_price_exclusion(self):
+    def test_both_actors_reach_finance_and_below_trend_is_penalized(self):
         from test_event_analysis_route import EventAnalysisRouteTests
         for stock in STOCKS:
             helper = EventAnalysisRouteTests()
@@ -63,8 +63,9 @@ class CompanyIdentityTests(unittest.TestCase):
             self.assertEqual(results[0]['ranked'][0]['code'], stock['code'])
             _, results = helper.run_route(article=ARTICLE, stock=stock,
                                           breaking=True, below_ma120=True)
-            self.assertEqual(results, [])
-            self.assertEqual(helper.last_analysis_status['excluded'][0]['stage'], 'chart')
+            self.assertEqual(results[0]['ranked'][0]['code'], stock['code'])
+            self.assertTrue(results[0]['ranked'][0]['chart']['trend_below_ma120'])
+            self.assertEqual(helper.last_analysis_status['excluded'], [])
 
 
 if __name__ == '__main__':

@@ -27,6 +27,22 @@ def normalize_text(text):
 def is_personal_investment_explainer(title):
     """Investor allocation instructions are not a corporate spending event."""
     title = normalize_text(title).replace('’', "'")
+    # First-person hypothetical allocation is advice, not issuer CAPEX. (PR #62)
+    if re.search(r"^if (?:i|you|we) (?:only )?had\b.{0,120}\b(?:invest|buy|hold)\b", title):
+        return True
+    # '3 Ways to Invest…', 'Got $5,000 to Invest?' 같은 개인 배분 안내
+    if re.search(
+        r"^(?:\d+|one|two|three|four|five|several|some)\s+"
+        r"(?:best\s+|great\s+|easy\s+|smart\s+|top\s+)?"
+        r"(?:ways?|stocks?|etfs?|things?|moves?)\s+to\s+(?:invest|buy|own)\b",
+        title):
+        return True
+    if re.search(
+        r"\b(?:got|have|having|with|investing|invest)\s+\$?[\d,.]+\s*"
+        r"(?:bucks|dollars|won|만원|원)?\s*(?:to|and\s+want\s+to)\s+invest\b", title):
+        return True
+    if re.search(r"\b(?:how|where)\s+(?:i|you|we|to)\s+(?:should\s+)?(?:invest|allocate|put)\b", title):
+        return True
     return bool(re.search(
         r"^(?:here(?:'s| is)\s+)?how much\b.{0,100}\b(?:invest|investment)\b"
         r"|\byou(?:'d| would)?\s+(?:would\s+)?need\s+to\s+invest\b"
@@ -202,6 +218,13 @@ def has_unconfirmed_transaction(text):
         rf"{transaction}.{{0,50}}{uncertainty}",
         # 'not only'는 추가 행동을 강조하는 표현이다. 별도의 not/denial은 계속 검사한다.
         rf"(?:\bnot\b(?!\s+only\b)|\b(?:never|denied|denies)\b).{{0,60}}{transaction}",
+        # ASCII/스마트 따옴표 부정 축약형도 'not'과 같은 미체결 근거다. (PR #33)
+        rf"\b(?:(?:isn|aren|wasn|weren|don|doesn|didn|hasn|haven|hadn|won|wouldn|can|couldn|shouldn|mustn)['’]t|cannot)\b.{{0,60}}{transaction}",
+        # 체결 막바지·임박·초읽기·눈앞은 확정 거래가 아니다.
+        rf"(?:막바지|임박|초읽기|눈앞(?:에|을|이)?\s*(?:두고|둔)?).{{0,40}}{transaction}",
+        rf"{transaction}.{{0,25}}(?:막바지|임박|초읽기|눈앞)",
+        # '공급 추진'처럼 계획 단계인 거래
+        r"(?:체결|납품|공급|수주|계약|인수|합병)\s*(?:을|를|이|가)?\s*추진",
         r"\bsigned\s+no\s+(?:\w+\s+){0,3}(?:contract|agreement)\b",
         r"\b(?:expects? to|plans? to|seeks? to|aims? to|hopes? to|will|may|might|could)\s+sign\b.{0,80}\b(?:contract|agreement|deal)\b",
         r"(?:계약|투자|인수|수주).{0,30}(?:체결하지|확정되지|사실무근|부인|체결\s*예정)",
@@ -321,6 +344,108 @@ def earnings_context_without_benchmark(title):
         r'(?:시장\s*)?예상(?:치)?(?:를|을)?\s*(?:크게\s*)?'
         r'(?:(?:상회|하회)(?:했다|해|한)?|웃돌았다|밑돌았다|웃돌아|밑돌아)(?![가-힣])',
         '실적 비교', title)
+
+
+SUMMARY_SIGNED = re.compile(
+    r"\b(?:signed|signs|executed|awarded|won|secured|entered into)\b"
+    r"|(?:체결(?:했|하였|했다|됐|되었다|함|한)|맺었|맺었다|수주(?:했|하였|했다|함)|납품(?:했|하기로|계약을))",
+    re.I)
+SUMMARY_AMOUNT = re.compile(
+    r"\d[\d,.]*\s*(?:억원|억|조원|조|만원|달러|억달러|만달러|원)"
+    r"|\$\s?\d[\d,.]*|\b(?:KRW|USD)\s?:?\s?[\d,.]+", re.I)
+SUMMARY_PARTY = re.compile(r"(?:와|과|에게|에)\s|\bwith\b", re.I)
+SUMMARY_CONTRACT = re.compile(r"계약|공급|납품|contract|agreement|order", re.I)
+SUMMARY_PAST = re.compile(
+    r"지난해|작년|과거|지난달|last year|previously|earlier this year"
+    r"|memorandum of understanding|non.binding|\bmou\b|양해각서", re.I)
+
+
+def sentence_confirms(text, pattern):
+    """문장 단위로 확정 문장만 인정한다(미확정·해지·과거 문장 제외).
+
+    제목+요약 전체 문자열 하나에서 정규식을 돌리면 다른 문장의 미확정 표현을
+    놓치거나, 요약의 과거 계약을 현재 사건으로 승격하게 된다.
+    """
+    for sentence in re.split(r"(?<=[.!?。])\s+|[\n;]", normalize_text(text)):
+        sentence = sentence.strip()
+        if not sentence:
+            continue
+        if has_unconfirmed_transaction(sentence) or has_contract_cancellation_context(sentence):
+            continue
+        if SUMMARY_PAST.search(sentence):
+            continue
+        if re.search(pattern, sentence, re.I):
+            return sentence
+    return ''
+
+
+def summary_contract_evidence(summary):
+    """요약 본문은 같은 문장 안에 체결 동사와 금액(또는 상대방)이 있을 때만 근거로 인정.
+
+    제목에 없는 계약을 요약의 한 구절('공급 계약 조건', '대출 공급' 등)로
+    승격하지 않는다. 확인된 문장을 돌려주고, 아니면 빈 문자열.
+    """
+    for sentence in re.split(r"(?<=[.!?。])\s+|[\n;]", normalize_text(summary)):
+        sentence = sentence.strip()
+        if not sentence or not SUMMARY_CONTRACT.search(sentence):
+            continue
+        if has_unconfirmed_transaction(sentence) or has_contract_cancellation_context(sentence):
+            continue
+        if SUMMARY_PAST.search(sentence):
+            continue
+        if not SUMMARY_SIGNED.search(sentence):
+            continue
+        if not (SUMMARY_AMOUNT.search(sentence) or _named_counterparty(sentence)
+                or _named_actor(sentence)):
+            continue
+        return sentence
+    return ''
+
+
+def _named_actor(sentence):
+    """문장 첫머리의 행위 주체가 직접 체결한 문장인지."""
+    korean = re.match(r"^[가-힣A-Za-z][가-힣A-Za-z0-9&.\-]{0,20}(?:는|은|이|가)\s", sentence)
+    english = re.match(
+        r"^(?:the\s+)?[a-z][\w&.\-]*(?:\s+[\w&.\-]+){0,5}\s+"
+        r"(?:not only\s+|has\s+|have\s+)?(?:signed|signs|won|secured|entered into)\b",
+        sentence)
+    return bool(korean or english)
+
+
+def _named_counterparty(sentence):
+    """금액 대신 '상대방 + 조사/with'가 같은 문장에 있는지(숫자·금액명사 제외)."""
+    for match in SUMMARY_PARTY.finditer(sentence):
+        token = re.search(r"([가-힣A-Za-z][가-힣A-Za-z0-9&.\-]{0,24})\s*$",
+                          sentence[:match.start()])
+        if not token:
+            continue
+        word = token.group(1).strip()
+        if re.fullmatch(r"[\d,.\s억조만천원달러]+", word):
+            continue
+        return True
+    return bool(re.search(r"\bwith\s+(?:a|an|the|its|new|\w+)\s+\w+", sentence))
+
+
+CONTRACT_UNCERTAIN_TITLE = [
+    "막바지", "임박", "초읽기", "눈앞", "추진", "검토", "가능성", "전망",
+    "예상", "계획", "예정", "우려", "협상", "논의", "협의 중",
+]
+# '체결 후 공장 증설 추진'처럼 뒤에 이어지는 다른 행동은 계약의 미확정이 아니다.
+SEQUENCE_CUT = re.compile(r"후\s|뒤|이후|후속|and then|\bthen\b")
+
+
+def contract_uncertain_near(title, patterns):
+    """계약 표현에 붙은 미확정 어구만 본다(제목 전체 단어 검사 아님)."""
+    for pattern in patterns:
+        for match in re.finditer(re.escape(pattern), title):
+            tail = title[match.end(): match.end() + 24]
+            cut = SEQUENCE_CUT.search(tail)
+            if cut:
+                tail = tail[:cut.start()]
+            head = title[max(0, match.start() - 12): match.start()]
+            if any(word in tail or word in head for word in CONTRACT_UNCERTAIN_TITLE):
+                return True
+    return False
 
 
 def classify_article_role(title, summary=""):
@@ -1491,19 +1616,28 @@ def understand_event(article):
         
     ]
 
-    if contains_any(text, contract_patterns):
+    # 계약 판정은 제목을 우선하고, 요약은 금액·상대방·체결 동사가 같은 문장에
+    # 모두 있을 때만 근거로 인정한다(요약 한 구절로 계약을 만들지 않는다).
+    contract_summary_evidence = summary_contract_evidence(summary)
+    contract_title_uncertain = contract_uncertain_near(title, contract_patterns)
+    # '지난해 공급계약을 맺은' 같은 과거 계약을 현재 사건으로 올리지 않는다.
+    contract_title_past = bool(SUMMARY_PAST.search(title))
+
+    if (contains_any(title, contract_patterns) or contract_summary_evidence) \
+            and not contract_title_uncertain \
+            and not contract_title_past:
         return {
             "is_real_event": True,
             "event_type": "CONTRACT",
             "reason": "실제 계약·수주·공급 변화"
         }
-        
-    # 영어: 실제 계약 체결 문장
-    confirmed_agreement = re.search(
+
+    # 영어: 실제 계약 체결 문장(문장 단위, 미확정·과거·해지 문장 제외)
+    confirmed_agreement = sentence_confirms(
+        text,
         r"\b(signed|signs|entered into|enters into)\b"
         r".{0,60}"
         r"\b(agreement|deal)\b",
-        text
     )
 
     if confirmed_agreement:
@@ -1522,13 +1656,11 @@ def understand_event(article):
     # 단순 agreement 언급은 인정하지 않는다.
     # -----------------------------------------------------
 
-    definitive_service_agreement = bool(
-        re.search(
-            r"\bdefinitive agreements?\b"
-            r".{0,40}"
-            r"\bto\s+(serve|supply|provide|deliver)\b",
-            text
-        )
+    definitive_service_agreement = sentence_confirms(
+        text,
+        r"\bdefinitive agreements?\b"
+        r".{0,40}"
+        r"\bto\s+(serve|supply|provide|deliver)\b",
     )
 
     if definitive_service_agreement:
@@ -1546,16 +1678,14 @@ def understand_event(article):
     # 단순 order backlog / orderbook 언급은 통과시키지 않는다.
     # -----------------------------------------------------
 
-    confirmed_order_backlog = bool(
-        re.search(
-            r"(?:reports?|reported|posts?|posted|records?|recorded)"
-            r".{0,60}"
-            r"\$[\d,.]+\s*"
-            r"(?:million|billion|trillion)?"
-            r".{0,40}"
-            r"(?:order backlog|orderbook)",
-            text
-        )
+    confirmed_order_backlog = sentence_confirms(
+        text,
+        r"(?:reports?|reported|posts?|posted|records?|recorded)"
+        r".{0,60}"
+        r"\$[\d,.]+\s*"
+        r"(?:million|billion|trillion)?"
+        r".{0,40}"
+        r"(?:order backlog|orderbook)",
     )
 
     if confirmed_order_backlog:
@@ -1690,8 +1820,15 @@ def understand_event(article):
     # 공급 전망 / 공급 가능성 / 공급 부족 등은 제외
     # -----------------------------------------------------
 
+    # 금액 근거가 있는 '에 … 공급'만 인정한다. '대출 공급', '가스 공급 협력',
+    # '주식 공급 과잉' 같은 일반 명사 문장은 계약이 아니다.
+    korean_supply_noncontract = any(re.search(pattern, title) for pattern in (
+        r"(?:대출|자금|물량|주식|채권|예금|유동성|지원|과잉|공급망|수급|시장)\s*공급",
+        r"공급\s*(?:과잉|협력|추진|전망|부족|차질|중단|다변화|수급|우려|계획|예정|검토|가능성|협의)",
+    ))
     korean_direct_supply = bool(
-        re.search(
+        not korean_supply_noncontract
+        and re.search(
             r".{1,80}"
             r"(에|에게)\s*"
             r".{1,60}"

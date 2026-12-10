@@ -6,6 +6,11 @@ on:
     paths: [dart_document_engine.py, test_dart_document.py, supply_order_evidence.json, .github/workflows/dart-document-check.yml]
 permissions:
   contents: read
+env:
+  ORION_TELEGRAM_BOT_TOKEN: ${{ secrets.ORION_TELEGRAM_BOT_TOKEN }}
+  ORION_TELEGRAM_CHAT_ID: ${{ secrets.ORION_TELEGRAM_CHAT_ID }}
+  ORION_DART_API_KEY: ${{ secrets.ORION_DART_API_KEY }}
+  ORION_OPENAI_API_KEY: ${{ secrets.ORION_OPENAI_API_KEY }}
 jobs:
   document-check:
     runs-on: ubuntu-latest

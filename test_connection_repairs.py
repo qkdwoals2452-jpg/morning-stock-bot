@@ -56,8 +56,10 @@ class ConnectionRepairTests(unittest.TestCase):
         _, results = route.run_route(article=SOMA,
             stock={'name': '소마젠', 'code': '950200', 'sector': '연구개발업'},
             breaking=True, below_ma120=True)
-        self.assertEqual(results, [])
-        self.assertEqual(route.last_analysis_status['excluded'][0]['stage'], 'chart')
+        # 120일선 아래는 감점·경고이며, 52주 낙폭·재무 등 다른 게이트는 그대로다.
+        self.assertEqual(results[0]['ranked'][0]['code'], '950200')
+        self.assertTrue(results[0]['ranked'][0]['chart']['trend_below_ma120'])
+        self.assertEqual(route.last_analysis_status['warnings'][0]['stage'], 'chart')
 
     def test_followup_exposes_reviewed_source_without_claiming_new_order(self):
         status = {'analysis_status': {'analyzed_count': 0, 'selected_count': 0, 'excluded': []},

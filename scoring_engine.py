@@ -1,6 +1,11 @@
 import math
 
-SCORE_VERSION = 'evidence_dedup_v2'
+SCORE_VERSION = 'evidence_dedup_v3'
+
+# 기사↔기업 연결 강도(impact)는 정렬 점수의 실제 근거다.
+# 0~100 점수를 30%로 환산하고, 한 항목이 전체를 지배하지 않도록 상한을 둔다.
+IMPACT_WEIGHT = 0.3
+IMPACT_CAP = 30
 
 HOLDING_COMPANIES = [
     "SK", "LG", "CJ", "GS", "LS", "한화",
@@ -23,13 +28,21 @@ def numeric_score(value):
         return 0
 
 
+def impact_points(value):
+    points = numeric_score(value) * IMPACT_WEIGHT
+    if not math.isfinite(points):
+        return 0
+    return int(round(max(-IMPACT_CAP, min(points, IMPACT_CAP))))
+
+
 def score_components(finance_score, market_score, verify_score=0, company_score=0,
-                     chart_score=0, learning_score=0):
+                     chart_score=0, learning_score=0, impact_score=0):
     # 사업 검증/기업카드는 같은 영역의 증거이므로 더 큰 값 하나만 사용한다.
     verified = 20 if numeric_score(verify_score) >= 90 else 10 if numeric_score(verify_score) >= 70 else 0
     return {'finance': numeric_score(finance_score), 'market': numeric_score(market_score),
             'business': max(verified, min(max(numeric_score(company_score), 0), 40)),
-            'chart': numeric_score(chart_score), 'learning': numeric_score(learning_score)}
+            'chart': numeric_score(chart_score), 'learning': numeric_score(learning_score),
+            'impact': impact_points(impact_score)}
 
 def make_final_score(
     theme_score,
@@ -43,9 +56,10 @@ def make_final_score(
     impact_score=0
 ):
 
-    # 기사 빈도·회사명 직접 언급·사건 당사자는 진입/정렬 근거이지 이익의 가산점이 아니다.
+    # 기사 빈도·회사명 언급은 진입/정렬 근거이지 이익의 가산점이 아니다.
+    # 단, 기사-기업 연결 강도(impact)는 상한을 둔 채 실제 점수에 반영한다.
     return sum(score_components(finance_score, market_score, verify_score, company_score,
-                                chart_score, learning_score).values())
+                                chart_score, learning_score, impact_score).values())
 
 def make_grade(score):
 
@@ -136,7 +150,8 @@ def make_stock_result(
                        and learning.get('source') == 'completed_trading_checkpoints')
     learning_points = safe_score(learning) if usable_learning else 0
     components = score_components(safe_score(finance), safe_score(market), safe_score(verify),
-                                  safe_score(company), safe_score(chart), learning_points)
+                                  safe_score(company), safe_score(chart), learning_points,
+                                  safe_score(impact))
     final_score = make_final_score(
         theme_score=theme_score,
         relation_score=stock["relation_score"],
@@ -202,8 +217,8 @@ def make_stock_result(
         "score_version": SCORE_VERSION,
         "score_breakdown": components,
         "score_excluded": {'article_frequency': numeric_score(theme_score),
-                           'direct_mention': numeric_score(stock['relation_score']),
-                           'event_relation': safe_score(impact)},
+                           'direct_mention': numeric_score(stock['relation_score'])},
+        "score_policy": 'impact_included_capped_30pct',
         "score_unit": "heuristic_ranking_points_not_probability",
         "grade_status": "uncalibrated",
         "grade": make_grade(final_score),

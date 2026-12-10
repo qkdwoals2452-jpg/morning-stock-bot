@@ -44,6 +44,25 @@ class TelegramAnalysisStatusTests(unittest.TestCase):
         self.assertIn('최종 검증 기준을 통과한 종목이 없습니다.', self.render())
         self.assertNotIn('통과한 종목이 없습니다.', self.render(selected=1))
 
+    def test_krx_unavailable_note_is_explicit(self):
+        messages = []
+        status = {'saved_days': 1, 'saved_themes': 0, 'degraded': 'krx_unavailable',
+                  'degraded_detail': {'source': 'none', 'attempts': 3, 'error': 'ReadTimeout',
+                                      'cached_at': None}}
+        with patch('telegram_bot.send_message', side_effect=messages.append), patch('telegram_bot.time.sleep'):
+            send_telegram([], status)
+        text = ''.join(messages)
+        self.assertIn('이번 실행은 종목 검증을 건너뜀', text)
+        self.assertIn('ReadTimeout', text)
+        messages.clear()
+        status['degraded_detail'] = {'source': 'cache', 'attempts': 3, 'error': 'ConnectionError',
+                                     'cached_at': '2026-12-09T21:00:00+00:00'}
+        with patch('telegram_bot.send_message', side_effect=messages.append), patch('telegram_bot.time.sleep'):
+            send_telegram([], status)
+        text = ''.join(messages)
+        self.assertIn('마지막 성공 목록으로 계속 실행', text)
+        self.assertIn('2026-12-09T21:00:00+00:00', text)
+
     def test_telegram_acknowledgement_required(self):
         with patch('telegram_bot.requests.post', return_value=Mock(
                 status_code=200, json=lambda: {'ok': True, 'result': {'message_id': 123}})):
@@ -73,20 +92,24 @@ def blocks(code='022100', name='포스코DX', theme='AI'):
 
 
 class ScoreRevisionTests(unittest.TestCase):
-    def test_original_posco_309_inputs_become_33_ungraded_ranking_points(self):
+    def test_original_posco_309_inputs_become_54_with_capped_impact(self):
         r = result()
-        self.assertEqual(r['final_score'], 33)
+        self.assertEqual(r['final_score'], 54)
         self.assertEqual(r['score_breakdown'], {'finance': 12, 'market': -3, 'business': 40,
-                                               'chart': -16, 'learning': 0})
+                                               'chart': -16, 'learning': 0, 'impact': 21})
         self.assertEqual(sum(r['score_breakdown'].values()), r['final_score'])
         self.assertEqual(r['grade'], '🧪 검증중')
         self.assertEqual(r['score_version'], SCORE_VERSION)
         self.assertEqual(r['event_score'], 80)
 
     def test_mentions_event_relation_and_frequency_cannot_inflate_score(self):
-        a = make_final_score(0, 0, 12, -3, 60, 105, -16, 0, 0)
-        b = make_final_score(999999, 999999, 12, -3, 60, 105, -16, 0, 999999)
-        self.assertEqual(a, b)
+        base = make_final_score(0, 0, 12, -3, 60, 105, -16, 0, 0)
+        # 기사 빈도·회사명 언급은 점수를 바꾸지 않는다.
+        self.assertEqual(base, make_final_score(999999, 999999, 12, -3, 60, 105, -16, 0, 0))
+        # 기사-기업 연결 강도(impact)는 상한 30점 안에서만 반영된다.
+        self.assertEqual(make_final_score(0, 0, 12, -3, 60, 105, -16, 0, 100), base + 30)
+        self.assertEqual(make_final_score(0, 0, 12, -3, 60, 105, -16, 0, 999999), base + 30)
+        self.assertEqual(make_final_score(0, 0, 12, -3, 60, 105, -16, 0, 3), base + 1)
 
     def test_business_verifications_use_one_component_not_two(self):
         self.assertEqual(make_final_score(0, 0, 0, 0, verify_score=100, company_score=100), 40)
@@ -102,9 +125,9 @@ class ScoreRevisionTests(unittest.TestCase):
     def test_unverified_learning_bonus_not_added(self):
         for learning in ({'score': 20}, {'score': 20, 'sample_count': 1},
                          {'score': 20, 'sample_count': 5, 'source': 'unknown'}):
-            self.assertEqual(result(learning)['final_score'], 33)
+            self.assertEqual(result(learning)['final_score'], 54)
         self.assertEqual(result({'score': 20, 'sample_count': 5,
-                                'source': 'completed_trading_checkpoints'})['final_score'], 53)
+                                'source': 'completed_trading_checkpoints'})['final_score'], 74)
 
     def test_trend_gate_cannot_be_offset_by_score(self):
         self.assertFalse(pass_long_term_trend({'details': {'current': 100, 'ma120': 110}})[0])

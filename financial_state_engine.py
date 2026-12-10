@@ -7,12 +7,18 @@ import re
 
 
 NONBINDING = re.compile(r'\bnon[ -]?binding\b|비구속|구속력(?:이|은)?\s*없', re.I)
-CONTRACT = re.compile(r'\b(?:contract|agreement|term sheet|lease|memorandum|mou)\b|계약|합의|양해각서', re.I)
+CONTRACT = re.compile(r'\b(?:contract|agreement|term sheet|lease|memorandum|mou|deal)\b'
+                      r'|계약|합의|양해각서|수주|납품', re.I)
 CASH = re.compile(r'\b(?:prepayments?|deposits?|advances?)\b|선급금|선수금|예치금', re.I)
 FUTURE = re.compile(r'\b(?:expect\w*|anticipat\w*|will|would|forecast\w*|guidance|plans?|scheduled|due)\b|예상|예정|전망|계획', re.I)
 NEGATED = re.compile(r'\b(?:not|never|no)\b(?!\s+only)|미수령|미인식|미체결|받지\s*않|인식하지\s*않', re.I)
-SIGNED = re.compile(r'\b(?:signs|signed|executed|entered into|enters into)\b|계약\s*체결|체결했|체결하였', re.I)
+SIGNED = re.compile(r'\b(?:signs|signed|executed|entered into|enters into|definitive agreements?)\b'
+                    r'|계약\s*체결|체결했|체결하였'
+                    r'|수주(?!\s*(?:잔고|전망|기대|목표|계획|추진|가능성|확대|증가|공고))'
+                    r'|납품(?:했|하기로|을?\s*완료|계약)', re.I)
 SIGNING_INTENT = re.compile(r'\b(?:plans? to|expects? to|will|would|may|might|could|aims? to)\s+(?:sign|execute|enter into)\b|체결\s*(?:예정|추진|목표)', re.I)
+# '막바지·임박·초읽기·추진·검토'는 체결 동사가 붙어 있어도 확정이 아니다.
+UNCERTAIN = re.compile(r'막바지|임박|초읽기|눈앞|추진|검토|가능성|우려|관측|협상|논의', re.I)
 # Completed amendment wording is a change to an agreement, not a new order.
 AMENDED = re.compile(r'\bamended\s+(?:(?:their|its|the|our|an?|existing|substrate|supply|definitive)\s+){0,8}(?:agreement|contract)\b|\b(?:agreement|contract)\s+(?:(?:has|have|had)\s+been|was|were)\s+amended\b', re.I)
 AMENDMENT_INTENT = re.compile(r'\b(?:may|might|could|aims? to)\s+(?:have\s+)?amend(?:ed)?\b', re.I)
@@ -32,6 +38,9 @@ def assess_financial_states(article):
                 continue
             proof = {'field': field, 'text': clause}
             negative, future = bool(NEGATED.search(clause)), bool(FUTURE.search(clause))
+            # '체결 후 공장 증설 추진'처럼 뒤에 이어지는 다른 행동은 이 계약의
+            # 미확정 근거가 아니다(순서 표지 뒤는 보지 않는다).
+            focus = re.split(r'후\s|뒤|이후', clause)[0]
             if CONTRACT.search(clause):
                 if NONBINDING.search(clause):
                     state = 'nonbinding'
@@ -39,7 +48,9 @@ def assess_financial_states(article):
                     state = 'unconfirmed_or_negated'
                 elif re.search(r'\b(?:mou|memorandum of understanding|letter of intent|term sheet)\b|양해각서|조건합의', clause, re.I):
                     state = 'preliminary'
-                elif SIGNING_INTENT.search(clause) or AMENDMENT_INTENT.search(clause) or (future and not SIGNED.search(clause)):
+                elif (SIGNING_INTENT.search(clause) or AMENDMENT_INTENT.search(clause)
+                      or UNCERTAIN.search(focus)
+                      or (future and not SIGNED.search(clause))):
                     state = 'planned'
                 elif AMENDED.search(clause):
                     state = 'amended'

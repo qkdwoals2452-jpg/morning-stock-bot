@@ -1,3 +1,8 @@
+import json
+import os
+from pathlib import Path
+from datetime import datetime, timedelta, timezone
+
 import requests
 import pandas as pd
 import time
@@ -11,65 +16,169 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0"
 }
 
+KRX_URL = "https://kind.krx.co.kr/corpgeneral/corpList.do?method=download"
+# 마지막 성공 목록을 남겨 두고, KRX가 죽은 날에는 이 목록으로 계속 실행한다.
+KRX_CACHE_ENV = 'ORION_KRX_CACHE_PATH'
+KRX_CACHE_PATH = os.path.join("data", "krx_stocks.json")
+KRX_CACHE_MAX_AGE = timedelta(days=7)
+KRX_ATTEMPTS = 3
+KRX_TIMEOUT = (5, 20)
+KRX_BACKOFF = (2, 4)
 
-def load_korean_stocks():
-    url = "https://kind.krx.co.kr/corpgeneral/corpList.do?method=download"
-    # timeout은 소켓 대기 제한이며 전체 실행의 강제 종료 시간은 아니다.
+_LAST_LOAD = {'source': 'unknown', 'degraded': None, 'attempts': 0,
+              'error': None, 'cached_at': None, 'count': 0}
+
+
+def last_load_status():
+    """이번 프로세스의 마지막 KRX 목록 로드 결과(비밀값 없음)."""
+    return dict(_LAST_LOAD)
+
+
+def cache_path(path=None):
+    return Path(path or os.environ.get(KRX_CACHE_ENV) or KRX_CACHE_PATH)
+
+
+def _valid_stocks(stocks):
+    if not isinstance(stocks, list) or not stocks:
+        return False
+    for row in stocks:
+        if not isinstance(row, dict):
+            return False
+        if not str(row.get('name') or '').strip():
+            return False
+        if not re.fullmatch(r'[0-9A-Z]{6}', str(row.get('code') or '')):
+            return False
+        if not isinstance(row.get('sector'), str):
+            return False
+    return True
+
+
+def load_cached_stocks(cache=None, now=None):
+    """7일 이내의 마지막 성공 목록. 없거나 오래됐거나 형식이 깨졌으면 None."""
+    try:
+        payload = json.loads(cache_path(cache).read_text())
+        saved = datetime.fromisoformat(str(payload['saved_at']))
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    if saved.tzinfo is None:
+        saved = saved.replace(tzinfo=timezone.utc)
+    age = (now or datetime.now(timezone.utc)) - saved
+    # 미래 시각은 시계 오류로 보고 신뢰하지 않는다(하루 이내 오차만 허용).
+    if age > KRX_CACHE_MAX_AGE or age < -timedelta(days=1):
+        return None
+    stocks = payload.get('stocks')
+    return stocks if _valid_stocks(stocks) else None
+
+
+def save_cached_stocks(stocks, cache=None, now=None):
+    """캐시 저장 실패가 실행을 막지 않는다."""
+    if not _valid_stocks(stocks):
+        return False
+    path = cache_path(cache)
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        temporary = path.with_suffix('.tmp')
+        temporary.write_text(json.dumps(
+            {'saved_at': (now or datetime.now(timezone.utc)).isoformat(),
+             'source': 'kind.krx.co.kr', 'stocks': stocks}, ensure_ascii=False))
+        temporary.replace(path)
+        return True
+    except OSError:
+        return False
+
+
+def _fetch_krx_stocks(url=KRX_URL):
+    res = None
+    try:
+        res = requests.get(url, headers=HEADERS, timeout=KRX_TIMEOUT)
+        res.raise_for_status()
+        res.encoding = "euc-kr"
+        tables = pd.read_html(io.StringIO(res.text), header=0, flavor="lxml",
+                              converters={"종목코드": str})
+        df = next((frame for frame in tables if
+                   {"회사명", "종목코드", "업종"}.issubset(frame.columns)), None)
+        if df is None or df.empty:
+            raise ValueError("invalid stock table")
+        stocks = []
+        codes = set()
+        for _, row in df.iterrows():
+            name = row["회사명"]
+            code = str(row["종목코드"]).strip()
+            if re.fullmatch(r"[0-9]{1,6}", code):
+                code = code.zfill(6)
+            if (pd.isna(name) or not str(name).strip()
+                    or not re.fullmatch(r"[0-9A-Z]{6}", code) or code in codes):
+                raise ValueError("invalid stock row")
+            codes.add(code)
+            sector = row["업종"]
+            stocks.append({"name": str(name).strip(), "code": code,
+                           "sector": "" if pd.isna(sector) else str(sector).strip()})
+        return stocks
+    finally:
+        if res is not None:
+            res.close()
+
+
+def load_korean_stocks(cache=None, now=None):
+    """KRX 목록. 실패해도 예외로 실행을 끝내지 않는다.
+
+    순서: 공식 목록 3회(2·4초 백오프) → `data/krx_stocks.json` 캐시(7일 이내)
+    → 빈 목록(종목 검증 생략 모드). 마지막 결과는 `last_load_status()`에 남는다.
+    """
+    now = now or datetime.now(timezone.utc)
     last_error = "unknown"
     first_snapshot = None
-    for attempt in range(1, 3):
-        res = None
+    for attempt in range(1, KRX_ATTEMPTS + 1):
         try:
-            res = requests.get(url, headers=HEADERS, timeout=(5, 10))
-            res.raise_for_status()
-            res.encoding = "euc-kr"
-            tables = pd.read_html(io.StringIO(res.text), header=0, flavor="lxml",
-                                  converters={"종목코드": str})
-            df = next((frame for frame in tables if
-                       {"회사명", "종목코드", "업종"}.issubset(frame.columns)), None)
-            if df is None or df.empty:
-                raise ValueError("invalid stock table")
-            stocks = []
-            codes = set()
-            for _, row in df.iterrows():
-                name = row["회사명"]
-                code = str(row["종목코드"]).strip()
-                if re.fullmatch(r"[0-9]{1,6}", code):
-                    code = code.zfill(6)
-                if (pd.isna(name) or not str(name).strip()
-                        or not re.fullmatch(r"[0-9A-Z]{6}", code) or code in codes):
-                    raise ValueError("invalid stock row")
-                codes.add(code)
-                sector = row["업종"]
-                stocks.append({"name": str(name).strip(), "code": code,
-                               "sector": "" if pd.isna(sector) else str(sector).strip()})
-            if first_snapshot is None:
-                if attempt == 1 and any(not row["sector"] for row in stocks):
-                    first_snapshot = stocks
-                    print("KRX 업종 누락: 공식 목록 재조회")
-                else:
-                    print("KRX 종목 수:", len(stocks))
-                    return stocks
-            else:
+            stocks = _fetch_krx_stocks()
+            if first_snapshot is not None:
                 # Only backfill the same issuer; a retry may reflect a listing change.
                 refreshed = {(row["code"], row["name"]): row["sector"] for row in stocks}
                 for row in first_snapshot:
                     if not row["sector"]:
                         row["sector"] = refreshed.get((row["code"], row["name"]), "")
-                print("KRX 종목 수:", len(first_snapshot))
-                return first_snapshot
+                stocks = first_snapshot
+            elif any(not row["sector"] for row in stocks):
+                first_snapshot = stocks
+                print("KRX 업종 누락: 공식 목록 재조회")
+                if attempt < KRX_ATTEMPTS:
+                    time.sleep(KRX_BACKOFF[min(attempt - 1, len(KRX_BACKOFF) - 1)])
+                    continue
+            print("KRX 종목 수:", len(stocks))
+            save_cached_stocks(stocks, cache, now)
+            _LAST_LOAD.update(source='live', degraded=None, attempts=attempt,
+                              error=None, cached_at=None, count=len(stocks))
+            return stocks
         except (requests.RequestException, ValueError, KeyError) as exc:
             # 요청 URL이나 응답 본문 대신 오류 종류만 기록한다.
             last_error = type(exc).__name__
-            print(f"KRX 목록 조회 실패: 시도 {attempt}/2 | 사유={last_error}")
-        finally:
-            if res is not None:
-                res.close()
-        if attempt < 2:
-            time.sleep(1)
+            print(f"KRX 목록 조회 실패: 시도 {attempt}/{KRX_ATTEMPTS} | 사유={last_error}")
+        if attempt < KRX_ATTEMPTS:
+            time.sleep(KRX_BACKOFF[min(attempt - 1, len(KRX_BACKOFF) - 1)])
     if first_snapshot is not None:
+        print("KRX 종목 수:", len(first_snapshot), "(업종 일부 누락)")
+        save_cached_stocks(first_snapshot, cache, now)
+        _LAST_LOAD.update(source='partial_live', degraded=None, attempts=KRX_ATTEMPTS,
+                          error=last_error, cached_at=None, count=len(first_snapshot))
         return first_snapshot
-    raise RuntimeError(f"KRX 종목 목록 확인불가 ({last_error}) → 추천 실행 중단") from None
+    cached = load_cached_stocks(cache, now)
+    if cached:
+        saved_at = None
+        try:
+            saved_at = json.loads(cache_path(cache).read_text()).get('saved_at')
+        except (OSError, ValueError):
+            saved_at = None
+        print("KRX 목록 캐시 폴백:", len(cached), "종목 | 저장:", saved_at,
+              "| 사유=", last_error)
+        _LAST_LOAD.update(source='cache', degraded='krx_unavailable',
+                          attempts=KRX_ATTEMPTS, error=last_error,
+                          cached_at=saved_at, count=len(cached))
+        return cached
+    print("KRX 목록·캐시 없음 → 이번 실행은 종목 검증 생략 | 사유=", last_error)
+    _LAST_LOAD.update(source='none', degraded='krx_unavailable',
+                      attempts=KRX_ATTEMPTS, error=last_error,
+                      cached_at=None, count=0)
+    return []
 
 
 def search_naver_related(theme_name, stocks):

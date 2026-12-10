@@ -3,10 +3,11 @@ import requests
 import base64
 from bs4 import BeautifulSoup
 from openai import OpenAI
+from config import OPENAI_API_KEY
 
 st.set_page_config(page_title="신문기사 공부장 v2", page_icon="📰")
 
-client = OpenAI(api_key=st.secrets["OPENAI_API_KEY"])
+client = OpenAI(api_key=OPENAI_API_KEY or st.secrets["OPENAI_API_KEY"])
 
 st.title("📰 신문기사 공부장 v2")
 st.write("신문 스크랩 사진, 네이버 기사 URL, 기사 내용 붙여넣기 모두 가능합니다.")

@@ -4,8 +4,7 @@ import json
 import re
 from datetime import datetime
 
-TOKEN = "***REDACTED***"
-CHAT_ID = "1648839639"
+from config import TELEGRAM_TOKEN as TOKEN, TELEGRAM_CHAT_ID as CHAT_ID
 
 THEMES = {
     "HBM": ["SK하이닉스", "한미반도체"],

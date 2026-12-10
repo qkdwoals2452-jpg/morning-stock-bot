@@ -12,6 +12,14 @@ SUMMARY="The acquisition combines Anglera's agentic product data enrichment engi
 def article(number='302924144', **changes):
     return dict({'title':TITLE,'summary':SUMMARY,'link':'https://www.prnewswire.com/news-releases/coveo-acquires-anglera-to-make-product-data-a-competitive-advantage-in-ai-powered-ecommerce-'+number+'.html','source':'PRNewswire_Tech','market':'US','origin_publisher':'PR Newswire Association LLC.','publication_verified_by':'Publisher_RSS','content_kind':'distributed_press_release','published_at':'2026-10-29T20:01:00+00:00'},**changes)
 
+def domestic_article(number='302924144', **changes):
+    """1차 알림 국내 영향 게이트를 통과하는 동일 구조 기사(중복 판정 시험용)."""
+    item = article(number, **changes)
+    item['summary'] = (item['summary']
+                       + ' 기사는 이 거래가 국내 상장사 공급망과 연결된다고 설명했다.'
+                       ' 국내 기업의 수주·매출 귀속은 별도 확인이 필요하다.')
+    return item
+
 class WireDuplicateTests(unittest.TestCase):
     def test_actual_copies_merge_without_deleting_url_identifiers_or_source_bonus(self):
         a,b=article(),article('895803317')
@@ -32,10 +40,10 @@ class WireDuplicateTests(unittest.TestCase):
         analyze=Mock(return_value=([],{'analysis_status':{'analyzed_count':0,'selected_count':0,'excluded':[]}}))
         send=Mock()
         now=datetime(2026,10,29,20,5,tzinfo=timezone.utc)
-        r=process(state,Mock(),[article()],now,send,analyze)
+        r=process(state,Mock(),[domestic_article()],now,send,analyze)
         self.assertEqual((r['notices'],r['analyses']),(1,1))
         restored=deepcopy(state)
-        r=process(restored,Mock(),[article('895803317')],now,send,analyze)
+        r=process(restored,Mock(),[domestic_article('895803317')],now,send,analyze)
         self.assertEqual((r['new'],r['notices'],r['analyses']),(0,0,0))
         self.assertEqual(send.call_count,2)
         self.assertEqual(analyze.call_count,1)

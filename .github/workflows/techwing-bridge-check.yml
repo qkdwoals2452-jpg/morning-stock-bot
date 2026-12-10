@@ -4,6 +4,11 @@ on:
     paths: [verify_techwing_bridge.py, supply_chain_evidence.json, supply_chain_engine.py, test_techwing_bridge.py, .github/workflows/techwing-bridge-check.yml]
 permissions:
   contents: read
+env:
+  ORION_TELEGRAM_BOT_TOKEN: ${{ secrets.ORION_TELEGRAM_BOT_TOKEN }}
+  ORION_TELEGRAM_CHAT_ID: ${{ secrets.ORION_TELEGRAM_CHAT_ID }}
+  ORION_DART_API_KEY: ${{ secrets.ORION_DART_API_KEY }}
+  ORION_OPENAI_API_KEY: ${{ secrets.ORION_OPENAI_API_KEY }}
 jobs:
   techwing-bridge:
     runs-on: ubuntu-latest

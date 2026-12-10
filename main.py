@@ -9,7 +9,8 @@ from company_verify_engine import verify_direct_company_event
 from config import *
 from news_engine import get_us_news, get_korea_news
 from theme_engine import extract_themes, build_event_analysis_themes
-from stock_engine import load_korean_stocks, find_related_stocks, build_analysis_routes
+from stock_engine import (load_korean_stocks, find_related_stocks, build_analysis_routes,
+                          last_load_status)
 from impact_engine import get_news_impact_score, assess_company_event_relation
 from market_engine import get_market_score
 from chart_engine import get_chart_score, pass_long_term_trend, chart_rejection_evidence
@@ -32,9 +33,13 @@ def run(news_override=None, notify=True, track_history=True):
     # 재무 모듈은 기업코드 CSV를 읽으므로 생성 후 가져온다.
     from finance_engine import get_finance_score
 
+    # KRX 목록이 없어도 뉴스 수집·사건 판정·1차 알림은 계속한다.
+    # 캐시 폴백 또는 '종목 검증 생략 모드'로 진행하고 상태를 남긴다.
     stocks = load_korean_stocks()
-    if not stocks:
-        raise RuntimeError("KRX 종목 목록 확인불가 → 추천·운영 기록·전송 중단")
+    stock_status = last_load_status()
+    degraded = stock_status.get('degraded')
+    if degraded:
+        print('KRX 종목 목록 확인불가 → 종목 검증 생략 모드:', stock_status)
     regular_price_cache = {}
     if track_history:
         update_backtest_prices(stocks, price_cache=regular_price_cache)
@@ -416,9 +421,22 @@ def run(news_override=None, notify=True, track_history=True):
                     continue
 
             trend_ok, trend_reason = pass_long_term_trend(chart)
-            if not trend_ok:
+            if not trend_ok and trend_reason == '120일선 추세 데이터 확인불가':
+                # 가격 데이터가 없으면 추세를 판정할 수 없으므로 계속 제외한다.
                 reject(stock, 'chart', trend_reason, chart_rejection_evidence(chart))
                 continue
+            if not trend_ok:
+                # 120일선은 탈락 조건이 아니라 감점·표시 조건이다.
+                # (이미 오른 종목만 남기던 하드 게이트를 가산/감점 요인으로 완화)
+                chart = dict(chart)
+                chart['score'] = (chart.get('score') or 0) - 2
+                chart['memo'] = ', '.join(
+                    item for item in [(chart.get('memo') or ''), '120일선 아래(감점)'] if item)
+                chart['trend_below_ma120'] = True
+                analysis_status.setdefault('warnings', []).append({
+                    'name': stock['name'], 'code': stock['code'],
+                    'stage': 'chart', 'reason': trend_reason})
+                print('추세 경고(탈락 아님):', stock['name'], trend_reason)
 
             if market.get("trading_value") is None:
                 reject(stock, 'market', '거래대금 확인불가')
@@ -475,6 +493,14 @@ def run(news_override=None, notify=True, track_history=True):
         update_backtest_prices(stocks, price_cache=regular_price_cache)
     project_status = get_project_status()
     project_status['supply_chain_watch'] = supply_chain_watch
+    if degraded:
+        project_status['degraded'] = degraded
+        project_status['degraded_detail'] = {
+            'source': stock_status.get('source'),
+            'attempts': stock_status.get('attempts'),
+            'error': stock_status.get('error'),
+            'cached_at': stock_status.get('cached_at'),
+            'count': stock_status.get('count', len(stocks))}
     selected_codes = {stock['code'] for block in final_results for stock in block['ranked']}
     analysis_status['analyzed_count'] = len(analyzed_codes)
     analysis_status['selected_count'] = len(selected_codes)

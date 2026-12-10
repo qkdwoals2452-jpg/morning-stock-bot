@@ -93,6 +93,19 @@ def send_telegram(
     )
 
     analysis = project_status.get('analysis_status')
+    degraded = project_status.get('degraded')
+    if degraded == 'krx_unavailable':
+        detail = project_status.get('degraded_detail') or {}
+        source = detail.get('source')
+        if source == 'cache':
+            msg += ('⚠️ KRX 종목 목록 확인불가 · 마지막 성공 목록으로 계속 실행\n'
+                    f"캐시 기준: {html.escape(str(detail.get('cached_at') or '기록 없음'))}\n"
+                    f"시도 {detail.get('attempts', 0)}회 / 사유: {html.escape(str(detail.get('error') or '미상'))}\n")
+        else:
+            msg += ('⚠️ 이번 실행은 종목 검증을 건너뜀 (KRX 종목 목록·캐시 없음)\n'
+                    '뉴스 수집·사건 판정은 계속했으나 국내 종목 검증은 하지 않았습니다.\n'
+                    f"시도 {detail.get('attempts', 0)}회 / 사유: {html.escape(str(detail.get('error') or '미상'))}\n")
+        msg += '\n'
     if analysis is not None:
         msg += '🔎 이번 실행 분석 결과\n'
         msg += (f"수집 뉴스 {analysis['news_count']}건 / "

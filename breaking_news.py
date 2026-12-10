@@ -8,6 +8,7 @@ import html
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import time
 from datetime import datetime, timedelta, timezone
@@ -18,12 +19,77 @@ from event_identity_engine import canonical_link, same_event
 from news_engine import get_us_news, get_korea_news
 from telegram_bot import send_message
 from breaking_event_gate import headline_action
+from company_identity_engine import COMPANY_ALIASES, has_company_mention
 
 UTC = timezone.utc
 KST = ZoneInfo('Asia/Seoul')
 TYPES = {'CAPEX', 'CONTRACT', 'M&A', 'EARNINGS', 'PRODUCTION', 'POLICY', 'FOMC'}
 BOOTSTRAP_MINUTES = 30
 RETENTION_DAYS = 7
+# 전송 원장 고착 복구: 30분이 지나도 결과가 없는 예약은 미확정으로 확정하고,
+# 오래된 미확정 알림은 한 번만 재전송 시도한 뒤 종결한다.
+STALL_MINUTES = 30
+RECOVERY_MAX_ATTEMPTS = 1
+STALE_AFTER = timedelta(hours=24)
+HANGUL = re.compile(r'[가-힣]')
+
+# 국내 영향 판단용 작은 별칭표(영문 기사에 등장하는 한국 상장사).
+_KR_TERMS = None
+
+
+def korean_company_terms():
+    """영문 기사에서도 확인할 수 있는 한국 상장사 이름·별칭(소량)."""
+    global _KR_TERMS
+    if _KR_TERMS is None:
+        terms = set()
+        for official, aliases in COMPANY_ALIASES.items():
+            terms.add(official)
+            terms.update(aliases)
+        try:
+            from supply_chain_engine import load_supply_chain_evidence
+            book = load_supply_chain_evidence() or {}
+            for entity in (book.get('entities') or {}).values():
+                if isinstance(entity, dict) and entity.get('country') == 'KR':
+                    terms.update(alias for alias in (entity.get('aliases') or [])
+                                 if isinstance(alias, str))
+        except Exception:
+            pass
+        _KR_TERMS = sorted((term for term in terms if term and len(term) >= 2
+                            and (HANGUL.search(term) or len(term) >= 4)),
+                           key=len, reverse=True)
+    return _KR_TERMS
+
+
+def _term_in_text(term, text):
+    """한국어 이름은 경계 검사, 영문 별칭은 단어 경계·대소문자 무시."""
+    if HANGUL.search(term):
+        return has_company_mention(term, text)
+    return bool(re.search(r'(?<![A-Za-z0-9])' + re.escape(term) + r'(?![A-Za-z0-9])',
+                          text, re.I))
+
+
+def domestic_evidence(event):
+    """1차 알림 자격: 한국 종목 연결 또는 유의미한 국내 영향 근거.
+
+    제목이 영어뿐이고 한국 상장사 이름도 없는 사건(예: 미국 소형주 M&A)은
+    알림하지 않는다. 국내 영향은 ①국내 시장 기사 ②한국어 본문
+    ③한국 상장사 이름·별칭 등장 ④금리·관세 같은 공식 거시 사건으로만 인정한다.
+    """
+    if event.get('event_type') in {'FOMC', 'POLICY'}:
+        return 'MACRO_EVENT'
+    for article in event.get('articles', []):
+        source = str(article.get('source') or '')
+        if source.startswith('FED_') or source.startswith('BLS_'):
+            return 'OFFICIAL_MACRO'
+        if article.get('market') == 'KR':
+            return 'KR_MARKET'
+        text = f"{article.get('title', '')} {article.get('summary', '')}"
+        if HANGUL.search(text):
+            return 'KOREAN_TEXT'
+        for term in korean_company_terms():
+            if _term_in_text(term, text):
+                return 'KOREAN_COMPANY_MENTION'
+    return ''
 
 
 def timestamp(value):
@@ -42,6 +108,7 @@ def article_time(article):
 def qualified(event):
     return (event.get('event_score', 0) >= 70 and event.get('event_type') in TYPES
             and headline_action(event)
+            and bool(domestic_evidence(event))
             and event.get('evidence_strength') in {'STRONG', 'MEDIUM'}
             and (event.get('event_type') != 'EARNINGS'
                  or event.get('evidence_strength') == 'STRONG'))
@@ -204,26 +271,32 @@ class GitState:
         git('push', 'origin', 'HEAD:refs/heads/orion-alert-state')
 
 
-def deliver(slot, message, state, save, send):
+def deliver(slot, message, state, save, send, now=None):
+    now = now or datetime.now(UTC)
     if slot.get('phase') != 'ready':
         return False
     slot['phase'] = 'sending'
+    slot['phase_at'] = now.isoformat()
     slot['delivery_key'] = hashlib.sha256(message.encode()).hexdigest()[:20]
+    slot.pop('recovery', None)
     try:
         save(state)  # Durable reservation before issuing any Telegram request.
     except Exception:
         # No external request was issued, even if the reservation push succeeded.
         slot['phase'] = 'ready'
+        slot['phase_at'] = now.isoformat()
         raise
     print('BREAKING DELIVERY RESERVED:', slot['delivery_key'], flush=True)
     try:
         receipt = send(message)
     except Exception:
         slot['phase'] = 'uncertain'
+        slot['phase_at'] = datetime.now(UTC).isoformat()
         save(state)
         print('BREAKING DELIVERY UNCERTAIN: 자동 재전송 없이 별도 확인 필요')
         return False
     slot['phase'] = 'sent'
+    slot['phase_at'] = datetime.now(UTC).isoformat()
     if type(receipt) is int and receipt > 0:
         slot['message_id'] = receipt
         print('BREAKING DELIVERY ACK:', slot['delivery_key'], receipt, flush=True)
@@ -238,28 +311,84 @@ def deliver(slot, message, state, save, send):
             time.sleep(1)
 
 
+def recover_stalled(state, now, minutes=STALL_MINUTES):
+    """전송 원장 고착 정리.
+
+    - `sending`이 30분 넘게 지속: 요청 결과를 모르므로 자동 재전송 없이 `uncertain`.
+    - `uncertain`이 30분 넘게 지속: 24시간 안의 알림은 **한 번만** 재전송(`ready`),
+      그보다 오래됐거나 이미 한 번 재시도한 건은 `failed`로 종결한다.
+    - 시각 기록이 없는 예전 상태 파일은 고착으로 보고 같은 규칙을 적용한다.
+    """
+    counts = {'stalled': 0, 'retried': 0, 'failed': 0}
+    slots = [('activation', state.setdefault('activation', {'phase': 'ready'}), None)]
+    for record in state.get('records', []):
+        slots.append(('notice', record.get('notice', {}), record))
+        slots.append(('analysis', record.get('analysis', {}), record))
+    for _, slot, record in slots:
+        phase = slot.get('phase')
+        if phase not in {'sending', 'uncertain'}:
+            continue
+        since = timestamp(slot.get('phase_at'))
+        if since is None and record is not None:
+            since = timestamp(record.get('seen_at'))
+        age = now - since if since else STALE_AFTER * 2
+        if age < timedelta(minutes=minutes):
+            continue
+        record_age = (now - timestamp(record.get('seen_at'))
+                      if record and timestamp(record.get('seen_at')) else timedelta(0))
+        if phase == 'sending':
+            slot['phase'] = 'uncertain'
+            slot['phase_at'] = now.isoformat()
+            slot['recovery'] = 'reservation_expired'
+            counts['stalled'] += 1
+        elif (record_age > STALE_AFTER
+              or slot.get('recovery_count', 0) >= RECOVERY_MAX_ATTEMPTS):
+            slot['phase'] = 'failed'
+            slot['phase_at'] = now.isoformat()
+            slot['recovery'] = ('stale_after_24h' if record_age > STALE_AFTER
+                                else 'retry_exhausted')
+            counts['failed'] += 1
+        else:
+            slot['phase'] = 'ready'
+            slot['phase_at'] = now.isoformat()
+            slot['recovery_count'] = slot.get('recovery_count', 0) + 1
+            slot['recovery'] = 'retry_once'
+            counts['retried'] += 1
+    if any(counts.values()):
+        print('BREAKING LEDGER RECOVERY:', json.dumps(counts, ensure_ascii=False))
+    return counts
+
+
 def scan(state, news, now):
     """Queue newly discovered qualifying events; never replay bootstrap history."""
     initialized = bool(state.get('initialized_at'))
     cutoff = now - timedelta(days=RETENTION_DAYS)
+    terminal = {'sent', 'baseline', 'suppressed', 'failed'}
     # Keep unresolved records even past retention for explicit operator review.
+    # 종결(failed)된 기록은 보관 기간이 지나면 정리한다.
     state['records'] = [r for r in state['records'] if timestamp(r['seen_at']) >= cutoff
-                        or r['notice']['phase'] not in {'sent', 'baseline', 'suppressed'}
-                        or (r['notice']['phase'] == 'sent' and r['analysis']['phase'] != 'sent')]
+                        or r['notice']['phase'] not in terminal
+                        or (r['notice']['phase'] == 'sent'
+                            and r['analysis']['phase'] not in terminal)]
     dated = [a for a in news if article_time(a) and canonical_link(a.get('link'))
              and timedelta(0) <= now - article_time(a) <= timedelta(hours=36)]
     added = baseline = 0
     for event in build_events(dated):
         if not headline_action(event):
             print('BREAKING HEADLINE REJECT:', event.get('event_type'), event.get('event_title', '')[:200])
-        if not qualified(event) or any(equivalent(event, r['event']) for r in state['records']):
+        if not qualified(event):
+            if headline_action(event) and not domestic_evidence(event):
+                print('BREAKING DOMESTIC REJECT:', event.get('event_type'),
+                      event.get('event_title', '')[:200])
+            continue
+        if any(equivalent(event, r['event']) for r in state['records']):
             continue
         latest = max(article_time(a) for a in event['articles'])
         old = not initialized and now - latest > timedelta(minutes=BOOTSTRAP_MINUTES)
         record = {'id': hashlib.sha256(event['event_key'].encode()).hexdigest()[:16],
                   'seen_at': now.isoformat(), 'event': event,
-                  'notice': {'phase': 'baseline' if old else 'ready'},
-                  'analysis': {'phase': 'ready', 'attempts': 0}}
+                  'notice': {'phase': 'baseline' if old else 'ready', 'phase_at': now.isoformat()},
+                  'analysis': {'phase': 'ready', 'attempts': 0, 'phase_at': now.isoformat()}}
         state['records'].append(record)
         baseline += int(old)
         added += int(not old)
@@ -280,10 +409,13 @@ def incomplete_reference_data(status):
 
 def process(state, save, news, now=None, send=send_message, analyze_event=analyze):
     now = now or datetime.now(UTC)
+    recovery = recover_stalled(state, now)
     for record in state['records']:
         if record['notice']['phase'] == 'ready' and not qualified(record['event']):
             record['notice']['phase'] = 'suppressed'
+            record['notice']['phase_at'] = now.isoformat()
             record['analysis']['phase'] = 'suppressed'
+            record['analysis']['phase_at'] = now.isoformat()
     added, baseline = scan(state, news, now)
     save(state)
     deliver(state['activation'],
@@ -324,11 +456,13 @@ def process(state, save, news, now=None, send=send_message, analyze_event=analyz
         deliver(slot, slot['message'], state, save, send)
     uncertain = sum(slot['phase'] in {'sending', 'uncertain'} for slot in
                     [state['activation']] + [r[p] for r in state['records'] for p in ('notice', 'analysis')])
+    posted = sum(int(recovery[key]) for key in ('stalled', 'retried', 'failed'))
     pending = sum(r['notice']['phase'] == 'ready' or
                   (r['notice']['phase'] == 'sent' and r['analysis']['phase'] == 'ready')
                   for r in state['records'])
     report = dict(collected=len(news), new=added, baseline=baseline,
-                  notices=notices, analyses=analyses, pending=pending, uncertain=uncertain)
+                  notices=notices, analyses=analyses, pending=pending, uncertain=uncertain,
+                  recovered=posted, recovery=recovery)
     print('BREAKING LIVE RESULT:', json.dumps(report, ensure_ascii=False))
     if uncertain:
         print('BREAKING DELIVERY WARNING:', uncertain, '미확정 전송 격리; 뉴스 조회 계속')

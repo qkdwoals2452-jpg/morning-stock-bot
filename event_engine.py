@@ -8,6 +8,15 @@ import re
 from event_identity_engine import event_facts, same_event, instance_key, publisher, corroboration_bonus
 from financial_state_engine import assess_financial_states, contract_score_cap
 
+# 확정 체결 문장이 없는 계약은 요약 한 구절만으로 80점이 되지 않게 상한을 둔다.
+CONTRACT_UNSIGNED_CAP = 40
+
+# 한국어 제목의 '업체에 … 6조 공급'은 체결 보도 관행이다. 금액과 상대가 함께
+# 확인된 경우에만 체결로 인정한다(공급 과잉·대출 공급은 앞단에서 이미 차단).
+KOREAN_SUPPLY_WITH_AMOUNT = re.compile(
+    r"(?:에|에게)\s*.{1,40}\d[\d,.]*\s*(?:억|조|만)\s*원?.{0,10}공급"
+    r"|\d[\d,.]*\s*(?:억|조|만)\s*원?\s*(?:규모)?[^.]{0,30}(?:에|에게)\s*.{1,40}공급")
+
 IMPORTANT_KEYWORDS = [
     "investment", "invest", "capex", "spending",
     "contract", "supply", "deal", "order",
@@ -842,6 +851,20 @@ def calc_event_score(article):
         score = min(score, cap)
         reasons[0] = '사건신분:PRELIMINARY'
         reasons.append('예비·비구속 계약: 확정계약 점수 상한 적용')
+
+    # 계약: 기사 안에 확정 체결(signed) 문장이 있어야만 높은 점수를 유지한다.
+    # 미확정·계획·예비 단계뿐이면 계약 점수 상한으로 내린다.
+    if event_type == 'CONTRACT':
+        claims = assess_financial_states(article).get('contract_claims') or []
+        signed = any(claim.get('state') == 'signed' for claim in claims)
+        if not signed and KOREAN_SUPPLY_WITH_AMOUNT.search(str(article.get('title', '') or '')):
+            signed = True
+            reasons.append('제목에 금액·상대가 함께 있는 공급 계약')
+        if not signed:
+            if score > CONTRACT_UNSIGNED_CAP:
+                reasons[0] = '사건신분:PRELIMINARY'
+                reasons.append('확정 체결 문장 없음: 계약 점수 상한 %d' % CONTRACT_UNSIGNED_CAP)
+            score = min(score, CONTRACT_UNSIGNED_CAP)
     return min(score, 100), reasons
 
 
@@ -1272,6 +1295,16 @@ def merge_same_events(news, decisions=None):
             evidence = {'evidence_strength': 'MEDIUM',
                         'evidence_reason': '예비·비구속 계약이며 확정계약으로 미승격'}
 
+        states = assess_financial_states(best)
+        # 확정 체결 문장이 없는 계약은 교차보도 가산으로도 상한을 넘지 못한다.
+        if event_info.get('event_type') == 'CONTRACT':
+            signed = any(claim.get('state') == 'signed'
+                         for claim in states.get('contract_claims', []))
+            if not signed and KOREAN_SUPPLY_WITH_AMOUNT.search(str(best.get('title', '') or '')):
+                signed = True
+            if not signed:
+                score = min(score, CONTRACT_UNSIGNED_CAP)
+
         if score > 100:
             score = 100
 
@@ -1280,7 +1313,7 @@ def merge_same_events(news, decisions=None):
             "event_key": instance_key(key, articles),
             "event_subject_key": key,
             "event_facts": event_facts(best),
-            "financial_states": assess_financial_states(best),
+            "financial_states": states,
             "event_type": event_info.get("event_type", "NO_EVENT"),
             "evidence_strength": evidence.get(
                 "evidence_strength",

@@ -12,6 +12,10 @@ env:
   ORION_DRIVE_CLIENT_ID: ${{ secrets.ORION_DRIVE_CLIENT_ID }}
   ORION_DRIVE_CLIENT_SECRET: ${{ secrets.ORION_DRIVE_CLIENT_SECRET }}
   ORION_DRIVE_REFRESH_TOKEN: ${{ secrets.ORION_DRIVE_REFRESH_TOKEN }}
+  ORION_TELEGRAM_BOT_TOKEN: ${{ secrets.ORION_TELEGRAM_BOT_TOKEN }}
+  ORION_TELEGRAM_CHAT_ID: ${{ secrets.ORION_TELEGRAM_CHAT_ID }}
+  ORION_DART_API_KEY: ${{ secrets.ORION_DART_API_KEY }}
+  ORION_OPENAI_API_KEY: ${{ secrets.ORION_OPENAI_API_KEY }}
 
 jobs:
   run-bot:
@@ -74,7 +78,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for history_file in orion_backtest.json data/history.json data/rejected_candidates.json; do
+          # KRX 목록 캐시도 함께 보존한다. 다음 실행에서 KRX가 죽어도 종목 검증이 가능하다.
+          for history_file in orion_backtest.json data/history.json data/rejected_candidates.json data/krx_stocks.json; do
             if [ -f "$history_file" ]; then
               git add -- "$history_file"
             fi

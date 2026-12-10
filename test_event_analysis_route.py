@@ -205,7 +205,7 @@ class EventAnalysisRouteTests(unittest.TestCase):
         self.assertEqual(results[0]['ranked'][0]['verify']['source'], 'KRX_LIST_AND_EVENT_ARTICLE')
         self.assertEqual(results[0]['ranked'][0]['company']['score'], 0)
         for failures in ({'verify_pass': False}, {'connection_pass': False},
-                         {'missing_finance': True}, {'below_ma120': True},
+                         {'missing_finance': True},
                          {'missing_chart': True}, {'market_value': None}):
             with self.subTest(failures=failures):
                 _, results = self.run_route(article=MEDICAL_ARTICLE,
@@ -218,8 +218,12 @@ class EventAnalysisRouteTests(unittest.TestCase):
         self.assertEqual(results[0]['ranked'][0]['code'], '034220')
         _, results = self.run_route(article=DISPLAY_ARTICLE, stock=DISPLAY_STOCK,
                                     breaking=True, below_ma120=True)
-        self.assertEqual(results, [])
-        self.assertIn('120일선 아래', self.last_analysis_status['excluded'][0]['reason'])
+        # 120일선 아래는 탈락이 아니라 감점·경고다(초기 포착 방향).
+        self.assertEqual(results[0]['ranked'][0]['code'], '034220')
+        self.assertTrue(results[0]['ranked'][0]['chart']['trend_below_ma120'])
+        self.assertIn('120일선 아래', results[0]['ranked'][0]['chart']['memo'])
+        self.assertEqual(self.last_analysis_status['warnings'][0]['stage'], 'chart')
+        self.assertEqual(self.last_analysis_status['excluded'], [])
 
     def test_unclassified_lg_display_runs_finance_and_retains_safety_gates(self):
         calls, results = self.run_route(article=DISPLAY_ARTICLE, stock=DISPLAY_STOCK)
@@ -229,7 +233,7 @@ class EventAnalysisRouteTests(unittest.TestCase):
         self.assertEqual(results[0]['ranked'][0]['company']['score'], 0)
         self.assertEqual(results[0]['ranked'][0]['verify']['score'], 0)
         for failures in ({'connection_pass': False}, {'missing_finance': True},
-                         {'below_ma120': True}, {'missing_chart': True},
+                         {'missing_chart': True},
                          {'market_value': None}):
             with self.subTest(failures=failures):
                 _, results = self.run_route(article=DISPLAY_ARTICLE,
@@ -244,8 +248,7 @@ class EventAnalysisRouteTests(unittest.TestCase):
         self.assertEqual(decision['reason'], 'KRX 등록 업종 자료 확인불가')
 
     def test_telegram_status_uses_actual_candidate_decision(self):
-        cases = [({'below_ma120': True}, 'chart', '120일선 아래'),
-                 ({'missing_finance': True}, 'finance', '핵심 재무 데이터 확인불가'),
+        cases = [({'missing_finance': True}, 'finance', '핵심 재무 데이터 확인불가'),
                  ({'connection_pass': False}, 'connection', '사건 당사자 관계 미확인'),
                  ({'missing_chart': True}, 'chart', '52주 고점 대비 낙폭 확인불가'),
                  ({'market_value': None}, 'market', '거래대금 확인불가')]
@@ -259,7 +262,7 @@ class EventAnalysisRouteTests(unittest.TestCase):
                     name='LG디스플레이', code='034220', stage=stage, reason=reason)])
                 if stage == 'chart':
                     self.assertEqual(status['excluded'][0]['evidence']['current'], 100)
-                    self.assertEqual(status['excluded'][0]['evidence']['ma120'], 120 if failures.get('below_ma120') else 90)
+                    self.assertEqual(status['excluded'][0]['evidence']['ma120'], 90)
         self.run_route(article=DISPLAY_ARTICLE, stock=DISPLAY_STOCK)
         self.assertEqual(self.last_analysis_status['selected_count'], 1)
         self.assertEqual(self.last_analysis_status['excluded'], [])
@@ -281,10 +284,16 @@ class EventAnalysisRouteTests(unittest.TestCase):
         self.assertEqual(calls, 0)
         self.assertEqual(results, [])
 
-    def test_below_ma120_blocked_even_with_strong_event(self):
+    def test_below_ma120_is_penalized_not_blocked(self):
         calls, results = self.run_route(below_ma120=True)
         self.assertEqual(calls, 1)
-        self.assertEqual(results, [])
+        self.assertEqual(len(results), 1)
+        ranked = results[0]['ranked'][0]
+        self.assertTrue(ranked['chart']['trend_below_ma120'])
+        self.assertEqual(ranked['chart']['score'], -2)
+        self.assertIn('120일선 아래(감점)', ranked['reason'])
+        self.assertEqual(self.last_analysis_status['warnings'], [
+            {'name': '포스코DX', 'code': '022100', 'stage': 'chart', 'reason': '120일선 아래'}])
 
     def test_missing_ma120_not_assumed_to_pass(self):
         calls, results = self.run_route(missing_trend=True)

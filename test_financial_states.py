@@ -109,9 +109,10 @@ class FinancialStateTests(unittest.TestCase):
         with patch('event_engine.understand_event', return_value={
                 'is_real_event': True, 'event_type': 'CONTRACT', 'reason': 'fixture'}), \
                 patch('event_engine.corroboration_bonus', return_value=20):
-            self.assertEqual(calc_event_score(article)[0], 60)
+            # 예비·비구속 계약은 확정 체결 문장이 없으므로 계약 상한(40)이 적용된다.
+            self.assertEqual(calc_event_score(article)[0], 40)
             event = build_events([deepcopy(article)])[0]
-            self.assertEqual(event['event_score'], 60)
+            self.assertEqual(event['event_score'], 40)
             self.assertEqual(event['evidence_strength'], 'MEDIUM')
 
     def test_real_term_sheet_path_is_not_confirmed_or_strong(self):
@@ -119,7 +120,7 @@ class FinancialStateTests(unittest.TestCase):
                       'Company signs nonbinding supply agreement']:
             article = {'title': title}
             score, reasons = calc_event_score(article)
-            self.assertEqual(score, 60)
+            self.assertEqual(score, 40)
             self.assertNotIn('사건신분:CONFIRMED', reasons)
             event = build_events([article])[0]
             self.assertEqual(event['evidence_strength'], 'MEDIUM')
