@@ -6565,6 +6565,71 @@
         "delivery_key": "6bcc09ff40fe9111c66a",
         "message_id": 2997
       }
+    },
+    {
+      "id": "fa22c954fe8c6fdd",
+      "seen_at": "2026-12-10T09:36:56.650950+00:00",
+      "event": {
+        "event_title": "한화오션, 4700억 부유식 LNG 설비 수주",
+        "event_key": "한화오션_CONTRACT_039502542459",
+        "event_subject_key": "한화오션_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:470000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "한화오션, 4700억 부유식 LNG 설비 수주",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/2026121027901",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-10T18:27:15+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
