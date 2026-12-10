@@ -6635,6 +6635,75 @@
         "delivery_key": "312b41be763f30c1a260",
         "message_id": 3000
       }
+    },
+    {
+      "id": "1ec395ed0daa8fa6",
+      "seen_at": "2026-12-10T10:51:58.030716+00:00",
+      "event": {
+        "event_title": "\"AI 에이전트 플랫폼 '마인즈', 500만달러 투자 유치\"",
+        "event_key": "500만달러_CAPEX_827fe031e958",
+        "event_subject_key": "500만달러_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "USD:5000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "\"AI 에이전트 플랫폼 '마인즈', 500만달러 투자 유치\"",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/2026121029196",
+            "market": "KR",
+            "source": "한국경제_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-10T18:50:32+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "구체적 투자 금액과 확정 투자 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "구체적 투자 금액과 확정 투자 행동 확인"
+        ],
+        "money_flow": [
+          "AI",
+          "투자",
+          "CAPEX"
+        ]
+      },
+      "notice": {
+        "phase": "ready"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0
+      }
     }
   ],
   "activation": {
