@@ -1853,6 +1853,11 @@
           "date": "2026-12-08",
           "close": 55900.0,
           "return_pct": 0.7207
+        },
+        "5": {
+          "date": "2026-12-10",
+          "close": 56900.0,
+          "return_pct": 2.5225
         }
       },
       "base_date": "2026-12-03",
@@ -1894,6 +1899,11 @@
           "date": "2026-12-07",
           "close": 252000.0,
           "return_pct": 3.9175
+        },
+        "3": {
+          "date": "2026-12-09",
+          "close": 255000.0,
+          "return_pct": 5.1546
         }
       },
       "base_date": "2026-12-04",
@@ -1948,7 +1958,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-09",
+          "close": 3425.0,
+          "return_pct": -1.5805
+        }
+      },
       "base_date": "2026-12-08",
       "base_close": 3480.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
@@ -1983,7 +1999,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-09",
+          "close": 15790.0,
+          "return_pct": -1.1271
+        }
+      },
       "base_date": "2026-12-08",
       "base_close": 15970.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
@@ -2011,9 +2033,85 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-09",
+          "close": 1268.0,
+          "return_pct": -1.2461
+        }
+      },
       "base_date": "2026-12-08",
       "base_close": 1284.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-10",
+      "042660",
+      "chart",
+      "52주 고점 대비 -60% 이하"
+    ],
+    "name": "한화오션",
+    "code": "042660",
+    "decision_at": "2026-12-10T20:06:06.131546+09:00",
+    "recorded_at": "2026-12-10T20:06:06.131546+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "52주 고점 대비 -60% 이하",
+    "evidence": {
+      "price_date": "2026-12-10",
+      "price_source": "YAHOO_REGULAR_CLOSE",
+      "current": 52600.0,
+      "ma120": 75046.67,
+      "high_52w": 154800.0,
+      "high_52w_gap": -66.02
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-10",
+      "base_close": 52600.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-10",
+      "445090",
+      "chart",
+      "120일선 아래"
+    ],
+    "name": "에이직랜드",
+    "code": "445090",
+    "decision_at": "2026-12-10T20:06:06.131546+09:00",
+    "recorded_at": "2026-12-10T20:06:06.131546+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "120일선 아래",
+    "evidence": {
+      "price_date": "2026-12-10",
+      "price_source": "YAHOO_REGULAR_CLOSE",
+      "current": 17000.0,
+      "ma120": 19334.83,
+      "high_52w": 34500.0,
+      "high_52w_gap": -50.72
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-10",
+      "base_close": 17000.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
     }
   }
