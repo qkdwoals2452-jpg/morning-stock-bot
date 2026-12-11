@@ -5530,9 +5530,10 @@
         "money_flow": []
       },
       "notice": {
-        "phase": "sending",
-        "phase_at": "2026-12-11T08:55:28.399291+00:00",
-        "delivery_key": "640ad995ea4eff755872"
+        "phase": "sent",
+        "phase_at": "2026-12-11T08:55:31.418910+00:00",
+        "delivery_key": "640ad995ea4eff755872",
+        "message_id": 3022
       },
       "analysis": {
         "phase": "ready",
