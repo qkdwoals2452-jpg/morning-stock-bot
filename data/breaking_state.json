@@ -5451,8 +5451,9 @@
         ]
       },
       "notice": {
-        "phase": "ready",
-        "phase_at": "2026-12-11T07:19:04.921778+00:00"
+        "phase": "sending",
+        "phase_at": "2026-12-11T07:19:06.533512+00:00",
+        "delivery_key": "b101aea62adcd8d89f5b"
       },
       "analysis": {
         "phase": "ready",
