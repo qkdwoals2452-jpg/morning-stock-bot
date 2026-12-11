@@ -1904,6 +1904,11 @@
           "date": "2026-12-09",
           "close": 255000.0,
           "return_pct": 5.1546
+        },
+        "5": {
+          "date": "2026-12-11",
+          "close": 252500.0,
+          "return_pct": 4.1237
         }
       },
       "base_date": "2026-12-04",
@@ -1963,6 +1968,11 @@
           "date": "2026-12-09",
           "close": 3425.0,
           "return_pct": -1.5805
+        },
+        "3": {
+          "date": "2026-12-11",
+          "close": 3325.0,
+          "return_pct": -4.454
         }
       },
       "base_date": "2026-12-08",
@@ -2004,6 +2014,11 @@
           "date": "2026-12-09",
           "close": 15790.0,
           "return_pct": -1.1271
+        },
+        "3": {
+          "date": "2026-12-11",
+          "close": 15530.0,
+          "return_pct": -2.7552
         }
       },
       "base_date": "2026-12-08",
@@ -2038,6 +2053,11 @@
           "date": "2026-12-09",
           "close": 1268.0,
           "return_pct": -1.2461
+        },
+        "3": {
+          "date": "2026-12-11",
+          "close": 1295.0,
+          "return_pct": 0.8567
         }
       },
       "base_date": "2026-12-08",
@@ -2074,7 +2094,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-11",
+          "close": 50400.0,
+          "return_pct": -4.1825
+        }
+      },
       "base_date": "2026-12-10",
       "base_close": 52600.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
@@ -2109,7 +2135,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-11",
+          "close": 15900.0,
+          "return_pct": -6.4706
+        }
+      },
       "base_date": "2026-12-10",
       "base_close": 17000.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
