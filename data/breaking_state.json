@@ -5541,9 +5541,10 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "phase_at": "2026-12-11T07:19:13.287636+00:00",
-        "delivery_key": "96410af144c140d1b936"
+        "phase": "sent",
+        "phase_at": "2026-12-11T07:19:14.841057+00:00",
+        "delivery_key": "96410af144c140d1b936",
+        "message_id": 3019
       },
       "analysis": {
         "phase": "ready",
