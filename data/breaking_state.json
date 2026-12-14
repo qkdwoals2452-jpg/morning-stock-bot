@@ -17781,11 +17781,6 @@
     ],
     "pending": [
       {
-        "message_id": "8bd1237332f64fa91f9acbb3e369d9be6d5606fd44371738e0c2613c02305b32",
-        "posted_at": "2026-12-13T12:59:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "ccaae61bc50fd19f99153cc8d0b6da17979aca2f15c83871262fc7644faa5ce5",
         "posted_at": "2026-12-13T13:17:00+09:00",
         "urls": []
@@ -18504,7 +18499,7 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 141,
+      "pending_unverified": 140,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -18515,8 +18510,8 @@
       "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 2,
       "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 2,
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 2,
-      "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 1,
-      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 1,
+      "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 2,
+      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 2,
       "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 1,
       "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm=": 1
     }
