@@ -17567,28 +17567,6 @@
     ],
     "pending": [
       {
-        "message_id": "47828d5d1ce62b4ee2cdb0bf12c39373bd932ce6f6d0aa37e08baea37c83682c",
-        "posted_at": "2026-12-13T20:41:00+09:00",
-        "urls": [
-          "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm="
-        ]
-      },
-      {
-        "message_id": "71e898cd8d87abe6eebe9f5beaac9164e7ae55d1219675f26eee1bcc438c24aa",
-        "posted_at": "2026-12-13T20:41:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "91701e4023908fc41b5ff59bd097fadddf088e5ca48f4e6c42cf1f5ef5e8e7c4",
-        "posted_at": "2026-12-13T20:42:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "523e2071b58513235e4ea60e7de665b13fd44093be068080cd195b1de87fe258",
-        "posted_at": "2026-12-13T20:43:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "845a5af44450f120f65aad234e2b9a2d13b13327311bfd1e55dbe946b28d71d1",
         "posted_at": "2026-12-13T20:48:00+09:00",
         "urls": []
@@ -18055,7 +18033,7 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 94,
+      "pending_unverified": 90,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -18063,13 +18041,12 @@
     "original_attempt_counts": {
       "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 23,
       "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 23,
-      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 22,
-      "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 22,
+      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 23,
+      "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 23,
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 22,
       "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 22,
       "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 22,
-      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 22,
-      "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm=": 22
+      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 22
     }
   }
 }
