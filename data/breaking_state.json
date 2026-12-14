@@ -17709,11 +17709,6 @@
     ],
     "pending": [
       {
-        "message_id": "10732902b28f279bf9d969cca5282e88802067ce9d05665f16db544fa39a1654",
-        "posted_at": "2026-12-13T15:23:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "aa5575e4daac3950d54e526e7cdfc4349636e1345e28aaa3d9ad228ae2a5aad3",
         "posted_at": "2026-12-13T15:56:00+09:00",
         "urls": []
@@ -18367,7 +18362,7 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 128,
+      "pending_unverified": 127,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -18380,8 +18375,8 @@
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 8,
       "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 8,
       "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 8,
-      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 7,
-      "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm=": 7
+      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 8,
+      "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm=": 8
     }
   }
 }
