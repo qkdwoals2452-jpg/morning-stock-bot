@@ -17709,16 +17709,6 @@
     ],
     "pending": [
       {
-        "message_id": "6b631884184f73b636eaa3c344c2a6efcdad4a1d3126c1c2c992b5a5fc80829a",
-        "posted_at": "2026-12-13T16:41:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "1268621fce70319f507e66dd14fcf29701b126ee8da0d62bfcbe659e7191e2e7",
-        "posted_at": "2026-12-13T16:41:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "ecf35f9c44965dc79d4515653623f1e1ae7e58617b9f3ba38de24f612d0e5b5d",
         "posted_at": "2026-12-13T16:46:00+09:00",
         "urls": []
@@ -18347,7 +18337,7 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 124,
+      "pending_unverified": 122,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -18356,8 +18346,8 @@
       "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 12,
       "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 12,
       "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 12,
-      "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 11,
-      "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 11,
+      "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 12,
+      "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 12,
       "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 11,
       "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 11,
       "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 11,
