@@ -2,98 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "6c9058f191a752c7",
-      "seen_at": "2026-12-07T20:19:05.319587+00:00",
-      "event": {
-        "event_title": "FOFO Signs Up to US$5.0 Million Embodied AI Data Agreement with Nasdaq-Listed U Power, Taking Its Embodied AI Data Contracts to Up to US$8.0 Million in One Week",
-        "event_key": "fofo_signs_CONTRACT_94dddc923980",
-        "event_subject_key": "fofo_signs_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "USD:5000000",
-            "USD:8000000"
-          ],
-          "counterparties": [
-            "nasdaq"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "FOFO Signs Up to US$5.0 Million Embodied AI Data Agreement with Nasdaq-Listed U Power, Taking Its Embodied AI Data Contracts to Up to US$8.0 Million in One Week",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": " US$1.5 million firm, scheduled for delivery on or before January 29, 2027 Highlights Up to US$5.0 Million, US$1.5 Million Firm: HF Helios has signed a binding Embodied AI Data Purchase Agreement with U Power...",
-              "state": "signed"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "FOFO Signs Up to US$5.0 Million Embodied AI Data Agreement with Nasdaq-Listed U Power, Taking Its Embodied AI Data Contracts to Up to US$8.0 Million in One Week",
-            "summary": "HF Helios to supply robot training data for automated EV battery swapping; US$1.5 million firm, scheduled for delivery on or before January 29, 2027 Highlights Up to US$5.0 Million, US$1.5 Million Firm: HF Helios has signed a binding Embodied AI Data Purchase Agreement with U Power...",
-            "link": "https://www.prnewswire.com/news-releases/fofo-signs-up-to-us5-0-million-embodied-ai-data-agreement-with-nasdaq-listed-u-power-taking-its-embodied-ai-data-contracts-to-up-to-us8-0-million-in-one-week-302959208.html",
-            "market": "US",
-            "source": "PRNewswire_Tech",
-            "origin_publisher": "PR Newswire Association LLC.",
-            "published_at": "2026-12-07T20:15:00+00:00",
-            "publication_verified_by": "Publisher_RSS",
-            "content_kind": "distributed_press_release",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약 체결 문장 확인",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약 체결 문장 확인",
-          "US"
-        ],
-        "money_flow": [
-          "AI",
-          "전력",
-          "변압기"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "e5a15ecc25e2cddd42fc",
-        "message_id": 2920
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nFOFO Signs Up to US$5.0 Million Embodied AI Data Agreement with Nasdaq-Listed U Power, Taking Its Embodied AI Data Contracts to Up to US$8.0 Million in One Week\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 기사에서 설비투자·생산·공급 지출 근거를 확인하지 못했습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "27bc8c3be9f1da0ec6c1",
-        "message_id": 2921
-      }
-    },
-    {
       "id": "cf323a9ae3fd34f2",
       "seen_at": "2026-12-07T21:20:22.440206+00:00",
       "event": {
@@ -18329,8 +18237,8 @@
     },
     "original_attempt_counts": {
       "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 14,
-      "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 13,
-      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 13,
+      "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 14,
+      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 14,
       "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 13,
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 13,
       "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 13,
