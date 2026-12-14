@@ -17709,16 +17709,6 @@
     ],
     "pending": [
       {
-        "message_id": "ecf35f9c44965dc79d4515653623f1e1ae7e58617b9f3ba38de24f612d0e5b5d",
-        "posted_at": "2026-12-13T16:46:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "3987545e05a41dd8db3ac3da25fbbfd54e050c19277095146da09c557ffd35a9",
-        "posted_at": "2026-12-13T16:46:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "b35287c4be870d1e2eff39fb3b0dfcac1278c054bcc1c21a8cebea536e09e0b9",
         "posted_at": "2026-12-13T16:59:00+09:00",
         "urls": []
@@ -18337,7 +18327,7 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 122,
+      "pending_unverified": 120,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -18348,8 +18338,8 @@
       "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 12,
       "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 12,
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 12,
-      "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 11,
-      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 11,
+      "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 12,
+      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 12,
       "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 11,
       "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm=": 11
     }
