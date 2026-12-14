@@ -17545,16 +17545,6 @@
     ],
     "pending": [
       {
-        "message_id": "824fed4de4f10c9e0090c7b77e3a1fc52aca4e01e34666206f210673124d48e6",
-        "posted_at": "2026-12-13T19:16:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "420beaabe69305ff6ef045a5f757b59933c32ea70d6be6cc0c65f9073270d6ef",
-        "posted_at": "2026-12-13T19:19:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "53941c5c4a5f934468b68acc27d66b5959febe469c9cb7ae5f6cbbd8858dc00d",
         "posted_at": "2026-12-13T19:25:00+09:00",
         "urls": []
@@ -18093,7 +18083,7 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 106,
+      "pending_unverified": 104,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -18103,8 +18093,8 @@
       "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 19,
       "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 19,
       "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 19,
-      "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 18,
-      "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 18,
+      "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 19,
+      "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 19,
       "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 18,
       "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 18,
       "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm=": 18
