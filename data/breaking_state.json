@@ -2,78 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "cf323a9ae3fd34f2",
-      "seen_at": "2026-12-07T21:20:22.440206+00:00",
-      "event": {
-        "event_title": "Equifax Completes Acquisition of Círculo de Crédito",
-        "event_key": "equifax_completes_M&A_397cbe8dd078",
-        "event_subject_key": "equifax_completes_M&A",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "M&A",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "M&A 행동은 확인됐으나 확정 표현 강도는 중간",
-        "event_score": 85,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "Equifax Completes Acquisition of Círculo de Crédito",
-            "summary": "Strategic purchase of fastest-growing credit bureau in Mexico expands Equifax presence into second-largest economy in Latin America Equifax has a proven track record of strategic, successful and accretive bolt-on acquisitions, and Círculo de Crédito marks the 17th acquisition completed in...",
-            "link": "https://www.prnewswire.com/news-releases/equifax-completes-acquisition-of-circulo-de-credito-302959544.html",
-            "market": "US",
-            "source": "PRNewswire_Tech",
-            "origin_publisher": "PR Newswire Association LLC.",
-            "published_at": "2026-12-07T21:15:00+00:00",
-            "publication_verified_by": "Publisher_RSS",
-            "content_kind": "distributed_press_release",
-            "event_score_raw": 85,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:M&A",
-              "실제 인수·합병 사건",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:M&A",
-          "실제 인수·합병 사건",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "d496ec295d35686b0aa4",
-        "message_id": 2922
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nEquifax Completes Acquisition of Círculo de Crédito\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 인수 사건: 피인수기업·거래 상대방의 국내 상장사 연결 근거가 확보되지 않았습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "ef4fc2d9cc49fd996cc3",
-        "message_id": 2923
-      }
-    },
-    {
       "id": "da9526b1275ad1b6",
       "seen_at": "2026-12-07T23:30:23.821137+00:00",
       "event": {
@@ -17617,26 +17545,6 @@
     ],
     "pending": [
       {
-        "message_id": "c867343b5551beb4c9b0565b7c7d22d4cadf044d55a2e101c31d8c284593c833",
-        "posted_at": "2026-12-13T18:20:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "1bd3b24660e9e20a66fa4b3c5632075c59fe8914cf6dc1b655fb9b7b1c95d5ed",
-        "posted_at": "2026-12-13T18:20:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "c0feeeee3f51c6b27fadb7e11893028b838f2bfb64ad238464506373b6b56039",
-        "posted_at": "2026-12-13T18:21:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "7da33e2cbad744caf552b56819e63481b291f9b49944211eb2c34bfcd23130af",
-        "posted_at": "2026-12-13T18:23:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "0a875f31d85203fb0495fa153905f7cd55a538e97a103dc406e065d5164bafdf",
         "posted_at": "2026-12-13T18:27:00+09:00",
         "urls": []
@@ -18195,14 +18103,14 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 112,
+      "pending_unverified": 108,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 16,
-      "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 16,
+      "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 17,
+      "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 17,
       "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 16,
       "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 16,
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 16,
