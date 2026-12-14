@@ -17637,16 +17637,6 @@
     ],
     "pending": [
       {
-        "message_id": "e880d57907565547eda0624858f6b736fc56a20f65dd8125abb9b87b4f72da78",
-        "posted_at": "2026-12-13T20:12:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e1e9519482b5892dd653f81ed76184db133baf8a34fea599a37aa87c0278ef7c",
-        "posted_at": "2026-12-13T20:13:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "9217659d72d03f0ac71b2f384c758d812f5320575f6284b79ff8c2f6a9112848",
         "posted_at": "2026-12-13T20:19:00+09:00",
         "urls": []
@@ -18165,13 +18155,13 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 102,
+      "pending_unverified": 100,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 21,
+      "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 22,
       "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 21,
       "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 21,
       "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 21,
@@ -18179,7 +18169,7 @@
       "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 21,
       "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 21,
       "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 21,
-      "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm=": 20
+      "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm=": 21
     }
   }
 }
