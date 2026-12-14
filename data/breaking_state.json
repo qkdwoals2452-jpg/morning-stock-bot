@@ -17781,11 +17781,6 @@
     ],
     "pending": [
       {
-        "message_id": "3760a32ab2059ae6ca9bd1946a7f46a9d7d59e04ac1f6fc4e833d4788c7838e2",
-        "posted_at": "2026-12-13T14:00:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "ad23c708b6e39de5d5c42f14483e502bf1e6a95f73ed9513a9c67be9c754280d",
         "posted_at": "2026-12-13T14:21:00+09:00",
         "urls": []
@@ -18489,7 +18484,7 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 138,
+      "pending_unverified": 137,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -18497,8 +18492,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 5,
       "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 5,
-      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 4,
-      "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 4,
+      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 5,
+      "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 5,
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 4,
       "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 4,
       "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 4,
