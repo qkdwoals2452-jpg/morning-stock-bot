@@ -17637,16 +17637,6 @@
     ],
     "pending": [
       {
-        "message_id": "9217659d72d03f0ac71b2f384c758d812f5320575f6284b79ff8c2f6a9112848",
-        "posted_at": "2026-12-13T20:19:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "f0c535d1156c25c3493c3a4c471710e79e6395cb4f789ee0b6da63eedc21bad7",
-        "posted_at": "2026-12-13T20:19:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "822a51eb199660f196d06003766bba5707b9661da3a8f17106155aaebff28e46",
         "posted_at": "2026-12-13T20:21:00+09:00",
         "urls": []
@@ -18155,15 +18145,15 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 100,
+      "pending_unverified": 98,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 22,
-      "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 21,
-      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 21,
+      "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 22,
+      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 22,
       "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 21,
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 21,
       "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 21,
