@@ -2,1367 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "c3d1d7f185f24b52",
-      "seen_at": "2026-12-06T23:43:43.791085+00:00",
-      "event": {
-        "event_title": "초대형 IPO에 자사주 매입도 급감…美 증시 주식 공급 과잉 경고",
-        "event_key": "ipo_CONTRACT_ebb4d5ba574c",
-        "event_subject_key": "ipo_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [
-            "ipo"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "초대형 IPO에 자사주 매입도 급감…美 증시 주식 공급 과잉 경고",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/202612072901i",
-            "market": "KR",
-            "source": "한국경제_경제",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T08:19:38+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": [
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "6c2be96f43fefd98719f",
-        "message_id": 2880
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n초대형 IPO에 자사주 매입도 급감…美 증시 주식 공급 과잉 경고\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "5c2991d5d197489b11f1",
-        "message_id": 2881
-      }
-    },
-    {
-      "id": "857a696edc7add0a",
-      "seen_at": "2026-12-07T06:01:18.588627+00:00",
-      "event": {
-        "event_title": "SNT에너지, 올해만 6번째 수주...560억원 규모 신호남복합발전소 기자재 공급",
-        "event_key": "SNT에너지_CONTRACT_bb942450794c",
-        "event_subject_key": "SNT에너지_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "KRW:56000000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "SNT에너지, 올해만 6번째 수주...560억원 규모 신호남복합발전소 기자재 공급",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/202612074084i",
-            "market": "KR",
-            "source": "한국경제_경제",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T14:14:41+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": [
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "6274395b3dfd78be5c27",
-        "message_id": 2884
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nSNT에너지, 올해만 6번째 수주...560억원 규모 신호남복합발전소 기자재 공급\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "8f81f317e2627ae0c624",
-        "message_id": 2885
-      }
-    },
-    {
-      "id": "3b2c1ce370d59ac5",
-      "seen_at": "2026-12-07T07:46:20.113320+00:00",
-      "event": {
-        "event_title": "Koc to Acquire Güntner in $1.8 Billion Data Center Cooling Bet",
-        "event_key": "koc_to_M&A_504d9c6680ed",
-        "event_subject_key": "koc_to_M&A",
-        "event_facts": {
-          "amounts": [
-            "USD:1800000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "M&A",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 인수·합병 근거 확인",
-        "event_score": 85,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "Koc to Acquire Güntner in $1.8 Billion Data Center Cooling Bet",
-            "summary": "Koc Holding AS agreed to buy a controlling stake in Güntner Group GmbH in a deal valuing the German manufacturer of cooling systems at €1.69 billion ($1.83 billion).",
-            "link": "https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet",
-            "market": "US",
-            "source": "Bloomberg_Tech",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T07:30:00+00:00",
-            "event_score_raw": 85,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:M&A",
-              "실제 인수·합병 사건",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:M&A",
-          "실제 인수·합병 사건",
-          "US"
-        ],
-        "money_flow": [
-          "데이터센터",
-          "전력",
-          "냉각"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "3777db06a06a9e03fefa",
-        "message_id": 2888
-      },
-      "analysis": {
-        "phase": "failed",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nKoc to Acquire Güntner in $1.8 Billion Data Center Cooling Bet\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "3a8500f4b4c6f52c524a",
-        "phase_at": "2026-12-10T22:37:35.449160+00:00",
-        "recovery": "stale_after_24h"
-      }
-    },
-    {
-      "id": "7c6844909041422c",
-      "seen_at": "2026-12-07T07:56:19.909669+00:00",
-      "event": {
-        "event_title": "테스, SK하이닉스와 184억 규모 공급계약 체결",
-        "event_key": "테스_CONTRACT_7f2c1fe4348f",
-        "event_subject_key": "테스_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:18400000000"
-          ],
-          "counterparties": [
-            "sk하이닉스"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "테스, SK하이닉스와 184억 규모 공급계약 체결",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "테스(095610)는 SK하이닉스와 184억원 규모의 반도체 제조장비 공급계약을 체결했다고 7일 공시했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "계약기간은 오는 2027년 5월31일까지다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "테스, SK하이닉스와 184억 규모 공급계약 체결",
-            "summary": "테스(095610)는 SK하이닉스와 184억원 규모의 반도체 제조장비 공급계약을 체결했다고 7일 공시했다. 이는 최근 매출액 대비 5.24%에 해당한다. 계약기간은 오는 2027년 5월31일까지다.",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03371846645676224",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T16:41:51+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "746e6b600d2cf062a056",
-        "message_id": 2889
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n테스, SK하이닉스와 184억 규모 공급계약 체결\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "bd86c640f16f63adcac2",
-        "message_id": 2896
-      }
-    },
-    {
-      "id": "19347d8b9308886e",
-      "seen_at": "2026-12-07T07:56:19.909669+00:00",
-      "event": {
-        "event_title": "한·오만 경협위 10년 만에 재개…원유·가스 공급 협력 강화",
-        "event_key": "10_CONTRACT_5efc7bdc415c",
-        "event_subject_key": "10_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [
-            "만"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "한·오만 경협위 10년 만에 재개…원유·가스 공급 협력 강화",
-            "summary": "한국과 오만이 10년 만에 경제협력위원회를 열고 공급망 교란에 대비해 원유·가스 공급 협력을 강화하기로 했다. 호르무즈 해협 바깥에 있는 오만을 대체 운송 경로로 이용하는 수요가 늘어난 가운데, 양국은 해운협정 체결 협의에 속도를 내고 스마트 항만 개발도 모색한다.사진=연합뉴스김정관 산업통상부 장관과 까이스 빈 모하메드 알 유세프 오만 경제특구자유구역청(...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03148806645676224",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T16:05:03+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": [
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "9d3e0f2cda7b0b0be280",
-        "message_id": 2890
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n한·오만 경협위 10년 만에 재개…원유·가스 공급 협력 강화\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "3de8f3298aadec9258fe",
-        "message_id": 2897
-      }
-    },
-    {
-      "id": "099400ba298ac775",
-      "seen_at": "2026-12-07T07:56:19.909669+00:00",
-      "event": {
-        "event_title": "스튜디오드래곤, 넷플릭스와 ‘하렘의 남자들’ 제작·공급 계약",
-        "event_key": "스튜디오드래곤_CONTRACT_9a0ad1c7d8e0",
-        "event_subject_key": "스튜디오드래곤_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [
-            "넷플릭스"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "스튜디오드래곤, 넷플릭스와 ‘하렘의 남자들’ 제작·공급 계약",
-              "state": "unknown"
-            },
-            {
-              "field": "summary",
-              "text": "스튜디오드래곤(253450)은 넷플릭스(Netflix Worldwide Entertainment, LLC)와 오리지널 콘텐츠 ‘하렘의 남자들’ 제작·공급 계약을 체결했다고 7일 공시했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "계약기간은 지난 4일부터 2031년 12월 3일까지다.",
-              "state": "unknown"
-            },
-            {
-              "field": "summary",
-              "text": "계약금액은 상대방의 영업기밀 보호 요청에 따라 공개하지 않았다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "스튜디오드래곤, 넷플릭스와 ‘하렘의 남자들’ 제작·공급 계약",
-            "summary": "스튜디오드래곤(253450)은 넷플릭스(Netflix Worldwide Entertainment, LLC)와 오리지널 콘텐츠 ‘하렘의 남자들’ 제작·공급 계약을 체결했다고 7일 공시했다. 계약기간은 지난 4일부터 2031년 12월 3일까지다. 계약금액은 상대방의 영업기밀 보호 요청에 따라 공개하지 않았다. 공시 유보기한은 2031년 12월 3일까지다. 스...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02686326645676224",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T14:55:47+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "97f9269216f6b79b29ba",
-        "message_id": 2891
-      },
-      "analysis": {
-        "phase": "failed",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n스튜디오드래곤, 넷플릭스와 ‘하렘의 남자들’ 제작·공급 계약\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "1bd3ef75b94170ce45c1",
-        "phase_at": "2026-12-10T22:37:35.449160+00:00",
-        "recovery": "stale_after_24h"
-      }
-    },
-    {
-      "id": "829c5b31ed053b6d",
-      "seen_at": "2026-12-07T07:56:19.909669+00:00",
-      "event": {
-        "event_title": "인스웨이브, 39억 규모 공급계약 체결",
-        "event_key": "인스웨이브_CONTRACT_ee303f3e44de",
-        "event_subject_key": "인스웨이브_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:3900000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "인스웨이브, 39억 규모 공급계약 체결",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "인스웨이브(450520)는 코스콤과 39억500만원 규모의 시장감시시스템 고도화를 위한 개발용역 및 SW도입 공급계약을 체결했다고 7일 공시했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "계약기간은 오는 2028년 4월25일까지다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "인스웨이브, 39억 규모 공급계약 체결",
-            "summary": "인스웨이브(450520)는 코스콤과 39억500만원 규모의 시장감시시스템 고도화를 위한 개발용역 및 SW도입 공급계약을 체결했다고 7일 공시했다. 이는 최근 매출액 대비 10.02%에 해당한다. 계약기간은 오는 2028년 4월25일까지다.",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02653526645676224",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T14:47:35+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "cda0f6ca58e2765343e3",
-        "message_id": 2892
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n인스웨이브, 39억 규모 공급계약 체결\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "002bb8dbdf6ea37788a5",
-        "message_id": 2899
-      }
-    },
-    {
-      "id": "8dc5591192bf7bde",
-      "seen_at": "2026-12-07T07:56:19.909669+00:00",
-      "event": {
-        "event_title": "파라텍, 베트남 푸꾸옥 국제공항 확장 공사에 소방 설비 공급",
-        "event_key": "파라텍_CONTRACT_0b1fc7769062",
-        "event_subject_key": "파라텍_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [
-            "공사"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "파라텍, 베트남 푸꾸옥 국제공항 확장 공사에 소방 설비 공급",
-            "summary": "종합 소방 솔루션 기업 파라텍(033540)이 내년 아시아태평양경제협력체(APEC) 정상회의 개최지인 베트남 푸꾸옥 국제공항 확장 공사에 소방 설비를 공급한다고 7일 밝혔다.파라텍 CI.(사진=파라텍)파라텍은 푸꾸옥 국제공항 확장 공사를 비롯해 베트남에 진출한 국내 대기업의 주요 사업장에도 소방 설비를 공급하고 있다. 이에 따라 베트남 매출도 전년 대비 ...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02423926645676224",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T13:49:51+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": [
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "5ba64a824c364d909802",
-        "message_id": 2893
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n파라텍, 베트남 푸꾸옥 국제공항 확장 공사에 소방 설비 공급\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "0df98533fb375cc21514",
-        "message_id": 2900
-      }
-    },
-    {
-      "id": "ca4fd2af26c19c83",
-      "seen_at": "2026-12-07T07:56:19.909669+00:00",
-      "event": {
-        "event_title": "코닉오토메이션, 110억 규모 공급 계약 체결",
-        "event_key": "코닉오토메이션_CONTRACT_7d7f14e3df96",
-        "event_subject_key": "코닉오토메이션_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:11000000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "코닉오토메이션, 110억 규모 공급 계약 체결",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "코닉오토메이션(391710)은 110억원 규모의 반도체 클린 물류 자동화 시스템 공급 계약을 체결했다고 7일 공시했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "계약기간은 오는 2028년 4월3일까지다.",
-              "state": "unknown"
-            },
-            {
-              "field": "summary",
-              "text": "계약 상대방은 영업비밀 보호요청에 따라 계약 종료시까지 공시 유보된다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "코닉오토메이션, 110억 규모 공급 계약 체결",
-            "summary": "코닉오토메이션(391710)은 110억원 규모의 반도체 클린 물류 자동화 시스템 공급 계약을 체결했다고 7일 공시했다. 이는 최근 매출액 대비 36.5%에 해당한다. 계약기간은 오는 2028년 4월3일까지다. 계약 상대방은 영업비밀 보호요청에 따라 계약 종료시까지 공시 유보된다.",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02053286645676224",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T11:04:04+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "725fb2c30fc3898dd3ca",
-        "message_id": 2894
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n코닉오토메이션, 110억 규모 공급 계약 체결\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "7a8805c346397d74e1b6",
-        "message_id": 2902
-      }
-    },
-    {
-      "id": "cf3426a9aa83e846",
-      "seen_at": "2026-12-07T07:56:19.909669+00:00",
-      "event": {
-        "event_title": "파이버프로, 55억 규모 공급계약 체결",
-        "event_key": "파이버프로_CONTRACT_0f099cb6f592",
-        "event_subject_key": "파이버프로_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:5500000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "파이버프로, 55억 규모 공급계약 체결",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "파이버프로(368770)는 아랍에미리트의 할콘 시스템스(Halcon Systems L.L.C)와 55억2619만원 규모의 관성측정장치(IMU) 공급계약을 체결했다고 7일 공시했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "계약기간은 오는 2027년 6월30일까지다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "파이버프로, 55억 규모 공급계약 체결",
-            "summary": "파이버프로(368770)는 아랍에미리트의 할콘 시스템스(Halcon Systems L.L.C)와 55억2619만원 규모의 관성측정장치(IMU) 공급계약을 체결했다고 7일 공시했다. 이는 최근 매출액 대비 12.71%에 해당한다. 계약기간은 오는 2027년 6월30일까지다.",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02043446645676224",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T11:01:26+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "43160f0e2a8ffe5cd460",
-        "message_id": 2895
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n파이버프로, 55억 규모 공급계약 체결\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "3f1190ae7f8112dbd73a",
-        "message_id": 2903
-      }
-    },
-    {
-      "id": "0e7503626cea6c5f",
-      "seen_at": "2026-12-07T08:46:20.931846+00:00",
-      "event": {
-        "event_title": "이니텍, 40억 규모 전산개발업무 위탁계약 체결",
-        "event_key": "이니텍_CONTRACT_c49f1c475e68",
-        "event_subject_key": "이니텍_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:4000000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "이니텍, 40억 규모 전산개발업무 위탁계약 체결",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "이니텍(053350)은 신영증권과 40억3149만원 규모의 전산개발업무 위탁계약을 체결했다고 7일 공시했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "계약기간은 오는 2031년 10월31일까지다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "이니텍, 40억 규모 전산개발업무 위탁계약 체결",
-            "summary": "이니텍(053350)은 신영증권과 40억3149만원 규모의 전산개발업무 위탁계약을 체결했다고 7일 공시했다. 이는 최근 매출액 대비 12.29%에 해당한다. 계약기간은 오는 2031년 10월31일까지다.",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03703126645676224",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T17:39:41+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "52c774ba04cd4779e618",
-        "message_id": 2901
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n이니텍, 40억 규모 전산개발업무 위탁계약 체결\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "96465234ca22b08ffa91",
-        "message_id": 2904
-      }
-    },
-    {
-      "id": "6ba557ec0c762edb",
-      "seen_at": "2026-12-07T09:57:36.500834+00:00",
-      "event": {
-        "event_title": "삼전닉스 독주에 도전장…\"中 CXMT, 지난달 HBM3E 양산 시작\"",
-        "event_key": "CXMT_PRODUCTION_a2915c1b8d65",
-        "event_subject_key": "CXMT_PRODUCTION",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [
-            "독주"
-          ],
-          "products": [
-            "hbm3e"
-          ],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "PRODUCTION",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 정책·생산 행동 확인",
-        "event_score": 75,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "삼전닉스 독주에 도전장…\"中 CXMT, 지난달 HBM3E 양산 시작\"",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/2026120750467",
-            "market": "KR",
-            "source": "한국경제_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T18:46:16+09:00",
-            "event_score_raw": 75,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:PRODUCTION",
-              "실제 생산·양산 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:PRODUCTION",
-          "실제 생산·양산 변화"
-        ],
-        "money_flow": [
-          "HBM",
-          "반도체"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "7864e20bccd71a9c1463",
-        "message_id": 2905
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n삼전닉스 독주에 도전장…&quot;中 CXMT, 지난달 HBM3E 양산 시작&quot;\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "4dd49e0a6f8aea936241",
-        "message_id": 2906
-      }
-    },
-    {
-      "id": "1c8990014d1f8101",
-      "seen_at": "2026-12-07T10:17:36.078023+00:00",
-      "event": {
-        "event_title": "CXMT, 지난달 HBM3E 양산 시작",
-        "event_key": "CXMT_PRODUCTION_1f6b98661dfc",
-        "event_subject_key": "CXMT_PRODUCTION",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [
-            "hbm3e"
-          ],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "PRODUCTION",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 정책·생산 행동 확인",
-        "event_score": 75,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "CXMT, 지난달 HBM3E 양산 시작",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/2026120749411",
-            "market": "KR",
-            "source": "한국경제_경제",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T18:14:14+09:00",
-            "event_score_raw": 75,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:PRODUCTION",
-              "실제 생산·양산 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:PRODUCTION",
-          "실제 생산·양산 변화"
-        ],
-        "money_flow": [
-          "HBM",
-          "반도체"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "6543b75f769d6947c564",
-        "message_id": 2908
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nCXMT, 지난달 HBM3E 양산 시작\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "753bff014405724461c4",
-        "message_id": 2909
-      }
-    },
-    {
-      "id": "cc317b82bbe50685",
-      "seen_at": "2026-12-07T11:32:37.415961+00:00",
-      "event": {
-        "event_title": "Damos acquires TrueHorizon AI to drive the future of AI-powered commerce",
-        "event_key": "damos_M&A_f2eee27424fa",
-        "event_subject_key": "damos_M&A",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "M&A",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 인수·합병 근거 확인",
-        "event_score": 85,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "Damos acquires TrueHorizon AI to drive the future of AI-powered commerce",
-            "summary": "Datmos and TrueHorizon AI join forces with a goal of reaching $100 million in revenue within five years WHITEFISH, Mont., Dec. 7, 2026 /PRNewswire/ -- Datmos, a North American leader in commerce technology, data, artificial intelligence and digital experiences, and U.S.-based TrueHorizon...",
-            "link": "https://www.prnewswire.com/news-releases/damos-acquires-truehorizon-ai-to-drive-the-future-of-ai-powered-commerce-302958428.html",
-            "market": "US",
-            "source": "PRNewswire_Tech",
-            "origin_publisher": "PR Newswire Association LLC.",
-            "published_at": "2026-12-07T11:30:00+00:00",
-            "publication_verified_by": "Publisher_RSS",
-            "content_kind": "distributed_press_release",
-            "event_score_raw": 85,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:M&A",
-              "실제 인수·합병 사건",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:M&A",
-          "실제 인수·합병 사건",
-          "US"
-        ],
-        "money_flow": [
-          "AI"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "ce4d55326945889667af",
-        "message_id": 2910
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nDamos acquires TrueHorizon AI to drive the future of AI-powered commerce\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 인수 사건: 피인수기업·거래 상대방의 국내 상장사 연결 근거가 확보되지 않았습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "7002d7122450e42aebeb",
-        "message_id": 2911
-      }
-    },
-    {
-      "id": "dfa7c1cff73e76e3",
-      "seen_at": "2026-12-07T13:02:39.494613+00:00",
-      "event": {
-        "event_title": "Thomson Reuters signs agreement to acquire Brazilian e-invoicing platform Qive",
-        "event_key": "thomson_reuters_CONTRACT_c4947f7af923",
-        "event_subject_key": "thomson_reuters_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "Thomson Reuters signs agreement to acquire Brazilian e-invoicing platform Qive",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "TORONTO, Dec. 7, 2026 /PRNewswire/ -- Thomson Reuters Corporation (TSX/Nasdaq: TRI), a global content and technology company, today announced it has signed a definitive agreement to acquire Qive, a leading Brazilian e-invoice management platform.",
-              "state": "signed"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "Thomson Reuters signs agreement to acquire Brazilian e-invoicing platform Qive",
-            "summary": "TORONTO, Dec. 7, 2026 /PRNewswire/ -- Thomson Reuters Corporation (TSX/Nasdaq: TRI), a global content and technology company, today announced it has signed a definitive agreement to acquire Qive, a leading Brazilian e-invoice management platform. Qive's platform automates supplier invoice...",
-            "link": "https://www.prnewswire.com/news-releases/thomson-reuters-signs-agreement-to-acquire-brazilian-e-invoicing-platform-qive-302959136.html",
-            "market": "US",
-            "source": "PRNewswire_Tech",
-            "origin_publisher": "PR Newswire Association LLC.",
-            "published_at": "2026-12-07T13:00:00+00:00",
-            "publication_verified_by": "Publisher_RSS",
-            "content_kind": "distributed_press_release",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약 체결 문장 확인",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약 체결 문장 확인",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "6655e5af5d1970d73092",
-        "message_id": 2912
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nThomson Reuters signs agreement to acquire Brazilian e-invoicing platform Qive\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 기사에서 설비투자·생산·공급 지출 근거를 확인하지 못했습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "89195bc6d9f12e6ceea4",
-        "message_id": 2913
-      }
-    },
-    {
-      "id": "58fa807dd1235829",
-      "seen_at": "2026-12-07T14:17:39.796971+00:00",
-      "event": {
-        "event_title": "Verizon Agrees to Buy Fidium For About $6.5 Billion",
-        "event_key": "verizon_M&A_8debaacaae7a",
-        "event_subject_key": "verizon_M&A",
-        "event_facts": {
-          "amounts": [
-            "USD:6500000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "M&A",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 인수·합병 근거 확인",
-        "event_score": 85,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "Verizon Agrees to Buy Fidium For About $6.5 Billion",
-            "summary": "Verizon Communications Inc. agreed to acquire the broadband operator Fidium Holdings for about $6.5 billion, a move that will expand the largest US wireless carrier’s home internet footprint and allow it to offer bundled wireless and high-speed internet access to more subscribers.",
-            "link": "https://www.bloomberg.com/news/articles/2026-12-07/verizon-agrees-to-buy-fidium-for-about-6-5-billion",
-            "market": "US",
-            "source": "Bloomberg_Tech",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T14:10:52+00:00",
-            "event_score_raw": 85,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:M&A",
-              "실제 인수·합병 사건",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:M&A",
-          "실제 인수·합병 사건",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "692678b83e94b356ebc1",
-        "message_id": 2914
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nVerizon Agrees to Buy Fidium For About $6.5 Billion\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 인수 사건: 피인수기업·거래 상대방의 국내 상장사 연결 근거가 확보되지 않았습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "841cff8e3b86011378b1",
-        "message_id": 2915
-      }
-    },
-    {
-      "id": "653165e1f057e4cf",
-      "seen_at": "2026-12-07T14:27:40.283667+00:00",
-      "event": {
-        "event_title": "Saudi Wealth Fund Logistics Champion to Invest Over $13 Billion",
-        "event_key": "saudi_wealth_CAPEX_79a411c13b65",
-        "event_subject_key": "saudi_wealth_CAPEX",
-        "event_facts": {
-          "amounts": [
-            "USD:13000000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CAPEX",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "투자 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "Saudi Wealth Fund Logistics Champion to Invest Over $13 Billion",
-            "summary": "Saudi Arabia’s wealth fund is launching a logistics company to attract investment and integrate the kingdom’s ports and transport infrastructure, as the regional conflict continues to disrupt trade routes.",
-            "link": "https://www.bloomberg.com/news/articles/2026-12-07/saudi-wealth-fund-logistics-champion-to-invest-over-13-billion",
-            "market": "US",
-            "source": "Bloomberg_Markets",
-            "origin_publisher": "",
-            "published_at": "2026-12-07T14:20:26+00:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CAPEX",
-              "실제 투자·CAPEX·생산능력 변화",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CAPEX",
-          "실제 투자·CAPEX·생산능력 변화",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "a2175ec4bf3eb31c007b",
-        "message_id": 2916
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nSaudi Wealth Fund Logistics Champion to Invest Over $13 Billion\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 기사의 지출 주체와 연결할 공식 공급망 검토본이 확보되지 않았습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "ae959e645c785f690617",
-        "message_id": 2917
-      }
-    },
-    {
       "id": "d43a357c0c4d19fe",
       "seen_at": "2026-12-07T17:24:03.523204+00:00",
       "event": {
@@ -5029,6 +3668,92 @@
         "message": "🔎 ORION 후속 검증 · 2차\n\n포스코홀딩스, 호주 리튬광산 지분 인수 완료\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 인수 사건: 피인수기업·거래 상대방의 국내 상장사 연결 근거가 확보되지 않았습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
         "delivery_key": "86195f4be7fdc9bcf6ee",
         "message_id": 3023
+      }
+    },
+    {
+      "id": "84b39d00b755674b",
+      "seen_at": "2026-12-14T15:31:57.595454+00:00",
+      "event": {
+        "event_title": "다원넥스뷰, 117억 규모 장비 공급 계약",
+        "event_key": "다원넥스뷰_CONTRACT_179c7303511e",
+        "event_subject_key": "다원넥스뷰_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:11700000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "다원넥스뷰, 117억 규모 장비 공급 계약",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "다원넥스뷰(323350)가 117억원 규모의 pLSMB HSB 장비 공급 계약을 체결했다고 14일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약 상대방은 국내 프로브 카드(Probe Card) 제조업체로 영업비밀 요청에 따라 사명은 비공개다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "다원넥스뷰, 117억 규모 장비 공급 계약",
+            "summary": "다원넥스뷰(323350)가 117억원 규모의 pLSMB HSB 장비 공급 계약을 체결했다고 14일 공시했다. 계약 상대방은 국내 프로브 카드(Probe Card) 제조업체로 영업비밀 요청에 따라 사명은 비공개다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03630966645678520",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-14T17:36:38+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-14T15:31:57.595454+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-14T15:31:57.595454+00:00"
       }
     }
   ],
@@ -18443,21 +17168,1357 @@
       "969ebf6480b25ec25ca853090aaa29ddbbd743bf82249e2a3ad9507d36121062",
       "57be467f32e4ea72f4b534663d68413f4dcf14a02351ddcc74927f3eda97dea6",
       "e79be4e7a096f0d6a35158ef3e46f667dde72c7467af8932f8be9f543ec35906",
-      "1939fd9d8226b13f67116502dab98f24ced55ff21ab0d1ddf35dcc3a1b96a7de"
+      "1939fd9d8226b13f67116502dab98f24ced55ff21ab0d1ddf35dcc3a1b96a7de",
+      "bdb725e1d214645965361f5dfef0e930ae353df660b4097a51e304ca33d6c432",
+      "df3113d669c43147b07550118f7f5d8198529c0773802737ce6123912ea3492c",
+      "db228e673480cf5f44df84ecb9b55fd91940e1612f6b669faf74227115939916",
+      "485b5746cfc32461fb09b3abce69b9f86d4fc9b1ea186ac503188fb35887bfda",
+      "37d18eb78fb399742a94dae6f8f11258472ebe2eb1acd7ea50f984220c32356b",
+      "47b68988d9c63195b032cb356825e01a9ee2e91e970ec3cfa37b52f677b8aee3",
+      "d865f5d347934f71440175020c312de1e157c72c87ef09a9c51db39b5b5d792a",
+      "80a3a7ca5cb8dd2258a172f2c169f9bb08475d8bab87c73dd645436ade5a319d",
+      "50f9e348952778455b5e42a26d779106b794018a2c730605666dfd872b7771d9",
+      "4993c083044ed8894a089b2342da5b906fef2724e33493f5a321da807e878c96",
+      "509e95d15c6c48fdeda14bb5429245a5b6846646f147c2eee3f987386e11014c",
+      "af39c1e682152e745cb3d141907ccbd02295534845d1a737e0659f933cec3e41",
+      "df5d8d752fcae17de0f36fd20a1c31e7adfca436cbaf726b01c0d74bc2dfc179",
+      "3bd63a3f424726eb501a88005268df788fe8498b10c880d0f11dfd5c9a7fc425",
+      "6d6b22e66e1a3cca3ba69551895f178172b703ab17b378c9b86f7c86630ba7cf",
+      "9b77bbf843f43e2d54a5bf871d804ac00ef48efdc1ba8ec9f76c20a571f422a4",
+      "91f9029d73a24ffd0b781363dba2acabc061dd669cb17781acb56919f4e3d877",
+      "c25f326bb0fdfbc7c0fa3f0fa32a15b2649aad827d8c43e7842254aa7637e941",
+      "03392f6f3a5402c43a45776064e33c557047d50308f3fa33fa3a8a58c782d7ea",
+      "4d7e09f566951f7038e736201e894434f49aed9a7fa9d6d82f061c232e0a94cb",
+      "7e2243a77618ccdbbafab2a726c0573c301ab106a0c2a5477fad14c511f81000",
+      "03c10c0533b104f43b38447b367de8d7c359ef80a60ad4de57e20170e60cf6ab",
+      "7bb76da207571c02a7dcb4c13c2e71f9a94c1b8e0de32faa224656a83fc98387",
+      "4c0ea988add9bf8e945d35a650eb42c53a4508a38758716a8864f63e7ba4c759",
+      "0e73c3647f59fe9b7ba89d07c69c224a3cab024cecb60d44c77676851b6d2e75",
+      "f15252e29a785e960507d7c9ae28f8070bf933c439a4b26b91d3d44eb229e884",
+      "e9fbead9bc797f55e686d633c59e5ab494858690c9d3940ca346d88ad9078866",
+      "7b08ca23e5028882efc792a94be3f196c44c5e3ab11ea2fdf7fb77674207e23b",
+      "aad598692d0ee08aca7f79ffe838b6712cf6d8cf112fcbafb85876b2a4375313",
+      "c0362b0bd2e710f8bf8ad5c6caab059e99285bd2e559009dbbc237e707db9c7b",
+      "50a575cf13e06da931b757b710a765bb7a855f8da63722f311e974a4537ac035",
+      "64440cde17772f7a7155e1acdbd4892e2f5a11c29c264112843b1340e0823f06",
+      "62922ce704f25d52472dde78b12b895d7470113a183bd132fccefd6d05fcecd5",
+      "4a5632e84a28f3e8e61129d409c5a77b828924339f83de88725798a985f92fc7",
+      "43baec8b6de441ec573638a30e5e737c4037e2ac57ccebacf0d654ffb5134ba8",
+      "af1c431c9a7f47e9bbdcc0560850de05792164da75d69b0d92002ebf13225987",
+      "aefef5c1d88600221f433a9e7774ba7b648bcc20090bb114aba7da7db6f2ba98",
+      "ec32f64be9b562328636dd50f7016b71050c9ac090f393d5e40353e2406be055",
+      "7113d40e57f568d8acc34c7a04735510323cf41d6932e447753cc166b345e251",
+      "d8d465fb63aea5b762c8cdfa26ffcd373c1813de15d2a1fa05c8ea8b1a4ca4a5",
+      "4c2bf00abb0fa9b91a98b3a6ab01206bafccce296843e6bd464c7a46e7f59aab",
+      "b7ca944a644a10160128db517e61657ba24becb435d5c4e66fefc4d56b1a7d52",
+      "43bd64bae2ea3e9456fb9c6d52126dd0a53cfc9128f1d48f57e55bf8745c98e4",
+      "4474a88765d31d56d4ef4b98d3e7ce2467a16ded376e29d6385eb347b4b7d6db",
+      "cae107c958121719060c45c90c75b18fe3f32d8de2b436f525d72a1732c32e8f",
+      "9e588fcade32a2b8add502fadc648126d6b724bc445f440a1474474746ba40dc",
+      "8e65d6e27d11824f1759cfc59270c2148ae3fbe7b4754ae91e99b6b828e732c5",
+      "6516cdc75acc9b56783a4323143ca201977cbe5b730cf3bffb0937458243aa89",
+      "d211fa650a584515f5d49fd3981ac9f301c115e2d2e31db6e0dc41e0b76aaa5b",
+      "acdcd23221a2dfee940ab184a15e0d690b376087e689ee18931777b19204ef60",
+      "8bb4f174aa05363783b43ec29f437cc693b7b97b7fa08e39e60a60e219f29c64",
+      "13f5142925900c3a8ed5077c13a02cdea3eb036e514f11d38555572d1d945ce7",
+      "8e700fcc4453267647204025fe1648d13263871741a3581b45bb4f18d7dfe0b9",
+      "375b9636c5635087a970b3222f2a231da6204812c9dad99bc5dc10f2937d603d",
+      "c8ca5fc745efb362813bf69c2c32aed5afd5309400fc1a6ff305ba8e31ff7bbd",
+      "7293ba65b87c9a00bad48a81fa52907b76b260606e571b7330936a530c94f805",
+      "923517920fc01813acd954d59ddac981e598291e751c448f74c84e322ec1af05",
+      "c56a5a4b8c8f8c1fc651078bede14218e66931b548e0206b08e8883ff5be1b27",
+      "8ac1e421df2a969bc002db45cb31b519fee00ab393ac15e83bc5244c401b8619",
+      "efa817f4823bcdfbaa5ad53826d5138c07fb7e42f242d2e754e1bb9792915e92",
+      "e1277887519d3d5e9e80a2bf0b96c9b03b14148071b33356aaf2aa2b78565abc",
+      "e7cd8b0bdfdcc9447414baf3ee4bd6790615f97afb8acf14439b604eff6c9af4",
+      "b8f2ff4293231b84d4b91cbab98251fc2c2466c0e9c3fcfa21b09643b765cc13",
+      "a85b7b8df6caf76a7183250f53f4dc0cdcd0e9638b13afca46d0fb278d611b2c",
+      "a23f300cdb33f35963ec398ffdeb392c10004e869d816d76112219a453d01931",
+      "a94317fa93d4657cecf2c899393a2850968220b58462da36316b7aff0ab41236",
+      "1e6d98850c48b6dd7b54343999d4778a9733cb81a65c99b7969cfe2c0ade901b",
+      "b5ab3f1674a491f858021a08113b4d99be2cad1170719d64797ca794022e87ce",
+      "6ad1051bd01eea083d3ba8b7d4ac875a085cc35c71850ddb9c756b9a67679ecf",
+      "e09b3a056e7174a8200af7440cab794b2c69e9ec1241d8cb8422ed7375560a82",
+      "207f6f77f6011584370d757ccd41c1d694e97ca748527f11934931de1faf0ab1",
+      "6b0e8dcf114ae46ea3fde4fddae63fd0025f36406687bab69cc59888051b350d",
+      "22ec4760020d14b0e6dad9d27dd865b2b27ab1d779bc90812492294ac8414f2c",
+      "bbe4fcca68058a462bf3ceed8ed97f0bc59251265a52d3b728b243f8d112107c",
+      "435259596c2fb328dadc8d2eeae6e921bd145589e0c1fd5e36e5c756541d38b1",
+      "5f2a45d622ba79989fea9d1d94f4f399f50098f41ba65c10868c19dd106cb9e5",
+      "2f593fa0d5a7aec2e2744d92b2bf71d115c2502d276cebe985a14639aa2da6d0",
+      "4501c3fbc181fb6e19477786409fe6b65dd13745e8afbba862ad22cad16cf36b",
+      "9e5e231d5dc3ad8e9006ab470f61dc507d766548036026502cb7dc0e42951afa",
+      "51edb8b4052f237707e3aff5238e3f5cee5d0c70e79c6c8ad3a3ca69b5a803c9",
+      "4624128dec485a91833586f8884d9bd75b732ae4bbd4d5e413666448b97f4e7f",
+      "7e4cb2f3bf093baf858f3ffc435e0609b2ba1ef353d4bef9afab5af48161281c",
+      "0e39f2e76e389e17c74786635dcbab72bde30dc2283b4ee3513c4a25a2cbaaa1",
+      "426256b06e50c14f2c890e7dadc32da04df7c88757378930da11239f078c269e",
+      "384e5afebcea6ee3c6b644dafb04ef337a48cda961959e298493dc147ff999f7",
+      "3a40018df5b44e243e84675b33b661945ef59b901acb10f87b9f868aba32717a",
+      "453f66cfaf0adbacc68dbd5161f69b07f2d446cb4bc2e2f55f003f8c0f6a5cbc",
+      "6088e522d4130c532ad746f3e4e58c10345fd3734b86f1b976f0e16508f5b311",
+      "1440d2327081ead12b003af9d516e1230809cfebc0d516e59aaddbc00a72d9b5",
+      "762fd7afc3fd463147885a503540089d7311133967872dd64ddcb5d6ba59a634",
+      "565ea4e8546c8585052a0b5c102395a7331f20b9996e3a770ff17c54654b7166",
+      "3b5e77bd16a8e8bdda891aaf10a780271d14b2fb50eb227c56beb3bafcb86d88",
+      "c17bfbb93f4c79d006630edb70dbee405488e2c885ab5f683e0e659df2a40a9f",
+      "b5cd76f5db3368dff40ae9f661688052801f320c2525f5187f21473ccd72b01a",
+      "0734386645e0bcfbbb079d14350694f42f5803507f05596f46b3e7aadd28e483",
+      "937819daa912c69ff56dfd7bc98fefea7ddaf60e1aa8032f07ec606ad5e6366f",
+      "88f12104aecb6432212ca19ef431d3d352f72d74c16c7fb3ad6597de35395500",
+      "26b3e506e8d53a2ef623098601b719621b555ad8eee1fa70e74a3cccafed86b4",
+      "70ce33287521b65426150c7ffc24899cfa53a089fc456b3627ed6f2c7521a4ff",
+      "17d51ab74e49b5717b0aa1312141c3d6d3fe090ad715070c4948ebfe5f27da17",
+      "5f69cd8421b15059c7b5007636dff3849274f7597ad445ac4706c178b9fdca6b",
+      "975e581cf6e8bddb30a986c89ebad0461993777180d8cab5c435b4bd519783ec",
+      "cd7b88a7f28c8d1c623c1cf48a92147bc711330de7fa42c4e21d9e84d9027498",
+      "6fcc368a125439792da8b5bdb5a85a2e5f09105908a418c67eac96acba87d02d",
+      "f0370d1aad49f2b3755c41c595a9fca5e817f6298b4c53af9bb1354e3fda60a8",
+      "f3012a5565f3d57adc03af7b8e10c2334789c645f0dcac6092d6f80dce899843",
+      "9df27af9f73c85e971660b6ee25d460ca23da6f19d2bcdc6bba8a418c112f713",
+      "d4c728b05cd8b4346bb41fc9f78f27ba25b163a3b953d2bfcf939fae97236ad5",
+      "bbbbcd88b8587d538d145151279a19b7933780b2db6b58d6cb2470a492b54ade",
+      "40859a30b0fc2e28fbdfa8cb1b89fe9232802a84d84d197e87ce992f7ca2eb45",
+      "dd23949a92862279a6757723dd4c53bcfc03415a06ff02a246ca8ba5b3ae2ac0",
+      "38a9966af4fb0d8bb6af61bf31c470aae7dc5126ad2f3c3aa95d9b8bda8f5730",
+      "65099dcb0da6f72178330d93be341a763ea4e5b0092c4436e2efbd1288e504bc",
+      "737d35e988108c54edf9ffba1c0bb4ec28e17796d96239da4e3a4cba19785290",
+      "ab434e3367003d86d85f3c872bad597d34fb5a87563157d6bfe4dd504cba1f29",
+      "be4e49f6e6ea7be9595f34feda3d707ea849272d2daa745387c60f2cbd65384f",
+      "7327bd09ffeedb17911287daa0a1ffe34a3433709044cc1780d9d28e2d70ca3a",
+      "a5efde97bffa321bc9e937f2200ccf11ac74f07a434318cbc4133b699d66761c",
+      "c18cfa6f99d8cc87863fa9ddd0aa746f4a2845d0ac6ceba83b480c78123599e6",
+      "7c855b3cc260da781611225cf8a4b1a1f383d008112bc6d9f8e5e25e1075ee48",
+      "5a16bb1b35316f227bc6e9311f1b8e34813e95fd65b668ba994aeec323d9d11a",
+      "d6f9a4350949b9387648d35cb4fc4998f89266c99567fc42e8549bbbfa39432f",
+      "8d6bdb36efbdd51a673057714afa200e19443d50ad717087c76fe45bcc7f6fb4",
+      "b3dfa12cd292633f38a023e9e7757fb1e7fe7d96f473b5332f3e01d7a5b34d04",
+      "67f797ffb53c418ee0c6de5d0d02294bbe2764c1945b81dfacf05d5078675cb7",
+      "181e2f86dae5b7105b21b234eeb8550c13df315410e037d733a121f99de2f30f",
+      "18e1813d012ac4b460fb2eb3763b47a5915ebf6517b1777cc9dfd335503e982d",
+      "a62285201b24c05519ee65be28865e7c5331eacfb571fa5aa34b8cd0d975c9d3",
+      "19b361abcfcfa65a2b2cc3d21fed1be0589513f4231a5f325eafc71aab233868",
+      "48ad1a35d400ff9d7d61fe06e5de29b6b4e6d6e6899674838e689acba853b938",
+      "029767dc085d407e26bd9e555b5fa026ef9a957860dd7d5974fc7f6d71d6cf56",
+      "345adeb0284a4344e427ccc0fe3f44e275e76b7d549a32e828df4d85dbee156c",
+      "165d0b71e343000364ab6138455dfe8279eb815155b7087da590566d1a03d021",
+      "bd8edbaefd60a1158a844260658cc3d20f6fc350154ae525b9241520d026f264",
+      "01b81e6e0ebe960ae9bab97cbc5aea37ed4cf431d28e087943717deff1735b12",
+      "2124fb16b04c3b687626cbde85995f553b35bb0d71c789e39e4d188c7f72a6cd",
+      "f908dfe95ab5af19a1a6e3eb1788c4fff926c8c72230959e3e8f4e911d728857",
+      "022b3e77be80ca96bd01aaf4b9b38ff4036d5c72ef65cd9479cfd02b6899d626",
+      "e94af1eefab8d9306e023864a2006e077b481d199ba50b28126fb0ceddfa8c07",
+      "6d4d14b3207c89653ff609784c17f398b715fca0c693c7da53faebff4231ee79",
+      "682a43021984c625743279633f618bccd28f2fc7d9b7af1dc7f41fb8aee77c0e",
+      "7b55359650752df2219484c3db914d7d554dd42d465efa62e8d3ab4a53b92b8d",
+      "00aeaf4ae68b915a9d3d5a2fef8053663e4c65f4903bc5b2496fc177123b714d",
+      "1683984b6b94472ac196600a1504396b60d1436dde6f4c773e427bf804a9b464",
+      "0ce8b184913e5897a30db897c7bfb486548cd197fa1e5c36b30e215a73b95659",
+      "01dcf98a567138ebc992d9a83717248454132ac3c287cc45427d757df89cecc8",
+      "bcb2100ef9349eed507bc03e29e21e7ce54e354cdf2f102a1b072853b0e8036e",
+      "92200387d10edcb42150334cf9ac276b6bddad3e4587204d2767b893d4a93905",
+      "dbe44f876dbddb4a5293e0a4188998e5d4df998468e42e464c1e81b89e413efb",
+      "4865306b955ddbb14e98bb1f6567edaf0aeb7f864dea2e2cbac16380f668bc10",
+      "f893d5c84b99ebad91a096eb3ba34a11e3a156faff1350310fcc7edc563a1ad7",
+      "ec2db92f90cbff4b514b8a76269251854c3712ae53b152222abdcf22acb3a7d2",
+      "7c218e9f7cfe8281db2e2b64511d2213bd96c1ac3c2e6f6ed0a1ea98928fd6bf",
+      "75cf78552a5f4e65a6e0b6e675df8b803f6bef4ab60092316d1cfd762a7a7e12",
+      "deeff4741b0b201dba14fa5499af567591e78640287fe0e3029749285f6b744a",
+      "f2eccdfdd012fd16a6f59e01980281c03d2587fbd33e4ce6435e2efd44379adf",
+      "1b71931f1efeb3e34d2204240f0be77d933630739c73bd0381cf01d5873d61e1",
+      "c3c8e5b4bbcb82c0b970e3b812d3d6e76b82371eb96c10c0238cb569caecdce3",
+      "2b48cabf46ed5bb4e5e3383c291dc64236ad57d3bb491d6821477db3ba278e9d",
+      "10512a7914d594e4141f3b5974e2f2d9b8bf5983aad98c17392ce58fb939bab9",
+      "e0eb0fbea65a25adcd01cc263ff3c45f267099e91a7def64c00bace15dcbbf74",
+      "3f4d2fdbe0b76a1bbbe5ebf844037f6e33810adf6e0f765430aab870e5c92f13",
+      "cf4b1cca52f10121e1238b7bfa6f050d3353751c1d3349dde794c36c35c49374",
+      "73f55a61e80c7b95284b357b166f7985b16ce834cae594424946f9ee2c6514cb",
+      "bf86cf65e63a35ef2887f0acd9f6336214da6333502fb0ed8a158892222d454a",
+      "ac5b91005c812c399385925828a2ac7f5e42b54f6ba25e305469d837f837c8e7",
+      "2551cd1b8c401379e55913e84ea18ccb764bd289f7021dfe16ee3bf308cd4218",
+      "c7cacace87b510d5b05054247f4aa060ad4f9cbf57a5f02310f2adc720c611d9",
+      "1f6a122af183c4b4ef17e5cb25fbbd2d314471c2d8414ebfae1da85541e5236d",
+      "c16666433f6bbedd3a115c9a3cfd986b2b32bed984ae444a11c63b6ea6dad138",
+      "84cd237a669ccf46a9743d0d86f640ebde5912351a1bd0cf4ba8f30347d7a844",
+      "e3df0e47af086bb619c255c5be1cee29db1905a0dbe680a803f7eb02b2ccac13",
+      "acd9313ccc676718b9944099888ca8849c23878ab962792840b01591b09876c4",
+      "a6430c137d26f34caa7bf015f754a8ec0b61c3913d279b90b9cd689395125e3a",
+      "de3c13610c93eacd5953406578c62a026649eeb5bfca26264169ca905b599ced",
+      "742efb101ce7c86011c69d9c3ab842b1434ad6dfe35f532e8404e465d21e9abb",
+      "e6e6167ca85ad48ba0d8dc0f4fef8bc2f2ae291a99879ffb63acfce15be62896",
+      "7b1dfeb2413ecae83fc062067e052a1103383edde903c101d01682ff50e159e9",
+      "9d4de30160cdb20b900b99d089b896e3273320d9a954d8d453dbc5d60704540a",
+      "8aa0a97b07099d68755a20320679e64249a3b1d5d808fde880b91337fecc4003",
+      "9f97a9ea6a0303c7d3d2e6a9030637d7740ac4a413b4b39205fe2b499928d935",
+      "b7667b840f794dd46da2448bb63463914800d8515a12be083e9d1f99701b371b",
+      "1856fd290c52ebd8ce13d9862c4f0474b22634e662b7bac32b9d824b9a10f796",
+      "ce5383bf2693722b13e3500d6d2f49662154f87806e4a09b81066544d8f54a16",
+      "0fe044356f52cd3f984478a30fd5adfe6aa898bb943f4b515e82efd71f51854e",
+      "630b3b849299bd339f8476d7c795271bd6f9ad0f2f5cf78f7d1822dbb239b09e",
+      "d629b471dbe808386b17d428f1f3afe7bde9f05dc47d007280ad9f0aed3685da",
+      "83686b78f635626ffa4fe0275ab0db500aba2c0d398b68a87b55af5a5397337d",
+      "b26b64da864a3e089b897c7cee0716d8cf0001a4e8fd7896108a94af230251a1",
+      "0ff609cecb1fe81c4d53cb75759d19024dd5f937a73486e60348cba98571c22e",
+      "3f57785ddfb1833fef694547b6221191da9a2b7fd459d81a02b3f6699b2f0676",
+      "b368b0bc5933774563ef7a32a47b9e9242fee71caad9abde436cab2645f9e13f",
+      "6e4df5eb63170d46973bc7f12abe0bfe7c9ad85fefa280bdf40d7e8968ad0ae4",
+      "3bc1dccc8f4f1d422bec45b975cc7589c0490e3973c88957a4ff61044810227c",
+      "1c04699e7d5f62b02dc31d7e5d58b34cc6770221e7fd9a799b98fe973bd846a9",
+      "f0c1f1bf045a8006ed76f6d0da528ac973ff8d998aa5af2cb427c2c1a3b5ddef",
+      "2196ffd240372a1c3fb2d41ae96bee439efef04fa6a8d83b5f67b84555eaa0d3",
+      "a774e73a524fcb705abbf0b293348647900af5e5086ff40c7bb1583948cd2a43",
+      "5ede4631a89a61e9caa1aca7e2e132d92c6d8eba7de355e4f2548ccd9c1aac31",
+      "d054f6e97fbf14ecec91058fa527de87d8c70ca814060d75d28693e939311f11",
+      "9b167568e9ca98e15d690f3ca51469c0fe3ef259a694cc65763e947f207ae6b3",
+      "df1bb35f50edb29e8b8aa09c1e9c48bf3994d72380bb6fac7142361275895cff",
+      "544fe847e0c44b091c10e11bd476749bb1ee25833f0bd94ecaf63762f5c354ff",
+      "b1ed3904361aef506621ddf6aa0ceb1fdbc08adab618f14bc5f42f51ea7da8b4",
+      "f2de2cab88ca9c748350584d28394b9b4afdc67e028f8d6d7451783f843e2e20",
+      "ce9250243cf3a141a76d31b6847bf34a0be08db1e07e434cbcac10b62104a877",
+      "9c8bae75c8af34c66cd7f977d4c1086b8856d42c30074ef1e082544a65bad283",
+      "3fe51d95dae4b8c51c0d66559b4c34365057a5502966de335d9727046377ec1d",
+      "f7258b4d03cc080e9e2caf570c36baff0dca835d66316c4a28d0976195f68829",
+      "bf567b7b7dee7640098f4b11fae30d889d59d6aa6905d4ee7ff2e345b62425bd",
+      "d860a823311c90b94d883898f50b3bca2db969d4a3505b2fbd41226ddb004c80",
+      "b5bc1f8731904bbc5674275d3ca84acec59b702c460fc38b5acc1e6e9071f776",
+      "2842ae138defc97135606e1866b4f7146fc1a4ab1db6c77db22bbfb9a8196939",
+      "b4df5c95e77dcf4b0b32e5819e96c2de45e2d928df91ad2abed09f9219d668f2",
+      "ea62e7d11a2d3229de276fd5596f338e5acd6b42b69d688bead75abe013b5e7b",
+      "9a73ff73c5ddfa4ec64a409a437fe9b7bb77f69b16c668c01b206dd548ce65b6",
+      "51b8d34bc56bc041af6c511a90186757e90981dbf1dcd57a1475b045255e82f7",
+      "ac4e23b36b612024383fe6c82177b475261662fea96ccea3e7d54935b00ba166",
+      "6e284026ce9575961bae80f47c324add7b7e196220daf4d5c7ac58cae1e53657",
+      "61bc607dfdc63d53a9c69f3b4ceb157c6ab78bb740e2d6726f40493746233928",
+      "09159033bdc66d343a61a8a3668bf515034ae7576e8d425d70cc3368556db519",
+      "8bae964e5d778b56e9c7dfd6502d189e54be43edf9af5a978e6eaf44490d73f5",
+      "ce7c8fde1a2554293d41aec219dd827c00cebe7b60530738bbb80638ba065a1f",
+      "091275b1324d4e03c8128c7a95b41a60b81aaa19b203518d3968082aa8c36d14",
+      "f3b4c9e94f3160e94ed5d59d42289e627fb9508ce1fb54e59f93993763c690f4",
+      "96da9d381bd7adc0a3e3d7b985320041cabcde022e960f2287ad0abbd43652d4",
+      "5db6b484c630e2982effc09b93e97df71d8b00a1eac78ceb1e4597e75a22cbb2",
+      "ab761e50bcb1eb22d15d454981112c58e58fb7cfe5701f6a1630e6cbaa0de7b8",
+      "262ed4fd04bb20229775b2ab135a19889eb5eb2b6c767d6b9a0a4a3cecf66a93",
+      "de89245f766f8a9e897aa1138dad6e9f6060406e23439b44638a640cd2400b5d",
+      "1044be5529534acb7f422f1ab48f79f30e45d48b95c45e4228016af178968e40",
+      "8d78a470a6fd47102636eafdc19938d4c4c7a647d0b0a3a647e19515d8560070",
+      "a3cbf3de138a9c591874cf50617a6de8eb49c54eb7eb47bf7d3b5ce2845437de",
+      "5b58d188ad85933d594af97fcf14cea0dedbe2a92065a081c0835977ed0adbbd",
+      "75bdca00f1914eb4371f78b255fe3fa14d73ee279ff68dbc994fa47da80c9dd5",
+      "b7a5fd01bbc905e98b8b660a6b3f395946b99102372c10f593906a5d0f094da9",
+      "1053b5533934b366a7e3a7b2cf0051d34f85eaef9a437cda4397fe6686866314",
+      "f221ec26b674965129bf51897ee9b17027b5fbe1c89233773cc80d4ba1e1fb7f",
+      "c3956f30c5bbe8dae4e9fe49fd249ce2dc1688ba81270a64560720134956eac1",
+      "63dcf4c757c5b69cbc8230ffe64210f5e2960ca63732754bcebc34532b7db228",
+      "71b2487747292523cec7649cb5249bc622e036208553fa54c39a1f6d1fba153f",
+      "3a971623b7658c8878415d7c9bbd5c782752bfc1746a773a26be795af8fbcc77",
+      "5aa9b330c3fb567b0abbf7227caaae8a9c520d2699f451adad7aa082c6db2681",
+      "9e1a9cb0b274e91cf18434c3edc4eb49586a71a0653e37cc574c0a21684ad7c0",
+      "24994dc21c738f4eb2427227b9b86fadd684188f051ba5d1a01c80e1ce92a27f",
+      "c998537c5c27cd4b4f46c0a1d503ae7518daf29ab67f67563e6cdcb865988ab3",
+      "87914b035df7943100471a997346475fd7634d52f0ce617ada4cc2f9b44ad1b4",
+      "f3ca99f004dd74c2cd664d8ab1d4765ec01ff739ec43c2e98b3874aa074eab7f",
+      "789b4f30fca4e081354a7904c10beed82e1fc4490083699180e4b73778ec8508",
+      "50d1b2ae7a0f13c3fdb8b93c4d398391b900d63db26284b4917d3d3328bda1d9",
+      "036b300c0ab660377bee2e328fad366f8132fdbde52af41974553041c0918c09",
+      "a6e87afaa6954175a95b42f6df7572b93231a530c7429b5ce5257e5e4521e0de",
+      "c203873cd73b711128412d7cf29bf1dbd15ec1290232b78d300bc7adef70d201",
+      "e60242851b38fb4a1d6f9ebb3c34a1245f34843b7e7a6ac4e80d1f181bc02dae",
+      "dc60af60720ec479d1a958081f39a693ee0767e66a6baf0bd17c9f9409efae33",
+      "ba92066b33554c1e26685d3b76356b4b69274b5c36067f1cf66ba623f09f0faf",
+      "96bdf13694eae773bb5274d47bf12937edf7f4bc9226e27872b926c871881dfd",
+      "18ff002d41925b03ddd830a06ed48d749d8e0dde02e45fef5517c7295aceade6",
+      "62574fdb6fc2aff4db50aecae8c1defab2d11eba5c03ba6f00e8c0cab83e828c",
+      "398e5cb793db0ca38e767fcb99e0c07b516120fe8fdbe5a982652d5e4bdad2cd",
+      "dcb0cbe0051a40204b2d85ee105f54590daade6a07a5324ec59f9a2c0b81b8d8",
+      "61ec7470a8dc69896087f4abaf1c5ac9bc8cb89f70b44f62f165b25098493e47",
+      "1aa27fe1872de60b5b10af317dc034fc5ca5f190c518c4c49c45422bbab04596",
+      "52702b957d85718563a072ccf8d486e1715bd0de5cd52bc0ebada24a3131affb",
+      "68639555fbe74dd54a553fbd741aed3725688ce9e3a9322a50c4ff8742a5437b",
+      "4dc11ee3de6f002d882f115c6e24830ffc10b92efec5b3e430306b7efc80c050",
+      "cfce512c297ea218d3c3f3dbd9eb4783251b678a40e5b074657447952740736a",
+      "41da7e6f209914a9ebe5b1684a3a68908f1f4ea27b45c0c82ca0ea67e9f69095",
+      "e2047b1f5b303256b29f10e30bd8da7648cf71efee48a6f6b06a96c63ba2aeeb",
+      "5781df23263207f9455e115325d995c0c67342985cb1a354df49de414e1bd982",
+      "8eeba34c424381892b0de6dc5b4612c1328ccd7f143f38c113cdf167d7d1f18d",
+      "b48224daf120db5ea19665c01a6cef590cf52c15eaccae84b28570185d165f08",
+      "b587c744db72bf286ae4915cde5b654447510ebb34ef890f43dba4b17885307e",
+      "94262494bfeaa40841c55ade9164d5154d825aa661b14183faa47a60113068d5",
+      "07f0a8f5b0005380446083850bb7b823eceeadcad0854a2f34ade1b3c3aec817",
+      "c78b61cbd8b6144b068a592d5fc7d78566aa1c576ce0a6aee638773b4efaec97",
+      "e97b0bb17dd388b43c4ab6a2811c2818fdcd26887915c34da0392cdfcfd783cd",
+      "90dddd91eca213e4653527a74c96266498750802ba513ac841f593ec5ae5f302",
+      "e32b6f0517bd72b6ddfe6169aad5aee9751ca7fb64f3179b30b9ffed6a02b9ec",
+      "e899d3aad8839862b69062809b828a1a81efe2445afe477323038b8b989a7fa9",
+      "6414f6eb17b473fe5895ad4f8aec39963e62ae793b75d512bc32182d45e35284",
+      "cf19a0221c279c963a1de605cf20f63ab50e935395b49f3e69b0d5e9f38912d8",
+      "6d6e6cbc161ad3684eae598bdd767f2386dcba37714fb4969c7e2d0ff14e70c7",
+      "e493dc8976dd19404b4d1f11e73f2eb8a71575c88b6685c8393d4e92f843a040",
+      "2998692e8caaabdba4e1302b501d0cddf317b72f3d192cbb24327f31916415e4",
+      "fd1a0a30c49d4ddb498967bd6d815b26954b0684d96fcbce3c161f5ad46906df",
+      "e5065936f17e9f294530fa45366772abb9d95e19d7dc29c65993f79f008de2a1",
+      "079df7e295af24cb0b398c63bde5a21e1a1f5ba40ec851d5262e747739c28caf",
+      "d844d541d56e2699584f2ff1487a6bf252f24f9be37909ea6982a7125ea8318c",
+      "dad814a398f942b947f55b00a9391ba4e2815d7bf71083fb31fea5bc27344b7a",
+      "34b3ea9ffcf497fc58885b77d6d1eccc390a1e90f1417572b7db32bc3f990c12",
+      "0e99687a2b3f0365a640154b2f8bda8cbf38c71fefc68d8088b164d703a8f6ac",
+      "5a70e944e8cca46989aa4336350e520b89f633a44b727d9d6a5957ce22d215fe",
+      "760c5c8483e47f6c8f4d57501b667bba0f5d9df242f7da97c56332484d5d1d85",
+      "899c46a06eb70161d21e1a6b03d1ac9e1aa3f7519e0694afa367690be160eb0f",
+      "11145e4657f41c4c704395078175243db5dafa4ef2f6a261f111688e222c6612",
+      "5509aed3b4cc63e5ff24d4d8dfab56b9f94f177d210903264570d3a87ae4b9fb",
+      "cb047b54dadc7285de9b731fc4bddf556929e707f8012c603b739aab5ae71adb",
+      "839b9f926c7207483a694c74d42242e8ab7538c6096a51e497d06910af68c91a",
+      "c1b395497f331035e47a468f378a93b3474d7bc08a2ae0a8c94e0b086743226c",
+      "455a6691423e2df05269c902b0cbc18094e549251061aa82f0038dced0efb920",
+      "58e6b2d60e5db5a8a8082f33c08c67f409d269cc0886d4b9d27dfc429b38786e",
+      "23f09f1c1a3699897519325aa91af259b2a06b2317d78cf7cfe86c26dc24dc7b",
+      "5975fbf6fed417cb0dd57ccd5f3e0bdeb8b4d5e4a2f2ce3c2c94ac70cd415c49",
+      "4cf6c8ec4fa5cd7bbd007050c2c3aa587ce04434776d77ca7e3436df7103d18e",
+      "ff0662f8acdceb0b48194916c2c1ee2b0ca64c0c879f64897d1530ad7f25e2bc",
+      "98361c21a3c50e5911abf8dbd4cc8de2638be845c7449166fb7c604afd706260",
+      "2a264f8e278cbd905b3cb8a502b394134ea49d2679f6ee1d4cc712c44164fc52",
+      "5b6a11a1e08a676cb1d3760d061bee17610e88112af2e0abaf9b8053fa8aa1d5",
+      "62d4d4b62d199d8ca82bf6d33326336edfd6b4bd7576c1f96c2299b9e880c26d",
+      "c58b07ceee251283135cb26e5272c7554dd5cda5d23f91d4ebd5647a185df5de",
+      "11c61606a13c06d5e8d2de9fa44910877f24d5568a0b6efb8e2f67b37d97fbe4",
+      "94753ec68ea608bd0c6b83f55937dcc2a318354607738ef913e0d8251f07a933",
+      "5fc7897bfe2785784073e61e0962a4ea8b7e1e76cbe17da4fd20e4612241bc1d",
+      "2a6c93f291b3807ce23cd10967615ce220957a8d94fd037a315f0fbb72052061",
+      "150ef73e6b9055349e01907b01d839b95e849ff4bab97f7d8bd3bc824f5fd3cd",
+      "778c0f5b4e59891fe9b76ed3edfb5a1ed0d5772b2606bc909b9bced8c0e69c45",
+      "86e5b67e40ac0c0cb356baef86c000968051b54bc2ed313535d38ebcf931de19",
+      "ed82cbb159239e3dfef72e93a2c2789ead24d307262ffd59052847a97e6ca000",
+      "64896d7f922a5620ff3178c75316e32e672f4f4cad29cc4c12470a5b24d89608",
+      "0ffd0f18c97cc4305ac0c73d2afc45fd046810285e7d361d4cc7198265f5f546",
+      "1b137651940aa5842d88e31c984eabf14b421c5cb5bbbf0cd45d792565bd3eae",
+      "6a6b08525216de5054eef4b592e014b2d81ffe857e0346cfb7be51efbb7449a0",
+      "ce787402d7b5def44b3f0034220f4c2f0215514ae4d01f9b25728cb103aad482",
+      "b5f9bc4cfa45632493e2abf13a6d129425e33d155e07b89457b088194ac3b893",
+      "64af7d53ebff9960cc2dbe66ca4237a139c50e100361a1e5fe364db2415de537",
+      "752a3d64f7c0b66b59047498346b0c238dc2b0d6b8b0c5229c61a3d84304a2de",
+      "8fafca3a8fb590188eaa660f76ae8cbdcd779adf4d486a8e0b35cf37b20add1f",
+      "a317fa9ff47f011d618830634870e646fb9c7c20d536c23347e2b226e98411cd",
+      "2646a426bb690a6d31f5c7dea52c0522857a0be367c23b449ee620d58253eaea",
+      "ca7d57e4a4286ce6c9030e129c8832768e33d6a7e83bee19580dbfa2fe74a487",
+      "9f6b154a4377fb8e3c404bb1bb3cf47dfd531a1789ff6d1119950843c21bb33a",
+      "886b9afa1693b061a77f79d1499a5aae25c73184f9646d229c857db55844dae1",
+      "acde76bf73838983d3fa4f0691288b87a31f7b234d1fb367409ba023b93dfb5a",
+      "ebaf003c0065ea5c0ede5902b26197d92ad4e6889cb363358c1946ad94dd5d10",
+      "ca675d4ae44f0dd5534f5d2dea5696d046ca5dac12de79711e5963238e850386",
+      "a0cb4f51a0c855aec2b0683b31aa997ac8fb87936aa587f4b069dab3b739aada",
+      "92c0fb628ea695e385f101943c53cb016f0f12847a99551ccfd833e548c89d7b",
+      "efd0e64a8b2dbd7a0f65f21671ed00dead8096ebe5caac14975023e5b51247d7",
+      "e6cb5a0399ac8d1bfcf2eaa212da32ae434638f145902b3bbc9bbf08e829248e",
+      "4292aabaa27fc86835241325376ec582aa920bada5622cbe534abeede2cce122",
+      "1e55171d5d48d12825fb313b87aac2d8bb50a12a2a064f769f743337b3823f0e",
+      "0a8914580989c82c80560e5efe7d0fb351988e405ddbfa7ae57323d34711dffb",
+      "2ece003938878af7c525007dbaa19a783354398e5d2a819a62daad98da35ee49",
+      "78b801e5802a5f9c38a0a626ac2d53f7f81ecd4e17648b5046b7aa5fe7c3fff6",
+      "1e93170de41b3b0cb79104e50971de0bf0da746d8417642a1666432e1af6a28a",
+      "4ab91ffaf28884582c3a21d10fefa92df49f32d439e85964e0ff2d59b0774479",
+      "579e44fb929621ef9b34479b5e71e0baddcc13e7023988cefa97764db67757f4",
+      "2295cba70e91c6229c032a84bbb95b8cf99749946c1e14cab1ed24d13b73e78d",
+      "b5a4507055219c45c8ba3de50a9a24111a8bd0162ed886f09f0986bc51d635e7",
+      "3e8868dc3210c073dad4450a3aacd8a92d18f6311b1234e079f050c74ec5316f",
+      "8080a68b139827964c9d302b31a6de936e1ad68739305cf1dd940ec888d015c3",
+      "78423bd364ccf32292a6ba708a2f989264c21483b97bf2c256ce2ee91b0213c8",
+      "3330c18aa8743245507c81d76c01345bb60c20a10e713e162d5ae7cae0dbfdd8",
+      "aced34a90359ae3fbc4bd4be1999f0571e16b14c7e74e1e7a0788baddc5fdfe8",
+      "5f9c16975e26218e6971c2f38032514ad8059efd533ecf58db7a0d33dd4c2673",
+      "fe0737a8b25d1f5c2be91f5fc3f67382d16a1b232260d204061e8902a7cdddbc",
+      "38d8e63ff1b49bcba24e8696f4fb18b21c88fabd0ab0e5d41699b805bafb8632",
+      "341f635f21c9f15800d6c0cf20ae60f580fc958eb3d4e4c7f0691bfdb70093b9",
+      "82d516e3c110c68888d75eff563a2cfd7ffebcf3a1460c6be6fed162f45384bb",
+      "616e41a4d3e33a5157dec746b56e5c0f66a207d10528a846e140d705282a6ed7",
+      "bbc2564b6faa56f5bd2c37c925f0e448382c92019b7fc8c7c6be0cde58fe6559",
+      "356a260b44d6e4a5d0d8f58e0c3cd7bfe5b6e67828cc09a7e19cef0432e76553",
+      "79098158dbf3c889d017bb54881ec8f38da1e0fc10888c4ceb7b60aa91563859",
+      "03b192294e2aae590eb07a734b83cb213dc3d4d9ac539bb014677330bd1d3e24",
+      "31911a37529826d3058c37d25943eed3481a4374822d0552fb843a58b38cfcf0",
+      "c2f075e5386a56042d9dbf0e97d7d2e9d626f68908815569d80901f893eef346",
+      "8075a815ff6c62459970e0f14510a38df305806878d1e4d2e671ab0d3960b72c",
+      "a8e5eb04c5a6a0273e97f26de256183ec92f513ebed36a360c82bfd8ed32a761",
+      "9cb66c2c1d4a2d1ca03483a183947cad1bd44b51c07f4eec9156c3984c13af5b",
+      "5b21d2eeaab7426cfdca834da6f5daf2bc87c5c36364f890c17c0e5209a98353",
+      "92679b93f34fecfa10e9da98bf3594ea48427fbd5ea5fa498fe8438bb6728c1c",
+      "ea6b574d9c6a0a527aa53962f540ea65f8bf97f6d4ca193caec58b59abda21b3",
+      "70bf5712435ec4cfe9d08bdf80d78918731f51858cc06d345e84af152ec081ae",
+      "9f3b2e965890bc7dcf602787d0bc4ea5c4613a505a92720ff35cbc11474065b3",
+      "387c2698f408ab3d2061ab7a9ca1c2c5fddb2de72cda7c797f0e55612d79c88e",
+      "449515a9ccb94fa1e803c218c122210d14eb9c3f4fc8682fc5cc96e83335fdcb",
+      "c29ed3e0c361918d6ba4986d239b12ace1ff174e84ea0ee406aac0eda070c52d",
+      "4861ca2886d9e17a0a1295626faf495f7f9ae13e7fecd4b282452ff0910d1794",
+      "a1e789646673f7d98731491c8ebaca41cb7c17fd1c2607dd6ed504e555fa6b9f",
+      "38dca3dca038efca4a3957d1ee02b1bc56d28eba989c2b35267e928fd7f7a3c4",
+      "8b6495e220bfd7067bc3bd9620c17dc66e0e1c63843833f3897e066f6867b316",
+      "ec8e4060f592cf6198dc7f1af459e9e5037fb42eeaf71a460c58bcf6b9e83b2d",
+      "7bbc8c5f97e00b8c59cd97e7d480a614ffaa35b124c0a4fdbf7917f600087bd9",
+      "33ca354b3339fb3a888b45794e7b328107f9644c4e91eff0192ff4a955220f1f",
+      "f2e8d4a0747b125f6a15d468fddd83626c397e53dd30024e5c7bf444fe21b062",
+      "ced4015098adda4b2d0524733330772b43d693c5214e380f472d2a8a53f1fb99",
+      "4e7aac011407adb3b976943cd5f13590d80d8053ed9335d61ad67c26c7a57be5",
+      "e2685de838b142557819e04fd33f642e9f3349064a5908cd92a8f10fd46a270e",
+      "ddbae2a57e9742266e328aeb9b92b6ce7cfdb33afa79a4076a98b6709d56fb50",
+      "5e61cc578e6fc49b61911a8abc7b3c445767076fd45333fa1420c040fd141350",
+      "42ee8d3a8144db07c8e6677461dc1f9cee68780c28e33dc9fb0ad633912e06bf",
+      "e4a9434b65dbcdb6ed167fe1e6236ce211ac14c1052658af7342fcf68c477ec9",
+      "20d071ddeb4dae000632e7ac2137b756f5add09185d15aec796f4202be243ca8",
+      "2149dced2068b5319c753cc9c0901880ffc98b85fd50c17484705ce551b479e6",
+      "9c5f86f2ae5e2cecbee0cf8778732c596b9ee1bf072af9a3ee540e982545a603",
+      "bc95794539334529fdd4b70ba4a7cee455f0ed27417ba9c0bb12ba8a096cd221",
+      "9fff13fdcd43ad7a41f9f3b6b7c731b59c4dda05f3a1d252bd02d4aabf20e9be",
+      "e332832c7dca47188220a3498fc26b83b5537610e719016bd59ace48eea0c6cc",
+      "50996c28f8c321abfe8bc3c2b12e05fb0867ad7f12140d1165f647316680abcf",
+      "f739dc51dbb3bafe3e9d5e64c91ad2b2f93b7759787fca021e2766b94444db0c",
+      "4060ae0d8e728c9a2ebfeb00e4ac8838a8f190f6a9b267dffd1afe5a305c6992",
+      "61e4c0023311b10b478da501ea77f4559ac440706204c7f89c3e6a9b3d51e681",
+      "8bd1237332f64fa91f9acbb3e369d9be6d5606fd44371738e0c2613c02305b32",
+      "73d872bb701712e4e29ede9e4be5aca84b0f6e6325c3fcf1d0808c78be42b6ae",
+      "ccaae61bc50fd19f99153cc8d0b6da17979aca2f15c83871262fc7644faa5ce5",
+      "c5b2e2dcf3f589c0e1bb64d35ace8d65e2c787cfbfbd1eea1251ec44e465e081",
+      "63aeb0316f58ffbce7cfe7b053e24db87a214ab7533afea71c3a55a3486a76e7",
+      "3760a32ab2059ae6ca9bd1946a7f46a9d7d59e04ac1f6fc4e833d4788c7838e2",
+      "c51e236b5e9fb5cb649fc90654df0ae94e9ca97d2ce6d134a8d89fcb9fc4b3aa",
+      "ad23c708b6e39de5d5c42f14483e502bf1e6a95f73ed9513a9c67be9c754280d",
+      "622d887bea83d7359b5479eab0bcc12b5894dd40abb0ae1f531697ed3e0b355c",
+      "e1aa1cbba610a2f3220e3808f8c7888e298fb2f42f37c3b69954d6a604b657df",
+      "370d9add922ee113f3757df9fdac53536a2bf5e4994d0f1df02ca2f16066f2d8",
+      "0c677e1426fa309cb2b56a229100d06ba9d202afc67e117eb1fafab6ebff21d8",
+      "b6ec8a875933119ef14cf28a79e7558b3b1b1c6245646f0d6ea16aca43fdac45",
+      "8b668ef29729e94725d89d57346a688c6bfda2c387221c20a43affcd83621fdf",
+      "58a121456d2dc8a20241779b1b5f83fb8eab470775d5dc3c96a0623956f2dee9",
+      "902f5072594cef7eb7ddf2d83be3f2c3bf78d63271c52076c0df70c5fde28439",
+      "c04ecda52fd074d5967465334e60f658d519b5238cbeaf1143cc011a2ff2dc58",
+      "8330857598f039dfb209dccba2c8122d874371cb90b4dc1786d67223f2bda1b2",
+      "0272f1d54f0af3f44437525d88661b3692b9305ec040d2e48d8822920f4908f2",
+      "d42faf89614fd9d20317a4d7e741bafb7b8bafd2d8cef7078744844dda6118f1",
+      "3099fc30b84c33de00d8d01fcd9b1869f73933ddddad244cb4b18b4252ea85b9",
+      "10732902b28f279bf9d969cca5282e88802067ce9d05665f16db544fa39a1654",
+      "29f66a509eac660b3a9e40c3536c8a814c58e2b55abb999fa45eb51dce5aad79",
+      "aa5575e4daac3950d54e526e7cdfc4349636e1345e28aaa3d9ad228ae2a5aad3",
+      "d4be61a1352a83d3368fe7cf0a63fdd917bca4ae21c653803ac9d6ab964ff60a",
+      "89d091d6bf196db8340fecd0e43dd3d8e4c139e83242ef39bb9a5659affc2b65",
+      "63ec380c496836c00a321c378e29f34f38d502c3dd2fd9278f811161d0d5604c",
+      "6b631884184f73b636eaa3c344c2a6efcdad4a1d3126c1c2c992b5a5fc80829a",
+      "a35fe178ff26ddfdc6107e675805474b537e5a144d8d791d213a7302dca8c674",
+      "1268621fce70319f507e66dd14fcf29701b126ee8da0d62bfcbe659e7191e2e7",
+      "ecf35f9c44965dc79d4515653623f1e1ae7e58617b9f3ba38de24f612d0e5b5d",
+      "3987545e05a41dd8db3ac3da25fbbfd54e050c19277095146da09c557ffd35a9",
+      "b35287c4be870d1e2eff39fb3b0dfcac1278c054bcc1c21a8cebea536e09e0b9",
+      "75b4e82aef3205ae654f3fd7566726bf89193ff48fe41e2720a76e8790f6d121",
+      "0652d7cb612c0ead8e6e9b6ccf96f4d5e2a06f13189a7066c11a6376823186a2",
+      "2c904d1e8801e24396b5d25d47071fc79d25fba58b963483c86fa0d5837d74b1",
+      "cdd39051ce271bb7e67972c726866ed9d87520a7f982189f423ba0db6d9becda",
+      "0e40776508f2d6dcf4038eb8d55529b4ef2f05cbdc5f6d6aa416f58f3dc71ef4",
+      "52e4f8cb2146427e3de5b14bb653d3b2998adc3c443928941112f04c9d772f86",
+      "e7a0766363609f0fbbfffd3a57136709f48704d0083c0e95dafc84cf1fbe8214",
+      "e11596c7387693f1df6b52c8c73fd910a1a2a8d346b206c2c3c7217235ddb686",
+      "5ae5869280e67fd7497e49f3cb398b958e88787bb7b72868783ea1474402f21b",
+      "cb7add09cae84a51c3d28e48557083549ef19394539b0de6b09553c445f66928",
+      "c867343b5551beb4c9b0565b7c7d22d4cadf044d55a2e101c31d8c284593c833",
+      "1bd3b24660e9e20a66fa4b3c5632075c59fe8914cf6dc1b655fb9b7b1c95d5ed",
+      "c0feeeee3f51c6b27fadb7e11893028b838f2bfb64ad238464506373b6b56039",
+      "cb74affe172ae46def0576996f1456f2bfe548319c2ff549c2b117a8793c3303",
+      "7da33e2cbad744caf552b56819e63481b291f9b49944211eb2c34bfcd23130af",
+      "5e184a8cd71d366188f12e87a67d33c50169da95b3cb531be0c7e7d017393e43",
+      "0a875f31d85203fb0495fa153905f7cd55a538e97a103dc406e065d5164bafdf",
+      "0f872154d60a35534038043e795fecd577ac858954c70d42e7ca556f8d42dc0e",
+      "b6a5d6355b6f72396a6c16ec93004d613c79ea6567b4862acb608f6a893b89a9",
+      "824fed4de4f10c9e0090c7b77e3a1fc52aca4e01e34666206f210673124d48e6",
+      "ec85d6aad314a784826a4f94b0ecdadf20c629cad6c8817933fce712f6042b40",
+      "420beaabe69305ff6ef045a5f757b59933c32ea70d6be6cc0c65f9073270d6ef",
+      "e12965c5ea9496d7363d6509e4805bc2b6330d0e01c40394c2c23b924b1e5156",
+      "53941c5c4a5f934468b68acc27d66b5959febe469c9cb7ae5f6cbbd8858dc00d",
+      "d662be737fff1cac9ede78ff73a4b9f1ad7dd8c098224a9c52c4e7a1c682cae7",
+      "60b73140a3ebf2314470cf7915a23c40d43049e600c131e7b62be2b4dd2f6900",
+      "e880d57907565547eda0624858f6b736fc56a20f65dd8125abb9b87b4f72da78",
+      "e1e9519482b5892dd653f81ed76184db133baf8a34fea599a37aa87c0278ef7c",
+      "00c85b56986defdab01362c32dcc8cd101591ba4c289d88457a57137ca20b92d",
+      "9217659d72d03f0ac71b2f384c758d812f5320575f6284b79ff8c2f6a9112848",
+      "10aa5217e8a12e17e9d7e4254ffcd4db28f8df22a2f5fb889365d9b01c31f12c",
+      "f0c535d1156c25c3493c3a4c471710e79e6395cb4f789ee0b6da63eedc21bad7",
+      "01473de6897381b3178009766c5dcd32f365ed08ccfe1bd53ac35e4fe994463b",
+      "822a51eb199660f196d06003766bba5707b9661da3a8f17106155aaebff28e46",
+      "3de94372fffd3ccd50d50ae734ff6176774d5d8e29fd678884562921734a6389",
+      "431ccdcd5091ea776409ad8374645ec3e647980941aa6c5b97b870b0e644673d",
+      "ce0c18b2212de131d5cc538e6ab81a776f64c38f835412b948b2a52608ddf94a",
+      "2f1e5b1abbb989c49e95d9d9583829d689c281652a8fa78f5458a74cc3aa2685",
+      "3335511d0c38ef900a7e50f1d87ef6ca118b7093e7d0b0babd35eb3a959012bd",
+      "47828d5d1ce62b4ee2cdb0bf12c39373bd932ce6f6d0aa37e08baea37c83682c",
+      "71e898cd8d87abe6eebe9f5beaac9164e7ae55d1219675f26eee1bcc438c24aa",
+      "dfd9ae954f7c7142034f849ae485447d7fa9415f7980b20c16cff7b5278870f0",
+      "91701e4023908fc41b5ff59bd097fadddf088e5ca48f4e6c42cf1f5ef5e8e7c4",
+      "4f987ae836f8866ba30b11150736c28309f9a1146487f8e7d101770d4de9dcaa",
+      "523e2071b58513235e4ea60e7de665b13fd44093be068080cd195b1de87fe258",
+      "b6fb2ca83036e56f30e762c40c19f48fc8c7ba40beef88b88e9d30a630ea3de8",
+      "845a5af44450f120f65aad234e2b9a2d13b13327311bfd1e55dbe946b28d71d1",
+      "227dc4bde7f5699766b433b365e4b5c557c0cc64e3f2a3b0eb091ee9aad472e0",
+      "fefc6aea190a179b8de5447022e97fd3a9c36eaed946332645a065dd16db8d7d",
+      "ff537c729502f0a0970f2101b7fd2517fa2c5716cc21d8dbe316a61f2c103aa3",
+      "872e4b66cebacf1bf0436223e1c7a2a91c9c4add3211412f8ed671fbb373eb4c",
+      "b5fe684487872a109fb2bff06db70d8b13b0ae0c031430c7ddb3744a54645baa",
+      "886629cea5911b4fc7aaa620eb30ba0111ded39a0e7cfec416a403453f66a17d",
+      "8da88b172cc22598ceb6c55d143824eee0a8b5f5592f59f89fdaf9f9877e76c0",
+      "dfc5ac1a8040f09f3de98c6e55122fe79ba9a2d8cb1c85221179473a48223fbe",
+      "e13a8e3d20a6a79e477714909f8809b3af65a56e5476678a34880c7716713ae8",
+      "43b9bb540fd57fc00febf48e5f9e4202ab1cb1a30e939d30dc43b21aebf7e421",
+      "3bff65c155a6c4563fdd02f868e05812387acb38730d0003d2e7ab920399a504",
+      "1f5aca97f0ac05aae5fd932fc62e7a71298fcc60b21620c2f245d723f3265817",
+      "7efdbc3354d3d7030e6cffcdbc587c6974f2eb73022a7a9f988b30678f59dd7a",
+      "82106d0b941f7611af487bd53827cb54628b64a532e137ae0b152ec36701a9e6",
+      "899cde70f04794b7383b7d010c044493a894482ae6fa09d059198034809cba1c",
+      "e26c2310dcc79dcd63ad64907562cf1ce14d8b9bcacae81181db721d138f3809",
+      "f9cff7b15c2e5e52a7a94cb4b496d2653011618849b62b535ae562f0d8ffc45b",
+      "f3131a7dd4d5c6e8b17a790fcd74eebc74a507bdc29a9ec79e97998fb06436c1",
+      "7611b6bc41ecfe3b747e85254c17f21c9dd90c8e662d5cbab2cdf47e9488acf9",
+      "ef19e87fc36418d939426c38c5d20612b2131d1b9e638cc2eb0f37e80575f640",
+      "1b945d3ff03d96767c59376b5e4877dd569ff47a0d83e2b4b377f5c7de6e499e",
+      "a344748c1e1bfaac03a7a9f3f704868b47ffb61f996891e345aa67b83204a131",
+      "592cb287de6e3f6087e45586056190af73d6277735f2af20f1b85054bc81faab",
+      "2e9367fe509e4249700ba3c80a550dc3c493cc788551588068df8f1ce98ffc39",
+      "d4adc136aa1cfe666d5b925fee31810eeb1e10c6d766a666769feae19165ee0a",
+      "3e3e59b66a1a82c5ab8309810c1619930a3f2ae75ebbdbac7cb3a6e9395bfd32",
+      "b4b9893a6914919c15a0a48ec7adb978c9d04fd87390b4d2e46295abbcd1630e",
+      "fc0d871dfa59f53752c20d9a68890e7455f14cf4affe4aa67dc6fec0502fb2f1",
+      "99365b262a6e15ea27fec451df100e65c9d8a8ae3eb90b9f41b113e06ddcf9e0",
+      "411a0a9a2f53b86e9eb6b61cae9e7fd0d9e1006c0fdf14eb7ffc48230798a1f4",
+      "16f67d28469f173d1474a6d1f04d56177b57991e9a730f1d5f9e64e5ec1d101a",
+      "aed64cbc8a4c62057642eda93c7380b75a3d1911260f2bc677c3752867bb205c",
+      "d172c0ebec51f7d4484290755fcdc6da5b85a2dde29ca1b34d7f99808734929a",
+      "417b6807745bc98c22ba9feb9bab1c09a9f7f1704d7884121efb39240f58eb1e",
+      "e4c5705a3d583c6edc77ed2482b5d8085b4d53047176e22e344d87ffa5051a84",
+      "b1341d0311c58476caa2d4d5b1596557b900431532b9a915f945b3df8196cadf",
+      "0d975f8d1f52ac04fec70516b06c399bdd1de23312a7f63544c5378a049e5392",
+      "1aaf51bbd6faef9be0db393d7dfd0569f4c1b8940e6e007c3422a9bd2817e048",
+      "fb5fe792dc7ba775a31db8add5445fac6d765df23389680e47e8c373f6b70598",
+      "973e6ca6d7005a7ed16834bc9a223c07d71f400697207b8a6a8c6afdb346c261",
+      "53b201731a2fa545fdd6629f1312767943417a374b27b5bb2b5162f87aaafa49",
+      "bf1d1ea4d58492050fa263a98886f5059d8fa44d185be92a67b87d4503d1ed0b",
+      "f1b3f496ab33a43a390f60017cc6b0ea522e5f6b703e382d5d82cf41a6b8dc80",
+      "6154defa348183dc9eccf2c81f71b969e5c5c3b8c79c6b8bc9a831b072c735cd",
+      "242404caa6a9eee7dfb4bf86b96885c7c84c643de56cd60d7cad24fa891bd054",
+      "28faa032349800588d6903e57125e58d11c21dfaceec0654e67c8461c4be8ba0",
+      "859ce2a0e6ac10318a949269aad4785f3ca1f9e4a6224da76e0276d6c2cc7d6e",
+      "6628d825c0b62f3225282bf9b9ffbc7c1345d1f43a4155f663a4698d8fdca90e",
+      "dc6e69ca9f19758232270f69d9ae46cf1c7fc9ce5045978212a544664dada60f",
+      "6dcbff1938c0a0732e2650c5b154eca646f5ea4efcfa70b61d0b43b017b2da57",
+      "41df27ef037df44d965363e25feacfbe51f72a450a559a7cd392fdaf703943fc",
+      "93401d69c2d81ebde85c0f145c3489af0c13d8ffcd2e82b1ede9261d20db2fb0",
+      "2e6331e40262af5025816d904d5c0f91ca2c692b4742c69d6f7b815cbaf12cfd",
+      "1677a7f3687f0809058054fad6344517dbd80aeb64058344d1c7ddee74c14bac",
+      "e3d4526747f87e68abd456c582d98bff775408bcc8777aa06e73f38622ae4410",
+      "171323c6bd3a2ffa0fd987e7660f8ebde6450a458065f69575c01b4168024d72",
+      "16d49358b48829866b4e585c3e49d2f07ea1cf6b0f2de879082915769fcab54e",
+      "839a6c5278a65f1f8eabb82a386d368f5b4f8bc29b21569af5dec5281941af1c",
+      "b30d914b2b508f2169c3496a460776dc1ccde6fd6dc36b80501a78ded4f90bc2",
+      "47088be1c21ce727c73f7d7639b326c78cead3e0f010b230780c117dea775155",
+      "319c2c43e26dec4a787f0874f3ff70ffd7fec23ba884da0054d7e8156d60e961",
+      "2a87f8d4d2b895650aeed8105ead4935d17eb7d17816db4b3ab419ee0bb0e784",
+      "052810786439a599e272e3075b74afff3125f72d53d5cf21482cd4154e146793",
+      "621ca63611590f8660296fffb5777b85d18948c7ef76915d82b443dc6c350aef",
+      "7759670a7f1fb86d222d9bebb2c91f1cb17df1c42607517e8d5999755cccd49f",
+      "35f2b95bd91c28a52bf4a9b100d62e35e9ca6caa3ffdbc56b3ad29ec2a068589",
+      "4e46e3064e869bd931ba8e31742f69dfb3296c848b4e739bb9bd2d6bb7177093",
+      "0ff8de70f7519d88f13a1698807dc0fb38a0098d9f7478a30bb00759bdc6e6c4",
+      "91e8c7d7107ce92b381704ec3d1d9f3bc1fd7daf81537990dd2fdec0282d3e01",
+      "3ccd2b78dd27666950fbf6b42bb74f5e793fcb8aa5f4fb54167edf41fdbfe210",
+      "7531471233f2a225bc9eb13ef52010f812969feb393945fd9d8fe0c7d681c152",
+      "26f5eeae2d8a2385cbfb81ce11e4f8f168394326df27bdd98daa6520148e4d70",
+      "8d4ceb4fbd8f63583ec8b8b715a39ecdd0b8cb8a2713b32ad090558bfc8a8a24",
+      "7d62b9e4d4cc1855bfe89d7fea6ce8d35b4d88f0f07ee4b91df7e332ed3840e3",
+      "f0415de1b86828d51b82ed2832a5292f5846de4c62b0794c893a683a86efb5bb",
+      "4fb16e40bd590f09b46d27dc0279326e82f8f9fce9f8158df1bb2649da88a3a1",
+      "b3e9ed909766e1d77f9e86b950a6ec1076d6498bf4bd4efce51da0129ec97382",
+      "64e769c1eed3b4acf17fb97230416e34a745a597a64aa6407ddfe7eac72570a8",
+      "5cf578c904c5d44a56ed4e1af381cb6d577f65990fd5603fea27c20072d2453c",
+      "a27bacc54fc62873fbc692e11f6ed5670ee33f7533db90eb070ef3b752c03529",
+      "10fd0b0451b798dd8f31e1dfb17718bd7377efd21771ebf2e17df1984fda5727",
+      "3f22578bd485767c1eef93968ed27ecffdb282150b1b4546f02911e3ae71d7ed",
+      "66ef11c0cf662b34851e219755dfca56a9f95dbab26c18ec18bd3b1bf1d03913",
+      "d36dd10ad307b282faf310aa65774c0e7d3b859359c958b9dc32c7f6b85e1ca8",
+      "6f6f2402cb0dabd327ee356a6b713c3e612867d1128671d524706f88499a3447",
+      "790253ea22a9b7dabfc259b424ec3da71db2ac093f3944cc06d0972630a18c27",
+      "e50b80227b410707a0a2d80e44afa8401c8edb40de0b5f4530c969a4366448b5",
+      "8e022f9ea0ea81b779054dbb84b5edddccad0394109b56ec0f713e08942f814e",
+      "1a3bb71d78d7ab2523e408f1f69e1b1c08db7891890e08a7214127ccf87a6b3d",
+      "895f4fb3f1dc003083bf4cdfa4cead11d2f0c1749b64664756ee740cfd440c36",
+      "e3c80f32a9cad60b6e9be4a35c6551e9ba1cf2c8496c311bfb47491bd43cb98e",
+      "8c250528ddb321763b91da71c820d47b1675f68626820a47663f6ef106e77aae",
+      "fbd3f8986f48678e88659424a30dd7a5b72f7ca66314998e89168cedd024c2f2",
+      "360527a418a7fcbdf47b1ef4d9244d5ff1d80ffe04932166defeadf83ed8a947",
+      "4ede0b10d2abb5231fef6e6c05c7034a3f58d6a30a398252e6f2d2bfc70b1e8e",
+      "a82deebcc7eb0dd52e7a5dff0cb3f930c997f055df2fb5ab73b8300a59b54e64",
+      "6adb1379013a259c7bb778defc0626cfee606a0378d418c9a9d80785c8c61649",
+      "ab55b72e7042ff49370fd53d643881ec5d54701dc026549e49c2ff50905eeb31",
+      "7284fe277942658426b9e068b282e52934374bc7a1d4550604241b786c90ebf1",
+      "fcdccd7a2ec521c4198b4e5b764c283ef2e8654a53a4839491c5cf4b45ab4f6d",
+      "92a81630b14b9b0c576e3718cad3499c6cabb7ca31c4c82752cd7beb33498a12",
+      "c4e3a8d2686a80c8dc02fddb7afe87d322b37b9997d59d92b3817e37dcc2fa6f",
+      "d7ae62e72258113f4881c10f047c0e93cedbfd975b3d0e362add91ec1cb51b86",
+      "55535aaf3f8412f80cc22e36f80d6ac7d855cc34e0b466183b00966536119e2f",
+      "37bc8992167643f131b42c51b261e1e0a80785d1e6d47d489644492ef8c2cfa8",
+      "fe0f23ec50b9a0fbf13ca10a4dd8a4ac40df30aa3b28b78b036b0d3935bea799",
+      "f95c920a2baa5a2dd1522a64b86d851e3ba2e38961dd4c9ceaecbc25ec165871",
+      "7d1f05d814043a05b5ed96670e136ec48209c3d0c39930fdab7c8f43d668fb37",
+      "f8742bd0b2b8560711c10b639b673a6d4244fd6a82a360e632dd1713bfb4f1fd",
+      "d56526f6641e4d7063afde75a16c73d9aeea85254160e05e47ade2a7f64d33e3",
+      "107aeb825afe4e48e090279899bd8a2c3caf26ccda453311e7c8a3d8c91b5a0d",
+      "5a71c3f382e50caa3b279c40cf506c3bd3cd545a88fd7c9d57187527ab82cafa",
+      "8222d829994e33112e263f0c6e8c695dfac07bb60200febf5c5b31a4e29af375",
+      "c136f4d2fd904616981e47fc7c964b15f5011ec808158734f02e40c589f3bf8f",
+      "8b0ea4ef781154b444c48720c3f439bcd460544c0031f7b40960c59dfe077ee7",
+      "1b1fec41e344da210be899b30fb4cb47f131c203707433c13b349b9847e6d69f",
+      "4422548550ac3f1ce46cca2b2a889ae829c8b95d698250cf5491c3a1d5c12879",
+      "0324b7a0604f637cbbcaad89965b8918affc4f7920a78b7defbcfb6b27ae59e3",
+      "9ddda6b509f40fbe9e58fe7a87698ae9d136db8a7b2b248275edf6f2f6a102f7",
+      "5e0537433f92e8a19e790b0812934f478fba6b73ab123c311496c87e0b01f500",
+      "07227098bca1d050be703861a5ea6835be09dfdf668e96c1681153ca40b67272"
     ],
-    "pending": [],
+    "pending": [
+      {
+        "message_id": "4060ae0d8e728c9a2ebfeb00e4ac8838a8f190f6a9b267dffd1afe5a305c6992",
+        "posted_at": "2026-12-13T12:57:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "8bd1237332f64fa91f9acbb3e369d9be6d5606fd44371738e0c2613c02305b32",
+        "posted_at": "2026-12-13T12:59:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "ccaae61bc50fd19f99153cc8d0b6da17979aca2f15c83871262fc7644faa5ce5",
+        "posted_at": "2026-12-13T13:17:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "63aeb0316f58ffbce7cfe7b053e24db87a214ab7533afea71c3a55a3486a76e7",
+        "posted_at": "2026-12-13T13:26:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "3760a32ab2059ae6ca9bd1946a7f46a9d7d59e04ac1f6fc4e833d4788c7838e2",
+        "posted_at": "2026-12-13T14:00:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "ad23c708b6e39de5d5c42f14483e502bf1e6a95f73ed9513a9c67be9c754280d",
+        "posted_at": "2026-12-13T14:21:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "e1aa1cbba610a2f3220e3808f8c7888e298fb2f42f37c3b69954d6a604b657df",
+        "posted_at": "2026-12-13T14:27:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "0c677e1426fa309cb2b56a229100d06ba9d202afc67e117eb1fafab6ebff21d8",
+        "posted_at": "2026-12-13T14:29:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "8b668ef29729e94725d89d57346a688c6bfda2c387221c20a43affcd83621fdf",
+        "posted_at": "2026-12-13T14:29:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "58a121456d2dc8a20241779b1b5f83fb8eab470775d5dc3c96a0623956f2dee9",
+        "posted_at": "2026-12-13T14:53:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "902f5072594cef7eb7ddf2d83be3f2c3bf78d63271c52076c0df70c5fde28439",
+        "posted_at": "2026-12-13T14:54:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "8330857598f039dfb209dccba2c8122d874371cb90b4dc1786d67223f2bda1b2",
+        "posted_at": "2026-12-13T14:55:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "d42faf89614fd9d20317a4d7e741bafb7b8bafd2d8cef7078744844dda6118f1",
+        "posted_at": "2026-12-13T15:04:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "3099fc30b84c33de00d8d01fcd9b1869f73933ddddad244cb4b18b4252ea85b9",
+        "posted_at": "2026-12-13T15:13:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "10732902b28f279bf9d969cca5282e88802067ce9d05665f16db544fa39a1654",
+        "posted_at": "2026-12-13T15:23:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "aa5575e4daac3950d54e526e7cdfc4349636e1345e28aaa3d9ad228ae2a5aad3",
+        "posted_at": "2026-12-13T15:56:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "d4be61a1352a83d3368fe7cf0a63fdd917bca4ae21c653803ac9d6ab964ff60a",
+        "posted_at": "2026-12-13T15:59:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "63ec380c496836c00a321c378e29f34f38d502c3dd2fd9278f811161d0d5604c",
+        "posted_at": "2026-12-13T15:59:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "6b631884184f73b636eaa3c344c2a6efcdad4a1d3126c1c2c992b5a5fc80829a",
+        "posted_at": "2026-12-13T16:41:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "1268621fce70319f507e66dd14fcf29701b126ee8da0d62bfcbe659e7191e2e7",
+        "posted_at": "2026-12-13T16:41:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "ecf35f9c44965dc79d4515653623f1e1ae7e58617b9f3ba38de24f612d0e5b5d",
+        "posted_at": "2026-12-13T16:46:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "3987545e05a41dd8db3ac3da25fbbfd54e050c19277095146da09c557ffd35a9",
+        "posted_at": "2026-12-13T16:46:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "b35287c4be870d1e2eff39fb3b0dfcac1278c054bcc1c21a8cebea536e09e0b9",
+        "posted_at": "2026-12-13T16:59:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "0652d7cb612c0ead8e6e9b6ccf96f4d5e2a06f13189a7066c11a6376823186a2",
+        "posted_at": "2026-12-13T17:24:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "cdd39051ce271bb7e67972c726866ed9d87520a7f982189f423ba0db6d9becda",
+        "posted_at": "2026-12-13T17:24:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "0e40776508f2d6dcf4038eb8d55529b4ef2f05cbdc5f6d6aa416f58f3dc71ef4",
+        "posted_at": "2026-12-13T17:34:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "52e4f8cb2146427e3de5b14bb653d3b2998adc3c443928941112f04c9d772f86",
+        "posted_at": "2026-12-13T18:02:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "e7a0766363609f0fbbfffd3a57136709f48704d0083c0e95dafc84cf1fbe8214",
+        "posted_at": "2026-12-13T18:04:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "e11596c7387693f1df6b52c8c73fd910a1a2a8d346b206c2c3c7217235ddb686",
+        "posted_at": "2026-12-13T18:04:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "5ae5869280e67fd7497e49f3cb398b958e88787bb7b72868783ea1474402f21b",
+        "posted_at": "2026-12-13T18:14:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "c867343b5551beb4c9b0565b7c7d22d4cadf044d55a2e101c31d8c284593c833",
+        "posted_at": "2026-12-13T18:20:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "1bd3b24660e9e20a66fa4b3c5632075c59fe8914cf6dc1b655fb9b7b1c95d5ed",
+        "posted_at": "2026-12-13T18:20:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "c0feeeee3f51c6b27fadb7e11893028b838f2bfb64ad238464506373b6b56039",
+        "posted_at": "2026-12-13T18:21:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "7da33e2cbad744caf552b56819e63481b291f9b49944211eb2c34bfcd23130af",
+        "posted_at": "2026-12-13T18:23:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "0a875f31d85203fb0495fa153905f7cd55a538e97a103dc406e065d5164bafdf",
+        "posted_at": "2026-12-13T18:27:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "b6a5d6355b6f72396a6c16ec93004d613c79ea6567b4862acb608f6a893b89a9",
+        "posted_at": "2026-12-13T18:30:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "824fed4de4f10c9e0090c7b77e3a1fc52aca4e01e34666206f210673124d48e6",
+        "posted_at": "2026-12-13T19:16:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "420beaabe69305ff6ef045a5f757b59933c32ea70d6be6cc0c65f9073270d6ef",
+        "posted_at": "2026-12-13T19:19:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "53941c5c4a5f934468b68acc27d66b5959febe469c9cb7ae5f6cbbd8858dc00d",
+        "posted_at": "2026-12-13T19:25:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "60b73140a3ebf2314470cf7915a23c40d43049e600c131e7b62be2b4dd2f6900",
+        "posted_at": "2026-12-13T19:50:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "e880d57907565547eda0624858f6b736fc56a20f65dd8125abb9b87b4f72da78",
+        "posted_at": "2026-12-13T20:12:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "e1e9519482b5892dd653f81ed76184db133baf8a34fea599a37aa87c0278ef7c",
+        "posted_at": "2026-12-13T20:13:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "9217659d72d03f0ac71b2f384c758d812f5320575f6284b79ff8c2f6a9112848",
+        "posted_at": "2026-12-13T20:19:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "f0c535d1156c25c3493c3a4c471710e79e6395cb4f789ee0b6da63eedc21bad7",
+        "posted_at": "2026-12-13T20:19:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "822a51eb199660f196d06003766bba5707b9661da3a8f17106155aaebff28e46",
+        "posted_at": "2026-12-13T20:21:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "431ccdcd5091ea776409ad8374645ec3e647980941aa6c5b97b870b0e644673d",
+        "posted_at": "2026-12-13T20:29:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "ce0c18b2212de131d5cc538e6ab81a776f64c38f835412b948b2a52608ddf94a",
+        "posted_at": "2026-12-13T20:30:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "2f1e5b1abbb989c49e95d9d9583829d689c281652a8fa78f5458a74cc3aa2685",
+        "posted_at": "2026-12-13T20:38:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "47828d5d1ce62b4ee2cdb0bf12c39373bd932ce6f6d0aa37e08baea37c83682c",
+        "posted_at": "2026-12-13T20:41:00+09:00",
+        "urls": [
+          "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm="
+        ]
+      },
+      {
+        "message_id": "71e898cd8d87abe6eebe9f5beaac9164e7ae55d1219675f26eee1bcc438c24aa",
+        "posted_at": "2026-12-13T20:41:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "91701e4023908fc41b5ff59bd097fadddf088e5ca48f4e6c42cf1f5ef5e8e7c4",
+        "posted_at": "2026-12-13T20:42:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "523e2071b58513235e4ea60e7de665b13fd44093be068080cd195b1de87fe258",
+        "posted_at": "2026-12-13T20:43:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "845a5af44450f120f65aad234e2b9a2d13b13327311bfd1e55dbe946b28d71d1",
+        "posted_at": "2026-12-13T20:48:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "fefc6aea190a179b8de5447022e97fd3a9c36eaed946332645a065dd16db8d7d",
+        "posted_at": "2026-12-13T21:01:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "872e4b66cebacf1bf0436223e1c7a2a91c9c4add3211412f8ed671fbb373eb4c",
+        "posted_at": "2026-12-13T21:01:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "b5fe684487872a109fb2bff06db70d8b13b0ae0c031430c7ddb3744a54645baa",
+        "posted_at": "2026-12-13T21:05:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "886629cea5911b4fc7aaa620eb30ba0111ded39a0e7cfec416a403453f66a17d",
+        "posted_at": "2026-12-13T21:07:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "8da88b172cc22598ceb6c55d143824eee0a8b5f5592f59f89fdaf9f9877e76c0",
+        "posted_at": "2026-12-13T21:07:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "dfc5ac1a8040f09f3de98c6e55122fe79ba9a2d8cb1c85221179473a48223fbe",
+        "posted_at": "2026-12-13T21:10:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "e13a8e3d20a6a79e477714909f8809b3af65a56e5476678a34880c7716713ae8",
+        "posted_at": "2026-12-13T21:21:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "43b9bb540fd57fc00febf48e5f9e4202ab1cb1a30e939d30dc43b21aebf7e421",
+        "posted_at": "2026-12-13T21:21:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "3bff65c155a6c4563fdd02f868e05812387acb38730d0003d2e7ab920399a504",
+        "posted_at": "2026-12-13T22:13:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "1f5aca97f0ac05aae5fd932fc62e7a71298fcc60b21620c2f245d723f3265817",
+        "posted_at": "2026-12-13T22:13:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "7efdbc3354d3d7030e6cffcdbc587c6974f2eb73022a7a9f988b30678f59dd7a",
+        "posted_at": "2026-12-13T22:35:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "82106d0b941f7611af487bd53827cb54628b64a532e137ae0b152ec36701a9e6",
+        "posted_at": "2026-12-13T23:37:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "e26c2310dcc79dcd63ad64907562cf1ce14d8b9bcacae81181db721d138f3809",
+        "posted_at": "2026-12-13T23:37:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "f9cff7b15c2e5e52a7a94cb4b496d2653011618849b62b535ae562f0d8ffc45b",
+        "posted_at": "2026-12-14T00:02:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "f3131a7dd4d5c6e8b17a790fcd74eebc74a507bdc29a9ec79e97998fb06436c1",
+        "posted_at": "2026-12-14T01:07:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "7611b6bc41ecfe3b747e85254c17f21c9dd90c8e662d5cbab2cdf47e9488acf9",
+        "posted_at": "2026-12-14T01:42:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "ef19e87fc36418d939426c38c5d20612b2131d1b9e638cc2eb0f37e80575f640",
+        "posted_at": "2026-12-14T02:18:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "a344748c1e1bfaac03a7a9f3f704868b47ffb61f996891e345aa67b83204a131",
+        "posted_at": "2026-12-14T03:02:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "592cb287de6e3f6087e45586056190af73d6277735f2af20f1b85054bc81faab",
+        "posted_at": "2026-12-14T03:15:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "2e9367fe509e4249700ba3c80a550dc3c493cc788551588068df8f1ce98ffc39",
+        "posted_at": "2026-12-14T04:25:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "3e3e59b66a1a82c5ab8309810c1619930a3f2ae75ebbdbac7cb3a6e9395bfd32",
+        "posted_at": "2026-12-14T06:36:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "b4b9893a6914919c15a0a48ec7adb978c9d04fd87390b4d2e46295abbcd1630e",
+        "posted_at": "2026-12-14T06:36:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "fc0d871dfa59f53752c20d9a68890e7455f14cf4affe4aa67dc6fec0502fb2f1",
+        "posted_at": "2026-12-14T07:08:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "99365b262a6e15ea27fec451df100e65c9d8a8ae3eb90b9f41b113e06ddcf9e0",
+        "posted_at": "2026-12-14T07:11:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "411a0a9a2f53b86e9eb6b61cae9e7fd0d9e1006c0fdf14eb7ffc48230798a1f4",
+        "posted_at": "2026-12-14T07:12:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "16f67d28469f173d1474a6d1f04d56177b57991e9a730f1d5f9e64e5ec1d101a",
+        "posted_at": "2026-12-14T07:13:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "aed64cbc8a4c62057642eda93c7380b75a3d1911260f2bc677c3752867bb205c",
+        "posted_at": "2026-12-14T07:19:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "d172c0ebec51f7d4484290755fcdc6da5b85a2dde29ca1b34d7f99808734929a",
+        "posted_at": "2026-12-14T07:20:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "417b6807745bc98c22ba9feb9bab1c09a9f7f1704d7884121efb39240f58eb1e",
+        "posted_at": "2026-12-14T07:20:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "e4c5705a3d583c6edc77ed2482b5d8085b4d53047176e22e344d87ffa5051a84",
+        "posted_at": "2026-12-14T07:21:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "b1341d0311c58476caa2d4d5b1596557b900431532b9a915f945b3df8196cadf",
+        "posted_at": "2026-12-14T07:25:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "0d975f8d1f52ac04fec70516b06c399bdd1de23312a7f63544c5378a049e5392",
+        "posted_at": "2026-12-14T07:29:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "1aaf51bbd6faef9be0db393d7dfd0569f4c1b8940e6e007c3422a9bd2817e048",
+        "posted_at": "2026-12-14T07:30:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "973e6ca6d7005a7ed16834bc9a223c07d71f400697207b8a6a8c6afdb346c261",
+        "posted_at": "2026-12-14T07:37:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "53b201731a2fa545fdd6629f1312767943417a374b27b5bb2b5162f87aaafa49",
+        "posted_at": "2026-12-14T07:54:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "bf1d1ea4d58492050fa263a98886f5059d8fa44d185be92a67b87d4503d1ed0b",
+        "posted_at": "2026-12-14T07:59:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "f1b3f496ab33a43a390f60017cc6b0ea522e5f6b703e382d5d82cf41a6b8dc80",
+        "posted_at": "2026-12-14T07:59:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "242404caa6a9eee7dfb4bf86b96885c7c84c643de56cd60d7cad24fa891bd054",
+        "posted_at": "2026-12-14T08:00:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "859ce2a0e6ac10318a949269aad4785f3ca1f9e4a6224da76e0276d6c2cc7d6e",
+        "posted_at": "2026-12-14T08:00:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "6628d825c0b62f3225282bf9b9ffbc7c1345d1f43a4155f663a4698d8fdca90e",
+        "posted_at": "2026-12-14T08:01:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "dc6e69ca9f19758232270f69d9ae46cf1c7fc9ce5045978212a544664dada60f",
+        "posted_at": "2026-12-14T08:04:00+09:00",
+        "urls": [
+          "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
+          "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/",
+          "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+          "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/",
+          "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/",
+          "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/",
+          "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/",
+          "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/"
+        ]
+      },
+      {
+        "message_id": "6dcbff1938c0a0732e2650c5b154eca646f5ea4efcfa70b61d0b43b017b2da57",
+        "posted_at": "2026-12-14T08:06:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "41df27ef037df44d965363e25feacfbe51f72a450a559a7cd392fdaf703943fc",
+        "posted_at": "2026-12-14T08:10:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "2e6331e40262af5025816d904d5c0f91ca2c692b4742c69d6f7b815cbaf12cfd",
+        "posted_at": "2026-12-14T08:14:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "1677a7f3687f0809058054fad6344517dbd80aeb64058344d1c7ddee74c14bac",
+        "posted_at": "2026-12-14T08:14:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "171323c6bd3a2ffa0fd987e7660f8ebde6450a458065f69575c01b4168024d72",
+        "posted_at": "2026-12-14T08:17:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "16d49358b48829866b4e585c3e49d2f07ea1cf6b0f2de879082915769fcab54e",
+        "posted_at": "2026-12-14T08:23:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "839a6c5278a65f1f8eabb82a386d368f5b4f8bc29b21569af5dec5281941af1c",
+        "posted_at": "2026-12-14T08:26:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "47088be1c21ce727c73f7d7639b326c78cead3e0f010b230780c117dea775155",
+        "posted_at": "2026-12-14T08:28:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "319c2c43e26dec4a787f0874f3ff70ffd7fec23ba884da0054d7e8156d60e961",
+        "posted_at": "2026-12-14T08:29:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "052810786439a599e272e3075b74afff3125f72d53d5cf21482cd4154e146793",
+        "posted_at": "2026-12-14T08:30:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "621ca63611590f8660296fffb5777b85d18948c7ef76915d82b443dc6c350aef",
+        "posted_at": "2026-12-14T08:32:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "35f2b95bd91c28a52bf4a9b100d62e35e9ca6caa3ffdbc56b3ad29ec2a068589",
+        "posted_at": "2026-12-14T08:34:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "4e46e3064e869bd931ba8e31742f69dfb3296c848b4e739bb9bd2d6bb7177093",
+        "posted_at": "2026-12-14T08:34:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "91e8c7d7107ce92b381704ec3d1d9f3bc1fd7daf81537990dd2fdec0282d3e01",
+        "posted_at": "2026-12-14T08:35:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "3ccd2b78dd27666950fbf6b42bb74f5e793fcb8aa5f4fb54167edf41fdbfe210",
+        "posted_at": "2026-12-14T08:35:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "7531471233f2a225bc9eb13ef52010f812969feb393945fd9d8fe0c7d681c152",
+        "posted_at": "2026-12-14T08:37:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "8d4ceb4fbd8f63583ec8b8b715a39ecdd0b8cb8a2713b32ad090558bfc8a8a24",
+        "posted_at": "2026-12-14T08:40:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "f0415de1b86828d51b82ed2832a5292f5846de4c62b0794c893a683a86efb5bb",
+        "posted_at": "2026-12-14T08:40:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "4fb16e40bd590f09b46d27dc0279326e82f8f9fce9f8158df1bb2649da88a3a1",
+        "posted_at": "2026-12-14T08:41:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "64e769c1eed3b4acf17fb97230416e34a745a597a64aa6407ddfe7eac72570a8",
+        "posted_at": "2026-12-14T08:43:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "a27bacc54fc62873fbc692e11f6ed5670ee33f7533db90eb070ef3b752c03529",
+        "posted_at": "2026-12-14T08:48:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "10fd0b0451b798dd8f31e1dfb17718bd7377efd21771ebf2e17df1984fda5727",
+        "posted_at": "2026-12-14T08:49:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "3f22578bd485767c1eef93968ed27ecffdb282150b1b4546f02911e3ae71d7ed",
+        "posted_at": "2026-12-14T08:50:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "d36dd10ad307b282faf310aa65774c0e7d3b859359c958b9dc32c7f6b85e1ca8",
+        "posted_at": "2026-12-14T08:51:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "6f6f2402cb0dabd327ee356a6b713c3e612867d1128671d524706f88499a3447",
+        "posted_at": "2026-12-14T09:00:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "e50b80227b410707a0a2d80e44afa8401c8edb40de0b5f4530c969a4366448b5",
+        "posted_at": "2026-12-14T09:02:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "8e022f9ea0ea81b779054dbb84b5edddccad0394109b56ec0f713e08942f814e",
+        "posted_at": "2026-12-14T09:05:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "1a3bb71d78d7ab2523e408f1f69e1b1c08db7891890e08a7214127ccf87a6b3d",
+        "posted_at": "2026-12-14T09:10:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "e3c80f32a9cad60b6e9be4a35c6551e9ba1cf2c8496c311bfb47491bd43cb98e",
+        "posted_at": "2026-12-14T09:16:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "fbd3f8986f48678e88659424a30dd7a5b72f7ca66314998e89168cedd024c2f2",
+        "posted_at": "2026-12-14T09:20:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "4ede0b10d2abb5231fef6e6c05c7034a3f58d6a30a398252e6f2d2bfc70b1e8e",
+        "posted_at": "2026-12-14T09:25:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "6adb1379013a259c7bb778defc0626cfee606a0378d418c9a9d80785c8c61649",
+        "posted_at": "2026-12-14T09:34:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "ab55b72e7042ff49370fd53d643881ec5d54701dc026549e49c2ff50905eeb31",
+        "posted_at": "2026-12-14T09:34:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "7284fe277942658426b9e068b282e52934374bc7a1d4550604241b786c90ebf1",
+        "posted_at": "2026-12-14T09:35:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "92a81630b14b9b0c576e3718cad3499c6cabb7ca31c4c82752cd7beb33498a12",
+        "posted_at": "2026-12-14T09:42:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "c4e3a8d2686a80c8dc02fddb7afe87d322b37b9997d59d92b3817e37dcc2fa6f",
+        "posted_at": "2026-12-14T09:45:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "d7ae62e72258113f4881c10f047c0e93cedbfd975b3d0e362add91ec1cb51b86",
+        "posted_at": "2026-12-14T09:48:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "37bc8992167643f131b42c51b261e1e0a80785d1e6d47d489644492ef8c2cfa8",
+        "posted_at": "2026-12-14T09:50:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "f95c920a2baa5a2dd1522a64b86d851e3ba2e38961dd4c9ceaecbc25ec165871",
+        "posted_at": "2026-12-14T09:51:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "f8742bd0b2b8560711c10b639b673a6d4244fd6a82a360e632dd1713bfb4f1fd",
+        "posted_at": "2026-12-14T09:55:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "107aeb825afe4e48e090279899bd8a2c3caf26ccda453311e7c8a3d8c91b5a0d",
+        "posted_at": "2026-12-14T09:58:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "5a71c3f382e50caa3b279c40cf506c3bd3cd545a88fd7c9d57187527ab82cafa",
+        "posted_at": "2026-12-14T10:02:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "8222d829994e33112e263f0c6e8c695dfac07bb60200febf5c5b31a4e29af375",
+        "posted_at": "2026-12-14T10:06:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "8b0ea4ef781154b444c48720c3f439bcd460544c0031f7b40960c59dfe077ee7",
+        "posted_at": "2026-12-14T10:11:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "4422548550ac3f1ce46cca2b2a889ae829c8b95d698250cf5491c3a1d5c12879",
+        "posted_at": "2026-12-14T10:12:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "0324b7a0604f637cbbcaad89965b8918affc4f7920a78b7defbcfb6b27ae59e3",
+        "posted_at": "2026-12-14T10:13:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "5e0537433f92e8a19e790b0812934f478fba6b73ab123c311496c87e0b01f500",
+        "posted_at": "2026-12-14T10:14:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "07227098bca1d050be703861a5ea6835be09dfdf668e96c1681153ca40b67272",
+        "posted_at": "2026-12-14T10:17:00+09:00",
+        "urls": []
+      }
+    ],
     "last_scan": {
       "status": "ok",
-      "file_id": "18lhasGJJmmfXE7qZpe3Hh3-p2FTC5JrT",
-      "modified_at": "2026-12-11T02:58:11.395Z",
-      "last_posted_at": "2026-12-11T11:49:00+09:00",
-      "new_leads": 0,
+      "file_id": "128k2zP2vr9vVTT2j09hEJ1-CL27NwXho",
+      "modified_at": "2026-12-14T01:25:38.081Z",
+      "last_posted_at": "2026-12-14T10:17:00+09:00",
+      "new_leads": 142,
       "verified_articles": 0,
-      "pending_unverified": 0,
-      "original_urls_attempted": 0,
+      "pending_unverified": 142,
+      "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
-    "original_attempt_counts": {}
+    "original_attempt_counts": {
+      "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 1,
+      "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 1,
+      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 0,
+      "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 0,
+      "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 0,
+      "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 0,
+      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 0,
+      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 0,
+      "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm=": 0
+    }
   }
 }
