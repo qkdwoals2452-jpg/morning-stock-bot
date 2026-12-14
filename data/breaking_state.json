@@ -3524,6 +3524,93 @@
         "delivery_key": "1599889568ec41dfff9c",
         "message_id": 3027
       }
+    },
+    {
+      "id": "7aae797c87c50c5b",
+      "seen_at": "2026-12-14T22:24:46.191734+00:00",
+      "event": {
+        "event_title": "[실적리뷰]오라클, 420억달러 신규 계약에도 수주잔고 감소…첨단 AI칩 규제 영향",
+        "event_key": "계약에도_CONTRACT_1d46a80aa6c7",
+        "event_subject_key": "계약에도_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "USD:42000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "[실적리뷰]오라클, 420억달러 신규 계약에도 수주잔고 감소…첨단 AI칩 규제 영향",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "예상치를 웃돈 실적을 공개한 오라클(ORCL)이 420억달러 규모의 신규 계약을 체결했음에도 수주잔고가 감소했다고 밝혔다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "첨단 인공지능(AI) 칩 원격 접속에 대한 미국 정부의 새로운 규제에 따라 일부 계약이 제외된 영향이다.14일(현지 시간) 로이터통신에 따르면 계약된 수주잔고를 나타내는 잔여이행의무(RPO)는 6380억달러로 전년 동기 대비 1150...",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "[실적리뷰]오라클, 420억달러 신규 계약에도 수주잔고 감소…첨단 AI칩 규제 영향",
+            "summary": "예상치를 웃돈 실적을 공개한 오라클(ORCL)이 420억달러 규모의 신규 계약을 체결했음에도 수주잔고가 감소했다고 밝혔다. 첨단 인공지능(AI) 칩 원격 접속에 대한 미국 정부의 새로운 규제에 따라 일부 계약이 제외된 영향이다.14일(현지 시간) 로이터통신에 따르면 계약된 수주잔고를 나타내는 잔여이행의무(RPO)는 6380억달러로 전년 동기 대비 1150...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01630166645678848",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-15T07:21:24+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "AI",
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-14T22:24:46.191734+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-14T22:24:46.191734+00:00"
+      }
     }
   ],
   "activation": {
@@ -18095,8 +18182,8 @@
       "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 19,
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 19,
       "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 19,
-      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 18,
-      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 18,
+      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 19,
+      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 19,
       "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/?taid=6b1e82e702dc910001d45661&utm=": 18
     }
   }
