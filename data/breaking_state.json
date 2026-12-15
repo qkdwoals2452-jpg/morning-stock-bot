@@ -17567,21 +17567,6 @@
     ],
     "pending": [
       {
-        "message_id": "b5fe684487872a109fb2bff06db70d8b13b0ae0c031430c7ddb3744a54645baa",
-        "posted_at": "2026-12-13T21:05:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "886629cea5911b4fc7aaa620eb30ba0111ded39a0e7cfec416a403453f66a17d",
-        "posted_at": "2026-12-13T21:07:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "8da88b172cc22598ceb6c55d143824eee0a8b5f5592f59f89fdaf9f9877e76c0",
-        "posted_at": "2026-12-13T21:07:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "dfc5ac1a8040f09f3de98c6e55122fe79ba9a2d8cb1c85221179473a48223fbe",
         "posted_at": "2026-12-13T21:10:00+09:00",
         "urls": []
@@ -18018,7 +18003,7 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 87,
+      "pending_unverified": 84,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -18028,8 +18013,8 @@
       "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 24,
       "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 24,
       "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 24,
-      "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 23,
-      "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 23,
+      "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 24,
+      "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 24,
       "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 23,
       "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 23
     }
