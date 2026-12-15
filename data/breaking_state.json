@@ -18473,21 +18473,6 @@
     ],
     "pending": [
       {
-        "message_id": "319c2c43e26dec4a787f0874f3ff70ffd7fec23ba884da0054d7e8156d60e961",
-        "posted_at": "2026-12-14T08:29:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "052810786439a599e272e3075b74afff3125f72d53d5cf21482cd4154e146793",
-        "posted_at": "2026-12-14T08:30:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "621ca63611590f8660296fffb5777b85d18948c7ef76915d82b443dc6c350aef",
-        "posted_at": "2026-12-14T08:32:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "35f2b95bd91c28a52bf4a9b100d62e35e9ca6caa3ffdbc56b3ad29ec2a068589",
         "posted_at": "2026-12-14T08:34:00+09:00",
         "urls": []
@@ -20605,13 +20590,13 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 422,
+      "pending_unverified": 419,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 5,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 6,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 5,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 5,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 5,
@@ -20621,7 +20606,7 @@
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 5,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 5,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 5,
-      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 4
+      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 5
     }
   }
 }
