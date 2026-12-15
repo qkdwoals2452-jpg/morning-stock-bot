@@ -18226,16 +18226,6 @@
     ],
     "pending": [
       {
-        "message_id": "3e3e59b66a1a82c5ab8309810c1619930a3f2ae75ebbdbac7cb3a6e9395bfd32",
-        "posted_at": "2026-12-14T06:36:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "b4b9893a6914919c15a0a48ec7adb978c9d04fd87390b4d2e46295abbcd1630e",
-        "posted_at": "2026-12-14T06:36:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "fc0d871dfa59f53752c20d9a68890e7455f14cf4affe4aa67dc6fec0502fb2f1",
         "posted_at": "2026-12-14T07:08:00+09:00",
         "urls": []
@@ -20512,7 +20502,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 451,
+      "pending_unverified": 449,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -20526,8 +20516,8 @@
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 1,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 1,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 1,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 0,
-      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 0,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 1,
+      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 1,
       "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 0,
       "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 28,
       "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 28,
