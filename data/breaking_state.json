@@ -4443,16 +4443,6 @@
     ],
     "pending": [
       {
-        "message_id": "e9a02608863f76aa855b4e1e71a157e57769d10dddd2dd30ce1d1d445db94b42",
-        "posted_at": "2026-12-14T12:40:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d348265ee1d6e84276d845ba6530d782280f3bf7afc10af22dee9b72f560f4ba",
-        "posted_at": "2026-12-14T12:41:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "41def520b6ebeaf4afab238acc33be45bf56061485a374b6311810ed1f9a291a",
         "posted_at": "2026-12-14T12:55:00+09:00",
         "urls": []
@@ -6255,7 +6245,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 358,
+      "pending_unverified": 356,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -6263,8 +6253,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 15,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 15,
-      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 14,
-      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 14,
+      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 15,
+      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 15,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 14,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 14,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 14,
