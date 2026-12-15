@@ -18473,21 +18473,6 @@
     ],
     "pending": [
       {
-        "message_id": "8b0ea4ef781154b444c48720c3f439bcd460544c0031f7b40960c59dfe077ee7",
-        "posted_at": "2026-12-14T10:11:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "4422548550ac3f1ce46cca2b2a889ae829c8b95d698250cf5491c3a1d5c12879",
-        "posted_at": "2026-12-14T10:12:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "0324b7a0604f637cbbcaad89965b8918affc4f7920a78b7defbcfb6b27ae59e3",
-        "posted_at": "2026-12-14T10:13:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "5e0537433f92e8a19e790b0812934f478fba6b73ab123c311496c87e0b01f500",
         "posted_at": "2026-12-14T10:14:00+09:00",
         "urls": []
@@ -20430,7 +20415,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 387,
+      "pending_unverified": 384,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -20442,8 +20427,8 @@
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 9,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 9,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 9,
-      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 8,
-      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 8,
+      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 9,
+      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 9,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 8,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 8,
       "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 8
