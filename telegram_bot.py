@@ -4,7 +4,8 @@ import time
 
 from config import (
     TELEGRAM_TOKEN,
-    TELEGRAM_CHAT_ID
+    TELEGRAM_CHAT_ID,
+    DRAWDOWN_WATCH_LIMIT,
 
 )
 
@@ -47,6 +48,58 @@ def send_message(message):
     except Exception:
         # 예외 문자열에는 토큰이 포함된 요청 URL이 들어갈 수 있다.
         raise RuntimeError('텔레그램 전송 실패: API 응답 또는 네트워크 확인 필요') from None
+
+
+def _format_won(value):
+    """가격·거래대금 숫자를 한국어 단위로 보여 준다."""
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    if value >= 1_0000_0000_0000:
+        return f"{value / 1_0000_0000_0000:.1f}조원"
+    if value >= 1_0000_0000:
+        return f"{value / 1_0000_0000:,.0f}억원"
+    return f"{value:,.0f}원"
+
+
+def format_drawdown_watch(items):
+    """52주 낙폭 관찰 목록 → 텔레그램 문단. 관찰 대상이 없으면 빈 문자열."""
+    items = items or []
+    if not items:
+        return ''
+    msg = "📉 52주 -60% 이하 관찰 목록 (추천 탈락 · 반등 탈력 참고)\n"
+    shown = items[:DRAWDOWN_WATCH_LIMIT]
+    if len(items) > len(shown):
+        msg += f"관찰 {len(items)}종목 중 {len(shown)}개 표시\n"
+    else:
+        msg += f"관찰 {len(items)}종목\n"
+    low_trading_value = False
+    for item in shown:
+        name = html.escape(str(item.get('name') or item.get('code') or '이름 미확인'))
+        code = html.escape(str(item.get('code') or '') or '코드 미확인')
+        parts = []
+        gap = item.get('high_52w_gap')
+        if isinstance(gap, (int, float)) and not isinstance(gap, bool):
+            parts.append(f"고점 대비 {gap:.1f}%")
+        else:
+            parts.append('낙폭 확인불가')
+        current = _format_won(item.get('current'))
+        if current:
+            parts.append(f"현재가 {current}")
+        trading_value = _format_won(item.get('trading_value'))
+        if trading_value:
+            parts.append(f"거래대금 {trading_value}")
+        else:
+            parts.append('거래대금 확인불가')
+        if item.get('low_trading_value'):
+            low_trading_value = True
+            parts.append('30억 미만')
+        msg += f"• {name} ({code}) " + ' · '.join(parts) + '\n'
+        themes = [str(theme) for theme in (item.get('themes') or []) if theme]
+        if themes:
+            msg += '   테마: ' + html.escape(', '.join(themes[:3])) + '\n'
+    if low_trading_value:
+        msg += '30억 미만 거래대금은 유동성 부족 참고\n'
+    return msg
 
 
 def split_message(
@@ -131,6 +184,11 @@ def send_telegram(
             if len(excluded) > 5:
                 msg += f'외 {len(excluded) - 5}개 사유는 운영 로그에 기록했습니다.\n'
         msg += '\n'
+
+    drawdown_watch = format_drawdown_watch(
+        (analysis or {}).get('drawdown_watch') or project_status.get('drawdown_watch'))
+    if drawdown_watch:
+        msg += drawdown_watch + '\n'
 
     watch = project_status.get('supply_chain_watch', {})
     if watch.get('status') == 'evidence_unavailable':

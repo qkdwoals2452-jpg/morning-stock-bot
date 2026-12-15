@@ -55,6 +55,14 @@ TOP_STOCK_COUNT = 3
 MIN_THEME_SCORE = 20
 MIN_TRADING_VALUE = 10_000_000_000
 
+# 52주 고점 대비 낙폭이 이 값(%) 이하이면 추천에서 제외하고 '관찰 목록'에만 남긴다.
+# 제외된 종목은 ranked·selected_count·점수에 포함되지 않는다.
+DRAWDOWN_WATCH_GAP = -60
+# 텔레그램에 표시할 관찰 종목 최대 개수(전체는 analysis_status에 보존)
+DRAWDOWN_WATCH_LIMIT = 5
+# 거래대금 하드 게이트 기준(원)
+MARKET_MIN_TRADING_VALUE = 30_0000_0000
+
 DATA_DIR = "data"
 
 

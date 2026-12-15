@@ -1,3 +1,4 @@
+import math
 import os
 from collections import Counter
 from event_understanding_engine import classify_article_role
@@ -22,6 +23,49 @@ from memory_learning_engine import get_learning_score, save_prediction
 from telegram_bot import send_telegram
 from pre_news_activity_engine import get_pre_news_activity
 from supply_chain_engine import build_supply_chain_watch
+
+
+def _finite_number(value):
+    """가격·낙폭·거래대금처럼 숫자여야 하는 값만 통과시킨다."""
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    return value if math.isfinite(value) else None
+
+
+def record_drawdown_watch(analysis_status, stock, theme_name, chart, market):
+    """52주 고점 대비 -60% 이하 종목을 관찰 목록에 기록한다.
+
+    추천·점수·selected_count와는 완전히 분리된 참고 기록이다. 같은 종목코드가
+    여러 테마에서 발견되면 행을 늘리지 않고 테마명만 합친다.
+    """
+    details = chart.get('details') or {}
+    trading_value = _finite_number((market or {}).get('trading_value'))
+    item = {
+        'name': stock.get('name'),
+        'code': stock.get('code'),
+        'themes': [theme_name] if theme_name else [],
+        'high_52w_gap': _finite_number(details.get('high_52w_gap')),
+        'current': _finite_number(details.get('current')),
+        'trading_value': trading_value,
+        'low_trading_value': (trading_value is not None
+                             and trading_value < MARKET_MIN_TRADING_VALUE),
+    }
+    watch = analysis_status.setdefault('drawdown_watch', [])
+    for existing in watch:
+        if existing.get('code') == item['code']:
+            if theme_name and theme_name not in existing['themes']:
+                existing['themes'].append(theme_name)
+            return existing
+    watch.append(item)
+    return item
+
+
+def sort_drawdown_watch(items):
+    """낙폭이 깊은 순서로 정렬한다. 관찰 목록은 표시용이며 점수에 영향을 주지 않는다."""
+    def key(item):
+        gap = _finite_number(item.get('high_52w_gap'))
+        return (gap is None, gap if gap is not None else 0)
+    return sorted(items, key=key)
 
 
 def run(news_override=None, notify=True, track_history=True):
@@ -122,7 +166,8 @@ def run(news_override=None, notify=True, track_history=True):
         if event.get("event_score", 0) >= 70
     ]
     analysis_status = {'news_count': len(news), 'event_count': len(events),
-                       'strong_event_count': len(important_events), 'excluded': []}
+                       'strong_event_count': len(important_events), 'excluded': [],
+                       'drawdown_watch': []}
     analyzed_codes = set()
 
     def reject(stock, stage, reason, evidence=None):
@@ -414,8 +459,12 @@ def run(news_override=None, notify=True, track_history=True):
 
             if chart.get("details", {}).get("high_52w_gap") is not None:
 
-                if chart["details"]["high_52w_gap"] <= -60:
+                if chart["details"]["high_52w_gap"] <= DRAWDOWN_WATCH_GAP:
 
+                    # 폭락 종목은 추천에서 빼되, 단기 반등 탄력 참고용으로 관찰 목록에 남긴다.
+                    # 관찰은 점수·순위·selected_count에 영향을 주지 않는다.
+                    record_drawdown_watch(analysis_status, stock, theme.get('name'),
+                                          chart, market)
                     reject(stock, 'chart', '52주 고점 대비 -60% 이하', chart_rejection_evidence(chart))
 
                     continue
@@ -442,7 +491,7 @@ def run(news_override=None, notify=True, track_history=True):
                 reject(stock, 'market', '거래대금 확인불가')
                 continue
             else:
-                if market["trading_value"] < 30_0000_0000:
+                if market["trading_value"] < MARKET_MIN_TRADING_VALUE:
                     reject(stock, 'market', '거래대금 30억 미만')
                     continue
             result = make_stock_result(
@@ -502,6 +551,7 @@ def run(news_override=None, notify=True, track_history=True):
             'cached_at': stock_status.get('cached_at'),
             'count': stock_status.get('count', len(stocks))}
     selected_codes = {stock['code'] for block in final_results for stock in block['ranked']}
+    analysis_status['drawdown_watch'] = sort_drawdown_watch(analysis_status['drawdown_watch'])
     analysis_status['analyzed_count'] = len(analyzed_codes)
     analysis_status['selected_count'] = len(selected_codes)
     analysis_status['excluded'] = [item for item in analysis_status['excluded']
