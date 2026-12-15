@@ -4367,16 +4367,6 @@
     ],
     "pending": [
       {
-        "message_id": "1bdfc013613dca2d8803615da5910fc95c27572de9f93434bcb06832446c0fd6",
-        "posted_at": "2026-12-14T18:08:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "99fcc022cc31c4957dd5a87ffe63c38b565490b81906c84e1cf0caabfa0eb962",
-        "posted_at": "2026-12-14T18:09:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "ac6340ade714d879d40d1b41155f6896f7abf9aac6a7296966546ecafc186b07",
         "posted_at": "2026-12-14T18:14:00+09:00",
         "urls": []
@@ -5767,7 +5757,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 276,
+      "pending_unverified": 274,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5776,8 +5766,8 @@
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 28,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 28,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 28,
-      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 27,
-      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 27,
+      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 28,
+      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 28,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 27,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 27,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 27,
