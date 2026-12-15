@@ -3570,6 +3570,75 @@
         "delivery_key": "2aa295033a1dab3badd2",
         "message_id": 3037
       }
+    },
+    {
+      "id": "a75a93dd0d902f0f",
+      "seen_at": "2026-12-15T09:23:19.108787+00:00",
+      "event": {
+        "event_title": "공정위, 진에어에 이행강제금 106억6000만원…합병 승인 조건 위반",
+        "event_key": "공정위_M&A_d124cfc9222f",
+        "event_subject_key": "공정위_M&A",
+        "event_facts": {
+          "amounts": [
+            "KRW:10660000000"
+          ],
+          "counterparties": [
+            "진에어"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "M&A",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 인수·합병 근거 확인",
+        "event_score": 85,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "공정위, 진에어에 이행강제금 106억6000만원…합병 승인 조건 위반",
+            "summary": "공정거래위원회가 대한항공(003490)과 아시아나항공의 기업결합 승인 조건인 좌석 공급 유지 의무를 위반한 진에어에 106억 6000만원의 이행강제금을 부과했다.진에어 항공기 / 사진=진에어15일 업계에 따르면 공정위는 지난 10일 전원회의를 열고 진에어의 기업결합 시정조치 불이행에 대해 이같이 의결했다. 진에어는 지난 11일 공정위로부터 의결서와 납부고...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04490326645678848",
+            "market": "KR",
+            "source": "이데일리_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-15T18:16:37+09:00",
+            "event_score_raw": 85,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:M&A",
+              "확정된 한국어 인수·합병 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:M&A",
+          "확정된 한국어 인수·합병 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-15T09:23:19.108787+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-15T09:23:19.108787+00:00"
+      }
     }
   ],
   "activation": {
@@ -20436,7 +20505,7 @@
       "file_id": "1gA0gq081xKrSLEiL9W3Hfy3rdO7PKxpg",
       "modified_at": "2026-12-15T01:40:32.852Z",
       "last_posted_at": "2026-12-15T10:40:00+09:00",
-      "new_leads": 382,
+      "new_leads": 0,
       "verified_articles": 0,
       "pending_unverified": 451,
       "original_urls_attempted": 2,
@@ -20446,8 +20515,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 1,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 1,
-      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 0,
-      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 0,
+      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 1,
+      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 1,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 0,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 0,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 0,
