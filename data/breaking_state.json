@@ -4367,21 +4367,6 @@
     ],
     "pending": [
       {
-        "message_id": "64b04305d0abec8704cbfbb1d669fe7ca11d152ec71a325c7fce20429351071d",
-        "posted_at": "2026-12-14T18:21:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "c4759496005931b01f8f829ec99d0105989b4a925f01686f63fec8952404ef30",
-        "posted_at": "2026-12-14T18:22:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "5279409f317ed0352f6db7427f7c7494dc7064078c1ee8703dba9354802386f5",
-        "posted_at": "2026-12-14T18:23:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "e89342f0a9df63fe6c60448729ca4e453db1d48271e480f7dbc9fe473ae970c1",
         "posted_at": "2026-12-14T18:29:00+09:00",
         "urls": []
@@ -5742,13 +5727,13 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 271,
+      "pending_unverified": 268,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 28,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 29,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 28,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 28,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 28,
@@ -5757,7 +5742,7 @@
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 28,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 28,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 28,
-      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 27
+      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 28
     }
   }
 }
