@@ -3491,6 +3491,80 @@
         "delivery_key": "bf56583a0c5c6be45b52",
         "message_id": 3035
       }
+    },
+    {
+      "id": "6e11252cebea3270",
+      "seen_at": "2026-12-15T08:42:33.510677+00:00",
+      "event": {
+        "event_title": "LG이노텍, 반도체 기판에 3조 투자…AI 시장공략 본격화(종합)",
+        "event_key": "LG이노텍_CAPEX_acbd1d67e412",
+        "event_subject_key": "LG이노텍_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:3000000000000"
+          ],
+          "counterparties": [
+            "기판"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "LG이노텍, 반도체 기판에 3조 투자…AI 시장공략 본격화(종합)",
+            "summary": "LG이노텍(011070)이 인공지능(AI) 반도체 기판 사업 경쟁력 강화를 위해 3조원을 투자한다. 국내와 베트남으로 생산거점을 이원화해 가격 경쟁력을 확보하는 동시에 반도체 기판을 핵심 성장동력으로 육성한다는 전략이다.LG이노텍은 15일 약 2조 3000억원 규모의 반도체 기판 신규 시설투자를 결정했다고 공시했다. 사진은 서울 마곡 본사 (사진=LG이노...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04355846645678848",
+            "market": "KR",
+            "source": "이데일리_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-15T17:36:55+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "구체적 투자 금액과 확정 투자 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "구체적 투자 금액과 확정 투자 행동 확인"
+        ],
+        "money_flow": [
+          "AI",
+          "투자",
+          "CAPEX",
+          "반도체"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-15T08:42:33.510677+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-15T08:42:33.510677+00:00"
+      }
     }
   ],
   "activation": {
