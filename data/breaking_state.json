@@ -3847,7 +3847,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "f9cff7b15c2e5e52a7a94cb4b496d2653011618849b62b535ae562f0d8ffc45b",
       "f3131a7dd4d5c6e8b17a790fcd74eebc74a507bdc29a9ec79e97998fb06436c1",
       "7611b6bc41ecfe3b747e85254c17f21c9dd90c8e662d5cbab2cdf47e9488acf9",
       "ef19e87fc36418d939426c38c5d20612b2131d1b9e638cc2eb0f37e80575f640",
@@ -4515,11 +4514,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "794d5ba7157ad3944952a2d7ef88ebee903305c52ea72ab64165aaf7e8bea428",
-        "posted_at": "2026-12-14T12:03:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "296de4b27cf6f57fbf55a70bc727d33d31699fa61eecafd3207c50892e8a3dff",
         "posted_at": "2026-12-14T12:11:00+09:00",
@@ -6353,7 +6347,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 363,
+      "pending_unverified": 362,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -6367,8 +6361,8 @@
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 13,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 13,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 13,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 12,
-      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 12,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 13,
+      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 13,
       "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 12
     }
   }
