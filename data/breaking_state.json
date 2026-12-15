@@ -18303,26 +18303,6 @@
     ],
     "pending": [
       {
-        "message_id": "aed64cbc8a4c62057642eda93c7380b75a3d1911260f2bc677c3752867bb205c",
-        "posted_at": "2026-12-14T07:19:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d172c0ebec51f7d4484290755fcdc6da5b85a2dde29ca1b34d7f99808734929a",
-        "posted_at": "2026-12-14T07:20:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "417b6807745bc98c22ba9feb9bab1c09a9f7f1704d7884121efb39240f58eb1e",
-        "posted_at": "2026-12-14T07:20:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e4c5705a3d583c6edc77ed2482b5d8085b4d53047176e22e344d87ffa5051a84",
-        "posted_at": "2026-12-14T07:21:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "b1341d0311c58476caa2d4d5b1596557b900431532b9a915f945b3df8196cadf",
         "posted_at": "2026-12-14T07:25:00+09:00",
         "urls": []
@@ -20559,7 +20539,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 445,
+      "pending_unverified": 441,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -20569,8 +20549,8 @@
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 3,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 3,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 3,
-      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 2,
-      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 2,
+      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 3,
+      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 3,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 2,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 2,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 2,
