@@ -3411,6 +3411,81 @@
         "delivery_key": "790c31d871879122505f",
         "message_id": 3033
       }
+    },
+    {
+      "id": "280af5341c680738",
+      "seen_at": "2026-12-15T08:07:32.938154+00:00",
+      "event": {
+        "event_title": "[속보] LG이노텍, 반도체 기판에 3조원 투자…국내·베트남 신공장 구축",
+        "event_key": "3조원_CAPEX_c772e0522a5c",
+        "event_subject_key": "3조원_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "KRW:3000000000000"
+          ],
+          "counterparties": [
+            "기판"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": [
+            "신공장"
+          ]
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "[속보] LG이노텍, 반도체 기판에 3조원 투자…국내·베트남 신공장 구축",
+            "summary": "LG이노텍이 인공지능(AI)발 고성능 반도체 수요 확대에 대응하기 위해 반도체 기판 사업에 총 3조원을 투자한다.(사진=LG이노텍)",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04175446645678848",
+            "market": "KR",
+            "source": "이데일리_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-15T17:01:14+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "구체적 투자 금액과 확정 투자 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "구체적 투자 금액과 확정 투자 행동 확인"
+        ],
+        "money_flow": [
+          "투자",
+          "CAPEX",
+          "반도체"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-15T08:07:32.938154+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-15T08:07:32.938154+00:00"
+      }
     }
   ],
   "activation": {
