@@ -2,91 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "c9dd084de46feffe",
-      "seen_at": "2026-12-08T21:32:21.457204+00:00",
-      "event": {
-        "event_title": "IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino",
-        "event_key": "igt_signs_CONTRACT_ac7b03cb6d69",
-        "event_subject_key": "igt_signs_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [
-            "bluewater resort and casino"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "Arizona casino positioned to deliver connected gaming ecosystem and celebrates launch of new IGT Gaming Lounge LAS VEGAS, Dec. 8, 2026 /PRNewswire/ -- IGT and Everi announced today a multi-year games, systems and FinTech agreement with BlueWater Resort and Casino in Parker, Ariz.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino",
-            "summary": "Arizona casino positioned to deliver connected gaming ecosystem and celebrates launch of new IGT Gaming Lounge LAS VEGAS, Dec. 8, 2026 /PRNewswire/ -- IGT and Everi announced today a multi-year games, systems and FinTech agreement with BlueWater Resort and Casino in Parker, Ariz. The...",
-            "link": "https://www.prnewswire.com/news-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-resort-and-casino-302960102.html",
-            "market": "US",
-            "source": "PRNewswire_Tech",
-            "origin_publisher": "PR Newswire Association LLC.",
-            "published_at": "2026-12-08T21:31:00+00:00",
-            "publication_verified_by": "Publisher_RSS",
-            "content_kind": "distributed_press_release",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약 체결 문장 확인",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약 체결 문장 확인",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "c81f6a7d42f4a46bc481",
-        "message_id": 2942
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nIGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "054339624f4f5cb56f5a",
-        "message_id": 2944
-      }
-    },
-    {
       "id": "fec4cb31ede73269",
       "seen_at": "2026-12-08T21:37:21.033275+00:00",
       "event": {
@@ -4367,11 +4282,6 @@
     ],
     "pending": [
       {
-        "message_id": "d992c6c1002f9976bd594a31d7e31851763ac936f0bc3bae9a599ed7be219cb5",
-        "posted_at": "2026-12-14T18:34:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "5bd7024dafcd306cb855d8dc920e180e6033f293fee051b1f4b7b69af49cc764",
         "posted_at": "2026-12-14T18:36:00+09:00",
         "urls": []
@@ -5722,7 +5632,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 267,
+      "pending_unverified": 266,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5733,8 +5643,8 @@
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 29,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 29,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 29,
-      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 28,
-      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 28,
+      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 29,
+      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 29,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 28,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 28,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 28
