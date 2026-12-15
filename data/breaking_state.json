@@ -3786,9 +3786,10 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "phase_at": "2026-12-15T10:48:23.846179+00:00",
-        "delivery_key": "8450793079c60da664ac"
+        "phase": "sent",
+        "phase_at": "2026-12-15T10:48:26.505946+00:00",
+        "delivery_key": "8450793079c60da664ac",
+        "message_id": 3042
       },
       "analysis": {
         "phase": "ready",
