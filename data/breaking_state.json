@@ -3644,6 +3644,78 @@
         "delivery_key": "c895f804ae0816f25d59",
         "message_id": 3039
       }
+    },
+    {
+      "id": "2dc1ac966f4a8e30",
+      "seen_at": "2026-12-15T09:43:18.210939+00:00",
+      "event": {
+        "event_title": "HD현대일렉, 韓·美 공장 증설에 6000억 투자",
+        "event_key": "HD현대일렉_CAPEX_146709631825",
+        "event_subject_key": "HD현대일렉_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:600000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "HD현대일렉, 韓·美 공장 증설에 6000억 투자",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/2026121519781",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-15T18:04:07+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "구체적 투자 금액과 확정 투자 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "구체적 투자 금액과 확정 투자 행동 확인"
+        ],
+        "money_flow": [
+          "투자",
+          "CAPEX",
+          "증설",
+          "장비"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-15T09:43:18.210939+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-15T09:43:18.210939+00:00"
+      }
     }
   ],
   "activation": {
@@ -20508,7 +20580,7 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 1,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 2,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 1,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 1,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 1,
@@ -20518,7 +20590,7 @@
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 1,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 1,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 1,
-      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 0,
+      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 1,
       "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 28,
       "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 28,
       "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 28,
