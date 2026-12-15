@@ -3714,11 +3714,12 @@
         "message_id": 3040
       },
       "analysis": {
-        "phase": "sending",
+        "phase": "sent",
         "attempts": 0,
-        "phase_at": "2026-12-15T09:43:41.815895+00:00",
+        "phase_at": "2026-12-15T09:43:44.599169+00:00",
         "message": "🔎 ORION 후속 검증 · 2차\n\nHD현대일렉, 韓·美 공장 증설에 6000억 투자\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "5b42a363b4f963f34df8"
+        "delivery_key": "5b42a363b4f963f34df8",
+        "message_id": 3041
       }
     }
   ],
