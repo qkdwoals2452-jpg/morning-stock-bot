@@ -25,13 +25,16 @@ jobs:
       - name: Live Nasdaq RSS and SEC Atom diagnostics
         run: |
           python - <<'PY'
-          from news_engine import get_nasdaq_news, parse_atom
+          from news_engine import get_nasdaq_news, get_verified_feeder_news, parse_atom
           diagnostics = {}
           get_nasdaq_news(diagnostics)
+          # Nasdaq 원본 피드(Stocks)가 실제로 응답하는지도 함께 확인한다. 2026-12-15까지
+          # UA 때문에 두 Nasdaq 피드가 무응답 시간초과였으므로 회귀를 여기서 잡는다.
+          get_verified_feeder_news(diagnostics)
           parse_atom('https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&output=atom', 'US', 'SEC_Filings', diagnostics)
           # 응답에 최근 핵심 기사가 없어도 정상 수집이다. 접근 오류는 실패로 표시한다.
           nasdaq_source = diagnostics['Nasdaq_Tech'].get('fallback_source', 'Nasdaq_Tech')
-          for source in (nasdaq_source, 'SEC_Filings'):
+          for source in (nasdaq_source, 'Nasdaq_Stocks_RSS', 'SEC_Filings'):
               assert diagnostics[source]['status'] != 'error', (source, diagnostics[source])
           print('LIVE FEED PASS:', diagnostics)
           PY
