@@ -4439,16 +4439,6 @@
     ],
     "pending": [
       {
-        "message_id": "89a916d5c33663a1a6f30cef14fe5c9581a897265ec36e8e1732f0deba69d5fc",
-        "posted_at": "2026-12-14T14:52:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "83b028d43234c111708851b3438dbcbfc68b10e04102e72991ce998596cf094e",
-        "posted_at": "2026-12-14T14:53:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "c205d90c57b377d06f80fa84ecefa90352101a0f64d803d448b5c51086d96a6b",
         "posted_at": "2026-12-14T14:57:00+09:00",
         "urls": []
@@ -6134,7 +6124,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 335,
+      "pending_unverified": 333,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -6145,8 +6135,8 @@
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 20,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 20,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 20,
-      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 19,
-      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 19,
+      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 20,
+      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 20,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 19,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 19,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 19
