@@ -3799,6 +3799,93 @@
         "delivery_key": "134e898ad77f2b7ebfbb",
         "message_id": 3043
       }
+    },
+    {
+      "id": "8aa818a940776c32",
+      "seen_at": "2026-12-15T11:08:18.550636+00:00",
+      "event": {
+        "event_title": "[美특징주]클라우드플레어, 86억달러 규모 AI 인프라 공급 계약…개장전 4%↑",
+        "event_key": "인프라_CONTRACT_2242ce9e87e1",
+        "event_subject_key": "인프라_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "USD:8600000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "[美특징주]클라우드플레어, 86억달러 규모 AI 인프라 공급 계약…개장전 4%↑",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "클라우드플레어(NET)가 대규모 인공지능(AI) 인프라 공급 계약을 체결하며 15일(현지 시간) 프리마켓에서 상승 중이다.클라우드플레어는 이날 미국 소재 AI 기업과 86억달러 이상의 7년 장기 공급 계약을 체결했다고 밝혔다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "다만, 계약 기업명은 공개하지 않았다.이번 계약에는 중앙처리장치(CPU) 기반 컴퓨팅 인프라 공급 계약 79억달러와 클라우드 서비...",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "[美특징주]클라우드플레어, 86억달러 규모 AI 인프라 공급 계약…개장전 4%↑",
+            "summary": "클라우드플레어(NET)가 대규모 인공지능(AI) 인프라 공급 계약을 체결하며 15일(현지 시간) 프리마켓에서 상승 중이다.클라우드플레어는 이날 미국 소재 AI 기업과 86억달러 이상의 7년 장기 공급 계약을 체결했다고 밝혔다. 다만, 계약 기업명은 공개하지 않았다.이번 계약에는 중앙처리장치(CPU) 기반 컴퓨팅 인프라 공급 계약 79억달러와 클라우드 서비...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04605126645678848",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-15T20:02:35+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "AI",
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-15T11:08:18.550636+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-15T11:08:18.550636+00:00"
+      }
     }
   ],
   "activation": {
@@ -18381,25 +18468,6 @@
     ],
     "pending": [
       {
-        "message_id": "dc6e69ca9f19758232270f69d9ae46cf1c7fc9ce5045978212a544664dada60f",
-        "posted_at": "2026-12-14T08:04:00+09:00",
-        "urls": [
-          "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
-          "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/",
-          "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
-          "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/",
-          "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/",
-          "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/",
-          "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/",
-          "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/"
-        ]
-      },
-      {
-        "message_id": "6dcbff1938c0a0732e2650c5b154eca646f5ea4efcfa70b61d0b43b017b2da57",
-        "posted_at": "2026-12-14T08:06:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "41df27ef037df44d965363e25feacfbe51f72a450a559a7cd392fdaf703943fc",
         "posted_at": "2026-12-14T08:10:00+09:00",
         "urls": []
@@ -20567,14 +20635,14 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 431,
+      "pending_unverified": 429,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 4,
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 4,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 5,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 5,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 4,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 4,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 4,
@@ -20583,15 +20651,7 @@
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 4,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 4,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 4,
-      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 4,
-      "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 28,
-      "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 28,
-      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 28,
-      "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 28,
-      "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 28,
-      "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 28,
-      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 28,
-      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 28
+      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 4
     }
   }
 }
