@@ -3884,11 +3884,12 @@
         "message_id": 3044
       },
       "analysis": {
-        "phase": "sending",
+        "phase": "sent",
         "attempts": 0,
-        "phase_at": "2026-12-15T11:08:56.821947+00:00",
+        "phase_at": "2026-12-15T11:08:59.323101+00:00",
         "message": "🔎 ORION 후속 검증 · 2차\n\n[美특징주]클라우드플레어, 86억달러 규모 AI 인프라 공급 계약…개장전 4%↑\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "1c84f5b48cf7c7050e9c"
+        "delivery_key": "1c84f5b48cf7c7050e9c",
+        "message_id": 3045
       }
     }
   ],
