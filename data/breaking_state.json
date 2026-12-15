@@ -3550,8 +3550,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "411a0a9a2f53b86e9eb6b61cae9e7fd0d9e1006c0fdf14eb7ffc48230798a1f4",
-      "16f67d28469f173d1474a6d1f04d56177b57991e9a730f1d5f9e64e5ec1d101a",
       "aed64cbc8a4c62057642eda93c7380b75a3d1911260f2bc677c3752867bb205c",
       "d172c0ebec51f7d4484290755fcdc6da5b85a2dde29ca1b34d7f99808734929a",
       "417b6807745bc98c22ba9feb9bab1c09a9f7f1704d7884121efb39240f58eb1e",
@@ -4205,11 +4203,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "fe5e4743fe0319278a3dd327947efc1697902a044cde3244384767eb4318f082",
-        "posted_at": "2026-12-14T19:14:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "f826ade124595ed598d5fe0c3ec23f9604626a2a8d3f0dd5445d48a23d7a1b84",
         "posted_at": "2026-12-14T19:21:00+09:00",
@@ -5546,7 +5539,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 264,
+      "pending_unverified": 263,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5555,8 +5548,8 @@
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 31,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 31,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 31,
-      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 30,
-      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 30,
+      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 31,
+      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 31,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 30,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 30,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 30,
