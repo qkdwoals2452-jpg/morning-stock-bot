@@ -2,78 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "274dd90083c09d6f",
-      "seen_at": "2026-12-08T13:34:23.076182+00:00",
-      "event": {
-        "event_title": "PFG Marketing Acquires ThinkWork Creative, Adding Rapid Packaging Prototyping and Commercial Print Management to Its Full-Service Marketing Offering",
-        "event_key": "pfg_marketing_M&A_dbcb546837d5",
-        "event_subject_key": "pfg_marketing_M&A",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "M&A",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 인수·합병 근거 확인",
-        "event_score": 85,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "PFG Marketing Acquires ThinkWork Creative, Adding Rapid Packaging Prototyping and Commercial Print Management to Its Full-Service Marketing Offering",
-            "summary": "New Jersey creative agency, a 20-year specialist in packaging prototypes, sales samples and specialty packaging, now operates as a PFG subsidiary BOONTON, N.J., Dec. 8, 2026 /PRNewswire/ -- PFG Marketing (Position for Growth LLC), a full-service marketing firm serving agriculture,...",
-            "link": "https://www.prnewswire.com/news-releases/pfg-marketing-acquires-thinkwork-creative-adding-rapid-packaging-prototyping-and-commercial-print-management-to-its-full-service-marketing-offering-302959414.html",
-            "market": "US",
-            "source": "PRNewswire_Tech",
-            "origin_publisher": "PR Newswire Association LLC.",
-            "published_at": "2026-12-08T13:32:00+00:00",
-            "publication_verified_by": "Publisher_RSS",
-            "content_kind": "distributed_press_release",
-            "event_score_raw": 85,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:M&A",
-              "실제 인수·합병 사건",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:M&A",
-          "실제 인수·합병 사건",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "2f5f5759e209af6f9dae",
-        "message_id": 2938
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nPFG Marketing Acquires ThinkWork Creative, Adding Rapid Packaging Prototyping and Commercial Print Management to Its Full-Service Marketing Offering\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 인수 사건: 피인수기업·거래 상대방의 국내 상장사 연결 근거가 확보되지 않았습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "cb3a05c29bb7d96a1dc4",
-        "message_id": 2939
-      }
-    },
-    {
       "id": "aac5786ab668465b",
       "seen_at": "2026-12-08T15:20:58.848938+00:00",
       "event": {
@@ -20411,8 +20339,8 @@
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 10,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 10,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 10,
-      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 9,
-      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 9,
+      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 10,
+      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 10,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 9,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 9,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 9,
