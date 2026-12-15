@@ -3550,10 +3550,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "2e6331e40262af5025816d904d5c0f91ca2c692b4742c69d6f7b815cbaf12cfd",
-      "1677a7f3687f0809058054fad6344517dbd80aeb64058344d1c7ddee74c14bac",
-      "e3d4526747f87e68abd456c582d98bff775408bcc8777aa06e73f38622ae4410",
-      "171323c6bd3a2ffa0fd987e7660f8ebde6450a458065f69575c01b4168024d72",
       "16d49358b48829866b4e585c3e49d2f07ea1cf6b0f2de879082915769fcab54e",
       "839a6c5278a65f1f8eabb82a386d368f5b4f8bc29b21569af5dec5281941af1c",
       "b30d914b2b508f2169c3496a460776dc1ccde6fd6dc36b80501a78ded4f90bc2",
@@ -4182,11 +4178,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "e97ad4eb0473f740c74c5c64df138b202e788e16c62b6afaf3f2b644ed06bdd1",
-        "posted_at": "2026-12-14T20:17:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "014d5ebdb2a18b1730f7355509e2c574d34ffbaefa5e9a47141192fbd1490da6",
         "posted_at": "2026-12-14T20:29:00+09:00",
@@ -5483,13 +5474,13 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 256,
+      "pending_unverified": 255,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 33,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 34,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 33,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 33,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 33,
@@ -5498,7 +5489,7 @@
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 33,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 33,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 33,
-      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 32
+      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 33
     }
   }
 }
