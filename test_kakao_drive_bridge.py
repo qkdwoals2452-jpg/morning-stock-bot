@@ -19,6 +19,26 @@ ARTICLE = dict(title='NVIDIA announces factory investment', summary='Verified is
                source='NVIDIA_Newsroom', publication_verified_by='Publisher_RSS',
                published_at='2026-11-06T04:00:00+00:00', link=URL, market='US')
 
+# 누적 내보내기: 사흘 전 글 + 방금 글 (NOW = 2026-11-06 14:30 KST)
+MULTI = (ROOM + ' 님과 카카오톡 대화\n저장한 날짜 : 2026-11-06 14:30:00\n'
+         '--------------- 2026년 11월 3일 화요일 ---------------\n'
+         '[봇] [오전 9:01] 사흘 전 글\n'
+         '--------------- 2026년 11월 6일 금요일 ---------------\n'
+         '[봇] [오후 2:01] 방금 글\n').encode()
+
+
+class ExportReader:
+    """같은 내보내기 본문을 계속 돌려주는 Drive 대역."""
+    def __init__(self, data):
+        self.data = data
+    def latest(self):
+        return dict(id='latest', name='latest.txt', mimeType='text/plain', parents=[FOLDER],
+                    modifiedTime='2026-11-06T05:29:00Z', size=str(len(self.data)))
+    def metadata(self, file_id):
+        return {'id': file_id}
+    def read(self, metadata):
+        return self.data
+
 class Reader:
     def latest(self):
         return dict(id='latest', name='latest.txt', mimeType='text/plain', parents=[FOLDER],
@@ -208,6 +228,40 @@ class BridgeTests(unittest.TestCase):
     def test_identical_posts_share_identity(self):
         posts = parse_export(raw('[a] [오후 2:01] same\n[a] [오후 2:01] same\n'))
         self.assertEqual(posts[0]['message_id'], posts[1]['message_id'])
+
+    def test_known_ids_keep_only_the_retention_window(self):
+        parsed = parse_export(MULTI)
+        old, recent = parsed[0], parsed[-1]
+        state = {'initialized': True, 'known_ids': []}
+        intake(ExportReader(MULTI), [], state, NOW)
+        # 누적 내보내기 전체(14,551건, 1.3MB)가 아니라 보관 기간 안의 글만 남는다.
+        self.assertEqual(state['known_ids'], [recent['message_id']])
+        self.assertNotIn(old['message_id'], state['known_ids'])
+
+    def test_pruned_checkpoint_still_blocks_duplicates_and_takes_new_posts(self):
+        parsed = parse_export(MULTI)
+        old, recent = parsed[0], parsed[-1]
+        state = {'initialized': True, 'known_ids': []}
+        intake(ExportReader(MULTI), [], state, NOW)
+        # 같은 내보내기를 다시 스캔: 보관된 id가 최근 글의 중복을 막는다.
+        _, report = intake(ExportReader(MULTI), [], state, NOW)
+        self.assertEqual(report['new_leads'], 0)
+        self.assertEqual(state['known_ids'], [recent['message_id']])
+        # 한 글만 붙은 새 내보내기: 그 글만 신규이고, 지워진 옛 id는 돌아오지 않는다.
+        grown = MULTI + '[봇] [오후 2:20] 새 소식\n'.encode()
+        _, report = intake(ExportReader(grown), [], state, NOW)
+        self.assertEqual(report['new_leads'], 1)
+        self.assertEqual(len(state['known_ids']), 2)
+        self.assertIn(recent['message_id'], state['known_ids'])
+        self.assertNotIn(old['message_id'], state['known_ids'])
+
+    def test_failed_scan_keeps_previous_known_ids(self):
+        state = {'initialized': True, 'known_ids': []}
+        intake(ExportReader(MULTI), [], state, NOW)
+        before = copy.deepcopy(state)
+        broken = ExportReader(b'wrong room')
+        collect([ARTICLE], state, reader=broken, now=NOW)
+        self.assertEqual(state, before)
 
 if __name__ == '__main__':
     unittest.main()

@@ -8,7 +8,8 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import urlsplit
 import requests
 from event_identity_engine import canonical_link
-from kakao_news_source import parse_export, select_new_posts
+from kakao_news_source import (parse_export, prune_known_ids, select_new_posts,
+                               SELECTION_HOURS)
 from kakao_original_source import ORIGINAL_HOSTS, MAX_FETCHES, supported_url, fetch_original
 
 FOLDER = '188Lv-7_iifjiYyiUyiJXNPrHFmSzbpd3'
@@ -142,7 +143,8 @@ def intake(reader, originals, state, now):
     if not state.get('initialized'):
         baseline = posts if metadata['id'] == BASELINE else parse_export(reader.read(reader.metadata(BASELINE)))
         known.update(p['message_id'] for p in baseline)
-    recent = select_new_posts(posts, known, now=now, hours=1 if not state.get('initialized') else 36)
+    recent = select_new_posts(posts, known, now=now,
+                              hours=1 if not state.get('initialized') else SELECTION_HOURS)
     # Retry unresolved original links on every scan; no private chat text is stored.
     pending_index = {p['message_id']: p for p in state.get('pending', [])
                      if timestamp(p.get('posted_at')) and now - timedelta(hours=36) <= timestamp(p['posted_at']) <= now}
@@ -188,7 +190,10 @@ def intake(reader, originals, state, now):
               'original_pages_verified': len(fetched),
               'file_stale': bool(modified and now - modified > timedelta(minutes=30))}
     # Commit the checkpoint only after successful parsing and verification.
-    state.update(initialized=True, known_ids=list(dict.fromkeys(p['message_id'] for p in posts)),
+    # known_ids는 보관 기간(48시간) 안의 글만 남긴다. 누적 내보내기 전체를 매번
+    # 저장해 상태 파일이 1.3MB까지 커졌고, 5분마다 커밋되고 있었다. 되돌아보기
+    # 구간(36시간)보다 긴 보관 기간이므로 중복 알림은 생기지 않는다.
+    state.update(initialized=True, known_ids=prune_known_ids(posts, now=now),
                  pending=pending, last_scan=report, original_attempt_counts=attempts)
     return joined, report
 

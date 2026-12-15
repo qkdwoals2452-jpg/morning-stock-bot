@@ -93,7 +93,51 @@ def parse_export(raw, room=ROOM):
     return posts
 
 
-def select_new_posts(posts, known_ids, *, now, hours=36):
+# 한 번의 스캔이 되돌아보는 최대 구간. select_new_posts의 기본값과 같아야 한다.
+SELECTION_HOURS = 36
+# 체크포인트에 남길 message_id 보관 기간. 누적 내보내기가 커져도 이 목록이
+# 무한정 늘지 않도록 자른다. 되돌아보기(36시간)보다 **반드시 길어야** 하며,
+# 그보다 오래된 글은 어떤 미래 스캔에서도 신규 후보가 될 수 없으므로 지워도
+# 중복 알림이 생기지 않는다.
+KNOWN_ID_RETENTION = timedelta(hours=48)
+
+
+def posted_time(post):
+    """글의 게시 시각(시간대 포함). 시간대가 없으면 판정하지 않고 실패한다."""
+    stamp = datetime.fromisoformat(post['posted_at'])
+    if stamp.tzinfo is None:
+        raise ValueError('timezone_required')
+    return stamp
+
+
+def prune_known_ids(posts, *, now, retention=KNOWN_ID_RETENTION):
+    """중복 방지에 아직 쓰이는 message_id만 남긴다.
+
+    select_new_posts는 `hours`(기본 36시간) 안의 글만 신규 후보로 보므로, 보관
+    기간을 넘긴 글의 id는 어떤 미래 스캔에서도 중복을 막지 못한다. 남겨 두면
+    누적 내보내기와 함께 상태 파일이 끝없이 커지므로 지운다.
+    시각을 읽을 수 없는 글은 판단하지 않고 그대로 보존한다(안전한 쪽).
+    """
+    if now.tzinfo is None:
+        raise ValueError('timezone_required')
+    if retention <= timedelta(hours=SELECTION_HOURS):
+        # 보관 기간이 되돌아보기 구간 안으로 들어오면 이미 처리한 글이 다시
+        # 신규로 잡혀 중복 알림이 날 수 있다. 설정 자체를 거부한다.
+        raise ValueError('retention_inside_selection_window')
+    cutoff = now - retention
+    kept = []
+    for post in posts:
+        try:
+            stamp = posted_time(post)
+        except (KeyError, ValueError):
+            kept.append(post['message_id'])
+            continue
+        if stamp >= cutoff:
+            kept.append(post['message_id'])
+    return list(dict.fromkeys(kept))
+
+
+def select_new_posts(posts, known_ids, *, now, hours=SELECTION_HOURS):
     """Bound historical backfills and deduplicate cumulative export snapshots.
 
     known_ids must be checkpointed by the caller AFTER durable intake succeeds.
