@@ -3522,6 +3522,82 @@
         "delivery_key": "1c84f5b48cf7c7050e9c",
         "message_id": 3045
       }
+    },
+    {
+      "id": "75a768a3c831c516",
+      "seen_at": "2026-12-15T23:37:33.179139+00:00",
+      "event": {
+        "event_title": "한화오션, 중형 가스운반선 시장 복귀…2척 수주",
+        "event_key": "한화오션_CONTRACT_147f03c88fe4",
+        "event_subject_key": "한화오션_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "한화오션, 중형 가스운반선 시장 복귀…2척 수주",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "기존 대형선 중심의 사업 포트폴리오를 다변화해 신규 수주 기회를 확보하고 생산 효율성도 높인다는 전략이다.한화오션은 지난 15일 아시아 지역 선주로부터 4만5000㎥급 중형 가스운반선(MGC) 2척을 수주했다고 16일 밝혔다.",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "한화오션, 중형 가스운반선 시장 복귀…2척 수주",
+            "summary": "한화오션이 22년 만에 중형 가스운반선 시장에 재진입한다. 기존 대형선 중심의 사업 포트폴리오를 다변화해 신규 수주 기회를 확보하고 생산 효율성도 높인다는 전략이다.한화오션은 지난 15일 아시아 지역 선주로부터 4만5000㎥급 중형 가스운반선(MGC) 2척을 수주했다고 16일 밝혔다. 해당 선박은 거제사업장에서 건조해 2029년 상반기 선주 측에 인도할 ...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02010646645679176",
+            "market": "KR",
+            "source": "이데일리_기업",
+            "origin_publisher": "",
+            "published_at": "2026-12-16T08:31:46+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-15T23:37:33.179139+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-15T23:37:33.179139+00:00"
+      }
     }
   ],
   "activation": {
@@ -3550,13 +3626,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "35f2b95bd91c28a52bf4a9b100d62e35e9ca6caa3ffdbc56b3ad29ec2a068589",
-      "4e46e3064e869bd931ba8e31742f69dfb3296c848b4e739bb9bd2d6bb7177093",
-      "0ff8de70f7519d88f13a1698807dc0fb38a0098d9f7478a30bb00759bdc6e6c4",
-      "91e8c7d7107ce92b381704ec3d1d9f3bc1fd7daf81537990dd2fdec0282d3e01",
-      "3ccd2b78dd27666950fbf6b42bb74f5e793fcb8aa5f4fb54167edf41fdbfe210",
-      "7531471233f2a225bc9eb13ef52010f812969feb393945fd9d8fe0c7d681c152",
-      "26f5eeae2d8a2385cbfb81ce11e4f8f168394326df27bdd98daa6520148e4d70",
       "8d4ceb4fbd8f63583ec8b8b715a39ecdd0b8cb8a2713b32ad090558bfc8a8a24",
       "7d62b9e4d4cc1855bfe89d7fea6ce8d35b4d88f0f07ee4b91df7e332ed3840e3",
       "f0415de1b86828d51b82ed2832a5292f5846de4c62b0794c893a683a86efb5bb",
@@ -4169,11 +4238,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "8a6cc0ecd03f5bc9822e9b22f4276f8627756344d033e6ecb05524c65cbe066e",
-        "posted_at": "2026-12-14T20:37:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "a976170beea97fea1ffc28efc2b32f6214274ae1e468d96f834a72d0e8ab55a8",
         "posted_at": "2026-12-14T20:39:00+09:00",
@@ -5455,7 +5519,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 253,
+      "pending_unverified": 252,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5468,8 +5532,8 @@
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 34,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 34,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 34,
-      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 33,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 33,
+      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 34,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 34,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 33
     }
   }
