@@ -18401,16 +18401,6 @@
     ],
     "pending": [
       {
-        "message_id": "bd4cddadcfab156094fd012d8e1167804617793f3730e70352f3a81ee53d1e0f",
-        "posted_at": "2026-12-14T11:01:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "0029a86c50e320eaee1ecc395dcb34ebc8e267ec18dfbd3b5177fa3e4bfbdbd0",
-        "posted_at": "2026-12-14T11:01:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "c7e9c6878e3b4f5ff5b58a837429b0039b8e358892e26799eb8048a7edb98e57",
         "posted_at": "2026-12-14T11:06:00+09:00",
         "urls": []
@@ -20303,7 +20293,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 376,
+      "pending_unverified": 374,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -20313,8 +20303,8 @@
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 11,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 11,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 11,
-      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 10,
-      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 10,
+      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 11,
+      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 11,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 10,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 10,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 10,
