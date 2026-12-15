@@ -18381,31 +18381,6 @@
     ],
     "pending": [
       {
-        "message_id": "bf1d1ea4d58492050fa263a98886f5059d8fa44d185be92a67b87d4503d1ed0b",
-        "posted_at": "2026-12-14T07:59:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "f1b3f496ab33a43a390f60017cc6b0ea522e5f6b703e382d5d82cf41a6b8dc80",
-        "posted_at": "2026-12-14T07:59:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "242404caa6a9eee7dfb4bf86b96885c7c84c643de56cd60d7cad24fa891bd054",
-        "posted_at": "2026-12-14T08:00:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "859ce2a0e6ac10318a949269aad4785f3ca1f9e4a6224da76e0276d6c2cc7d6e",
-        "posted_at": "2026-12-14T08:00:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "6628d825c0b62f3225282bf9b9ffbc7c1345d1f43a4155f663a4698d8fdca90e",
-        "posted_at": "2026-12-14T08:01:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "dc6e69ca9f19758232270f69d9ae46cf1c7fc9ce5045978212a544664dada60f",
         "posted_at": "2026-12-14T08:04:00+09:00",
         "urls": [
@@ -20592,7 +20567,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 436,
+      "pending_unverified": 431,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -20607,8 +20582,8 @@
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 4,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 4,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 4,
-      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 3,
-      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 3,
+      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 4,
+      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 4,
       "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 28,
       "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 28,
       "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 28,
