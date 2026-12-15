@@ -3557,9 +3557,10 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "phase_at": "2026-12-15T08:42:35.460931+00:00",
-        "delivery_key": "dca2cdaad8b2a5d8351c"
+        "phase": "sent",
+        "phase_at": "2026-12-15T08:42:38.064955+00:00",
+        "delivery_key": "dca2cdaad8b2a5d8351c",
+        "message_id": 3036
       },
       "analysis": {
         "phase": "ready",
