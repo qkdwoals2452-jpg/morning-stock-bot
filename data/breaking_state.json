@@ -17650,16 +17650,6 @@
     ],
     "pending": [
       {
-        "message_id": "e13a8e3d20a6a79e477714909f8809b3af65a56e5476678a34880c7716713ae8",
-        "posted_at": "2026-12-13T21:21:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "43b9bb540fd57fc00febf48e5f9e4202ab1cb1a30e939d30dc43b21aebf7e421",
-        "posted_at": "2026-12-13T21:21:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "3bff65c155a6c4563fdd02f868e05812387acb38730d0003d2e7ab920399a504",
         "posted_at": "2026-12-13T22:13:00+09:00",
         "urls": []
@@ -18081,7 +18071,7 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 83,
+      "pending_unverified": 81,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -18089,8 +18079,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 25,
       "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 25,
-      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 24,
-      "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 24,
+      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 25,
+      "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 25,
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 24,
       "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 24,
       "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 24,
