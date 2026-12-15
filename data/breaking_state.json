@@ -3546,6 +3546,84 @@
         "delivery_key": "85a19dc9d113e6259210",
         "message_id": 3029
       }
+    },
+    {
+      "id": "cbd7f0b47a4bee37",
+      "seen_at": "2026-12-15T00:14:48.553756+00:00",
+      "event": {
+        "event_title": "HJ중공업, 해군 신형 고속정 2척 수주…1707억 규모",
+        "event_key": "HJ중공업_CONTRACT_2e8a176bd5d8",
+        "event_subject_key": "HJ중공업_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:170700000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "HJ중공업, 해군 신형 고속정 2척 수주…1707억 규모",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "HJ중공업이 해군 신형 고속정 2척을 추가 수주하며 검독수리-B 배치-II 사업에서 현재까지 발주된 18척을 모두 확보했다.HJ중공업은 방위사업청과 1707억원 규모의 해군 신형 고속정(검독수리-B 배치-II) 17~18번함 건조계약을 체결했다고 밝혔다.HJ중공업은 2014년부터 2019년까지 발주된 신형 고속정(검독수리-B 배치-I) 16척을 모두 수주...",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "HJ중공업, 해군 신형 고속정 2척 수주…1707억 규모",
+            "summary": "HJ중공업이 해군 신형 고속정 2척을 추가 수주하며 검독수리-B 배치-II 사업에서 현재까지 발주된 18척을 모두 확보했다.HJ중공업은 방위사업청과 1707억원 규모의 해군 신형 고속정(검독수리-B 배치-II) 17~18번함 건조계약을 체결했다고 밝혔다.HJ중공업은 2014년부터 2019년까지 발주된 신형 고속정(검독수리-B 배치-I) 16척을 모두 수주...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02102486645678848",
+            "market": "KR",
+            "source": "이데일리_기업",
+            "origin_publisher": "",
+            "published_at": "2026-12-15T09:09:50+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-15T00:14:48.553756+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-15T00:14:48.553756+00:00"
+      }
     }
   ],
   "activation": {
@@ -17567,11 +17645,6 @@
     ],
     "pending": [
       {
-        "message_id": "dfc5ac1a8040f09f3de98c6e55122fe79ba9a2d8cb1c85221179473a48223fbe",
-        "posted_at": "2026-12-13T21:10:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "e13a8e3d20a6a79e477714909f8809b3af65a56e5476678a34880c7716713ae8",
         "posted_at": "2026-12-13T21:21:00+09:00",
         "urls": []
@@ -18003,7 +18076,7 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 84,
+      "pending_unverified": 83,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -18015,8 +18088,8 @@
       "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 24,
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 24,
       "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 24,
-      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 23,
-      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 23
+      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 24,
+      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 24
     }
   }
 }
