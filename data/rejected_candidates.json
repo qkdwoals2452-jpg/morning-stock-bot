@@ -1402,5 +1402,62 @@
       "interpretation": "exclusion_audit_not_tradable_return",
       "checkpoints": {}
     }
+  },
+  {
+    "key": [
+      "2026-12-16",
+      "272450",
+      "finance",
+      "부채비율 과다 제외"
+    ],
+    "name": "진에어",
+    "code": "272450",
+    "decision_at": "2026-12-16T01:27:00.126455+09:00",
+    "recorded_at": "2026-12-16T01:27:00.126455+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "부채비율 과다 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-16",
+      "011070",
+      "chart",
+      "52주 고점 대비 낙폭 확인불가"
+    ],
+    "name": "LG이노텍",
+    "code": "011070",
+    "decision_at": "2026-12-16T01:27:00.126455+09:00",
+    "recorded_at": "2026-12-16T01:27:00.126455+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "52주 고점 대비 낙폭 확인불가",
+    "evidence": {
+      "price_date": null,
+      "price_source": null,
+      "current": null,
+      "ma120": null,
+      "high_52w": null,
+      "high_52w_gap": null
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
   }
 ]
