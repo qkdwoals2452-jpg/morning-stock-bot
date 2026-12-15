@@ -2,78 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "e923d428453d1903",
-      "seen_at": "2026-12-08T01:10:25.694585+00:00",
-      "event": {
-        "event_title": "\"삼성중공업에 휴머노이드 공급\"…빅웨이브로보틱스 '上'",
-        "event_key": "삼성중공업에_휴머노이드_CONTRACT_c7f87bd08681",
-        "event_subject_key": "삼성중공업에_휴머노이드_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [
-            "삼성중공업"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "\"삼성중공업에 휴머노이드 공급\"…빅웨이브로보틱스 '上'",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/2026120857606",
-            "market": "KR",
-            "source": "한국경제_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-08T09:38:14+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": [
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "87a9805b82616ba0e8af",
-        "message_id": 2926
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n&quot;삼성중공업에 휴머노이드 공급&quot;…빅웨이브로보틱스 &#x27;上&#x27;\n\n분석 종목 2개 / 검증 통과 0개\n연결 근거: 삼성중공업 (010140) · 기사상 거래 상대방\n<a href=\"https://www.hankyung.com/article/2026120857606\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• 삼성중공업 (010140): 120일선 아래\n2026-12-07 정규장 일봉 · 종가 15,320원 / 120일선 20,067.75원 / 52주 고점 35,350원 / 고점 대비 -56.66%\n• 빅웨이브로보틱스 (0035S0): 기업명·키워드 언급만으로 사건 당사자 관계를 확인할 수 없음\n• 삼성중공업 (010140): 120일선 아래\n2026-12-07 정규장 일봉 · 종가 15,320원 / 120일선 20,067.75원 / 52주 고점 35,350원 / 고점 대비 -56.66%\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "560432afc158d26f8f01",
-        "message_id": 2927
-      }
-    },
-    {
       "id": "14e82ee682e6c175",
       "seen_at": "2026-12-08T02:06:48.654111+00:00",
       "event": {
@@ -17650,16 +17578,6 @@
     ],
     "pending": [
       {
-        "message_id": "3bff65c155a6c4563fdd02f868e05812387acb38730d0003d2e7ab920399a504",
-        "posted_at": "2026-12-13T22:13:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "1f5aca97f0ac05aae5fd932fc62e7a71298fcc60b21620c2f245d723f3265817",
-        "posted_at": "2026-12-13T22:13:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "7efdbc3354d3d7030e6cffcdbc587c6974f2eb73022a7a9f988b30678f59dd7a",
         "posted_at": "2026-12-13T22:35:00+09:00",
         "urls": []
@@ -18071,7 +17989,7 @@
       "last_posted_at": "2026-12-14T10:17:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 81,
+      "pending_unverified": 79,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -18083,8 +18001,8 @@
       "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/": 27,
       "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/": 27,
       "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/": 27,
-      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 26,
-      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 26
+      "https://www.reuters.com/business/pepsico-board-considers-replacements-ceo-laguarta-wsj-reports-2026-12-12/": 27,
+      "https://www.reuters.com/business/us-housing-market-stay-depressed-mortgage-rates-stick-above-7-2026-12-11/": 27
     }
   }
 }
