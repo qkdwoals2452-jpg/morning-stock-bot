@@ -3550,7 +3550,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "b1341d0311c58476caa2d4d5b1596557b900431532b9a915f945b3df8196cadf",
       "0d975f8d1f52ac04fec70516b06c399bdd1de23312a7f63544c5378a049e5392",
       "1aaf51bbd6faef9be0db393d7dfd0569f4c1b8940e6e007c3422a9bd2817e048",
       "fb5fe792dc7ba775a31db8add5445fac6d765df23389680e47e8c373f6b70598",
@@ -5536,7 +5535,7 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 31,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 32,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 31,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 31,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 31,
@@ -5545,7 +5544,7 @@
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 31,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 31,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 31,
-      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 30
+      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 31
     }
   }
 }
