@@ -18473,11 +18473,6 @@
     ],
     "pending": [
       {
-        "message_id": "41df27ef037df44d965363e25feacfbe51f72a450a559a7cd392fdaf703943fc",
-        "posted_at": "2026-12-14T08:10:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "2e6331e40262af5025816d904d5c0f91ca2c692b4742c69d6f7b815cbaf12cfd",
         "posted_at": "2026-12-14T08:14:00+09:00",
         "urls": []
@@ -20640,7 +20635,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 429,
+      "pending_unverified": 428,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -20648,8 +20643,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 5,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 5,
-      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 4,
-      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 4,
+      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 5,
+      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 5,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 4,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 4,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 4,
