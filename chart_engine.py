@@ -23,6 +23,23 @@ def _positive_price(value):
     return number
 
 
+def _optional_price(value):
+    try:
+        return _positive_price(value)
+    except ValueError:
+        return None
+
+
+def _unpriced_bar(row):
+    """종가·고가·저가가 모두 비어 도착한 행(장 마감 직후 미완성 일봉)인지 확인한다."""
+    if not isinstance(row, dict):
+        return False
+    if _optional_price(row.get("closePrice", row.get("close", row.get("endPrice")))) is not None:
+        return False
+    return (_optional_price(row.get("highPrice", row.get("high"))) is None
+            and _optional_price(row.get("lowPrice", row.get("low"))) is None)
+
+
 def _normalize_price_history(data, start, cutoff, source, max_rows=260, allow_missing_close=False):
     """완료된 거래일을 정렬하고 날짜/가격이 모호한 응답은 사용하지 않는다."""
     raw = (data.get("priceInfos") or data.get("data") or []) if isinstance(data, dict) else data
@@ -42,6 +59,15 @@ def _normalize_price_history(data, start, cutoff, source, max_rows=260, allow_mi
     by_date = {}
     # 계산에서 사용하지 않는 오래된 행의 결측으로 최신 260일을 버리지 않는다.
     days = sorted(grouped)
+    # 야후는 장 마감 직후 완료되지 않은 마지막 일봉을 close:None, high:0, low:0으로
+    # 함께 준다. 가격이 전혀 없는 꼬리 행은 완료된 거래일이 아니므로 잘라내고 그 앞의
+    # 완료된 종가로 판정한다. 중간 행의 결측은 지금처럼 엄격히 거부한다.
+    dropped = []
+    while days and all(_unpriced_bar(row) for row in grouped[days[-1]]):
+        dropped.append(days.pop())
+    if dropped:
+        print("CHART TRAILING INCOMPLETE EXCLUDED:",
+              ",".join(day.isoformat() for day in dropped))
     if max_rows is not None:
         days = days[-max_rows:]
     selected = [(day, row) for day in days for row in grouped[day]]
@@ -54,13 +80,8 @@ def _normalize_price_history(data, start, cutoff, source, max_rows=260, allow_mi
             close = None
         high_value = row.get("highPrice", row.get("high"))
         low_value = row.get("lowPrice", row.get("low"))
-        def optional_price(value):
-            try:
-                return _positive_price(value)
-            except ValueError:
-                return None
-        high = optional_price(high_value)
-        low = optional_price(low_value)
+        high = _optional_price(high_value)
+        low = _optional_price(low_value)
         issues = []
         if high is None:
             issues.append("high_missing_or_invalid")

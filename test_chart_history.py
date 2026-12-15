@@ -309,6 +309,78 @@ class ChartHistoryTests(unittest.TestCase):
             result = chart.get_chart_score({"code": "009150"})
         self.assertEqual(result["details"]["high_52w"], 200)
 
+    def incomplete_bar(self, day):
+        """장 마감 직후 야후가 함께 주는 미완성 일봉 모양."""
+        return {"localDate": day.replace("-", ""), "closePrice": None,
+                "highPrice": 0, "lowPrice": 0, "accumulatedTradingVolume": 0}
+
+    def after_close(self, day):
+        return datetime.fromisoformat(day).replace(hour=15, minute=40, tzinfo=KST)
+
+    def test_trailing_incomplete_bar_is_excluded_not_the_whole_series(self):
+        rows = [row("2026-10-20", 100), row("2026-10-21", 200), self.incomplete_bar("2026-10-22")]
+        result = self.history(rows, self.after_close("2026-10-22"))
+        self.assertEqual([x["date"] for x in result], ["2026-10-20", "2026-10-21"])
+        self.assertEqual([x["close"] for x in result], [100, 200])
+        self.assertEqual(result[-1]["source"], "YAHOO_REGULAR_CLOSE")
+
+    def test_trailing_incomplete_bars_are_all_excluded(self):
+        rows = [row("2026-10-20", 100), self.incomplete_bar("2026-10-21"),
+                self.incomplete_bar("2026-10-22")]
+        result = self.history(rows, self.after_close("2026-10-22"))
+        self.assertEqual([x["close"] for x in result], [100])
+
+    def test_trailing_bar_with_a_real_price_is_kept(self):
+        for close, high, low in ((100, 110, 90), (100, 0, 0), (100, None, None)):
+            rows = [row("2026-10-21", 100),
+                    {"localDate": "20261022", "closePrice": close,
+                     "highPrice": high, "lowPrice": low, "accumulatedTradingVolume": 5}]
+            with self.subTest(close=close, high=high, low=low):
+                result = self.history(rows, self.after_close("2026-10-22"))
+                self.assertEqual([x["close"] for x in result], [100, 100])
+                self.assertEqual(result[-1]["date"], "2026-10-22")
+
+    def test_interior_incomplete_bar_still_rejects_the_series(self):
+        rows = [row("2026-10-20", 100), self.incomplete_bar("2026-10-21"),
+                row("2026-10-22", 200)]
+        self.assertEqual(self.history(rows, self.after_close("2026-10-22")), [])
+        with self.assertRaises(ValueError):
+            chart._normalize_price_history(rows, date(2025, 9, 1), date(2026, 10, 22), "fixture")
+
+    def test_only_the_incomplete_tail_is_dropped_when_lenient_lookup_keeps_gaps(self):
+        rows = [{"localDate": "20261020", "closePrice": None, "highPrice": None,
+                 "lowPrice": None, "accumulatedTradingVolume": 0},
+                row("2026-10-21", 200), self.incomplete_bar("2026-10-22")]
+        lenient = chart._normalize_price_history(rows, date(2026, 10, 1), date(2026, 10, 22),
+                                                 "fixture", allow_missing_close=True)
+        self.assertEqual([(x["date"], x["close"]) for x in lenient],
+                         [("2026-10-20", None), ("2026-10-21", 200.0)])
+
+    def test_unpriced_bar_requires_every_price_field_to_be_missing(self):
+        self.assertTrue(chart._unpriced_bar({"close": None, "high": 0, "low": 0}))
+        self.assertFalse(chart._unpriced_bar({"close": None, "high": 110, "low": 90}))
+        self.assertFalse(chart._unpriced_bar({"close": 100, "high": 0, "low": 0}))
+        self.assertFalse(chart._unpriced_bar(None))
+
+    def test_chart_gate_uses_last_completed_close_when_tail_is_incomplete(self):
+        end = date(2026, 10, 21)
+        records = [row((end - timedelta(days=119 - i)).isoformat(), 100 + i)
+                   for i in range(120)]
+        cache = {}
+        with patch.object(chart.requests, "get",
+                          return_value=response(records + [self.incomplete_bar("2026-10-22")])):
+            history = chart.get_price_history("009150", now=self.after_close("2026-10-22"),
+                                              cache=cache)
+        self.assertEqual(len(history), 120)
+        self.assertEqual(history[-1]["date"], "2026-10-21")
+        with patch.object(chart, "get_price_history", return_value=history):
+            result = chart.get_chart_score({"code": "009150", "name": "삼성전기"},
+                                           price_cache=cache)
+        self.assertEqual(result["details"]["current"], 219)
+        self.assertEqual(result["details"]["price_date"], "2026-10-21")
+        self.assertNotEqual(result["memo"], "차트 데이터 부족")
+        self.assertTrue(chart.pass_long_term_trend(result)[0])
+
 
 if __name__ == "__main__":
     unittest.main()

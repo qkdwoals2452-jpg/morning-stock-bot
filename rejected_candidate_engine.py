@@ -82,9 +82,9 @@ def keep_measured_evaluation(fresh, previous, *, code=None):
 def _review_rows(code, day, price_cache):
     """관찰 기록용 일봉.
 
-    야후는 장 마감 직후 미완성 마지막 행(`close: None`)을 함께 주는데, 엄격 조회는
-    그 한 행 때문에 완료된 일봉까지 모두 버린다. 관찰 기록은 완료된 종가만 쓰므로
-    (아래 `valid`) 완화 조회로 한 번 더 읽어 완료된 행을 살린다.
+    야후는 장 마감 직후 미완성 마지막 행(`close: None`)을 함께 주며, 엄격 조회는 이제
+    그런 꼬리 행만 잘라내고 완료된 일봉은 그대로 돌려준다. 그래도 다른 이유로 빈 응답이
+    오면 관찰 기록은 완료된 종가만 쓰므로(아래 `valid`) 완화 조회로 한 번 더 읽는다.
     """
     rows = get_price_history(code, cache=price_cache, start_date=day)
     if rows:
