@@ -18473,16 +18473,6 @@
     ],
     "pending": [
       {
-        "message_id": "c4e3a8d2686a80c8dc02fddb7afe87d322b37b9997d59d92b3817e37dcc2fa6f",
-        "posted_at": "2026-12-14T09:45:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d7ae62e72258113f4881c10f047c0e93cedbfd975b3d0e362add91ec1cb51b86",
-        "posted_at": "2026-12-14T09:48:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "37bc8992167643f131b42c51b261e1e0a80785d1e6d47d489644492ef8c2cfa8",
         "posted_at": "2026-12-14T09:50:00+09:00",
         "urls": []
@@ -20470,7 +20460,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 395,
+      "pending_unverified": 393,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -20483,8 +20473,8 @@
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 8,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 8,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 8,
-      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 7,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 7,
+      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 8,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 8,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 7,
       "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 7
     }
