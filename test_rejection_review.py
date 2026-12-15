@@ -70,5 +70,85 @@ class RejectionReviewTests(unittest.TestCase):
         self.assertEqual(records[0]['evaluation']['status'], 'missing_decision_close')
         self.assertEqual(records[0]['evaluation']['checkpoints'], {})
 
+
+class RejectionEvaluationPreservationTests(unittest.TestCase):
+    """야후 조회 실패가 이미 검증된 탈락 종목 성과를 덮어쓰지 않아야 한다."""
+
+    ITEM = {'name': '에어부산', 'code': '298690', 'stage': 'finance', 'reason': '자료 확인불가'}
+    HISTORICAL = {'decision_at': '2026-11-05T12:09:45+09:00', 'source': 'verified_run_url'}
+    ROWS = [{'date': day, 'close': close, 'source': 'YAHOO_REGULAR_CLOSE'}
+            for day, close in [('2026-11-05', 100), ('2026-11-06', 105),
+                               ('2026-11-09', 110), ('2026-11-10', 120)]]
+
+    def run_audit(self, directory, now, rows):
+        with patch.object(review, 'get_price_history', return_value=rows):
+            return review.track_rejections([self.ITEM], now=now, historical=self.HISTORICAL)
+
+    def test_failed_price_lookup_preserves_existing_checkpoints(self):
+        first = datetime(2026, 11, 12, tzinfo=ZoneInfo('Asia/Seoul'))
+        later = datetime(2026, 11, 20, tzinfo=ZoneInfo('Asia/Seoul'))
+        with tempfile.TemporaryDirectory() as d, patch.object(review, 'FILE', Path(d) / 'audit.json'):
+            self.run_audit(d, first, self.ROWS)
+            kept = self.run_audit(d, later, [])  # 야후 응답 없음(빈 목록)
+        evaluation = kept[0]['evaluation']
+        self.assertEqual(evaluation['status'], 'tracking')
+        self.assertEqual(evaluation['base_close'], 100)
+        self.assertEqual(sorted(evaluation['checkpoints']), ['1', '3'])
+        self.assertEqual(evaluation['checkpoints']['3']['return_pct'], 20)
+
+    def test_partial_response_keeps_older_checkpoints(self):
+        first = datetime(2026, 11, 12, tzinfo=ZoneInfo('Asia/Seoul'))
+        later = datetime(2026, 11, 14, tzinfo=ZoneInfo('Asia/Seoul'))
+        partial = [row for row in self.ROWS if row['date'] <= '2026-11-09']  # 5일 구간 소실
+        with tempfile.TemporaryDirectory() as d, patch.object(review, 'FILE', Path(d) / 'audit.json'):
+            self.run_audit(d, first, self.ROWS)
+            kept = self.run_audit(d, later, partial)
+        self.assertEqual(sorted(kept[0]['evaluation']['checkpoints']), ['1', '3'])
+
+    def test_successful_lookup_still_updates_checkpoints(self):
+        first = datetime(2026, 11, 8, tzinfo=ZoneInfo('Asia/Seoul'))
+        later = datetime(2026, 11, 13, tzinfo=ZoneInfo('Asia/Seoul'))
+        fewer = [row for row in self.ROWS if row['date'] <= '2026-11-06']
+        with tempfile.TemporaryDirectory() as d, patch.object(review, 'FILE', Path(d) / 'audit.json'):
+            started = self.run_audit(d, first, fewer)
+            self.assertEqual(sorted(started[0]['evaluation']['checkpoints']), ['1'])
+            updated = self.run_audit(d, later, self.ROWS)
+        evaluation = updated[0]['evaluation']
+        self.assertEqual(sorted(evaluation['checkpoints']), ['1', '3'])
+        self.assertEqual(evaluation['checkpoints']['1']['date'], '2026-11-06')
+        self.assertEqual(evaluation['checkpoints']['3']['return_pct'], 20)
+
+    def test_incomplete_last_row_still_uses_completed_sessions(self):
+        first = datetime(2026, 11, 12, tzinfo=ZoneInfo('Asia/Seoul'))
+        rows = self.ROWS + [{'date': '2026-11-11', 'close': None,
+                             'source': 'YAHOO_REGULAR_CLOSE'}]
+        with tempfile.TemporaryDirectory() as d, patch.object(review, 'FILE', Path(d) / 'audit.json'):
+            records = self.run_audit(d, first, rows)
+        self.assertEqual(sorted(records[0]['evaluation']['checkpoints']), ['1', '3'])
+        self.assertEqual(records[0]['evaluation']['base_close'], 100)
+
+    def test_empty_existing_evaluation_is_filled_normally(self):
+        with tempfile.TemporaryDirectory() as d, patch.object(review, 'FILE', Path(d) / 'audit.json'):
+            records = self.run_audit(d, datetime(2026, 11, 12, tzinfo=ZoneInfo('Asia/Seoul')), self.ROWS)
+        self.assertEqual(sorted(records[0]['evaluation']['checkpoints']), ['1', '3'])
+
+
+class LenientReviewLookupTests(unittest.TestCase):
+    def test_falls_back_to_completed_rows_when_strict_lookup_is_empty(self):
+        calls = []
+
+        def fake(code, now=None, **kwargs):
+            calls.append(kwargs.get('allow_missing_close', False))
+            return [] if not kwargs.get('allow_missing_close') else [
+                {'date': '2026-11-12', 'close': 100, 'source': 'YAHOO_REGULAR_CLOSE'}]
+
+        with tempfile.TemporaryDirectory() as d, patch.object(review, 'FILE', Path(d) / 'audit.json'), patch.object(review, 'get_price_history', side_effect=fake):
+            records = review.track_rejections(
+                [{'name': 'x', 'code': '298690', 'stage': 'chart', 'reason': 'trend'}],
+                now=datetime(2026, 11, 12, tzinfo=ZoneInfo('Asia/Seoul')))
+        self.assertEqual(calls, [False, True])
+        self.assertEqual(records[0]['evaluation']['status'], 'tracking')
+
+
 if __name__ == '__main__':
     unittest.main()
