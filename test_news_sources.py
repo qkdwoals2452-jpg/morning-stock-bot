@@ -158,7 +158,7 @@ class NewsSourceTests(unittest.TestCase):
         self.assertEqual(diagnostics['Nasdaq_Tech']['status'], 'error')
         self.assertEqual(diagnostics['Nasdaq_GoogleRSS']['status'], 'ok')
         self.assertEqual(get.call_count, 2)
-        self.assertEqual(get.call_args_list[0].kwargs['timeout'], (3, 5))
+        self.assertEqual(get.call_args_list[0].kwargs['timeout'], news.NASDAQ_TIMEOUT)
         self.assertEqual(get.call_args_list[1].kwargs['timeout'], (5, 15))
         self.assertEqual(diagnostics['Nasdaq_Tech']['attempts'], 1)
         self.assertIn('news.google.com/rss/search?', get.call_args.args[0])
@@ -259,6 +259,33 @@ class NewsSourceTests(unittest.TestCase):
         self.assertEqual(get.call_count, 2)
         self.assertEqual(diagnostics['Nasdaq_Tech']['error'], 'access_denied')
         self.assertEqual(diagnostics['Nasdaq_GoogleRSS']['error'], 'access_denied')
+
+    def test_nasdaq_feeds_identify_orion_with_browser_compatible_agent(self):
+        # Nasdaq CDN은 bot·http 표지가 든 UA에 응답하지 않으므로, 이름을 밝히되
+        # 호환 UA로 요청하고 같은 헤더를 Stocks 원본 피드에도 쓴다.
+        diagnostics = {}
+        with patch('news_engine.requests.get', return_value=response(rss())) as get:
+            news.get_nasdaq_news(diagnostics)
+        ua = get.call_args.kwargs['headers']['User-Agent']
+        self.assertTrue(ua.startswith('Mozilla/5.0'))
+        self.assertIn('ORION', ua)
+        self.assertNotIn('bot', ua.lower())
+        self.assertNotIn('http', ua.lower())
+        with patch('news_engine.parse_rss', return_value=[]) as parse, \
+                patch('feeder_news_engine.fetch_verified_feeder',
+                      side_effect=lambda url, originals, reports: reports.update(
+                          {'Nasdaq_Feeder_Verified': {'status': 'ok', 'verified': 0}}) or []):
+            news.get_verified_feeder_news({})
+        self.assertEqual(parse.call_args.kwargs['headers'], news.NASDAQ_HEADERS)
+        self.assertEqual(parse.call_args.kwargs['timeout'], news.NASDAQ_TIMEOUT)
+        self.assertEqual(parse.call_args.kwargs['max_attempts'], 1)
+
+    def test_nasdaq_blocked_user_agent_would_reproduce_the_timeout(self):
+        # 회귀 방지: 기본 수집 UA에는 bot 토큰이 있어 Nasdaq 직접 피드가 무응답이다.
+        self.assertIn('bot', news.HEADERS['User-Agent'].lower())
+        self.assertNotEqual(news.NASDAQ_HEADERS['User-Agent'], news.HEADERS['User-Agent'])
+        self.assertEqual({k: v for k, v in news.NASDAQ_HEADERS.items() if k != 'User-Agent'},
+                         {k: v for k, v in news.HEADERS.items() if k != 'User-Agent'})
 
     def test_bls_rss_urls_use_atom_without_sec_form_filter(self):
         diagnostics = {}

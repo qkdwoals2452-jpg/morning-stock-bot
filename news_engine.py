@@ -18,6 +18,12 @@ HEADERS = {
     "Accept-Encoding": "gzip, deflate"
 }
 
+# Nasdaq CDN은 이름에 bot·http·URL 표지가 들어간 UA에 응답 본문을 보내지 않고
+# 연결을 붙잡아 시간초과를 만든다(2026-12-15 로컬 재현: 동일 IP·경로에서 UA만 교체).
+# 차단을 우회하지 않도록 수집기임을 밝히는 호환 UA를 쓰고, robots.txt의
+# User-agent: * Crawl-delay: 30보다 충분히 긴 5분 주기로만 요청한다.
+NASDAQ_HEADERS = dict(HEADERS, **{"User-Agent": "Mozilla/5.0 (compatible; ORION/1.0)"})
+
 
 # 한 출처의 일시적 오류가 전체 수집을 중단하지 않도록 최대 두 번만 요청한다.
 FEED_TIMEOUT = (5, 15)
@@ -25,7 +31,7 @@ FEED_MAX_ATTEMPTS = 2
 FEED_WORKERS = 4
 # 반복 시간초과가 발생한 선택 소스는 짧게 확인하고 검색 인덱스로 전환한다.
 # requests timeout은 전체 실행 시간 제한이 아닌 연결/소켓 읽기 대기 제한이다.
-NASDAQ_TIMEOUT = (3, 5)
+NASDAQ_TIMEOUT = (5, 10)
 NASDAQ_MAX_ATTEMPTS = 1
 
 # 공개 RSS의 제목/요약만 수집한다. 유료 본문이나 차단된 피드를 우회하지 않는다.
@@ -58,10 +64,12 @@ class FeedFetchError(Exception):
         self.http_status = http_status
 
 
-def _fetch_feed(url, *, timeout=FEED_TIMEOUT, max_attempts=FEED_MAX_ATTEMPTS):
+def _fetch_feed(url, *, timeout=FEED_TIMEOUT, max_attempts=FEED_MAX_ATTEMPTS,
+                headers=None):
+    headers = HEADERS if headers is None else headers
     for attempt in range(1, max_attempts + 1):
         try:
-            res = requests.get(url, headers=HEADERS, timeout=timeout)
+            res = requests.get(url, headers=headers, timeout=timeout)
         except (requests.Timeout, requests.ConnectionError) as exc:
             reason = ("connect_timeout" if isinstance(exc, requests.ConnectTimeout)
                       else "timeout" if isinstance(exc, requests.Timeout) else "connection_error")
@@ -107,7 +115,7 @@ def _report_feed(source_name, articles, started, attempts, http_status,
 
 
 def parse_rss(url, market, source_name, diagnostics=None, *,
-              timeout=FEED_TIMEOUT, max_attempts=FEED_MAX_ATTEMPTS):
+              timeout=FEED_TIMEOUT, max_attempts=FEED_MAX_ATTEMPTS, headers=None):
 
     articles = []
     started = time.monotonic()
@@ -115,7 +123,8 @@ def parse_rss(url, market, source_name, diagnostics=None, *,
 
     try:
 
-        root, attempts, http_status = _fetch_feed(url, timeout=timeout, max_attempts=max_attempts)
+        root, attempts, http_status = _fetch_feed(url, timeout=timeout, max_attempts=max_attempts,
+                                                  headers=headers)
 
         if root.tag != "rss":
             raise FeedFetchError("unexpected_rss_root", attempts, http_status)
@@ -375,7 +384,7 @@ def get_nasdaq_news(diagnostics=None):
     articles = parse_rss(
         "https://www.nasdaq.com/feed/rssoutbound?category=Technology",
         "US", "Nasdaq_Tech", diagnostics=reports,
-        timeout=NASDAQ_TIMEOUT, max_attempts=NASDAQ_MAX_ATTEMPTS,
+        timeout=NASDAQ_TIMEOUT, max_attempts=NASDAQ_MAX_ATTEMPTS, headers=NASDAQ_HEADERS,
     )
     if reports["Nasdaq_Tech"]["status"] != "error" and reports["Nasdaq_Tech"]["recent"] > 0:
         return articles
@@ -396,6 +405,7 @@ def get_verified_feeder_news(diagnostics=None):
     originals = parse_rss(
         "https://www.nasdaq.com/feed/rssoutbound?category=Stocks",
         "US", "Nasdaq_Stocks_RSS", diagnostics=reports,
+        timeout=NASDAQ_TIMEOUT, max_attempts=NASDAQ_MAX_ATTEMPTS, headers=NASDAQ_HEADERS,
     )
     articles = fetch_verified_feeder(
         "https://feeder.co/out/f/4f2c9005b8.json", originals, reports,

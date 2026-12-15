@@ -147,6 +147,30 @@ class BridgeTests(unittest.TestCase):
                     reader.read(metadata)
             get.assert_not_called()
 
+    def test_export_cap_allows_11mb_export_and_remains_bounded(self):
+        # 2026-12-14 이후 누적 내보내기가 10MB를 넘어 매 스캔 invalid_drive_export로
+        # 실패했다. 11MB는 받아들이고 30MB 초과는 그대로 거부한다.
+        from kakao_drive_bridge import MAX_BYTES
+        self.assertEqual(MAX_BYTES, 30 * 1024 * 1024)
+        reader = DriveReader('test')
+        payload = b'a' * (11 * 1024 * 1024)
+        metadata = {'parents': [FOLDER], 'mimeType': 'text/plain', 'name': 'export.txt',
+                    'size': str(len(payload)), 'id': 'big'}
+        response = Mock()
+        response.iter_content.return_value = [payload]
+        with patch.object(reader, 'get', return_value=response):
+            self.assertEqual(len(reader.read(metadata)), len(payload))
+        too_large = dict(metadata, size=str(MAX_BYTES + 1))
+        with patch.object(reader, 'get') as get:
+            with self.assertRaises(ValueError):
+                reader.read(too_large)
+            get.assert_not_called()
+        streamed = Mock()
+        streamed.iter_content.return_value = [b'a' * MAX_BYTES, b'a']
+        with patch.object(reader, 'get', return_value=streamed):
+            with self.assertRaises(ValueError):
+                reader.read(metadata)
+
     def test_recent_post_can_recover_after_temporary_original_feed_gap(self):
         state = {}
         intake(Reader(), [], state, NOW)

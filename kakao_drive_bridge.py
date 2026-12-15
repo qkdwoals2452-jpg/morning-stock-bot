@@ -16,7 +16,10 @@ BASELINE = '1eMOugPMULBShjb2Ya9d8KlLS1dRThgmt'
 API = 'https://www.googleapis.com/drive/v3/files'
 PRIMARY = {'NVIDIA_Newsroom': 'nvidianews.nvidia.com',
            'PRNewswire_Tech': 'www.prnewswire.com'}
-MAX_BYTES = 10 * 1024 * 1024
+# 누적 내보내기 본문은 계속 커진다. 2026-12-14부터 10MB를 넘겨 매 스캔이
+# invalid_drive_export로 실패했으므로 상한을 30MB로 올린다. 본문은 스트리밍으로
+# 읽으며 이 값은 여전히 상한으로 남는다(내보내기 가공 없음).
+MAX_BYTES = 30 * 1024 * 1024
 UTC = timezone.utc
 
 
@@ -209,7 +212,11 @@ def collect(originals, state=None, diagnostics=None, *, reader=None, now=None):
         articles, report = [], {'status': 'error', 'error_type': type(exc).__name__}
     if diagnostics is not None:
         diagnostics['Kakao_Drive'] = report
-    print('카톡 Drive 연결:', report.get('status'), '| 신규:', report.get('new_leads', 0),
-          '| 원문 확인:', report.get('verified_articles', 0),
-          '| 미검증 보류:', report.get('pending_unverified', 0))
+    message = ('카톡 Drive 연결: %s | 신규: %s | 원문 확인: %s | 미검증 보류: %s'
+               % tuple(report.get(key, 0) for key in
+                       ('status', 'new_leads', 'verified_articles', 'pending_unverified')))
+    # 예외 종류만 덧붙인다. 토큰·비공개 URL·대화 본문은 기록하지 않는다.
+    if report.get('error_type'):
+        message += ' | 사유=' + report['error_type']
+    print(message)
     return articles

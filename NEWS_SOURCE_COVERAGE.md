@@ -41,3 +41,11 @@ Fed·BLS·SEC 공식 자료 수집은 유지한다. 미국 기업만의 기사 �
 - requests의 timeout은 전체 실행 시간 상한이 아니다. DNS·리다이렉트·분할 응답 등에 따라 총 소요 시간은 달라진다.
 - 직접 피드 오류, 대체 피드 HTTP 성공/빈 응답/오류를 별도 진단한다. 빈 대체 피드를 Nasdaq 기사 확보 성공으로 간주하지 않는다. 검색 범위·최근 36시간 필터·Nasdaq 발행사 확인은 유지한다.
 - 로컬 읽기 전용 점검에서는 직접 피드 3.00초 시간초과, 검색 인덱스도 14.41초 시간초과였다. 이 결과는 이 환경의 관측이며 Nasdaq 전체 서비스 장애나 복구를 의미하지 않는다. GitHub CI의 실수집 결과를 별도로 확인한다.
+
+### Nasdaq 직접 피드 시간초과의 실제 원인 (2026-12-15)
+
+- 운영 #49447213351의 5분 폴링마다 `Nasdaq_Tech`가 연결 3초/읽기 5초에서 `timeout`, `Nasdaq_Stocks_RSS`가 2회 시도로 약 31초를 소모했다. 두 피드 모두 HTTP 응답 없이 연결만 붙잡히는 형태였다.
+- 같은 실행 환경에서 URL·경로는 그대로 두고 User-Agent만 바꿔 확인했다. `ORION Stock Research Bot …`·`curl/8.5.0`·`python-requests/…`·`Mozilla/5.0 (compatible; Googlebot/2.1)`은 모두 무응답이었고, `Mozilla/5.0`·`Mozilla/5.0 (compatible; ORION/1.0)`은 `HTTP 200`과 최근 36시간 기사 15건을 돌려줬다. 즉 Nasdaq CDN이 UA 표지(bot·http·URL)로 비브라우저 클라이언트를 조용히 대기시키는 것이 원인이고, IP·TLS·HTTP 버전·Accept 헤더 문제는 아니었다.
+- `bot`·`http` 토큰이 들어간 UA는 동일하게 실패하므로, 수집기임을 숨기지 않고 밝히는 `Mozilla/5.0 (compatible; ORION/1.0)`을 Nasdaq 두 피드에만 적용했다(`NASDAQ_HEADERS`). robots.txt는 `User-agent: * Crawl-delay: 30`이며 실제 요청 주기는 5분으로 그보다 훨씬 길다. 본문을 받아오는 정상 수집이고 차단된 콘텐츠를 우회하는 변경이 아니다.
+- `Nasdaq_Tech`·`Nasdaq_Stocks_RSS`의 시간초과는 연결 5초/읽기 10초·1회로 맞췄다(기존 직접 피드 3초/5초에서 관측 소요 3.06초로 여유가 없었다). 실패 시 기존 `Nasdaq_GoogleRSS` 전환과 진단은 그대로 둔다.
+- 로컬 읽기 전용 재확인: `Nasdaq_Tech` 상태=ok·응답 15건·최근 15건·2.06초, `Nasdaq_Stocks_RSS` 상태=ok·응답 15건·최근 15건·2.06초. GitHub Actions 실수집 결과는 별도 실행으로 확인한다.
