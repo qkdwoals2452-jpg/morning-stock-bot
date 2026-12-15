@@ -2,78 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "fec4cb31ede73269",
-      "seen_at": "2026-12-08T21:37:21.033275+00:00",
-      "event": {
-        "event_title": "Dotwork Acquires LaunchNotes to Make Enterprise Decisions Stick",
-        "event_key": "dotwork_M&A_1f671bd92c9b",
-        "event_subject_key": "dotwork_M&A",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "M&A",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 인수·합병 근거 확인",
-        "event_score": 85,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "Dotwork Acquires LaunchNotes to Make Enterprise Decisions Stick",
-            "summary": "LaunchNotes founders join Dotwork's leadership team in the company's second acquisition this quarter. GEORGETOWN, Texas, Dec. 8, 2026 /PRNewswire/ -- Dotwork, an AI-native enterprise operating platform, today announced it has acquired LaunchNotes, the product communication and...",
-            "link": "https://www.prnewswire.com/news-releases/dotwork-acquires-launchnotes-to-make-enterprise-decisions-stick-302961107.html",
-            "market": "US",
-            "source": "PRNewswire_Tech",
-            "origin_publisher": "PR Newswire Association LLC.",
-            "published_at": "2026-12-08T21:33:00+00:00",
-            "publication_verified_by": "Publisher_RSS",
-            "content_kind": "distributed_press_release",
-            "event_score_raw": 85,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:M&A",
-              "실제 인수·합병 사건",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:M&A",
-          "실제 인수·합병 사건",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "2ae8f081ff8eb1af2297",
-        "message_id": 2943
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nDotwork Acquires LaunchNotes to Make Enterprise Decisions Stick\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "2337ec2f2bf26844230b",
-        "message_id": 2945
-      }
-    },
-    {
       "id": "aa89208dab0a3417",
       "seen_at": "2026-12-09T01:23:41.736091+00:00",
       "event": {
@@ -3622,8 +3550,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "3e3e59b66a1a82c5ab8309810c1619930a3f2ae75ebbdbac7cb3a6e9395bfd32",
-      "b4b9893a6914919c15a0a48ec7adb978c9d04fd87390b4d2e46295abbcd1630e",
       "fc0d871dfa59f53752c20d9a68890e7455f14cf4affe4aa67dc6fec0502fb2f1",
       "99365b262a6e15ea27fec451df100e65c9d8a8ae3eb90b9f41b113e06ddcf9e0",
       "411a0a9a2f53b86e9eb6b61cae9e7fd0d9e1006c0fdf14eb7ffc48230798a1f4",
@@ -4281,11 +4207,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "5bd7024dafcd306cb855d8dc920e180e6033f293fee051b1f4b7b69af49cc764",
-        "posted_at": "2026-12-14T18:36:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "76cf7ee23e05a6ec45c9d75036f25ec4f7aa1a5d179c5adc656fb7365fae2922",
         "posted_at": "2026-12-14T18:47:00+09:00",
@@ -5632,7 +5553,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 266,
+      "pending_unverified": 265,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5645,8 +5566,8 @@
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 29,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 29,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 29,
-      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 28,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 28,
+      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 29,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 29,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 28
     }
   }
