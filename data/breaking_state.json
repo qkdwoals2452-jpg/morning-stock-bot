@@ -18303,11 +18303,6 @@
     ],
     "pending": [
       {
-        "message_id": "973e6ca6d7005a7ed16834bc9a223c07d71f400697207b8a6a8c6afdb346c261",
-        "posted_at": "2026-12-14T07:37:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "53b201731a2fa545fdd6629f1312767943417a374b27b5bb2b5162f87aaafa49",
         "posted_at": "2026-12-14T07:54:00+09:00",
         "urls": []
@@ -20524,13 +20519,13 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 438,
+      "pending_unverified": 437,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 3,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 4,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 3,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 3,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 3,
@@ -20540,7 +20535,7 @@
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 3,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 3,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 3,
-      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 2,
+      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 3,
       "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": 28,
       "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/": 28,
       "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/": 28,
