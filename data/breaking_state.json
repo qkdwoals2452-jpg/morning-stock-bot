@@ -4443,11 +4443,6 @@
     ],
     "pending": [
       {
-        "message_id": "d20ff7cf0a91d3d8878b1e1f27281fc853bd0f86e63aa0afd35912fdb511c156",
-        "posted_at": "2026-12-14T12:30:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "00ff6c6cb482178e13adbb5c0c4d0a2cca5ce511f682eb66ef6654880369eb5c",
         "posted_at": "2026-12-14T12:35:00+09:00",
         "urls": []
@@ -6270,7 +6265,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 361,
+      "pending_unverified": 360,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -6285,8 +6280,8 @@
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 14,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 14,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 14,
-      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 13,
-      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 13
+      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 14,
+      "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 14
     }
   }
 }
