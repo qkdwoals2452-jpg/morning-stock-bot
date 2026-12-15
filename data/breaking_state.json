@@ -18401,21 +18401,6 @@
     ],
     "pending": [
       {
-        "message_id": "c379d75a4240606337d93d967a8968f1111168ac4033f4e4ba74c010f379ed34",
-        "posted_at": "2026-12-14T10:39:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "64c49576053a386824b0b066507461b7f7619c0382d06ff5b996d752d35d3434",
-        "posted_at": "2026-12-14T10:40:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "96828254ebd300c6615e18292d432b7ae2bdf1423e72b8d76243335f2515d877",
-        "posted_at": "2026-12-14T10:42:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "63d63ee59d02d4f1a785e22731e83bfa8c79ca37cf37e43de9cd60d2f1c74bc3",
         "posted_at": "2026-12-14T10:50:00+09:00",
         "urls": []
@@ -20328,7 +20313,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 381,
+      "pending_unverified": 378,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -20341,8 +20326,8 @@
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 10,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 10,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 10,
-      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 9,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 9,
+      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 10,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 10,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 9,
       "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/?taid=6b1f6c1a833b2c0001aff7ec": 9
     }
