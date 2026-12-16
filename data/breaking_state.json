@@ -3693,6 +3693,94 @@
         "delivery_key": "2d126317141c4d1eb2c0",
         "message_id": 3052
       }
+    },
+    {
+      "id": "e81f9b9fff00b25b",
+      "seen_at": "2026-12-16T02:17:32.994653+00:00",
+      "event": {
+        "event_title": "빅텍, 방위사업청과 111억원 규모 소형전장비 공급계약",
+        "event_key": "빅텍_CONTRACT_99bea73eec7d",
+        "event_subject_key": "빅텍_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:11100000000"
+          ],
+          "counterparties": [
+            "방위사업청"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "빅텍, 방위사업청과 111억원 규모 소형전장비 공급계약",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "빅텍(065450)은 방위사업청과 111억원 규모의 소형전자전장비인 ‘검독수리-B BATCH-Ⅱ’ 공급 계약을 체결했다고 16일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "이는 지난해 매출액 대비 13.3%에 해당하며 계약 기간은 2029년 11월15일까지다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "빅텍, 방위사업청과 111억원 규모 소형전장비 공급계약",
+            "summary": "빅텍(065450)은 방위사업청과 111억원 규모의 소형전자전장비인 ‘검독수리-B BATCH-Ⅱ’ 공급 계약을 체결했다고 16일 공시했다. 이는 지난해 매출액 대비 13.3%에 해당하며 계약 기간은 2029년 11월15일까지다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02837206645679176",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-16T11:09:43+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-16T02:17:32.994653+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-16T02:17:32.994653+00:00"
+      }
     }
   ],
   "activation": {
@@ -4265,16 +4353,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "0baceb129e34ef82bf2225837bcf98c8beae52575e11818f088de106f60654a6",
-        "posted_at": "2026-12-14T23:15:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "18ebddabeb40125235adb7761eec2c34fd8875d5921270240e077251c8198ffa",
-        "posted_at": "2026-12-14T23:16:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "1dc150a3caa36a86e7abb6e69d3e848f3f197ab488bec2cd173b74bc8017f206",
         "posted_at": "2026-12-14T23:28:00+09:00",
@@ -5226,15 +5304,15 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 188,
+      "pending_unverified": 186,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 41,
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 40,
-      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 40,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 41,
+      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 41,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 40,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 40,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 40,
