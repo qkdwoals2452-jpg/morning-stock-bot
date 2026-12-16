@@ -3695,10 +3695,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "961dcf6ab6372766a4168afb64f0933a79818730613711ed02eef0eca0a5fbc2",
-      "6685f87f02b4ffb046ab2aeded1a8200e2be6d7ce215585e66cf0225407b655b",
-      "78b5e53c735706465d1361f47d7f2d905c95ef92687d352aff96aaaea26052f8",
-      "a568dca28d6a1896fcea6a6903c0c351cefec3da08e9392564ff2a2fc346565b",
       "bf77c88eafe051d13b8a5c40bbe7e24ae60a3d5882f1fa88d099bf5d44b616df",
       "1c238e3b7231fb60c81efeeb6edb404dbd2a6273a924d2cec025a9698a85f686",
       "9b7f2b7d2793aa90df9fa50d4167dac5b322ea083a561a8e2c800140fb7cc680",
@@ -4077,21 +4073,6 @@
     ],
     "pending": [
       {
-        "message_id": "aea7051217427af4ab41ed110097da6aa374c8707098c36561a8af5f81fa1553",
-        "posted_at": "2026-12-15T07:47:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "b4081b56ec1ba1057e5e917aa7b33cdbca3bcf1d5f5ff957115b8fa4c5d43d78",
-        "posted_at": "2026-12-15T07:48:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "93c28c656f7c2fe7c1a70e5b762d2b6865d4df20ebe43670d513cc0f4d528f75",
-        "posted_at": "2026-12-15T07:48:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "6034f2c08eb7b1fc1f7cbc9a09c47ce4e0f2e2b8c20abebc87c65befce7ef133",
         "posted_at": "2026-12-15T07:51:00+09:00",
         "urls": []
@@ -4458,14 +4439,14 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 74,
+      "pending_unverified": 71,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 62,
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 62
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 63,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 63
     }
   }
 }
