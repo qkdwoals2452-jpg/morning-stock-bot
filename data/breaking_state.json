@@ -4064,10 +4064,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "d851fb73142ac65314fe0f5d99130ec37418ba4799774abccae7fd91a4ea72ba",
-      "7156fb1d48853b6a89a1de7847bc489d804de01d093fdbf8876b9927c9aece5c",
-      "0a8eb817b09c34f5a0eb3e1832f03e94ab41035d35eb00c7a7556ea7674f9e82",
-      "e73760e5dee7ebf2f971159dd1c08d9b407a058bac156bee00f0a9625bd22973",
       "f90abc27f021d8a19d5d9acec44a889a5bc8579cffc1a496ecd1a8fa6f11da6f",
       "754e45f9a6c055903199670ac076b61a390d9cab6896181d2413cc54994ccde8",
       "08561d1b7d6e22d7d0997d334ed4ae799cf2f705d6d081c7dedb3ff1cd121df3",
@@ -4532,21 +4528,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "949f52e28e1e0e2270155d02ed5f3c75c4b63577efcbdce7b3c2356a4d9ac2b5",
-        "posted_at": "2026-12-15T03:32:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "2a7126ddc4879acc2312c459271cea20f4f16f7788313c817abe7f8f6b17cc4a",
-        "posted_at": "2026-12-15T03:32:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "4a23bb2b6241014d81ebfdbb6a223b4b57225b0b54dae17e612a38b237f7cf4b",
-        "posted_at": "2026-12-15T03:33:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "dfdb4eeec99fb04bd98ae17d19fd624b15f0a58bfc63e65a36a19956fc9aa61f",
         "posted_at": "2026-12-15T03:37:00+09:00",
@@ -5328,7 +5309,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 155,
+      "pending_unverified": 152,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5341,8 +5322,8 @@
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 51,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 51,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 51,
-      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 50,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 50,
+      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 51,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 51,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 50
     }
   }
