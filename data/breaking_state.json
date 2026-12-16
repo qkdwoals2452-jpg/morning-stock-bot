@@ -3994,7 +3994,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "ac6340ade714d879d40d1b41155f6896f7abf9aac6a7296966546ecafc186b07",
       "57083def7c5a93c13220e94a85bb1b6b03dd3cebdc6cab1ec3d6b3521fbea58d",
       "d9854acdf907414bb3c92d9c5c82807bb3382bc590b9b892bde37cf35ca268cb",
       "5189ddfaa7316dd70585b2e3309f4c5df85683bb69b266f1e9c85206cd33282c",
@@ -4395,36 +4394,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "1bc09935ef219149845c758c9b62679002fbce46b02afc63c19fdbf58790d703",
-        "posted_at": "2026-12-15T06:10:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "093ad95df06954d8ecc89efd600e2219d6fdffde6718c0fb013db3cddcbddf09",
-        "posted_at": "2026-12-15T06:11:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "3ea92d7f515da5ab27f4ad19cbfc836c6b9c09443259e522697a10451c5be543",
-        "posted_at": "2026-12-15T06:13:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "68ca7fc8b9486ca655b3a53a697806cc1f0440985bebfceb5870dee59696d605",
-        "posted_at": "2026-12-15T06:13:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "be992d5b6fa040c76f9e8b9addf42d0ab6441813cf7812fe0651fbb1f8c6b6fe",
-        "posted_at": "2026-12-15T06:14:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "31c9a67624a6bc62edd8b6b2f8a650eb6126d0b37df74b26ef1fa14cd1b34cb3",
-        "posted_at": "2026-12-15T06:14:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "3b103a477884d1f18dbd61c5913ac4012462e6c81be22db613cd17426b875d80",
         "posted_at": "2026-12-15T06:17:00+09:00",
@@ -5026,15 +4995,15 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 122,
+      "pending_unverified": 116,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 58,
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 57,
-      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 57,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 58,
+      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 58,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 57,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 57,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 57,
