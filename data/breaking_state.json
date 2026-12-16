@@ -2,78 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "aa89208dab0a3417",
-      "seen_at": "2026-12-09T01:23:41.736091+00:00",
-      "event": {
-        "event_title": "[속보] 한화오션, LNG 운반선 10척 수주 '3.2조'…상선 단일 최대 규모",
-        "event_key": "10척_CONTRACT_ee82a7dd3f57",
-        "event_subject_key": "10척_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:3200000000000"
-          ],
-          "counterparties": [],
-          "products": [
-            "lng_carrier"
-          ],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "[속보] 한화오션, LNG 운반선 10척 수주 '3.2조'…상선 단일 최대 규모",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/2026120984407",
-            "market": "KR",
-            "source": "한국경제_경제",
-            "origin_publisher": "",
-            "published_at": "2026-12-09T09:38:23+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "51abe18c0dc8b6ef7fd7",
-        "message_id": 2946
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n[속보] 한화오션, LNG 운반선 10척 수주 &#x27;3.2조&#x27;…상선 단일 최대 규모\n\n분석 종목 1개 / 검증 통과 0개\n연결 근거: 한화오션 (042660) · 기사상 사건 주체\n기사 기재 금액: 3.2조\n<a href=\"https://www.hankyung.com/article/2026120984407\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• 한화오션 (042660): 52주 고점 대비 -60% 이하\n2026-12-08 정규장 일봉 · 종가 50,500원 / 120일선 76,366.67원 / 52주 고점 154,800원 / 고점 대비 -67.38%\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "ac2d7a163c5b9ac85221",
-        "message_id": 2947
-      }
-    },
-    {
       "id": "8344f16455f0976b",
       "seen_at": "2026-12-09T07:15:08.633435+00:00",
       "event": {
@@ -3715,8 +3643,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "078dbac00fb1245c01bf6dbb88afe2b6a3c9d70b52f11852131050997fcfd414",
-      "18eede90f78d608fc9ac8e46e84efabba79983b537d2638a655aac8aca7ebff8",
       "c379d75a4240606337d93d967a8968f1111168ac4033f4e4ba74c010f379ed34",
       "64c49576053a386824b0b066507461b7f7619c0382d06ff5b996d752d35d3434",
       "c2f22e1ec2ca5f6327ff7552ad08eef6332e69065ae27d8a7f1a6d76a78543be",
@@ -5296,8 +5222,8 @@
     },
     "original_attempt_counts": {
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 39,
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 38,
-      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 38,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 39,
+      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 39,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 38,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 38,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 38,
