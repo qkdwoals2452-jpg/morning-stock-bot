@@ -2,78 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "bdc5155d9b9b51bb",
-      "seen_at": "2026-12-09T13:26:25.558680+00:00",
-      "event": {
-        "event_title": "AdTech Holding Acquires Angle Agency, Expands into Apple Ads",
-        "event_key": "apple_M&A_b7d5c8c1b425",
-        "event_subject_key": "apple_M&A",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "M&A",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 인수·합병 근거 확인",
-        "event_score": 85,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "AdTech Holding Acquires Angle Agency, Expands into Apple Ads",
-            "summary": "LIMASSOL, Cyprus, Dec. 9, 2026 /PRNewswire/ -- AdTech Holding, a global advertising and marketing technology company, has announced the acquisition of Angle Agency (angletech.ai). This extends AdTech Holding's portfolio to Apple Ads, adding managed user acquisition services for iOS app...",
-            "link": "https://www.prnewswire.com/news-releases/adtech-holding-acquires-angle-agency-expands-into-apple-ads-302962065.html",
-            "market": "US",
-            "source": "PRNewswire_Tech",
-            "origin_publisher": "PR Newswire Association LLC.",
-            "published_at": "2026-12-09T13:20:00+00:00",
-            "publication_verified_by": "Publisher_RSS",
-            "content_kind": "distributed_press_release",
-            "event_score_raw": 85,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:M&A",
-              "실제 인수·합병 사건",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:M&A",
-          "실제 인수·합병 사건",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "2ad72c152428def6a218",
-        "message_id": 2965
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nAdTech Holding Acquires Angle Agency, Expands into Apple Ads\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "38907ef33b09b478e214",
-        "message_id": 2966
-      }
-    },
-    {
       "id": "8431881c3bae6a52",
       "seen_at": "2026-12-09T13:46:25.624239+00:00",
       "event": {
@@ -3995,11 +3923,6 @@
     ],
     "pending": [
       {
-        "message_id": "0ccd19ec379d56af2de698d961ea601982d5a61e1ba1d3e2a3bafdfc2ab64865",
-        "posted_at": "2026-12-15T10:25:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "98fc4eaa0d7cd857e8afdaa1870d9928d398c93356e61fe30570d63fe6164483",
         "posted_at": "2026-12-15T10:30:00+09:00",
         "urls": []
@@ -4062,7 +3985,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 12,
+      "pending_unverified": 11,
       "original_urls_attempted": 0,
       "original_pages_verified": 0,
       "file_stale": true
