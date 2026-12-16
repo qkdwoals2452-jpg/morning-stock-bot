@@ -1973,6 +1973,11 @@
           "date": "2026-12-11",
           "close": 3325.0,
           "return_pct": -4.454
+        },
+        "5": {
+          "date": "2026-12-15",
+          "close": 3400.0,
+          "return_pct": -2.2989
         }
       },
       "base_date": "2026-12-08",
@@ -2019,6 +2024,11 @@
           "date": "2026-12-11",
           "close": 15530.0,
           "return_pct": -2.7552
+        },
+        "5": {
+          "date": "2026-12-15",
+          "close": 15540.0,
+          "return_pct": -2.6925
         }
       },
       "base_date": "2026-12-08",
@@ -2058,6 +2068,11 @@
           "date": "2026-12-11",
           "close": 1295.0,
           "return_pct": 0.8567
+        },
+        "5": {
+          "date": "2026-12-15",
+          "close": 1340.0,
+          "return_pct": 4.3614
         }
       },
       "base_date": "2026-12-08",
@@ -2099,6 +2114,11 @@
           "date": "2026-12-11",
           "close": 50400.0,
           "return_pct": -4.1825
+        },
+        "3": {
+          "date": "2026-12-15",
+          "close": 51000.0,
+          "return_pct": -3.0418
         }
       },
       "base_date": "2026-12-10",
@@ -2140,6 +2160,11 @@
           "date": "2026-12-11",
           "close": 15900.0,
           "return_pct": -6.4706
+        },
+        "3": {
+          "date": "2026-12-15",
+          "close": 16470.0,
+          "return_pct": -3.1176
         }
       },
       "base_date": "2026-12-10",
@@ -2166,10 +2191,19 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-16",
+          "close": 10670.0,
+          "return_pct": 1.1374
+        }
+      },
+      "base_date": "2026-12-15",
+      "base_close": 10550.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -2198,10 +2232,19 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-16",
+          "close": 4130.0,
+          "return_pct": 4.557
+        }
+      },
+      "base_date": "2026-12-15",
+      "base_close": 3950.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -2223,10 +2266,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-16",
+      "base_close": 9000.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -2255,10 +2301,73 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-16",
+      "base_close": 314000.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-16",
+      "438700",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "버넥트",
+    "code": "438700",
+    "decision_at": "2026-12-16T19:06:51.003243+09:00",
+    "recorded_at": "2026-12-16T19:06:51.003243+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
       "status": "missing_decision_close",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
       "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-16",
+      "345290",
+      "chart",
+      "52주 고점 대비 낙폭 확인불가"
+    ],
+    "name": "영광와이케이엠씨",
+    "code": "345290",
+    "decision_at": "2026-12-16T19:06:51.003243+09:00",
+    "recorded_at": "2026-12-16T19:06:51.003243+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "52주 고점 대비 낙폭 확인불가",
+    "evidence": {
+      "price_date": null,
+      "price_source": null,
+      "current": null,
+      "ma120": null,
+      "high_52w": null,
+      "high_52w_gap": null
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-16",
+      "base_close": 9510.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   }
 ]
