@@ -3631,11 +3631,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "a69040dc7f3f750c2a26e3cebf9977ba3e6412d43520ee3d2ff93b23853b1218",
-      "476a9f259efd979e927f424714aae01be0f86de8e32fb1e9ec447f2800a646b7",
-      "3dfd4f12dc1b909a299e01b7316e24e6755f5636224979f4bf24cf0a8be26493",
-      "b82e02b6e441d9e98eecb49dd91468ed52698e319bf5c63197ab6d40e16346b7",
-      "df375c5918a8c18fcc1e786e22cf3d7d979f9497b03aaec65fed7ef77e6aa165",
       "dd5e57c88a479ccfa7af39426a31b420d8bca7aefdf2a3386c4f9898dc4594c9",
       "494ccff3126533c4d25702a9aa55632b169aa28f755aab6ab0710bfd9e8b3e09",
       "b7131fba0a194642dd69b01c5372cdff2a7685fb36098a3feb07e8d0df6d104c",
@@ -3921,31 +3916,6 @@
     ],
     "pending": [
       {
-        "message_id": "9dca84aa0fe6cdf3e9006d0fe8cd3786b3e6df1446d4abde9b0345886b36168a",
-        "posted_at": "2026-12-15T10:35:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "047f1af714a0de2c5bf9b109742cec9d1c7bd4aed5fd9cf20edbbb020093d485",
-        "posted_at": "2026-12-15T10:35:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "8f5e35bddd41ea603c071cf342c72890e425af8999f36be1c9380053adde43a0",
-        "posted_at": "2026-12-15T10:35:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "292d8a1458d34eada3a75e9dcf0abd73ee3da26398b99f5d741cbac53194078a",
-        "posted_at": "2026-12-15T10:36:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "52f2ecee11f19b159ce55cf6e46d3b5adc5bf1fa646dc9df8ed237d0d27eff35",
-        "posted_at": "2026-12-15T10:38:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "4f1904fba991c7c7262ef35e746d9e1a3f3a2cef2c8021479ee2e0b0b1c0977d",
         "posted_at": "2026-12-15T10:40:00+09:00",
         "urls": []
@@ -3968,7 +3938,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 8,
+      "pending_unverified": 3,
       "original_urls_attempted": 0,
       "original_pages_verified": 0,
       "file_stale": true
