@@ -4064,15 +4064,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "4a15dd389c2f64dc668f9f0d591a7c3dad09b7e0a788e72c9d6245c75166ec6b",
-      "caeac623ab0751161c9c6f229b56ecd68a9c475dc270282e5c59a1bd679ba99b",
-      "2a6379b0398982984dce23a002ee569c61d654f20fc4cc40448e77ae32ea7754",
-      "2f5f67d73b4a2af7f72e64d364fa455ebbb12b773d15460bb1518a82432e956e",
-      "48b374274fe9660580ae5e808d12645a3a9195d8d62e4a272f87bfae7ebb38d7",
-      "846c496132b2e7844537aa20e63ce227a5be27d091f0667bd1cb67508ca6a77e",
-      "7a50fa4be37c34af2db0486d60d059f80c467cd5ca1998a4c4181bf148e3c232",
-      "84164afdb56b2ea790c8882112c2c61a0c055e2b9df7533ba68be17d7306dcbc",
-      "7347b84d29a45738e9e33e83879a2c0fed8e9c9dece6fdd702ee154d3eab423d",
       "d851fb73142ac65314fe0f5d99130ec37418ba4799774abccae7fd91a4ea72ba",
       "7156fb1d48853b6a89a1de7847bc489d804de01d093fdbf8876b9927c9aece5c",
       "0a8eb817b09c34f5a0eb3e1832f03e94ab41035d35eb00c7a7556ea7674f9e82",
@@ -4541,16 +4532,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "f4d51e425e4004644faa684df1bf17300d96a32c66bed4025062d887705c4302",
-        "posted_at": "2026-12-15T03:27:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "21a13118a80e4a959732c544e0790e3aa6c0ec4588437528215924a8fbdd6db0",
-        "posted_at": "2026-12-15T03:27:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "949f52e28e1e0e2270155d02ed5f3c75c4b63577efcbdce7b3c2356a4d9ac2b5",
         "posted_at": "2026-12-15T03:32:00+09:00",
@@ -5347,7 +5328,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 157,
+      "pending_unverified": 155,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5358,8 +5339,8 @@
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 51,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 51,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 51,
-      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 50,
-      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 50,
+      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 51,
+      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 51,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 50,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 50,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 50
