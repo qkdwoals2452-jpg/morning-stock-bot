@@ -3779,11 +3779,12 @@
         "message_id": 3053
       },
       "analysis": {
-        "phase": "sending",
+        "phase": "sent",
         "attempts": 0,
-        "phase_at": "2026-12-16T02:18:21.593687+00:00",
+        "phase_at": "2026-12-16T02:18:23.510002+00:00",
         "message": "🔎 ORION 후속 검증 · 2차\n\n빅텍, 방위사업청과 111억원 규모 소형전장비 공급계약\n\n분석 종목 1개 / 검증 통과 0개\n연결 근거: 빅텍 (065450) · 기사상 사건 주체\n기사 기재 금액: 111억원\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=02837206645679176\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• 빅텍 (065450): 거래대금 30억 미만\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "4ed74550befb1e8e0abd"
+        "delivery_key": "4ed74550befb1e8e0abd",
+        "message_id": 3054
       }
     }
   ],
