@@ -4349,16 +4349,6 @@
     ],
     "pending": [
       {
-        "message_id": "a2222118474e32fa97c794b8619ee47f3eeff169bc5e11e7a41ec666ccd2986c",
-        "posted_at": "2026-12-14T23:59:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d648756d604ef254442bedd21645052888b0158a8c395add1df4097ab8fd961e",
-        "posted_at": "2026-12-15T00:01:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "e5c38123ca4a97622ff9759042cbc4c9622b57d2602c58821c9f4fb0c26e218e",
         "posted_at": "2026-12-15T00:03:00+09:00",
         "urls": []
@@ -5269,13 +5259,13 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 180,
+      "pending_unverified": 178,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 42,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 43,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 42,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 42,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 42,
@@ -5284,7 +5274,7 @@
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 42,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 42,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 42,
-      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 41
+      "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 42
     }
   }
 }
