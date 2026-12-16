@@ -2,78 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "fd24eb2172b14dae",
-      "seen_at": "2026-12-09T14:01:26.212630+00:00",
-      "event": {
-        "event_title": "Arcessio Acquires Castor Technologies' Patented Manufacturability IP to Reduce Mechanical Part Costs",
-        "event_key": "arcessio_M&A_b0b9a81021e6",
-        "event_subject_key": "arcessio_M&A",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "M&A",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 인수·합병 근거 확인",
-        "event_score": 85,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "Arcessio Acquires Castor Technologies' Patented Manufacturability IP to Reduce Mechanical Part Costs",
-            "summary": "Acquisition brings eight years of engineering technology development into Arcessio's AI-powered platform to help manufacturers identify design efficiencies and lower production costs OAKLAND, Calif., Dec. 9, 2026 /PRNewswire/ -- Arcessio, developer of an intelligent cost reduction...",
-            "link": "https://www.prnewswire.com/news-releases/arcessio-acquires-castor-technologies-patented-manufacturability-ip-to-reduce-mechanical-part-costs-302961076.html",
-            "market": "US",
-            "source": "PRNewswire_Tech",
-            "origin_publisher": "PR Newswire Association LLC.",
-            "published_at": "2026-12-09T14:00:00+00:00",
-            "publication_verified_by": "Publisher_RSS",
-            "content_kind": "distributed_press_release",
-            "event_score_raw": 85,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:M&A",
-              "실제 인수·합병 사건",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:M&A",
-          "실제 인수·합병 사건",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "214f5e7ab033e3453873",
-        "message_id": 2971
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 3,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nArcessio Acquires Castor Technologies&#x27; Patented Manufacturability IP to Reduce Mechanical Part Costs\n\n외부 데이터 조회·분석이 3회 실패했습니다. 종목 검증 보류로 기록했으며 운영 확인이 필요합니다.",
-        "delivery_key": "157a1284d520bd8f8f38",
-        "message_id": 2972
-      }
-    },
-    {
       "id": "c19566223cd6d3b2",
       "seen_at": "2026-12-09T15:06:27.381325+00:00",
       "event": {
@@ -3487,8 +3415,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "53cf390972465634539730e235eadb702f22cda74c4ba27205eb4ae5228a4a10",
-      "99987e7698b29d6bbfc60e0b788d733c69dff8d52369923170c4c07dfd8294dd",
       "0bd7362bb012b803869022cff8f20f218473afcf04ad1f916d9eddf6d62b160a",
       "e57382b80d955c077d9d6e42b359162b086dc381d7e5539f919d28471050cfb7",
       "0baceb129e34ef82bf2225837bcf98c8beae52575e11818f088de106f60654a6",
