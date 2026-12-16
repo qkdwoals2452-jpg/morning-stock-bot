@@ -3994,14 +3994,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "0867b3dda4a4b89ea3b7b66638efe792463dd1621e792dda574d917183a90ba6",
-      "c7afb5b79297ac1b14200b086e2f7fd29b504c0babd3753cff9a869cc822dfb3",
-      "f4b55ec8905a9a94104dd1928ea92f31d60efefc71979f60bb0f11649a59243a",
-      "b528ef19186ebac7db495645b11a5f00a816300a94a850a1d90adda881be964d",
-      "fd2a56172bd788cee62aa5b6ab7f2af2b1e2e097f663f7af0b2293c99f5aedbd",
-      "02bd6a0039ec21a3ebcb273e2098e84b544539e031804099a3c1e168495b41d3",
-      "168f1f03f79300c9cd8167db2ad41d3a439b638e22562a3c51b951e1b80466bd",
-      "b0f7f4f89443f5d10cfe9998e4b91c79ca080f6f86835db454dce3ee3e40f765",
       "5856cedda28d4fb41d77308c0a03b5aaa20e791dfa8cfed1363e8c2cea4b5711",
       "f5f159c85531bb42f2d60c04d3fc29bf9002d050e1404ca663d160ebc930b281",
       "9020a28c09616cf4a481a7d064c0c48b7bea8602fd114f5d72564013f288a219",
@@ -5192,8 +5184,8 @@
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 53,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 53,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 53,
-      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 52,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 52,
+      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 53,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 53,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 52
     }
   }
