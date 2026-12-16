@@ -3643,9 +3643,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "c7e9c6878e3b4f5ff5b58a837429b0039b8e358892e26799eb8048a7edb98e57",
-      "5c7fdd254e337c3001fb9948237de3e013a5600a39ade0d799f4df85c9138845",
-      "0c6966b20e130fea517317e9f984897c40f0125887fb7ac9071059efd311b406",
       "0ad726a694e7550a4e4679b2ee9a3802b1ffb49ec1f2190b6a394d0a66699766",
       "acb213e55957a09c6f458148cb8f070e737819d81d923e77693384295cc2c2a0",
       "5c5755dbcdbef02f0558d816e82c7ce55f6f4ca8bb05d97a381340fb86d2e6b7",
@@ -5172,8 +5169,8 @@
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 40,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 40,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 40,
-      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 39,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 39,
+      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 40,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 40,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 39
     }
   }
