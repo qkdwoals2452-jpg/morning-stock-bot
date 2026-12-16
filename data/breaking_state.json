@@ -4226,16 +4226,6 @@
     ],
     "pending": [
       {
-        "message_id": "47b4c97fba0e296362baba50d2d9aff272d9c39f1bc4b22b0cf659d9c3eaa193",
-        "posted_at": "2026-12-15T07:03:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "58a2ea7b8f82305913e78eaabc824927c288ea7e1f8612f9cf96c3fb5872f2fd",
-        "posted_at": "2026-12-15T07:03:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "5ecf2b26cc6fb85d053e8c3b3aa604092c6d46fb43406ba06d27ff4e278af48a",
         "posted_at": "2026-12-15T07:09:00+09:00",
         "urls": []
@@ -4671,15 +4661,15 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 85,
+      "pending_unverified": 83,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 60,
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 59,
-      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 59,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 60,
+      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 60,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 59,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 59,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 59,
