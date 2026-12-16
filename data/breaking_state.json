@@ -3695,8 +3695,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "bf77c88eafe051d13b8a5c40bbe7e24ae60a3d5882f1fa88d099bf5d44b616df",
-      "1c238e3b7231fb60c81efeeb6edb404dbd2a6273a924d2cec025a9698a85f686",
       "9b7f2b7d2793aa90df9fa50d4167dac5b322ea083a561a8e2c800140fb7cc680",
       "29e75f81be4fcc2f29930be94015e6c364b8989434be12b676f87cc9abd4f160",
       "39bbd55c5f9aaa89e201de18ee03c24b5333e39455e2864a78f5b9ba1ca2ee43",
@@ -4073,21 +4071,6 @@
     ],
     "pending": [
       {
-        "message_id": "6034f2c08eb7b1fc1f7cbc9a09c47ce4e0f2e2b8c20abebc87c65befce7ef133",
-        "posted_at": "2026-12-15T07:51:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "b63a8ee570a69df5c5d9b551d7c3689548a794373f5e114c979915b65622ed45",
-        "posted_at": "2026-12-15T07:54:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "c1835425576146c7a4994ce5ea88a5eb3e8ea00060cd84ddf600c7a88476708d",
-        "posted_at": "2026-12-15T07:54:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "83f8294f3acd716f69b5166919c1f696faad3756c2ed7a14850f78893b868881",
         "posted_at": "2026-12-15T07:56:00+09:00",
         "urls": []
@@ -4439,14 +4422,14 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 71,
+      "pending_unverified": 68,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 63,
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 63
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 64,
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 64
     }
   }
 }
