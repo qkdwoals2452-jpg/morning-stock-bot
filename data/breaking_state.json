@@ -3475,6 +3475,88 @@
         "delivery_key": "6e27a96fb4e4b14bae1c",
         "message_id": 3065
       }
+    },
+    {
+      "id": "c4787e6150f957d7",
+      "seen_at": "2026-12-16T14:44:55.382566+00:00",
+      "event": {
+        "event_title": "[美특징주]ST마이크로일렉트로닉스, 아마존과 공급 계약 체결에 급등",
+        "event_key": "아마존과_CONTRACT_4057a76bfb7a",
+        "event_subject_key": "아마존과_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "아마존",
+            "체결"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "[美특징주]ST마이크로일렉트로닉스, 아마존과 공급 계약 체결에 급등",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "아마존과 전략적 파트너십 확대에 나선 영향으로 풀이된다.16일(현지시간) 오전 9시37분 현재 ST마이크로일렉트로닉스는 전 거래일 대비 9.51%(3.80달러) 오른 43.76달러를 기록 중이다.ST마이크로일렉트로닉스는 아마존과 수십억 달러 규모의 계약을 체결했다고...",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "[美특징주]ST마이크로일렉트로닉스, 아마존과 공급 계약 체결에 급등",
+            "summary": "스위스 반도체 기업인 ST마이크로일렉트로닉스(STM) 미국 상장주식 주가가 급등하고 있다. 아마존과 전략적 파트너십 확대에 나선 영향으로 풀이된다.16일(현지시간) 오전 9시37분 현재 ST마이크로일렉트로닉스는 전 거래일 대비 9.51%(3.80달러) 오른 43.76달러를 기록 중이다.ST마이크로일렉트로닉스는 아마존과 수십억 달러 규모의 계약을 체결했다고...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=05123366645679176",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-16T23:40:52+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-16T14:44:55.382566+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-16T14:44:55.382566+00:00"
+      }
     }
   ],
   "activation": {
@@ -3503,8 +3585,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "4d6042bc2315cb039e8c03411caa9861db83c5909750d7c4b216f8abca2b590a",
-      "bb9690c906227253acb5183f33cf92446e9df75c8825faa3e9cbdf3a7d57943d",
       "d4594611677f424dbe362c1823d3debbbbd2e61bd4ca380991eea7d6c610ca3c",
       "acef6ee12b0485b25096235d4624ac96324526dbe56ff6ec7f5c8c70444b7bfc",
       "529d243c37af072744dd16defa067591950734e92314e6cf3bba12c5c1b24528",
