@@ -3603,6 +3603,85 @@
         "delivery_key": "1744ee2a562c080256ef",
         "message_id": 3048
       }
+    },
+    {
+      "id": "042a78d867351127",
+      "seen_at": "2026-12-16T01:17:32.374145+00:00",
+      "event": {
+        "event_title": "HD건설기계, 북미서 '3800억' 엔진 수주…올해 누적 1조 육박",
+        "event_key": "HD건설기계_CONTRACT_9a490979f44b",
+        "event_subject_key": "HD건설기계_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:1000000000000",
+            "UNKNOWN:380000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "HD건설기계, 북미서 '3800억' 엔진 수주…올해 누적 1조 육박",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "최근 3개월간 수주액이 1조원에 육박하는 등 엔진 사업이 핵심 성장축으로 자리잡았다는 평가다.HD건설기계는 북미 발전·분산형 에너지 솔루션 기업 메사 파워 솔루션즈(메사)와 향후 2년간 약 3800억 원 규모의 22리터급 가스 발...",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "HD건설기계, 북미서 '3800억' 엔진 수주…올해 누적 1조 육박",
+            "summary": "HD건설기계가 인공지능(AI) 데이터센터 확산에 따른 전력 수요 증가에 힘입어 북미 발전용 엔진 시장에서 입지를 넓히고 있다. 최근 3개월간 수주액이 1조원에 육박하는 등 엔진 사업이 핵심 성장축으로 자리잡았다는 평가다.HD건설기계는 북미 발전·분산형 에너지 솔루션 기업 메사 파워 솔루션즈(메사)와 향후 2년간 약 3800억 원 규모의 22리터급 가스 발...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02489526645679176",
+            "market": "KR",
+            "source": "이데일리_기업",
+            "origin_publisher": "",
+            "published_at": "2026-12-16T10:11:34+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-16T01:17:32.374145+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-16T01:17:32.374145+00:00"
+      }
     }
   ],
   "activation": {
@@ -3631,10 +3710,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "0324b7a0604f637cbbcaad89965b8918affc4f7920a78b7defbcfb6b27ae59e3",
-      "9ddda6b509f40fbe9e58fe7a87698ae9d136db8a7b2b248275edf6f2f6a102f7",
-      "5e0537433f92e8a19e790b0812934f478fba6b73ab123c311496c87e0b01f500",
-      "07227098bca1d050be703861a5ea6835be09dfdf668e96c1681153ca40b67272",
       "078dbac00fb1245c01bf6dbb88afe2b6a3c9d70b52f11852131050997fcfd414",
       "18eede90f78d608fc9ac8e46e84efabba79983b537d2638a655aac8aca7ebff8",
       "c379d75a4240606337d93d967a8968f1111168ac4033f4e4ba74c010f379ed34",
@@ -5227,8 +5302,8 @@
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 38,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 38,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 38,
-      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 37,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 37,
+      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 38,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 38,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 37
     }
   }
