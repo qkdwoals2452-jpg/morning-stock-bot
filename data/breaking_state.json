@@ -2,80 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "27b55aa4401e405a",
-      "seen_at": "2026-12-09T23:44:14.755365+00:00",
-      "event": {
-        "event_title": "Fed Raises Interest Rates and Signals More To Come",
-        "event_key": "fed_FOMC_68dd61cd26bb",
-        "event_subject_key": "fed_FOMC",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "FOMC",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 정책·생산 행동 확인",
-        "event_score": 95,
-        "event_grade": "S",
-        "articles": [
-          {
-            "title": "Fed Raises Interest Rates and Signals More To Come",
-            "summary": "US Treasuries rallied after the Federal Reserve raised its benchmark interest rate and signaled more increases to come, boosting traders’ confidence in the central bank’s determination to bring down inflation. Jon Ferro, Lisa Abramowicz and Tom Keene host a special edition of “Bloomberg Surveillance: The Fed Decides.” (Source: Bloomberg)",
-            "link": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-surveillance-the-fed-decides-12-9-2026-video",
-            "market": "US",
-            "source": "Bloomberg_Markets",
-            "origin_publisher": "",
-            "published_at": "2026-12-09T22:53:35+00:00",
-            "event_score_raw": 95,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:FOMC",
-              "실제 미국 통화정책·금리 결정",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:FOMC",
-          "실제 미국 통화정책·금리 결정",
-          "US"
-        ],
-        "money_flow": [
-          "금리",
-          "환율",
-          "은행"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "2eb46dfa6b29e8503a83",
-        "message_id": 2982
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nFed Raises Interest Rates and Signals More To Come\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "8899ab6c309d4134b9a9",
-        "message_id": 2983
-      }
-    },
-    {
       "id": "0fa29e5e3adcad05",
       "seen_at": "2026-12-10T01:09:15.716184+00:00",
       "event": {
@@ -3230,8 +3156,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "0d81cdeb7e2bf2a451503d935d143010d934724205748530dd3085b5dcf742ea",
-      "a9ea88603600aaf10133579516298f411061f0e2aca1ffb5afdc97277519c5ef",
       "0fe7e3bd0499025a866da5f669be904940a3432a89e55e14eeb9860ce3d12036",
       "f1d72bbf7017db9084ed4f4e7d95d1044d04534e04242a3b38b7f7128b19958c",
       "b6ff26919a729db6e6a11735011bf765f24b2fedcf4dfd850616d8f1069ccb9f",
