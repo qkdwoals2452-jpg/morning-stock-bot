@@ -2,80 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "3a2e1457380c761c",
-      "seen_at": "2026-12-09T22:39:13.894714+00:00",
-      "event": {
-        "event_title": "Fed Raises Interest Rates, Signals More Hikes on the Way",
-        "event_key": "fed_FOMC_ead087bfca3f",
-        "event_subject_key": "fed_FOMC",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "FOMC",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "확정 정책·생산 행동 확인",
-        "event_score": 95,
-        "event_grade": "S",
-        "articles": [
-          {
-            "title": "Fed Raises Interest Rates, Signals More Hikes on the Way",
-            "summary": "Federal Reserve officials voted unanimously to raise interest rates by a quarter percentage point and signaled more hikes are likely next year to combat persistent inflation, ignoring calls from President Donald Trump to lower borrowing costs. The Federal Open Market Committee voted to raise the benchmark federal funds rate to a range of 4% to 4.25%. Officials penciled in an additional 50 basis points of increases in 2027, according to their median forecast, signaling a growing sense of urgency to curb inflation. We discuss with Ann Miletti, Head of Equity Investments at Allspring Global Investments. (Source: Bloomberg)",
-            "link": "https://www.bloomberg.com/news/videos/2026-12-09/fed-raises-interest-rates-signals-more-hikes-on-the-way-video",
-            "market": "US",
-            "source": "Bloomberg_Markets",
-            "origin_publisher": "",
-            "published_at": "2026-12-09T22:30:22+00:00",
-            "event_score_raw": 95,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:FOMC",
-              "실제 미국 통화정책·금리 결정",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:FOMC",
-          "실제 미국 통화정책·금리 결정",
-          "US"
-        ],
-        "money_flow": [
-          "금리",
-          "환율",
-          "은행"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "aca2d81864e385975af1",
-        "message_id": 2978
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nFed Raises Interest Rates, Signals More Hikes on the Way\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "9fc1bb221b2c7a879e6a",
-        "message_id": 2979
-      }
-    },
-    {
       "id": "f306bab2804d3922",
       "seen_at": "2026-12-09T23:09:15.010054+00:00",
       "event": {
@@ -3378,8 +3304,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "5d892bfac4b90d978a6d6422e59282f1437d699c5bb5a143622a2a6ca89015cf",
-      "3c4391de6b5fd22448dc1a06f25cacb3ff13bc8c592e59209c6cb09de0166d8b",
       "ffbd52487d83e34a0cf2f6969dd5fc24a05056d2c3b133dc19919715ddfebb99",
       "1a8d422c6672b043cbaf0fd24137fcbfe90f1281d5541cd8bc89f1c94ac8a91f",
       "c6b8fd1dfcacf9a82c6dd2238be6e93ca3230508d170f6a76e047e97d968e88e",
