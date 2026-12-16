@@ -3786,6 +3786,170 @@
         "delivery_key": "4ed74550befb1e8e0abd",
         "message_id": 3054
       }
+    },
+    {
+      "id": "f39c875dd08387ee",
+      "seen_at": "2026-12-16T05:48:19.453187+00:00",
+      "event": {
+        "event_title": "버넥트, 서울시와 11억원 규모 공급 계약",
+        "event_key": "버넥트_CONTRACT_acef1802f46c",
+        "event_subject_key": "버넥트_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:1100000000"
+          ],
+          "counterparties": [
+            "서울시"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "버넥트, 서울시와 11억원 규모 공급 계약",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "버넥트(438700)는 서울시와 11억원 규모의 화재순찰로봇 및 통합관제시스템 공급 계약을 체결했다고 16일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "이는 지난해 매출액 대비 34.3%에 해당하며 계약 기간은 2027년 4월30일까지다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "버넥트, 서울시와 11억원 규모 공급 계약",
+            "summary": "버넥트(438700)는 서울시와 11억원 규모의 화재순찰로봇 및 통합관제시스템 공급 계약을 체결했다고 16일 공시했다. 이는 지난해 매출액 대비 34.3%에 해당하며 계약 기간은 2027년 4월30일까지다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03503046645679176",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-16T14:41:15+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-16T05:48:19.453187+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-16T05:48:19.453187+00:00"
+      }
+    },
+    {
+      "id": "c73b82b3c66e242e",
+      "seen_at": "2026-12-16T05:48:19.453187+00:00",
+      "event": {
+        "event_title": "럭스코, HD현대마린솔루션테크서 선박 전력설비 MRO 4건 수주",
+        "event_key": "럭스코_CONTRACT_ef5361a4aeab",
+        "event_subject_key": "럭스코_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "럭스코, HD현대마린솔루션테크서 선박 전력설비 MRO 4건 수주",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "기업공개(IPO)를 추진 중인 전력설비 전문기업 럭스코가 HD현대마린솔루션테크로부터 선박용 전력설비 고도화 유지·보수·정비(MRO) 프로젝트 4건을 수주했다고 16일 밝혔다.럭스코 CI.(사진=럭스코)이번 프로젝트는 선박 내 전력 계통을 보호하는 노후 차단기를 신규 제품으로 교체해 전력설비를 고도화하는 사업이다.",
+              "state": "planned"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "럭스코, HD현대마린솔루션테크서 선박 전력설비 MRO 4건 수주",
+            "summary": "기업공개(IPO)를 추진 중인 전력설비 전문기업 럭스코가 HD현대마린솔루션테크로부터 선박용 전력설비 고도화 유지·보수·정비(MRO) 프로젝트 4건을 수주했다고 16일 밝혔다.럭스코 CI.(사진=럭스코)이번 프로젝트는 선박 내 전력 계통을 보호하는 노후 차단기를 신규 제품으로 교체해 전력설비를 고도화하는 사업이다. 단순한 부품 교체를 넘어 전력설비의 구조와...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03493206645679176",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-16T14:39:41+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-16T05:48:19.453187+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-16T05:48:19.453187+00:00"
+      }
     }
   ],
   "activation": {
@@ -3814,7 +3978,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "1fd02283701facd70368e7b8ac6ec75cc1cb79ab47cf62b0eb42bf5bd79ab782",
       "89a916d5c33663a1a6f30cef14fe5c9581a897265ec36e8e1732f0deba69d5fc",
       "83b028d43234c111708851b3438dbcbfc68b10e04102e72991ce998596cf094e",
       "1d544fa09327c393bcf409526aa80e8a257c912e6f9784a7d423a406da351fcd",
@@ -4303,11 +4466,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "6cd64c0e5a51d21e376198dc8d37a10485cf284a1dc42cb9e684f874538cf938",
-        "posted_at": "2026-12-15T02:47:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "a02fb1a7126fb9c25a283cfa2a98934d5fec975ed0a5088a4f8f3ed8c55abacb",
         "posted_at": "2026-12-15T02:56:00+09:00",
@@ -5144,7 +5302,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 164,
+      "pending_unverified": 163,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5157,8 +5315,8 @@
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 49,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 49,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 49,
-      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 48,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 48,
+      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 49,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 49,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 48
     }
   }
