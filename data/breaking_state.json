@@ -3960,6 +3960,77 @@
         "delivery_key": "a62be86727218058a889",
         "message_id": 3058
       }
+    },
+    {
+      "id": "b8d5e32744bbbfe9",
+      "seen_at": "2026-12-16T06:24:07.235833+00:00",
+      "event": {
+        "event_title": "영광와이케이엠씨, 66억원 설비 투자…반도체 부품 생산능력 확대",
+        "event_key": "영광와이케이엠씨_CAPEX_d37ea329c6bb",
+        "event_subject_key": "영광와이케이엠씨_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "KRW:6600000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "영광와이케이엠씨, 66억원 설비 투자…반도체 부품 생산능력 확대",
+            "summary": "반도체·디스플레이 장비 핵심부품 제조기업 영광와이케이엠씨(345290)가 반도체 장비부품 수요 확대에 대응해 66억원 규모의 신규 시설투자를 단행하고 생산능력 확충에 나선다고 16일 밝혔다.영광와이케이엠씨 CI.(사진=영광와이케이엠씨)영광와이케이엠씨는 지난달 30일 공시를 통해 66억원 규모의 신규 시설투자를 결정했다. 충남 아산시 둔포면 소재 사업장에 ...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03670326645679176",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-16T15:14:15+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "실제 투자·CAPEX·생산능력 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "실제 투자·CAPEX·생산능력 변화"
+        ],
+        "money_flow": [
+          "투자",
+          "CAPEX",
+          "반도체"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-16T06:24:07.235833+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-16T06:24:07.235833+00:00"
+      }
     }
   ],
   "activation": {
@@ -3988,9 +4059,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "7f455369c5f252a8f93149205e921adb225211ccea1c53407eb0d474432daf70",
-      "e27a9fb561f22fe2661b268a47cc1adfb72e25b664acf1c090b0def1700e0779",
-      "03946afa3ff1e88310f921214b0d5238273281ec7fc595c9b6d70144e328512b",
       "4a15dd389c2f64dc668f9f0d591a7c3dad09b7e0a788e72c9d6245c75166ec6b",
       "caeac623ab0751161c9c6f229b56ecd68a9c475dc270282e5c59a1bd679ba99b",
       "2a6379b0398982984dce23a002ee569c61d654f20fc4cc40448e77ae32ea7754",
@@ -4468,11 +4536,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "18f0974e14940b5ec70c84e8faad3224445fd3e3e4aa4fd6fd2405fed5870006",
-        "posted_at": "2026-12-15T03:22:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "f4d51e425e4004644faa684df1bf17300d96a32c66bed4025062d887705c4302",
         "posted_at": "2026-12-15T03:27:00+09:00",
@@ -5279,7 +5342,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 158,
+      "pending_unverified": 157,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5288,8 +5351,8 @@
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 51,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 51,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 51,
-      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 50,
-      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 50,
+      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 51,
+      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 51,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 50,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 50,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 50,
