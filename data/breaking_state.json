@@ -3387,6 +3387,89 @@
         "delivery_key": "0d0c2a644026c2909db9",
         "message_id": 3063
       }
+    },
+    {
+      "id": "c544f38bd264396b",
+      "seen_at": "2026-12-16T14:39:54.474946+00:00",
+      "event": {
+        "event_title": "[美특징주]애플-마이크론, 85억弗 메모리 반도체 공급 계약…마이크론 급등",
+        "event_key": "반도체_CONTRACT_fa374c95d6e7",
+        "event_subject_key": "반도체_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:8500000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "[美특징주]애플-마이크론, 85억弗 메모리 반도체 공급 계약…마이크론 급등",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "반도체 업계가 심각하 공급난에 시달리고 있는 가운데 애플(AAPL)이 마이크론(MU)과 메모리 반도체 생산 확대를 위한 계약을 체결했다.",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "[美특징주]애플-마이크론, 85억弗 메모리 반도체 공급 계약…마이크론 급등",
+            "summary": "반도체 업계가 심각하 공급난에 시달리고 있는 가운데 애플(AAPL)이 마이크론(MU)과 메모리 반도체 생산 확대를 위한 계약을 체결했다. 이 소식이 전해지면서 마이크론 주가는 급등 중이다.16일(현지시간) 오전 9시32분 현재 마이크론은 전 거래일 대비 6.62%(49.17달러) 오른 792.43달러에 거래되고 있다. 애플은 0.76%(2.50달러) 내린...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=05113526645679176",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-16T23:35:49+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망",
+          "반도체",
+          "메모리"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-16T14:39:54.474946+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-16T14:39:54.474946+00:00"
+      }
     }
   ],
   "activation": {
