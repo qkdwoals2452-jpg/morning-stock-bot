@@ -3695,7 +3695,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "80f4d76f6f5173bec42a416701d9511619c9d90103351bfc891fe8b579cbaeb2",
       "8a6cc0ecd03f5bc9822e9b22f4276f8627756344d033e6ecb05524c65cbe066e",
       "433842c9e5d1e1efd13f0c13ffad54da707c08448e69377a4c24ae7d875ceb11",
       "a976170beea97fea1ffc28efc2b32f6214274ae1e468d96f834a72d0e8ab55a8",
@@ -4065,11 +4064,6 @@
     ],
     "pending": [
       {
-        "message_id": "e6233b6053cb9dc31290496e691d47b6c977f85b37db50bbf940e40f299a0c1d",
-        "posted_at": "2026-12-15T08:32:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "fbdf0af61e9975c91b670b16718097d9c65dcdb65ebac05ce75c7db4211ecc46",
         "posted_at": "2026-12-15T08:35:00+09:00",
         "urls": []
@@ -4322,7 +4316,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 50,
+      "pending_unverified": 49,
       "original_urls_attempted": 0,
       "original_pages_verified": 0,
       "file_stale": true
