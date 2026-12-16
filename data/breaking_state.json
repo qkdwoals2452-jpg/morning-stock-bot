@@ -2,76 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "8344f16455f0976b",
-      "seen_at": "2026-12-09T07:15:08.633435+00:00",
-      "event": {
-        "event_title": "India’s Big Firms Have Cash but Lack Places to Invest, S&P Says",
-        "event_key": "india_s_CAPEX_8d54d030b2a0",
-        "event_subject_key": "india_s_CAPEX",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CAPEX",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "투자 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "India’s Big Firms Have Cash but Lack Places to Invest, S&P Says",
-            "summary": "India’s biggest companies have plenty of money to fund their next phase of growth without relying heavily on debt but the larger struggle is finding sufficient and diverse investment opportunities, according to S&P Global Ratings.",
-            "link": "https://www.bloomberg.com/news/articles/2026-12-09/india-companies-cash-invest-sp-global-ratings",
-            "market": "US",
-            "source": "Bloomberg_Markets",
-            "origin_publisher": "",
-            "published_at": "2026-12-09T06:46:26+00:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CAPEX",
-              "실제 투자·CAPEX·생산능력 변화",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CAPEX",
-          "실제 투자·CAPEX·생산능력 변화",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "c25f0c18964cafdd79d8",
-        "message_id": 2950
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nIndia’s Big Firms Have Cash but Lack Places to Invest, S&amp;P Says\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 기사의 지출 주체와 연결할 공식 공급망 검토본이 확보되지 않았습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "6a05d5e432dc96b27707",
-        "message_id": 2951
-      }
-    },
-    {
       "id": "376021e47bf02e9c",
       "seen_at": "2026-12-09T09:40:05.246798+00:00",
       "event": {
@@ -4514,16 +4444,6 @@
     ],
     "pending": [
       {
-        "message_id": "f46b46eae7f23d1f6f29395aa66c2d469a4b5f5f56a087a4fc9dbae5e6638867",
-        "posted_at": "2026-12-15T04:17:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "98beda4ed146d880afd80a49cde0d9ad986261a85e1d36b2d726c6d8176d2216",
-        "posted_at": "2026-12-15T04:18:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "07e7c8d82b308a030a9df7b787fbd182f520c588f2cab6bbd8a02aaf02fa279d",
         "posted_at": "2026-12-15T04:32:00+09:00",
         "urls": []
@@ -5259,7 +5179,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 145,
+      "pending_unverified": 143,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5270,8 +5190,8 @@
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 53,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 53,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 53,
-      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 52,
-      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 52,
+      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 53,
+      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 53,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 52,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 52,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 52
