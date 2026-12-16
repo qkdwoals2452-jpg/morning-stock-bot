@@ -3814,8 +3814,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "296de4b27cf6f57fbf55a70bc727d33d31699fa61eecafd3207c50892e8a3dff",
-      "809949ce0f37b379924427d7a6d45c17637e2c184dbf866afdf241ca6908a299",
       "d20ff7cf0a91d3d8878b1e1f27281fc853bd0f86e63aa0afd35912fdb511c156",
       "7f428eb3ea0d89fc4a3f7dc8103098998c9c6601722e6ced3004ce2e5b8344c2",
       "00ff6c6cb482178e13adbb5c0c4d0a2cca5ce511f682eb66ef6654880369eb5c",
@@ -5262,8 +5260,8 @@
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 43,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 43,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 43,
-      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 42,
-      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 42,
+      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 43,
+      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 43,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 42,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 42,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 42,
