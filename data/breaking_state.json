@@ -3994,9 +3994,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "996c62281c774e98ed8005598e604c5056ebd2f0ec038393505e1503844b6bf9",
-      "b0a056f42916d12dc073c0feb22e875a71c4c1971d5267d382a8c4ed6b28fd4f",
-      "cf871c17eaf4fad0eb1976cd476f99f5dad196398238e804c35db52d7f910dbd",
       "b03c96c85ec308f1470a64f5b139365933b1287c17cee29a0241cba4437be82c",
       "0a9db6946b1b22f0657b57caa07096b2225587dce93888faabcccdfd6170fc5b",
       "05fb974d825fad7b79e6fd67e4c77100cdf178970883f94ab78d41d71f595e90",
@@ -4423,21 +4420,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "02d1ae2ecb201e56a80606d40a57c954af5fed0bcab4e1f56a15f77745fea85d",
-        "posted_at": "2026-12-15T05:07:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "3fdf1eab4e925241da5e4e5590cbf293bb82ca09b99c16eb4b3fa2cd29816582",
-        "posted_at": "2026-12-15T05:08:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "00319b95042f1259d388e29d938f5b661cc0ed71579d468b1589bf2ec86056b2",
-        "posted_at": "2026-12-15T05:08:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "115dd6413cd1e17171ffe780d197b27a83d678ff71dadd153d8316656f9a6d40",
         "posted_at": "2026-12-15T05:12:00+09:00",
@@ -5129,7 +5111,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 137,
+      "pending_unverified": 134,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5140,8 +5122,8 @@
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 55,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 55,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 55,
-      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 54,
-      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 54,
+      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 55,
+      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 55,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 54,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 54,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 54
