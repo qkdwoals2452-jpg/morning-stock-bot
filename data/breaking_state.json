@@ -3994,11 +3994,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "2b34ec40ea70477fa5f841513bafe16ec04a4f3ecf528b9a241a0d28962fb604",
-      "e2b2722ea3174b2f76a4403e7f0a0bcc3b260912c0944f3a57719a82ddeab237",
-      "5bac276a73b80ebffe90a2fb9ef6336198dbb684c694ad280e727f3ee2ec2e17",
-      "53e5e43aa693d67be1b0c2728daf5467485e02ae803b1bcc68a25b6afa11b26d",
-      "133ab012376356264e6721d788c39ef2b2d76053192b9e94ac881d2559379101",
       "1bdfc013613dca2d8803615da5910fc95c27572de9f93434bcb06832446c0fd6",
       "4c92ed3e2f25a3c85e0140985f2cbec92f8eb39aa669edfb495fa58be0568011",
       "99fcc022cc31c4957dd5a87ffe63c38b565490b81906c84e1cf0caabfa0eb962",
@@ -4403,26 +4398,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "ef6a29545b64b5b3412c86eccaea4187216db50c962ee98e4e21c1657231b21b",
-        "posted_at": "2026-12-15T06:02:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "1e918ab0ba6f76ea366298498aee1795994406effc14b147c9727cd0bce86cca",
-        "posted_at": "2026-12-15T06:03:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "6a259c5d91ef19172407f78e9a24fae541927e8bd6a0f6f0a4df29716cfcce73",
-        "posted_at": "2026-12-15T06:03:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "35667aa353ebff25954d87c3d1c7530c578c99cdb914db97badd6164ca716321",
-        "posted_at": "2026-12-15T06:03:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "d13288ec545cbf790ad5cf319de7eda6acb53af8b7e6d964ad32099b8c8a5a50",
         "posted_at": "2026-12-15T06:09:00+09:00",
@@ -5059,7 +5034,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 127,
+      "pending_unverified": 123,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5072,8 +5047,8 @@
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 57,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 57,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 57,
-      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 56,
-      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 56,
+      "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 57,
+      "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 57,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 56
     }
   }
