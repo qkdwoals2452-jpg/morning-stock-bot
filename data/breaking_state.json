@@ -3489,6 +3489,86 @@
         "delivery_key": "7f0c964fc37a0f2df33e",
         "message_id": 3067
       }
+    },
+    {
+      "id": "62c231bc25ae5a93",
+      "seen_at": "2026-12-16T15:14:57.182309+00:00",
+      "event": {
+        "event_title": "애플,마이크론과 11.5조원 규모 특수메모리 공급계약 체결",
+        "event_key": "애플_CONTRACT_835108fd4651",
+        "event_subject_key": "애플_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:11500000000000"
+          ],
+          "counterparties": [
+            "마이크론"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "애플,마이크론과 11.5조원 규모 특수메모리 공급계약 체결",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "애플,마이크론과 11.5조원 규모 특수메모리 공급계약 체결",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/202612164924i",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-16T23:38:58+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망",
+          "메모리",
+          "반도체"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-16T15:14:57.182309+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-16T15:14:57.182309+00:00"
+      }
     }
   ],
   "activation": {
