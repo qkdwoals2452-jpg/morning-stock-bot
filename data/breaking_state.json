@@ -3988,9 +3988,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "1a07ff7161fa210958fa407af590bcda086c1c6862c89318ac00a27551b87483",
-      "abc8f5d061a994d9b8650f62fbea2afefc27fa10db4d81d558f16c8f0ebbec72",
-      "795dc5237c8b7829caa321205d51c829996b7f8d69960f7c87435cb0d5c78b84",
       "7f455369c5f252a8f93149205e921adb225211ccea1c53407eb0d474432daf70",
       "e27a9fb561f22fe2661b268a47cc1adfb72e25b664acf1c090b0def1700e0779",
       "03946afa3ff1e88310f921214b0d5238273281ec7fc595c9b6d70144e328512b",
@@ -4471,11 +4468,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "c97ac91724175c54da036747aa495ab1434ac00b86f2871e3f6970007f4e98f2",
-        "posted_at": "2026-12-15T03:03:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "e55d44e33814ea9daa0401b4ccfd1c4c7c946f96a85be22ca4e9d72e30962669",
         "posted_at": "2026-12-15T03:07:00+09:00",
@@ -5302,7 +5294,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 162,
+      "pending_unverified": 161,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5313,8 +5305,8 @@
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 50,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 50,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 50,
-      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 49,
-      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 49,
+      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 50,
+      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 50,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 49,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 49,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 49
