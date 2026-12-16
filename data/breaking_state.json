@@ -2,161 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "376021e47bf02e9c",
-      "seen_at": "2026-12-09T09:40:05.246798+00:00",
-      "event": {
-        "event_title": "가온전선, 美에 1억弗 버스덕트 공급",
-        "event_key": "가온전선_CONTRACT_54dae9a9fcf8",
-        "event_subject_key": "가온전선_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:100000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "가온전선, 美에 1억弗 버스덕트 공급",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/2026120900941",
-            "market": "KR",
-            "source": "한국경제_경제",
-            "origin_publisher": "",
-            "published_at": "2026-12-09T17:57:33+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": [
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "5efe0990f3943124af00",
-        "message_id": 2955
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n가온전선, 美에 1억弗 버스덕트 공급\n\n분석 종목 1개 / 검증 통과 0개\n연결 근거: 가온전선 (000500) · 기사상 사건 주체\n기사 기재 금액: 1억\n<a href=\"https://www.hankyung.com/article/2026120900941\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• 가온전선 (000500): PBR 과도 제외\n• 가온전선 (000500): PBR 과도 제외\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "0255683192b75785312f",
-        "message_id": 2957
-      }
-    },
-    {
-      "id": "bc496acebfb82450",
-      "seen_at": "2026-12-09T09:40:05.246798+00:00",
-      "event": {
-        "event_title": "한화오션, LNG운반선 10척 3.2조원에 수주…'창사 최대' 단일계약",
-        "event_key": "한화오션_CONTRACT_6a046e38b8d7",
-        "event_subject_key": "한화오션_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "KRW:3200000000000"
-          ],
-          "counterparties": [
-            "3.2조원"
-          ],
-          "products": [
-            "lng_carrier"
-          ],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "한화오션, LNG운반선 10척 3.2조원에 수주…'창사 최대' 단일계약",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "한화오션, LNG운반선 10척 3.2조원에 수주…'창사 최대' 단일계약",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/2026120900861",
-            "market": "KR",
-            "source": "한국경제_경제",
-            "origin_publisher": "",
-            "published_at": "2026-12-09T17:40:01+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "9929b5d60be8f6c3fc0e",
-        "message_id": 2956
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\n한화오션, LNG운반선 10척 3.2조원에 수주…&#x27;창사 최대&#x27; 단일계약\n\n분석 종목 1개 / 검증 통과 0개\n연결 근거: 한화오션 (042660) · 기사상 사건 주체\n기사 기재 금액: 3.2조원\n<a href=\"https://www.hankyung.com/article/2026120900861\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• 한화오션 (042660): 52주 고점 대비 -60% 이하\n2026-12-09 정규장 일봉 · 종가 51,300원 / 120일선 75,717.50원 / 52주 고점 154,800원 / 고점 대비 -66.86%\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "5a24462c4b517a854cbe",
-        "message_id": 2958
-      }
-    },
-    {
       "id": "abd1e0ea4061d558",
       "seen_at": "2026-12-09T10:15:06.602699+00:00",
       "event": {
@@ -4383,21 +4228,6 @@
     ],
     "pending": [
       {
-        "message_id": "53a535a942be6ca7d4b15f7f88f12edcc8186a49ef570d115455e99b9500f3eb",
-        "posted_at": "2026-12-15T06:43:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e73e8e5d8a105860d156881a2f632436cc77af40d2ce148ad93d2b2e3673e212",
-        "posted_at": "2026-12-15T06:44:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "bd0ff3b766c86df058a336fdcbd32ee0071d5c0a2275349e56f8925c48281287",
-        "posted_at": "2026-12-15T06:44:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "8ca770477eeffd9378ec675af3829662286814a1f5cc651334f8672618d22c5f",
         "posted_at": "2026-12-15T06:46:00+09:00",
         "urls": []
@@ -4868,7 +4698,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 93,
+      "pending_unverified": 90,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4877,8 +4707,8 @@
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 59,
       "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 59,
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 59,
-      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 58,
-      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 58,
+      "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 59,
+      "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 59,
       "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 58,
       "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 58,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 58,
