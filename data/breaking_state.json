@@ -3631,9 +3631,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "8b0ea4ef781154b444c48720c3f439bcd460544c0031f7b40960c59dfe077ee7",
-      "1b1fec41e344da210be899b30fb4cb47f131c203707433c13b349b9847e6d69f",
-      "4422548550ac3f1ce46cca2b2a889ae829c8b95d698250cf5491c3a1d5c12879",
       "0324b7a0604f637cbbcaad89965b8918affc4f7920a78b7defbcfb6b27ae59e3",
       "9ddda6b509f40fbe9e58fe7a87698ae9d136db8a7b2b248275edf6f2f6a102f7",
       "5e0537433f92e8a19e790b0812934f478fba6b73ab123c311496c87e0b01f500",
@@ -4201,46 +4198,6 @@
       "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
     ],
     "pending": [
-      {
-        "message_id": "598200c9ea7b07577c64cf894e97c623fc2de10c79db032262afe4478114c4e4",
-        "posted_at": "2026-12-14T22:09:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "6c2195692911d8bda4d84d26431bf0e52adecaeb3c303e3f5b20aa14469f8f50",
-        "posted_at": "2026-12-14T22:10:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "edab41ac0ed3a41199db1b6f2c1e233f8967f48cd598924002d41f43220cba0c",
-        "posted_at": "2026-12-14T22:10:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "316c5ff9e3581d19fe3fb3f6bea5cfc93095093cb4897df8b2e0fc7744aad9de",
-        "posted_at": "2026-12-14T22:11:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "725cb1178fcc1bee5e5fb3a53a4d0ce067e4b769a405d4a8149de86e1aee2a9a",
-        "posted_at": "2026-12-14T22:11:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "3b6e6a05e31503e74ac3f53267d8fd910d3052e8e2c9acb08f4c7f11123c5014",
-        "posted_at": "2026-12-14T22:12:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "fa824fa9a7aafd62a1d44f863f4647d5bf0c405d244369b0cd6c4506554c834b",
-        "posted_at": "2026-12-14T22:12:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "ea39065d618eb0b2b87eb758c4c95070e2392c3e9dc585f41894fa816fa3d5a1",
-        "posted_at": "2026-12-14T22:12:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "babd7e72ef1c1763bddbe7bd52f47491b21c2f7e4d469a677c349c75ae0feadf",
         "posted_at": "2026-12-14T22:20:00+09:00",
@@ -5257,7 +5214,7 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 207,
+      "pending_unverified": 199,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5268,8 +5225,8 @@
       "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/": 38,
       "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/": 38,
       "https://www.reuters.com/business/autos-transportation/boeing-shares-slide-ge-engine-fix-raises-fresh-777x-uncertainty-2026-12-14/": 38,
-      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 37,
-      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 37,
+      "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/": 38,
+      "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/": 38,
       "https://www.reuters.com/business/chipotle-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-2026-12-14/": 37,
       "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/": 37,
       "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/": 37
