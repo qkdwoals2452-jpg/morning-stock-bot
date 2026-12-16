@@ -3695,10 +3695,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "9b7f2b7d2793aa90df9fa50d4167dac5b322ea083a561a8e2c800140fb7cc680",
-      "29e75f81be4fcc2f29930be94015e6c364b8989434be12b676f87cc9abd4f160",
-      "39bbd55c5f9aaa89e201de18ee03c24b5333e39455e2864a78f5b9ba1ca2ee43",
-      "d245508eafa0de2b640340381fde8cc99e933381e874e664082ec0f0a2d63d82",
       "e97ad4eb0473f740c74c5c64df138b202e788e16c62b6afaf3f2b644ed06bdd1",
       "014d5ebdb2a18b1730f7355509e2c574d34ffbaefa5e9a47141192fbd1490da6",
       "80f4d76f6f5173bec42a416701d9511619c9d90103351bfc891fe8b579cbaeb2",
@@ -4071,18 +4067,6 @@
     ],
     "pending": [
       {
-        "message_id": "cead2d7f56b5093925ccf8d4e334c0b6824788d2ff693dccea75aca76feca9b1",
-        "posted_at": "2026-12-15T08:00:00+09:00",
-        "urls": [
-          "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/"
-        ]
-      },
-      {
-        "message_id": "49e4fac954d5910950722c4e7c8a8030ff6aa80e805ae8ea5d67f38151f6764e",
-        "posted_at": "2026-12-15T08:04:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "19e58a274dc47468a7a9078f5752af6072ec8e1304b48304dc50793fadcd760f",
         "posted_at": "2026-12-15T08:07:00+09:00",
         "urls": []
@@ -4397,14 +4381,13 @@
       "last_posted_at": "2026-12-15T10:40:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 63,
-      "original_urls_attempted": 2,
+      "pending_unverified": 61,
+      "original_urls_attempted": 1,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 65,
-      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/": 65
+      "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/?utm=": 66
     }
   }
 }
