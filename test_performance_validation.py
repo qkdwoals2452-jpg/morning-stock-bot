@@ -156,6 +156,37 @@ class PerformanceValidationTests(unittest.TestCase):
         with patch.object(bt, 'load_backtest', return_value=rows):
             self.assertEqual(learning.get_project_report(AS_OF)['count'], self.report(rows)['count'])
 
+    def test_invalid_explicit_checkpoint_cutoff_does_not_use_live_date_or_mutate(self):
+        for cutoff in ('', False, 0, 0.0, [], {}, 'bad'):
+            with self.subTest(cutoff=cutoff):
+                item = record(checkpoint_method='legacy', result_5d=99)
+                before = copy.deepcopy(item)
+                with patch.object(bt, 'last_completed_date', return_value=date(2026, 12, 17)) as clock:
+                    result = bt.fill_trading_checkpoints(
+                        item, [('2026-09-02', 100), ('2026-09-03', 120)], as_of=cutoff)
+                self.assertEqual(result, 0)
+                self.assertEqual(item, before)
+                clock.assert_not_called()
+
+    def test_invalid_explicit_fetch_cutoff_stops_before_network_and_live_clock(self):
+        for cutoff in ('', False, 0, 0.0, [], {}, 'bad'):
+            with self.subTest(cutoff=cutoff):
+                with patch.object(bt, 'last_completed_date', return_value=date(2026, 12, 17)) as clock, \
+                        patch.object(bt, 'get_price_history', return_value=[]) as fetch:
+                    self.assertEqual(bt.fetch_daily_closes('032940', as_of=cutoff), [])
+                clock.assert_not_called()
+                fetch.assert_not_called()
+
+    def test_explicit_replay_date_cannot_fill_future_checkpoint(self):
+        item = record(checkpoint_method='legacy', result_5d=None)
+        rows = [('2026-09-02', 100), ('2026-09-03', 120)]
+        with patch.object(bt, 'last_completed_date') as clock:
+            self.assertEqual(bt.fill_trading_checkpoints(item, rows, as_of='2026-09-02'), 0)
+            self.assertIsNone(item.get('result_1d'))
+            self.assertEqual(bt.fill_trading_checkpoints(item, rows, as_of='2026-09-03'), 1)
+            self.assertEqual(item['result_1d'], 20)
+        clock.assert_not_called()
+
     def test_prediction_save_is_dated_idempotent_and_preserves_legacy_entry(self):
         legacy = {'stock': '원익', 'theme': '반도체', 'result': 40}
         data = [copy.deepcopy(legacy)]
