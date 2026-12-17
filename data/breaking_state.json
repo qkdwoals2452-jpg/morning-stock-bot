@@ -3081,8 +3081,9 @@
         "money_flow": []
       },
       "notice": {
-        "phase": "ready",
-        "phase_at": "2026-12-17T07:28:48.975909+00:00"
+        "phase": "sending",
+        "phase_at": "2026-12-17T07:28:50.690394+00:00",
+        "delivery_key": "fad89b3cba4efff5a02f"
       },
       "analysis": {
         "phase": "ready",
