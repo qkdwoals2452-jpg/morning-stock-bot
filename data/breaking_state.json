@@ -3058,6 +3058,94 @@
         "delivery_key": "df42feb8a7b7d7e495c4",
         "message_id": 3069
       }
+    },
+    {
+      "id": "7aa647e5e4022815",
+      "seen_at": "2026-12-17T01:41:51.579401+00:00",
+      "event": {
+        "event_title": "케이조선, 석유화학제품운반선 4척 수주…2900억 규모",
+        "event_key": "케이조선_CONTRACT_7982f4c9ce25",
+        "event_subject_key": "케이조선_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:290000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "케이조선, 석유화학제품운반선 4척 수주…2900억 규모",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "케이조선이 주력 선종인 석유화학제품운반선의 잇따른 수주에 힘입어 올해 수주 목표를 두 배 가까이 초과 달성했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "안정적인 일감을 확보한 만큼 고부가가치 선박과 신규 사업으로 영역을 넓혀 나간다는 구상이다.케이조선은 최근 유럽과 아시아 소재 선사 2곳으로부터 5만톤(t)급 석유화학제품운반선(PC선) 총 4척을 수주했다고 17일 밝혔다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약 규모는 약 29...",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "케이조선, 석유화학제품운반선 4척 수주…2900억 규모",
+            "summary": "케이조선이 주력 선종인 석유화학제품운반선의 잇따른 수주에 힘입어 올해 수주 목표를 두 배 가까이 초과 달성했다. 안정적인 일감을 확보한 만큼 고부가가치 선박과 신규 사업으로 영역을 넓혀 나간다는 구상이다.케이조선은 최근 유럽과 아시아 소재 선사 2곳으로부터 5만톤(t)급 석유화학제품운반선(PC선) 총 4척을 수주했다고 17일 밝혔다. 계약 규모는 약 29...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02499366645679504",
+            "market": "KR",
+            "source": "이데일리_기업",
+            "origin_publisher": "",
+            "published_at": "2026-12-17T10:34:18+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-17T01:41:51.579401+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-17T01:41:51.579401+00:00"
+      }
     }
   ],
   "activation": {
@@ -3085,13 +3173,7 @@
   },
   "kakao_source": {
     "initialized": true,
-    "known_ids": [
-      "52f2ecee11f19b159ce55cf6e46d3b5adc5bf1fa646dc9df8ed237d0d27eff35",
-      "b8ff1b1ce879308ab71478955559541b8a1f50384648a2851541758c38fe2c9e",
-      "4f1904fba991c7c7262ef35e746d9e1a3f3a2cef2c8021479ee2e0b0b1c0977d",
-      "83b8b832a1225ef01ffde35368da7b0c73f9a87545bf9901c4eb6e323231b3a9",
-      "47051f1952a511d67f2cc94d74856b9aa78c1c99a7f0634e0fe3834ea8cd4fee"
-    ],
+    "known_ids": [],
     "pending": [],
     "last_scan": {
       "status": "ok",
