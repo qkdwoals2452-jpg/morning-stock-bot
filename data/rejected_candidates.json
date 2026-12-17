@@ -2329,10 +2329,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-16",
+      "base_close": 2200.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
