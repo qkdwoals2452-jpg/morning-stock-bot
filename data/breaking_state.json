@@ -3107,6 +3107,78 @@
         "delivery_key": "cec9e8566c69dacf64c8",
         "message_id": 3078
       }
+    },
+    {
+      "id": "7c4dd3b73d2697ca",
+      "seen_at": "2026-12-17T09:29:50.561790+00:00",
+      "event": {
+        "event_title": "목표수익률 年4.2% 미래기금 국내외 주식에 6조원 투자한다",
+        "event_key": "6조원_CAPEX_8a6cca1cee9f",
+        "event_subject_key": "6조원_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "KRW:6000000000000"
+          ],
+          "counterparties": [
+            "주식"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "목표수익률 年4.2% 미래기금 국내외 주식에 6조원 투자한다",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/2026121771551",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-17T17:51:02+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "구체적 투자 금액과 확정 투자 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "구체적 투자 금액과 확정 투자 행동 확인"
+        ],
+        "money_flow": [
+          "투자",
+          "CAPEX"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-17T09:29:50.561790+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-17T09:29:50.561790+00:00"
+      }
     }
   ],
   "activation": {
