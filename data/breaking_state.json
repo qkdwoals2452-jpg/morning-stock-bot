@@ -2,91 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "4e24f215d9ea1d13",
-      "seen_at": "2026-12-10T02:04:16.407786+00:00",
-      "event": {
-        "event_title": "Nexpu's Kingwin Technology Signs $900,000 Agreement With Proudmind Venture Technology - Nasdaq",
-        "event_key": "nexpu_s_CONTRACT_0d0b30f43838",
-        "event_subject_key": "nexpu_s_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "USD:900000"
-          ],
-          "counterparties": [
-            "proudmind venture technology"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "Nexpu's Kingwin Technology Signs $900,000 Agreement With Proudmind Venture Technology - Nasdaq",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "Nexpu's Kingwin Technology Signs $900,000 Agreement With Proudmind Venture Technology Nasdaq",
-              "state": "signed"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "MEDIUM",
-        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "Nexpu's Kingwin Technology Signs $900,000 Agreement With Proudmind Venture Technology - Nasdaq",
-            "summary": "Nexpu's Kingwin Technology Signs $900,000 Agreement With Proudmind Venture Technology Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaXlsT1RoV3ZxelVKRkNaM3haVnJ3QW5uYnNxVmFtbXFoaEtMTmtSN1paZ0xpWHBIaFBraERwMmtmR09KZXhSTFFsT1NiX0lscEI0MVU0R1RmTTR0V1dqWHMzdG4yMy10ZjM5THVab2c2Sm9fQXZCdEdrZUR4eTZxdEEyOWdFcnpXcE1wcEFMQWRxZE5ZZDhSczA2Q0xSVzJFaWg5YTYzdWR6aWdWZHc?oc=5",
-            "market": "US",
-            "source": "Nasdaq_GoogleRSS",
-            "origin_publisher": "Nasdaq",
-            "published_at": "2026-12-09T19:13:00+00:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약 체결 문장 확인",
-              "US"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "US",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약 체결 문장 확인",
-          "US"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "delivery_key": "05bf91b1de7acd215c27",
-        "message_id": 2986
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "message": "🔎 ORION 후속 검증 · 2차\n\nNexpu&#x27;s Kingwin Technology Signs $900,000 Agreement With Proudmind Venture Technology - Nasdaq\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n연결 진단: 기사에서 설비투자·생산·공급 지출 근거를 확인하지 못했습니다.\n근거 미확보는 실제 거래 관계가 없다는 뜻은 아닙니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "2d05804f09647620cc9b",
-        "message_id": 2987
-      }
-    },
-    {
       "id": "a0ebf81e390debd4",
       "seen_at": "2026-12-10T04:25:42.582416+00:00",
       "event": {
@@ -3150,6 +3065,93 @@
         "message": "🔎 ORION 후속 검증 · 2차\n\n케이조선, 석유화학제품운반선 4척 수주…2900억 규모\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
         "delivery_key": "5018a8f1ca0395e5e4f3",
         "message_id": 3071
+      }
+    },
+    {
+      "id": "d8324d029b562b03",
+      "seen_at": "2026-12-17T02:06:51.130025+00:00",
+      "event": {
+        "event_title": "미래컴퍼니, 24억원 규모 반도체 제조장비 공급 계약",
+        "event_key": "미래컴퍼니_CONTRACT_921cc4744176",
+        "event_subject_key": "미래컴퍼니_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:2400000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "미래컴퍼니, 24억원 규모 반도체 제조장비 공급 계약",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "미래컴퍼니(049950)는 삼성전자와 24억원 규모의 반도체 제조 장비 공급 계약을 체결했다고 17일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "이는 지난해 매출액 대비 5.9%에 해당하며 계약기간은 31일까지다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "미래컴퍼니, 24억원 규모 반도체 제조장비 공급 계약",
+            "summary": "미래컴퍼니(049950)는 삼성전자와 24억원 규모의 반도체 제조 장비 공급 계약을 체결했다고 17일 공시했다. 이는 지난해 매출액 대비 5.9%에 해당하며 계약기간은 31일까지다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02604326645679504",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-17T10:58:19+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망",
+          "반도체"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-17T02:06:51.130025+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-17T02:06:51.130025+00:00"
       }
     }
   ],
