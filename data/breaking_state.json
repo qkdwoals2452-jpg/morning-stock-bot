@@ -3014,6 +3014,94 @@
         "delivery_key": "bab69b1500a109778847",
         "message_id": 3076
       }
+    },
+    {
+      "id": "4c8df0cb3e39194a",
+      "seen_at": "2026-12-17T08:29:52.868388+00:00",
+      "event": {
+        "event_title": "제너셈, SK하이닉스와 80억원 규모 공급 계약",
+        "event_key": "제너셈_CONTRACT_186f1037450f",
+        "event_subject_key": "제너셈_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:8000000000"
+          ],
+          "counterparties": [
+            "sk하이닉스"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "제너셈, SK하이닉스와 80억원 규모 공급 계약",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "제너셈(217190)은 SK하이닉스와 80억원 규모의 반도체 후공정 장비 공급 계약을 체결했다고 17일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "이는 지난해 매출액 대비 14.1%에 해당하며 계약기간은 2027년 4월30일까지다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "제너셈, SK하이닉스와 80억원 규모 공급 계약",
+            "summary": "제너셈(217190)은 SK하이닉스와 80억원 규모의 반도체 후공정 장비 공급 계약을 체결했다고 17일 공시했다. 이는 지난해 매출액 대비 14.1%에 해당하며 계약기간은 2027년 4월30일까지다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04159046645679504",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-17T17:25:29+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-17T08:29:52.868388+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-17T08:29:52.868388+00:00"
+      }
     }
   ],
   "activation": {
