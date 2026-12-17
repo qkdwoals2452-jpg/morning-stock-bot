@@ -379,7 +379,8 @@ def fill_trading_checkpoints(item, daily_closes, as_of=None):
     start = to_float(item.get("start_price"))
     try:
         recommended = date.fromisoformat(item.get("date", ""))
-        cutoff = date.fromisoformat(as_of) if as_of else last_completed_date()
+        # Only omission selects the live clock; malformed replay cutoffs fail closed.
+        cutoff = date.fromisoformat(as_of) if as_of is not None else last_completed_date()
     except (TypeError, ValueError):
         return 0
     if start is None or start <= 0 or recommended > cutoff:
@@ -436,7 +437,8 @@ def fetch_daily_closes(code, start_date=None, as_of=None):
     if len(code) != 6 or not code.isdigit() or code == "000000":
         return []
     try:
-        cutoff = date.fromisoformat(as_of) if as_of else last_completed_date()
+        # Keep the same explicit-cutoff policy as checkpoint filling and reporting.
+        cutoff = date.fromisoformat(as_of) if as_of is not None else last_completed_date()
         anchor = date.fromisoformat(start_date) if start_date else cutoff - timedelta(days=100)
     except (TypeError, ValueError):
         return []
