@@ -3873,7 +3873,11 @@
       "66544eab0d4633304ac0e473c33867d625f220b60459d46a0d48b32fad9af8fb",
       "6e2451bfe88b9937bbd970070e5de21f3b95ed76ff26668c7f7a17daf5fea3fc",
       "80858d3a855ca79b120aaede45af456dc678b85ddfe3cd4952bd6fc97c2c55d3",
-      "a60dfcbef0c46a8ec1509ac237487c572edbd7f0ab0d9180c042ca43c902d9a3"
+      "a60dfcbef0c46a8ec1509ac237487c572edbd7f0ab0d9180c042ca43c902d9a3",
+      "669db7b0e6b7d18acf94932a6bc9fb716501de7fe34d2c0f6e501e3ad16bfb83",
+      "3c5a904d5c84827635fb4aa7afb9487b3a70a30056e1f25634bce1ac8c7e5763",
+      "6bc0a8a8928b8eb28d2b08cb76a1e16338cef8cfec752337a364aa33da4d6d94",
+      "53527b6c9c22a98730a1d464ad87aa40e71ab75ca3ea433fee22a5ecfdea7de2"
     ],
     "pending": [
       {
@@ -6963,16 +6967,26 @@
         "urls": [
           "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
         ]
+      },
+      {
+        "message_id": "669db7b0e6b7d18acf94932a6bc9fb716501de7fe34d2c0f6e501e3ad16bfb83",
+        "posted_at": "2026-12-18T14:47:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "6bc0a8a8928b8eb28d2b08cb76a1e16338cef8cfec752337a364aa33da4d6d94",
+        "posted_at": "2026-12-18T14:49:00+09:00",
+        "urls": []
       }
     ],
     "last_scan": {
       "status": "ok",
-      "file_id": "1YCyK_m_KJvesbGWf55f55ln_cQFn1x-c",
-      "modified_at": "2026-12-18T05:43:46.671Z",
-      "last_posted_at": "2026-12-18T14:44:00+09:00",
-      "new_leads": 0,
+      "file_id": "1dE8uFJwb9wZoRDDru_iLGL74WNFEao0l",
+      "modified_at": "2026-12-18T05:53:32.938Z",
+      "last_posted_at": "2026-12-18T14:49:00+09:00",
+      "new_leads": 2,
       "verified_articles": 0,
-      "pending_unverified": 610,
+      "pending_unverified": 612,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
@@ -6984,8 +6998,8 @@
       "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/": 1,
       "https://www.reuters.com/business/finance/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply-2026-12-17/": 1,
       "https://www.reuters.com/legal/litigation/novos-next-gen-obesity-drug-secures-fda-nod-2026-12-17/": 1,
-      "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/": 0,
-      "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/": 0,
+      "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/": 1,
+      "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/": 1,
       "https://www.reuters.com/business/retail-consumer/nike-misses-quarterly-revenue-estimates-china-weakness-drags-turnaround-2026-12-17/": 0,
       "https://investors.micron.com/": 0,
       "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx": 0,
