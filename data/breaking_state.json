@@ -2718,10 +2718,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "608d82870f8b7c242b81c90a2e9919e4ed030397e68b24e69d2531472b3c55bf",
-      "4a235ad2c1ff1d9cd417ddfa8e3c8f64ddc8b295b08fab8c2fc3422e59928e8a",
-      "5d76e4d6710bee6489b0569560c73b69b2d8c3e7d47a1e813e53450a230ba607",
-      "03987caf48d1f147996da81ff162b006e83c27e193127da602bef9cd07fb5864",
       "2b3c1929d89315e9773bff6a29f0fd3369b677aea82b290e46ec34c1a476239d",
       "e9bdfdb63a434ec750610175e9f3e4c317c1874775dc8b303515d0104b6dab8d",
       "accd89601f0ed3c0371309b47596f65d11e98d25bc926e027395b23236eea070",
@@ -3880,11 +3876,6 @@
       "53527b6c9c22a98730a1d464ad87aa40e71ab75ca3ea433fee22a5ecfdea7de2"
     ],
     "pending": [
-      {
-        "message_id": "c19098f31acbef5bf40162891d87bf6bc9ada3162fac3581af774599a24ac406",
-        "posted_at": "2026-12-17T03:00:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "c8edeb8501a22123b9fcc7c3980f36a9791970e1068d823646b32a926c1799a5",
         "posted_at": "2026-12-17T03:05:00+09:00",
@@ -6984,9 +6975,9 @@
       "file_id": "1dE8uFJwb9wZoRDDru_iLGL74WNFEao0l",
       "modified_at": "2026-12-18T05:53:32.938Z",
       "last_posted_at": "2026-12-18T14:49:00+09:00",
-      "new_leads": 2,
+      "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 612,
+      "pending_unverified": 611,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
@@ -7000,8 +6991,8 @@
       "https://www.reuters.com/legal/litigation/novos-next-gen-obesity-drug-secures-fda-nod-2026-12-17/": 1,
       "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/": 1,
       "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/": 1,
-      "https://www.reuters.com/business/retail-consumer/nike-misses-quarterly-revenue-estimates-china-weakness-drags-turnaround-2026-12-17/": 0,
-      "https://investors.micron.com/": 0,
+      "https://www.reuters.com/business/retail-consumer/nike-misses-quarterly-revenue-estimates-china-weakness-drags-turnaround-2026-12-17/": 1,
+      "https://investors.micron.com/": 1,
       "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx": 0,
       "https://www.anthropic.com/conjectures": 0,
       "https://www.reuters.com/legal/litigation/moderna-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-2026-12-17/": 0,
