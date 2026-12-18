@@ -2718,10 +2718,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "2b3c1929d89315e9773bff6a29f0fd3369b677aea82b290e46ec34c1a476239d",
-      "e9bdfdb63a434ec750610175e9f3e4c317c1874775dc8b303515d0104b6dab8d",
-      "accd89601f0ed3c0371309b47596f65d11e98d25bc926e027395b23236eea070",
-      "df2582cb9e4f30e50b8c49dc8e1798deb925eb71ede30dbf49c4e6305f5c64d5",
       "9575b46ce1a57bc9dcbebf7e841a1328d399e83cc5a9b0511fb23b2bcd62a3d8",
       "5c2a177999440cfdea1e4a88f478a2dab2cd9388ecd0b0fdc06e8fd2af48921f",
       "2fd45f8dc1fa9a735cbaf2bcd1a6d0a605ebd49a4f608e205e17151e5974c073",
@@ -3876,11 +3872,6 @@
       "53527b6c9c22a98730a1d464ad87aa40e71ab75ca3ea433fee22a5ecfdea7de2"
     ],
     "pending": [
-      {
-        "message_id": "c8edeb8501a22123b9fcc7c3980f36a9791970e1068d823646b32a926c1799a5",
-        "posted_at": "2026-12-17T03:05:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "ac875b48f63504925631a832888c9e74d83135410a321fb387c82cebd57681d9",
         "posted_at": "2026-12-17T03:06:00+09:00",
@@ -6977,7 +6968,7 @@
       "last_posted_at": "2026-12-18T14:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 611,
+      "pending_unverified": 610,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
@@ -6993,8 +6984,8 @@
       "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/": 1,
       "https://www.reuters.com/business/retail-consumer/nike-misses-quarterly-revenue-estimates-china-weakness-drags-turnaround-2026-12-17/": 1,
       "https://investors.micron.com/": 1,
-      "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx": 0,
-      "https://www.anthropic.com/conjectures": 0,
+      "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx": 1,
+      "https://www.anthropic.com/conjectures": 1,
       "https://www.reuters.com/legal/litigation/moderna-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-2026-12-17/": 0,
       "https://www.reuters.com/business/samsung-increase-chips-investment-texas-133-billion-2026-12-16/": 0,
       "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/": 0,
