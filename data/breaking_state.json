@@ -2518,6 +2518,82 @@
         "delivery_key": "9a0c9dc9921e38b6294c",
         "message_id": 3082
       }
+    },
+    {
+      "id": "6cfc3d5e145ee8f1",
+      "seen_at": "2026-12-18T01:58:23.894405+00:00",
+      "event": {
+        "event_title": "에이치케이, 반도체 클러스터 협력사에 대형 레이저 장비 공급",
+        "event_key": "에이치케이_CONTRACT_3d74004b672f",
+        "event_subject_key": "에이치케이_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [
+            "협력사"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "summary",
+              "text": "국내 레이저 가공기 전문기업 에이치케이(044780)가 반도체 클러스터 조성에 참여하는 협력업체를 신규 고객사로 확보하고 대형 레이저 장비 공급에 나선다고 18일 밝혔다.에이치케이 CI.(사진=에이치케이)에이치케이는 국내 콘테크(Con-Tech) 기업으로부터 대형 파이버 레이저 절단기 1대를 수주했다.",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "에이치케이, 반도체 클러스터 협력사에 대형 레이저 장비 공급",
+            "summary": "국내 레이저 가공기 전문기업 에이치케이(044780)가 반도체 클러스터 조성에 참여하는 협력업체를 신규 고객사로 확보하고 대형 레이저 장비 공급에 나선다고 18일 밝혔다.에이치케이 CI.(사진=에이치케이)에이치케이는 국내 콘테크(Con-Tech) 기업으로부터 대형 파이버 레이저 절단기 1대를 수주했다. 이번에 장비를 발주한 업체는 건설 현장의 시공 문제를...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02604326645679832",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-18T10:49:37+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "공급망",
+          "반도체"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-18T01:58:23.894405+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-18T01:58:23.894405+00:00"
+      }
     }
   ],
   "activation": {
