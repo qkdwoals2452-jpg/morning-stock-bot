@@ -2425,6 +2425,94 @@
         "delivery_key": "e0989fcb0e357ca1ff4d",
         "message_id": 3080
       }
+    },
+    {
+      "id": "6e6fedbd5ad0aba4",
+      "seen_at": "2026-12-18T00:08:22.483785+00:00",
+      "event": {
+        "event_title": "나노, 한국동서발전과 39억 규모 수주 계약",
+        "event_key": "나노_CONTRACT_8a8727e0227d",
+        "event_subject_key": "나노_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:3900000000"
+          ],
+          "counterparties": [
+            "한국동서발전"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "나노, 한국동서발전과 39억 규모 수주 계약",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "나노(187790)가 한국동서발전으로부터 약 39억원 규모의 화력발전소 탈질설비용 촉매 제작·공급 프로젝트를 수주했다고 18일 밝혔다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "이번 계약은 2027년 진행되는 국내 발전사 프로젝트 중 단일 건으로는 최대 규모로 국내 발전 시장 내 나노의 기술력과 안정적인 공급 역량을 재확인했다는 평가다.(사진=나노)탈질촉매는 화력발전소와 산업시설에서 배출되는 핵...",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "나노, 한국동서발전과 39억 규모 수주 계약",
+            "summary": "나노(187790)가 한국동서발전으로부터 약 39억원 규모의 화력발전소 탈질설비용 촉매 제작·공급 프로젝트를 수주했다고 18일 밝혔다. 이번 계약은 2027년 진행되는 국내 발전사 프로젝트 중 단일 건으로는 최대 규모로 국내 발전 시장 내 나노의 기술력과 안정적인 공급 역량을 재확인했다는 평가다.(사진=나노)탈질촉매는 화력발전소와 산업시설에서 배출되는 핵...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02128726645679832",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-18T08:59:39+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-18T00:08:22.483785+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-18T00:08:22.483785+00:00"
+      }
     }
   ],
   "activation": {
