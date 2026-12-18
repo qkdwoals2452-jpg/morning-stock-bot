@@ -2718,7 +2718,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "ddcd7e62f2995b698b3a0d040ebc47e3d97c4380de7e77f4995e656f227352d9",
       "608d82870f8b7c242b81c90a2e9919e4ed030397e68b24e69d2531472b3c55bf",
       "4a235ad2c1ff1d9cd417ddfa8e3c8f64ddc8b295b08fab8c2fc3422e59928e8a",
       "5d76e4d6710bee6489b0569560c73b69b2d8c3e7d47a1e813e53450a230ba607",
@@ -3873,7 +3872,8 @@
       "91c5b15fe56bf1ccd3e322cdc07b67bc40ca7cb737ec3dec199bce536d63883e",
       "66544eab0d4633304ac0e473c33867d625f220b60459d46a0d48b32fad9af8fb",
       "6e2451bfe88b9937bbd970070e5de21f3b95ed76ff26668c7f7a17daf5fea3fc",
-      "80858d3a855ca79b120aaede45af456dc678b85ddfe3cd4952bd6fc97c2c55d3"
+      "80858d3a855ca79b120aaede45af456dc678b85ddfe3cd4952bd6fc97c2c55d3",
+      "a60dfcbef0c46a8ec1509ac237487c572edbd7f0ab0d9180c042ca43c902d9a3"
     ],
     "pending": [
       {
@@ -6961,24 +6961,32 @@
         "message_id": "6e2451bfe88b9937bbd970070e5de21f3b95ed76ff26668c7f7a17daf5fea3fc",
         "posted_at": "2026-12-18T14:20:00+09:00",
         "urls": []
+      },
+      {
+        "message_id": "a60dfcbef0c46a8ec1509ac237487c572edbd7f0ab0d9180c042ca43c902d9a3",
+        "posted_at": "2026-12-18T14:44:00+09:00",
+        "urls": [
+          "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
+        ]
       }
     ],
     "last_scan": {
       "status": "ok",
-      "file_id": "15EAopX6Ng9tEBCQd-JwnOS6HAfl1uMB_",
-      "modified_at": "2026-12-18T05:38:45.562Z",
-      "last_posted_at": "2026-12-18T14:20:00+09:00",
-      "new_leads": 610,
+      "file_id": "1YCyK_m_KJvesbGWf55f55ln_cQFn1x-c",
+      "modified_at": "2026-12-18T05:43:46.671Z",
+      "last_posted_at": "2026-12-18T14:44:00+09:00",
+      "new_leads": 1,
       "verified_articles": 0,
-      "pending_unverified": 610,
+      "pending_unverified": 611,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
     },
     "original_attempt_counts": {
+      "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/": 1,
       "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/": 1,
       "https://www.reuters.com/markets/us/feds-hammack-says-a-few-more-rate-hikes-needed-2026-12-17/": 1,
-      "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/": 0,
+      "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/": 1,
       "https://www.reuters.com/business/finance/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply-2026-12-17/": 0,
       "https://www.reuters.com/legal/litigation/novos-next-gen-obesity-drug-secures-fda-nod-2026-12-17/": 0,
       "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/": 0,
