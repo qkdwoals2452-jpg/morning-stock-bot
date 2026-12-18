@@ -2599,6 +2599,92 @@
         "delivery_key": "d5772355822a3c2a43b3",
         "message_id": 3085
       }
+    },
+    {
+      "id": "0536355f6788e3a4",
+      "seen_at": "2026-12-18T05:25:51.167353+00:00",
+      "event": {
+        "event_title": "고려아연, 페루 광산기업과 10년 공급계약…핵심광물 공급망 강화",
+        "event_key": "고려아연_CONTRACT_2eb226fd62ae",
+        "event_subject_key": "고려아연_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [
+            "10"
+          ],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "고려아연, 페루 광산기업과 10년 공급계약…핵심광물 공급망 강화",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "고려아연이 페루 광산기업과 10년간의 아연정광 공급계약을 체결했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "글로벌 핵심광물 확보 경쟁이 치열해지는 가운데 안정적인 원료 조달 기반을 마련하고 국가 경제안보 강화에도 기여한다는 구상이다.고려아연은 17일(현지시간) 페루 대통령궁에서 현지 광산기업 SIMSA와 장기 아연정광 구매계약을 체결했다고 18일 밝혔다.",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "고려아연, 페루 광산기업과 10년 공급계약…핵심광물 공급망 강화",
+            "summary": "고려아연이 페루 광산기업과 10년간의 아연정광 공급계약을 체결했다. 글로벌 핵심광물 확보 경쟁이 치열해지는 가운데 안정적인 원료 조달 기반을 마련하고 국가 경제안보 강화에도 기여한다는 구상이다.고려아연은 17일(현지시간) 페루 대통령궁에서 현지 광산기업 SIMSA와 장기 아연정광 구매계약을 체결했다고 18일 밝혔다. 체결식에는 이재명 대통령과 케이코 후지...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03093046645679832",
+            "market": "KR",
+            "source": "이데일리_기업",
+            "origin_publisher": "",
+            "published_at": "2026-12-18T14:20:56+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-18T05:25:51.167353+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-18T05:25:51.167353+00:00"
+      }
     }
   ],
   "activation": {
