@@ -290,9 +290,15 @@
         "price": 24550.0,
         "return": 22.14,
         "price_source": "YAHOO_REGULAR_CLOSE"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 24550.0,
+        "return": 22.14,
+        "price_source": "YAHOO_REGULAR_CLOSE"
       }
     ],
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "checkpoint_method": "trading_sessions_v1",
     "checkpoint_dates": {
       "result_1d": "2026-10-13",
@@ -377,7 +383,7 @@
       "max_drawdown": -5.07
     },
     "current_price_source": "YAHOO_REGULAR_CLOSE",
-    "price_observed_at": "2026-12-18T10:55:30.608942+09:00",
+    "price_observed_at": "2026-12-19T10:52:52.514793+09:00",
     "checkpoint_price_sources": {
       "result_10d": "YAHOO_REGULAR_CLOSE",
       "result_20d": "YAHOO_REGULAR_CLOSE"
@@ -418,8 +424,8 @@
     "start_price_source": "YAHOO_REGULAR_CLOSE",
     "return_basis": "reference_price_only",
     "reference_price_status": "available",
-    "current_price": 64700.0,
-    "current_return": 149.81,
+    "current_price": 64900.0,
+    "current_return": 150.58,
     "highest_price": 72800.0,
     "highest_return": 181.08,
     "lowest_price": 25900.0,
@@ -555,9 +561,15 @@
         "price": 64700.0,
         "return": 149.81,
         "price_source": "YAHOO_REGULAR_CLOSE"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 64900.0,
+        "return": 150.58,
+        "price_source": "YAHOO_REGULAR_CLOSE"
       }
     ],
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "pre_news_activity": {
       "status": "ok",
       "volume_ratio": 1.8441,
@@ -651,7 +663,7 @@
       "max_drawdown": 0.0
     },
     "current_price_source": "YAHOO_REGULAR_CLOSE",
-    "price_observed_at": "2026-12-18T10:55:30.747558+09:00",
+    "price_observed_at": "2026-12-19T10:52:52.592650+09:00",
     "checkpoint_method": "trading_sessions_v1",
     "checkpoint_dates": {
       "result_1d": "2026-11-13",
@@ -675,5 +687,156 @@
       "result_10d": "YAHOO_REGULAR_CLOSE",
       "result_20d": "YAHOO_REGULAR_CLOSE"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "recommended_at": "2026-12-19 10:57:32",
+    "date_timezone": "Asia/Seoul",
+    "theme": "기업 직접사건",
+    "theme_score": 80,
+    "rank": 1,
+    "name": "삼성물산",
+    "code": "028260",
+    "score": 71.0,
+    "grade": "🧪 검증중",
+    "event_score": 80,
+    "frequency_score": 0,
+    "reasons": [
+      "사건 신호 80점",
+      "사업영역 후보",
+      "재무 우수",
+      "시장 반응",
+      "20일선 위, 60일선 아래, 120일선 아래, 장기 약세 주의, 120일선 아래(감점)",
+      "뉴스 사건 당사자 연결 확인(이익 효과 미확인)"
+    ],
+    "score_breakdown": {
+      "finance": 50.0,
+      "market": 10.0,
+      "business": 0,
+      "chart": -10.0,
+      "learning": 0.0,
+      "impact": 21
+    },
+    "score_version": "evidence_dedup_v3",
+    "grade_status": "uncalibrated",
+    "start_price": 295500.0,
+    "start_price_date": "2026-12-18",
+    "start_price_source": "YAHOO_REGULAR_CLOSE",
+    "return_basis": "reference_price_only",
+    "reference_price_status": "available",
+    "current_price": 295500.0,
+    "current_return": 0.0,
+    "highest_price": 295500.0,
+    "highest_return": 0.0,
+    "lowest_price": 295500.0,
+    "max_drawdown": 0.0,
+    "result_1d": null,
+    "result_3d": null,
+    "result_5d": null,
+    "result_10d": null,
+    "result_20d": null,
+    "price_history": [
+      {
+        "date": "2026-12-18",
+        "price": 295500.0,
+        "return": 0.0,
+        "price_source": "YAHOO_REGULAR_CLOSE"
+      }
+    ],
+    "last_updated": "2026-12-18",
+    "pre_news_activity": {
+      "status": "ok",
+      "volume_ratio": 0.8508,
+      "estimated_value_ratio": 0.886,
+      "score_effect": 0,
+      "cutoff_policy": "strict_prior_calendar_day",
+      "value_method": "close_x_volume_estimate",
+      "reference_at": "2026-12-18T13:12:09+09:00",
+      "analysis_as_of": "2026-12-19T10:57:15.266870+09:00",
+      "observed_sessions": 25,
+      "required_sessions": 25,
+      "session_dates": [
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "baseline_sessions": 20,
+      "recent_sessions": 5,
+      "baseline_dates": [
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "recent_dates": [
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "baseline_avg_volume": 284795.25,
+      "recent_avg_volume": 242292.6,
+      "baseline_avg_estimated_value": 79707897025.0,
+      "recent_avg_estimated_value": 70619792600.0,
+      "last_session_date": "2026-12-17",
+      "reference_scope": "earliest_available_linked_article",
+      "news_link": "https://www.mk.co.kr/news/business/12237685",
+      "news_source": "매일경제_기업",
+      "news_timezone_assumed_kst": true,
+      "data_source": "NAVER_daily_chart",
+      "observation_recorded_at": "2026-12-19T01:57:16.307702+00:00"
+    },
+    "legacy_price_snapshot": {
+      "reason": "observation_dates_and_price_session_unverified",
+      "price_history": [],
+      "current_price": 295500.0,
+      "current_return": 0.0,
+      "last_updated": null,
+      "highest_price": 295500.0,
+      "highest_return": 0.0,
+      "lowest_price": 295500.0,
+      "max_drawdown": 0.0
+    },
+    "current_price_source": "YAHOO_REGULAR_CLOSE",
+    "price_observed_at": "2026-12-19T10:57:32.737207+09:00"
   }
 ]
