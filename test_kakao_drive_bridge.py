@@ -225,6 +225,28 @@ class BridgeTests(unittest.TestCase):
             self.assertEqual(get.call_args_list[1].kwargs['params']['pageToken'], 'next')
             self.assertIn(FOLDER, get.call_args_list[0].kwargs['params']['q'])
 
+    def test_latest_stops_after_first_ordered_page_with_txt(self):
+        reader = DriveReader('secret')
+        older = dict(Reader().latest(), id='older', modifiedTime='2026-11-05T05:29:00Z')
+        first = Mock()
+        first.json.return_value = {'files': [older, Reader().latest()], 'nextPageToken': 'many-more'}
+        with patch.object(reader, 'get', side_effect=[first, ValueError('unused next page')]) as get:
+            self.assertEqual(reader.latest()['id'], 'latest')
+            self.assertEqual(get.call_count, 1)
+            self.assertEqual(get.call_args.kwargs['params']['orderBy'], 'modifiedTime desc')
+
+    def test_safe_diagnostic_never_logs_arbitrary_error_details(self):
+        for error, expected in [('drive_auth_failed', 'drive_auth_failed'),
+                                ('invalid_drive_export', 'invalid_drive_export'),
+                                ('a private response with credential text', 'ValueError')]:
+            with self.subTest(error=expected):
+                reader = Mock()
+                reader.latest.side_effect = ValueError(error)
+                diagnostics, state = {}, {}
+                collect([], state, diagnostics, reader=reader, now=NOW)
+                self.assertEqual(diagnostics['Kakao_Drive']['error_reason'], expected)
+                self.assertEqual(state, {})
+
     def test_identical_posts_share_identity(self):
         posts = parse_export(raw('[a] [오후 2:01] same\n[a] [오후 2:01] same\n'))
         self.assertEqual(posts[0]['message_id'], posts[1]['message_id'])
