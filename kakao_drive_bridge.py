@@ -100,6 +100,20 @@ def access_token(session=None):
                                       grant_type='refresh_token'), timeout=(5, 20),
                             allow_redirects=False)
     if response.status_code != 200:
+        # Classify only fixed OAuth error codes, never log the response,
+        # error_description, client information or token values.
+        try:
+            payload = response.json()
+            code = payload.get('error') if isinstance(payload, dict) else None
+        except ValueError:
+            code = None
+        allowed = ('invalid_grant', 'invalid_client', 'unauthorized_client',
+                   'invalid_scope', 'temporarily_unavailable', 'invalid_request',
+                   'unsupported_grant_type', 'access_denied')
+        if isinstance(code, str) and code in allowed:
+            raise ValueError('drive_oauth_' + code)
+        if response.status_code == 429 or 500 <= response.status_code < 600:
+            raise ValueError('drive_oauth_provider_unavailable')
         raise ValueError('drive_auth_failed')
     return response.json()['access_token']
 
@@ -204,6 +218,11 @@ def intake(reader, originals, state, now):
 # exception messages: external responses may contain private URLs or credentials.
 SAFE_ERROR_CODES = frozenset({
     'drive_auth_failed', 'drive_read_failed', 'invalid_drive_export',
+    'drive_oauth_invalid_grant', 'drive_oauth_invalid_client',
+    'drive_oauth_unauthorized_client', 'drive_oauth_invalid_scope',
+    'drive_oauth_temporarily_unavailable', 'drive_oauth_invalid_request',
+    'drive_oauth_unsupported_grant_type', 'drive_oauth_access_denied',
+    'drive_oauth_provider_unavailable',
     'export_too_large', 'folder_listing_incomplete', 'no_txt_export',
     'wrong_room', 'invalid_message_time', 'unsupported_export_encoding',
     'timezone_required', 'retention_inside_selection_window',
