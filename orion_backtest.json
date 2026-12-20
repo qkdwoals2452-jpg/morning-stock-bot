@@ -837,6 +837,9 @@
       "max_drawdown": 0.0
     },
     "current_price_source": "YAHOO_REGULAR_CLOSE",
-    "price_observed_at": "2026-12-19T10:57:32.737207+09:00"
+    "price_observed_at": "2026-12-19T10:57:32.737207+09:00",
+    "checkpoint_method": "trading_sessions_v1",
+    "checkpoint_dates": {},
+    "checkpoint_status": "pending"
   }
 ]

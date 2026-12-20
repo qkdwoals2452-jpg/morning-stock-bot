@@ -2492,5 +2492,62 @@
       "interpretation": "exclusion_audit_not_tradable_return",
       "checkpoints": {}
     }
+  },
+  {
+    "key": [
+      "2026-12-20",
+      "476080",
+      "market",
+      "거래대금 30억 미만"
+    ],
+    "name": "M83",
+    "code": "476080",
+    "decision_at": "2026-12-20T10:43:18.588979+09:00",
+    "recorded_at": "2026-12-20T10:43:18.588979+09:00",
+    "decision": "rejected_or_held",
+    "stage": "market",
+    "reason": "거래대금 30억 미만",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-20",
+      "047040",
+      "chart",
+      "52주 고점 대비 -60% 이하"
+    ],
+    "name": "대우건설",
+    "code": "047040",
+    "decision_at": "2026-12-20T10:43:18.588979+09:00",
+    "recorded_at": "2026-12-20T10:43:18.588979+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "52주 고점 대비 -60% 이하",
+    "evidence": {
+      "price_date": "2026-12-18",
+      "price_source": "YAHOO_REGULAR_CLOSE",
+      "current": 11340.0,
+      "ma120": 15031.33,
+      "high_52w": 40350.0,
+      "high_52w_gap": -71.9
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
   }
 ]
