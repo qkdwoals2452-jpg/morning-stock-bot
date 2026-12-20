@@ -67,8 +67,10 @@ class DriveReader:
             response.close()
 
     def latest(self):
-        # Pagination is necessary even when a provider page has no usable TXT.
-        files, token = [], None
+        # Drive orders the folder by modifiedTime descending. Stop at the first
+        # page containing a TXT; walking the entire cumulative archive can hit
+        # the pagination cap even though a current export is already available.
+        token = None
         for _ in range(100):
             params = {'q': "'%s' in parents and trashed = false and mimeType = 'text/plain'" % FOLDER,
                       'fields': 'nextPageToken,files(id,name,mimeType,parents,size,modifiedTime)',
@@ -76,15 +78,15 @@ class DriveReader:
             if token:
                 params['pageToken'] = token
             data = self.get(API, params=params).json()
-            files.extend(f for f in data.get('files', []) if f.get('name', '').endswith('.txt'))
+            files = [f for f in data.get('files', []) if f.get('name', '').endswith('.txt')]
+            if files:
+                return max(files, key=lambda f: f['modifiedTime'])
             token = data.get('nextPageToken')
             if not token:
                 break
         else:
             raise ValueError('folder_listing_incomplete')
-        if not files:
-            raise ValueError('no_txt_export')
-        return max(files, key=lambda f: f['modifiedTime'])
+        raise ValueError('no_txt_export')
 
 
 def access_token(session=None):
@@ -198,6 +200,22 @@ def intake(reader, originals, state, now):
     return joined, report
 
 
+# Only static, explicitly approved reason codes may reach logs. Never show arbitrary
+# exception messages: external responses may contain private URLs or credentials.
+SAFE_ERROR_CODES = frozenset({
+    'drive_auth_failed', 'drive_read_failed', 'invalid_drive_export',
+    'export_too_large', 'folder_listing_incomplete', 'no_txt_export',
+    'wrong_room', 'invalid_message_time', 'unsupported_export_encoding',
+    'timezone_required', 'retention_inside_selection_window',
+})
+
+
+def safe_error_reason(exc):
+    if isinstance(exc, ValueError) and str(exc) in SAFE_ERROR_CODES:
+        return str(exc)
+    return type(exc).__name__
+
+
 def collect(originals, state=None, diagnostics=None, *, reader=None, now=None):
     state = state if state is not None else {}
     now = now or datetime.now(UTC)
@@ -214,7 +232,8 @@ def collect(originals, state=None, diagnostics=None, *, reader=None, now=None):
         articles, report = intake(reader, originals, state, now)
     except Exception as exc:
         # Never log tokens, private URLs, response bodies or chat text.
-        articles, report = [], {'status': 'error', 'error_type': type(exc).__name__}
+        articles, report = [], {'status': 'error', 'error_type': type(exc).__name__,
+                                'error_reason': safe_error_reason(exc)}
     if diagnostics is not None:
         diagnostics['Kakao_Drive'] = report
     message = ('카톡 Drive 연결: %s | 신규: %s | 원문 확인: %s | 미검증 보류: %s'
@@ -222,6 +241,6 @@ def collect(originals, state=None, diagnostics=None, *, reader=None, now=None):
                        ('status', 'new_leads', 'verified_articles', 'pending_unverified')))
     # 예외 종류만 덧붙인다. 토큰·비공개 URL·대화 본문은 기록하지 않는다.
     if report.get('error_type'):
-        message += ' | 사유=' + report['error_type']
+        message += ' | 사유=' + report.get('error_reason', report['error_type'])
     print(message)
     return articles
