@@ -2626,6 +2626,89 @@
         "delivery_key": "9ee8ab27955556c7fd64",
         "message_id": 3091
       }
+    },
+    {
+      "id": "fdfbc45d0a2d8972",
+      "seen_at": "2026-12-21T06:08:31.427334+00:00",
+      "event": {
+        "event_title": "포인트모바일, 아마존 단말기 2.7만대 수주…역대 최대",
+        "event_key": "포인트모바일_CONTRACT_507e50523ffc",
+        "event_subject_key": "포인트모바일_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:27000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "포인트모바일, 아마존 단말기 2.7만대 수주…역대 최대",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "산업용 모바일 기기 전문기업 포인트모바일(318020)이 글로벌 메이저 공급사의 아성을 깨고 아마존(Amazon)으로부터 창사 이래 최대 규모의 단일 수주를 따냈다.(사진=포인트모바일)21일 공시에 따르면 포인트모바일은 아마존의 북미 산업용 모바일 단말기 교체 사업에서 주력 모델 ‘PM84P’ 약 2만 7000대(183억원 규모)를 수주했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "단일 계약 ...",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "포인트모바일, 아마존 단말기 2.7만대 수주…역대 최대",
+            "summary": "산업용 모바일 기기 전문기업 포인트모바일(318020)이 글로벌 메이저 공급사의 아성을 깨고 아마존(Amazon)으로부터 창사 이래 최대 규모의 단일 수주를 따냈다.(사진=포인트모바일)21일 공시에 따르면 포인트모바일은 아마존의 북미 산업용 모바일 단말기 교체 사업에서 주력 모델 ‘PM84P’ 약 2만 7000대(183억원 규모)를 수주했다. 단일 계약 ...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02748646645680816",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-21T14:58:26+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-21T06:08:31.427334+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-21T06:08:31.427334+00:00"
+      }
     }
   ],
   "activation": {
