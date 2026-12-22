@@ -2709,11 +2709,12 @@
         "message_id": 3102
       },
       "analysis": {
-        "phase": "sending",
+        "phase": "sent",
         "attempts": 0,
-        "phase_at": "2026-12-22T04:35:00.273052+00:00",
+        "phase_at": "2026-12-22T04:35:03.289754+00:00",
         "message": "🔎 ORION 후속 검증 · 2차\n\nKAI, 보잉과 B787 엔진 장착 구조물 공급계약…2339억 규모\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "3a1bdfdb8d5c23b96337"
+        "delivery_key": "3a1bdfdb8d5c23b96337",
+        "message_id": 3103
       }
     }
   ],
