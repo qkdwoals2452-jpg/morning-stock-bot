@@ -122,10 +122,19 @@ def _regular_session_rows(payload, symbol):
             or meta.get("exchangeTimezoneName") != "Asia/Seoul"
             or meta.get("dataGranularity") != "1d"):
         raise ValueError("정규장 일봉 종목/통화/시간대 확인불가")
-    stamps = data["timestamp"]
-    quote = data["indicators"]["quote"][0]
+    stamps = data.get("timestamp")
+    indicators = data.get("indicators")
+    quote_group = indicators.get("quote") if isinstance(indicators, dict) else None
+    quote = quote_group[0] if isinstance(quote_group, list) and quote_group else None
+    # Yahoo는 요청 구간에 완료된 일봉이 없으면 timestamp·가격 배열 없이 meta와
+    # 빈 quote만 담은 결과를 준다(예: 상장 직후 종목을 전일 마감 기준으로 조회).
+    # 형식 오류(KeyError)와 구분해 "완료된 일봉 없음"으로 처리한다.
+    if (stamps is None or stamps == []) and isinstance(quote, dict) and not quote:
+        return []
+    if stamps is None:
+        raise ValueError("일봉 timestamp 확인불가")
     fields = ("close", "high", "low", "volume")
-    if not isinstance(stamps, list) or any(
+    if not isinstance(stamps, list) or not isinstance(quote, dict) or any(
         not isinstance(quote.get(field), list) or len(quote[field]) != len(stamps)
         for field in fields
     ):
@@ -240,6 +249,10 @@ def get_price_history(code, now=None, *, cache=None, start_date=None, as_of=None
     source = "YAHOO_REGULAR_CLOSE"
     # 응답의 symbol을 확인하므로 KOSPI/KOSDAQ을 잘못 매핑하지 않는다.
     # 정규장 기준을 확인할 수 없는 NAVER 통합/시간외 가격으로 대체하지 않는다.
+    # KOSDAQ 종목은 .KS 조회가 404로 실패한 뒤 .KQ에서 성공하는 것이 정상 경로이므로,
+    # 접미사별 실패는 모든 후보가 데이터를 주지 못했을 때만 한 줄로 기록한다.
+    failures = []
+    empty_suffix = None
     for suffix in (".KS", ".KQ"):
         symbol = code + suffix
         try:
@@ -271,9 +284,18 @@ def get_price_history(code, now=None, *, cache=None, start_date=None, as_of=None
                 if cache is not None:
                     cache[key] = prices
                 return prices
+            empty_suffix = suffix
 
         except Exception as e:
-            print("CHART ERROR:", code, source, type(e).__name__)
+            failures.append(suffix + "=" + type(e).__name__)
+
+    details = failures + ([empty_suffix + "=no_completed_bars"] if empty_suffix else [])
+    if empty_suffix is not None:
+        # 완료된 일봉이 없는 것은 오류가 아니다(예: 상장 직후 종목, 전일 마감 기준).
+        print("CHART EMPTY:", code, source, "no completed daily bars",
+              "(" + ", ".join(details) + ")")
+    elif failures:
+        print("CHART ERROR:", code, source, ", ".join(failures))
 
     if cache is not None:
         cache[key] = []

@@ -147,7 +147,7 @@ class EventAnalysisRouteTests(unittest.TestCase):
         event = {'event_score': 80, 'articles': [{'title': 'Taiwan 업체, 신규 공장 투자 확정'}]}
         self.assertEqual(build_event_analysis_themes([event]), [])
 
-    def run_route(self, verify_pass=True, market_value=4000000000, missing_finance=False, missing_chart=False, connection_pass=True, below_ma120=False, missing_trend=False, article=None, stock=None, breaking=False):
+    def run_route(self, verify_pass=True, market_value=4000000000, missing_finance=False, missing_chart=False, connection_pass=True, below_ma120=False, missing_trend=False, article=None, stock=None, breaking=False, stocks=None):
         previous = os.getcwd()
         with tempfile.TemporaryDirectory() as directory:
             os.chdir(directory)
@@ -162,7 +162,7 @@ class EventAnalysisRouteTests(unittest.TestCase):
                                             'debt_ratio': 50})
                 saved = Mock()
                 calls = dict(
-                    load_korean_stocks=Mock(return_value=[stock or {'name': '포스코DX', 'code': '022100', 'sector': '소프트웨어'}]),
+                    load_korean_stocks=Mock(return_value=stocks or [stock or {'name': '포스코DX', 'code': '022100', 'sector': '소프트웨어'}]),
                     get_us_news=Mock(return_value=[]), get_korea_news=Mock(return_value=[dict(article or ARTICLE)]),
                     update_backtest_prices=Mock(), save_today_result=Mock(), save_recommendations=Mock(),
                     get_project_status=Mock(return_value={}), send_telegram=saved, save_prediction=Mock(),
@@ -196,6 +196,22 @@ class EventAnalysisRouteTests(unittest.TestCase):
                 os.chdir(previous)
                 for name in ('main', 'finance_engine', 'quality_engine'):
                     sys.modules.pop(name, None)
+
+    def test_repeated_rejection_across_routes_is_reported_once(self):
+        # 2026-12-22 11:28 KST 제이티 사건: 반도체·HBM 두 경로에서 같은 후보가 반복 제외됨.
+        article = {'title': '제이티, 삼성전자와 121억원 규모 공급계약',
+                   'summary': '제이티(089790)는 삼성전자와 121억원 규모의 소터 공급계약을 체결했다고 22일 공시했다.',
+                   'market': 'KR', 'source': 'fixture'}
+        stocks = [{'name': '삼성전자', 'code': '005930', 'sector': '전자부품 제조업'},
+                  {'name': '제이티', 'code': '089790', 'sector': '특수 목적용 기계 제조업'}]
+        calls, results = self.run_route(article=article, stocks=stocks,
+                                        market_value=1_0000_0000, breaking=True)
+        self.assertEqual(results, [])
+        self.assertEqual(calls, 2)
+        self.assertEqual(
+            [(item['name'], item['code'], item['reason']) for item in self.last_analysis_status['excluded']],
+            [('삼성전자', '005930', '대형주·지주사 참고용 제외'),
+             ('제이티', '089790', '거래대금 30억 미만')])
 
     def test_actual_medical_candidate_reaches_finance_and_preserves_gates(self):
         calls, results = self.run_route(article=MEDICAL_ARTICLE, stock=MEDICAL_STOCK)

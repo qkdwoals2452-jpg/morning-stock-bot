@@ -164,6 +164,18 @@ def connection_diagnosis(event, watch):
     return ''
 
 
+def unique_excluded(items):
+    """같은 종목·사유가 여러 분석 경로에서 반복 수집돼도 한 번만 남긴다."""
+    result, seen = [], set()
+    for item in items:
+        key = (item.get('code'), item.get('reason'))
+        if key in seen:
+            continue
+        seen.add(key)
+        result.append(item)
+    return result
+
+
 def followup(event, results, status, failed=False):
     message = f'🔎 ORION 후속 검증 · 2차\n\n{escaped(event["event_title"])}\n\n'
     if failed:
@@ -193,7 +205,7 @@ def followup(event, results, status, failed=False):
     if not analysis['selected_count']:
         message += ('국내 직접 분석 후보가 연결되지 않았습니다.\n' if not analysis['analyzed_count']
                     else '최종 검증 조건을 통과한 종목이 없습니다.\n')
-    for item in analysis.get('excluded', [])[:5]:
+    for item in unique_excluded(analysis.get('excluded', []))[:5]:
         message += escaped(f"• {item['name']} ({item['code']}): {item['reason']}", 220) + '\n'
         proof = item.get('evidence', {})
         if proof and proof.get('current') is not None:
@@ -229,7 +241,7 @@ def followup(event, results, status, failed=False):
         for block in results[:2]:
             for stock in block.get('ranked', [])[:2]:
                 message += escaped(f"• {stock['name']} ({stock['code']}): {stock['final_score']}점", 160) + '\n'
-        for item in analysis.get('excluded', [])[:3]:
+        for item in unique_excluded(analysis.get('excluded', []))[:3]:
             message += escaped(f"• {item['name']} ({item['code']}): {item['reason']}", 160) + '\n'
         message += '\n상세 거래 근거는 1차 알림의 원문을 확인하세요. 매출·이익 귀속은 별도 검증이 필요합니다.\n가격 조건은 최근 정규장 일봉 기준입니다.'
     return message
