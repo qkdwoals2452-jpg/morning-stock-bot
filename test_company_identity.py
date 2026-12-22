@@ -50,6 +50,23 @@ class CompanyIdentityTests(unittest.TestCase):
                 with self.subTest(title=title, stock=stock):
                     self.assertFalse(assess_company_event_relation(stock, [{'title': title}])['pass'])
 
+    def test_kai_press_alias_connects_korea_aerospace_as_event_actor(self):
+        # 2026-12-22 13:34 KST 속보. 알려진 약칭 KAI → 한국항공우주(047810) 누락 회귀.
+        article = {'title': 'KAI, 보잉과 B787 엔진 장착 구조물 공급계약…2339억 규모',
+                   'summary': '한국항공우주산업(KAI)이 미국 보잉과 장기 공급계약을 연장하며 고부가가치 기체 구조물 사업 확대에 나선다. '
+                              'KAI는 지난 18일 보잉과 B787 엔진 장착 부품 및 조립품 24종에 대한 공급 연장 계약을 체결했다고 22일 밝혔다. '
+                              '계약 규모는 약 2339억원이다.',
+                   'market': 'KR', 'source': '이데일리_기업'}
+        stocks = [{'name': '한국항공우주', 'code': '047810',
+                   'sector': '항공기,우주선 및 부품 제조업'}]
+        mentions = find_direct_mentions({'articles': [article]}, stocks, [])
+        self.assertIn('한국항공우주', mentions)
+        relation = assess_company_event_relation(stocks[0], [article])
+        self.assertTrue(relation['pass'])
+        self.assertEqual(relation['role'], 'EVENT_ACTOR')
+        routes = build_analysis_routes(build_events([dict(article)]), [], stocks, [], 3)
+        self.assertEqual([route['candidate_codes'] for route in routes], [['047810']])
+
     def test_alias_cannot_invent_a_route_without_a_listed_krx_row(self):
         a = {'title': '삼성重, LNG 운반선 2척 수주 계약 체결'}
         self.assertEqual(build_analysis_routes(build_events([a]), [], STOCKS, [], 3), [])

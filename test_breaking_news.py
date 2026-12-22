@@ -47,6 +47,21 @@ class BreakingTests(unittest.TestCase):
             'analysis_status': {'analyzed_count': 0, 'selected_count': 0}})
         self.assertIn('피인수기업', message)
 
+    def test_followup_shows_repeated_exclusion_reason_once(self):
+        # 같은 종목이 기업 직접사건·반도체·HBM 경로에서 반복 제외돼도 사유는 한 번만 보인다.
+        event = {'event_title': '제이티, 삼성전자와 121억원 규모 공급계약', 'event_key': 'k',
+                 'event_type': 'CONTRACT'}
+        excluded = [
+            {'name': '삼성전자', 'code': '005930', 'stage': 'policy',
+             'reason': '대형주·지주사 참고용 제외'},
+            {'name': '제이티', 'code': '089790', 'stage': 'market', 'reason': '거래대금 30억 미만'},
+        ] * 2
+        status = {'analysis_status': {'analyzed_count': 1, 'selected_count': 0,
+                                      'excluded': excluded}}
+        message = followup(event, [], status)
+        self.assertEqual(message.count('• 삼성전자 (005930): 대형주·지주사 참고용 제외'), 1)
+        self.assertEqual(message.count('• 제이티 (089790): 거래대금 30억 미만'), 1)
+
     def test_initial_history_is_baseline_but_recent_article_alerts(self):
         state = empty_state()
         old = article(40, link='https://example.com/old', title='다른기업, 신규 공장에 250억원 투자 결정')

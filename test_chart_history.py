@@ -1,4 +1,6 @@
+import contextlib
 from datetime import date, datetime, timedelta, timezone
+import io
 import unittest
 from unittest.mock import Mock, patch
 from zoneinfo import ZoneInfo
@@ -185,6 +187,56 @@ class ChartHistoryTests(unittest.TestCase):
         with patch.object(chart.requests, "get", side_effect=[first, second]):
             result = chart.get_price_history("009150", now=datetime(2026, 10, 22, 6, tzinfo=KST))
         self.assertEqual(result[-1]["source"], "YAHOO_REGULAR_CLOSE")
+
+    def meta_only_chart_payload(self, symbol="345290.KQ"):
+        payload = {"chart": {"result": [{"meta": {
+            "symbol": symbol, "currency": "KRW", "exchangeTimezoneName": "Asia/Seoul",
+            "dataGranularity": "1d"}, "indicators": {"quote": [{}], "adjclose": [{}]}}]}}
+        return Mock(json=lambda: payload)
+
+    def test_meta_only_response_without_completed_bars_is_empty_not_key_error(self):
+        # 2026-12-22 12:43 KST 실제 응답: .KS 404, .KQ는 오늘 봉만 있고 전일 마감 구간은 빈 결과.
+        failed = Mock()
+        failed.raise_for_status.side_effect = requests.HTTPError("404")
+        output = io.StringIO()
+        with patch.object(chart.requests, "get",
+                          side_effect=[failed, self.meta_only_chart_payload()]), \
+                contextlib.redirect_stdout(output):
+            result = chart.get_price_history("345290", now=datetime(2026, 12, 22, 12, 43, tzinfo=KST))
+        self.assertEqual(result, [])
+        text = output.getvalue()
+        self.assertNotIn("CHART ERROR", text)
+        self.assertIn("CHART EMPTY: 345290", text)
+        self.assertIn(".KS=HTTPError", text)
+        self.assertIn(".KQ=no_completed_bars", text)
+
+    def test_meta_only_chart_result_has_no_rows(self):
+        self.assertEqual(chart._regular_session_rows(self.meta_only_chart_payload().json(), "345290.KQ"), [])
+
+    def test_kosdaq_fallback_success_does_not_log_chart_error(self):
+        failed = Mock()
+        failed.raise_for_status.side_effect = requests.HTTPError("404")
+        kosdaq = response([row("2026-10-21", 100)], symbol="063170.KQ")
+        output = io.StringIO()
+        with patch.object(chart.requests, "get", side_effect=[failed, kosdaq]), \
+                contextlib.redirect_stdout(output):
+            result = chart.get_price_history("063170", now=datetime(2026, 10, 22, 6, tzinfo=KST))
+        self.assertEqual(result[-1]["close"], 100)
+        self.assertNotIn("CHART ERROR", output.getvalue())
+
+    def test_chart_error_logged_once_with_every_suffix_reason_when_all_fail(self):
+        responses = [Mock(), Mock()]
+        for item in responses:
+            item.raise_for_status.side_effect = requests.Timeout()
+        output = io.StringIO()
+        with patch.object(chart.requests, "get", side_effect=responses), \
+                contextlib.redirect_stdout(output):
+            result = chart.get_price_history("009150", now=datetime(2026, 10, 22, 6, tzinfo=KST))
+        self.assertEqual(result, [])
+        lines = [line for line in output.getvalue().splitlines() if line.startswith("CHART ERROR")]
+        self.assertEqual(len(lines), 1)
+        self.assertIn(".KS=Timeout", lines[0])
+        self.assertIn(".KQ=Timeout", lines[0])
 
     def test_only_latest_260_dates_are_retained_after_sorting(self):
         end = date(2026, 10, 21)

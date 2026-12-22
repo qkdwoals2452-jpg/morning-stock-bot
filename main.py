@@ -554,8 +554,18 @@ def run(news_override=None, notify=True, track_history=True):
     analysis_status['drawdown_watch'] = sort_drawdown_watch(analysis_status['drawdown_watch'])
     analysis_status['analyzed_count'] = len(analyzed_codes)
     analysis_status['selected_count'] = len(selected_codes)
-    analysis_status['excluded'] = [item for item in analysis_status['excluded']
-                                   if item['code'] not in selected_codes]
+    # 같은 종목이 여러 분석 경로(기업 직접사건·테마)에서 검증되면 동일 제외 사유가
+    # 경로 수만큼 쌓인다. 추천 종목을 빼면서 같은 (코드, 단계, 사유)는 한 번만 남긴다.
+    unique_excluded, seen_excluded = [], set()
+    for item in analysis_status['excluded']:
+        if item['code'] in selected_codes:
+            continue
+        key = (item['code'], item.get('stage'), item.get('reason'))
+        if key in seen_excluded:
+            continue
+        seen_excluded.add(key)
+        unique_excluded.append(item)
+    analysis_status['excluded'] = unique_excluded
     if track_history:
         track_rejections(analysis_status['excluded'], price_cache=regular_price_cache)
     project_status['analysis_status'] = analysis_status
