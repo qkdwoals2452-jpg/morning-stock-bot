@@ -2448,6 +2448,78 @@
         "delivery_key": "91a6ca3174f1dd2a0df7",
         "message_id": 3096
       }
+    },
+    {
+      "id": "4f2e4ca734fb34ee",
+      "seen_at": "2026-12-22T01:28:24.267443+00:00",
+      "event": {
+        "event_title": "농심, 냉동김밥 제조사 올곧에 150억 투자",
+        "event_key": "농심_CAPEX_6f527e198b69",
+        "event_subject_key": "농심_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:15000000000"
+          ],
+          "counterparties": [
+            "올곧"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "농심, 냉동김밥 제조사 올곧에 150억 투자",
+            "summary": "농심(004370)이 미국에서 냉동김밥 열풍을 일으킨 식품 제조사 올곧에 150억원을 투자했다. 그동안 푸드테크를 비롯한 유망 스타트업에 꾸준히 투자해온 만큼 글로벌 냉동김밥 시장의 성장 가능성을 눈여겨본 것으로 풀이된다.농심 CI. (사진=농심)22일 업계에 따르면 농심은 최근 올곧이 발행한 150억원 규모의 전환사채(CB)를 인수했다. 전환사채는 일정...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03253766645681144",
+            "market": "KR",
+            "source": "이데일리_기업",
+            "origin_publisher": "",
+            "published_at": "2026-12-22T10:20:54+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "구체적 투자 금액과 확정 투자 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "구체적 투자 금액과 확정 투자 행동 확인"
+        ],
+        "money_flow": [
+          "투자",
+          "CAPEX"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-22T01:28:24.267443+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-22T01:28:24.267443+00:00"
+      }
     }
   ],
   "activation": {
