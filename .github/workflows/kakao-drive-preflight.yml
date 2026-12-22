@@ -23,7 +23,7 @@ jobs:
         run: |
           python - <<'PY'
           import os
-          from kakao_drive_bridge import access_token, DriveReader
+          from kakao_drive_bridge import access_token, DriveReader, safe_error_reason
           from kakao_news_source import parse_export
           names = ('ORION_DRIVE_CLIENT_ID', 'ORION_DRIVE_CLIENT_SECRET', 'ORION_DRIVE_REFRESH_TOKEN')
           missing = [name for name in names if not os.environ.get(name)]
@@ -36,7 +36,7 @@ jobs:
               metadata = reader.latest()
               parse_export(reader.read(metadata))
           except Exception as exc:
-              print('KAKAO_DRIVE_PREFLIGHT: AUTHENTICATED_READ_FAILED (' + type(exc).__name__ + ')')
+              print('KAKAO_DRIVE_PREFLIGHT: AUTHENTICATED_READ_FAILED (' + safe_error_reason(exc) + ')')
               raise SystemExit(1) from None
           print('KAKAO_DRIVE_PREFLIGHT: AUTHENTICATED_READ_OK')
           print('Private source contents and metadata omitted; no external messages sent.')
