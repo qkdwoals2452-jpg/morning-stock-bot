@@ -2518,11 +2518,12 @@
         "message_id": 3097
       },
       "analysis": {
-        "phase": "sending",
+        "phase": "sent",
         "attempts": 0,
-        "phase_at": "2026-12-22T01:29:04.048364+00:00",
+        "phase_at": "2026-12-22T01:29:05.953155+00:00",
         "message": "🔎 ORION 후속 검증 · 2차\n\n농심, 냉동김밥 제조사 올곧에 150억 투자\n\n분석 종목 1개 / 검증 통과 1개\n연결 근거: 농심 (004370) · 기사상 사건 주체\n기사 기재 금액: 150억\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=03253766645681144\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n• 농심 (004370): 57.0점\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "dfda1605395cd2b6dbe1"
+        "delivery_key": "dfda1605395cd2b6dbe1",
+        "message_id": 3098
       }
     }
   ],
