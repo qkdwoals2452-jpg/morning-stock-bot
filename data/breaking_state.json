@@ -2228,6 +2228,85 @@
         "delivery_key": "0c5038a44d27adca99ad",
         "message_id": 3105
       }
+    },
+    {
+      "id": "983ef0628c6bf341",
+      "seen_at": "2026-12-22T13:00:54.753560+00:00",
+      "event": {
+        "event_title": "[美특징주]수전해 수주 80% 계약 전환한 플러그파워, 호재에도 개장전↓",
+        "event_key": "수전해_CONTRACT_1d7ddc9d2c68",
+        "event_subject_key": "수전해_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "[美특징주]수전해 수주 80% 계약 전환한 플러그파워, 호재에도 개장전↓",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "플러그파워(PLUG)가 15메가와트(MW) 규모의 젠에코(GenEco) 양성자교환막(PEM) 수전해 장치를 공급하는 계약을 체결했다고 밝혔다.22일(현지시간) 인베스팅닷컴에 따르면 해당 공급 계약은 영국 그레이터맨체스터에서 진행되는 트래퍼드 그린수소 프로젝트 1단계 사업을 위해 그린하이드로젠에너지컴퍼니(GHECO) 플랫폼에 적용된다.",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "[美특징주]수전해 수주 80% 계약 전환한 플러그파워, 호재에도 개장전↓",
+            "summary": "플러그파워(PLUG)가 15메가와트(MW) 규모의 젠에코(GenEco) 양성자교환막(PEM) 수전해 장치를 공급하는 계약을 체결했다고 밝혔다.22일(현지시간) 인베스팅닷컴에 따르면 해당 공급 계약은 영국 그레이터맨체스터에서 진행되는 트래퍼드 그린수소 프로젝트 1단계 사업을 위해 그린하이드로젠에너지컴퍼니(GHECO) 플랫폼에 적용된다. GHECO는 슈로더 ...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=06068006645681144",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-22T21:55:14+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-22T13:00:54.753560+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-22T13:00:54.753560+00:00"
+      }
     }
   ],
   "activation": {
