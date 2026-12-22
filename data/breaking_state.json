@@ -2618,6 +2618,99 @@
         "delivery_key": "35509b4b197c8fb40520",
         "message_id": 3100
       }
+    },
+    {
+      "id": "d327d8903cc55ffe",
+      "seen_at": "2026-12-22T04:34:35.941864+00:00",
+      "event": {
+        "event_title": "KAI, 보잉과 B787 엔진 장착 구조물 공급계약…2339억 규모",
+        "event_key": "KAI_CONTRACT_9f50f9e7ad4b",
+        "event_subject_key": "KAI_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:233900000000"
+          ],
+          "counterparties": [
+            "보잉"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "KAI, 보잉과 B787 엔진 장착 구조물 공급계약…2339억 규모",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "한국항공우주산업(KAI)이 미국 보잉과 장기 공급계약을 연장하며 고부가가치 기체 구조물 사업 확대에 나선다.",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "글로벌 민항기 공급망 불확실성 속에서 안정적인 일감을 확보하고 사업 경쟁력을 강화하겠다는 전략이다.KAI는 지난 18일 보잉과 B787 엔진 장착 부품 및 조립품 24종에 대한 공급 연장 계약을 체결했다고 22일 밝혔다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약 규모는 약 2339억...",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "KAI, 보잉과 B787 엔진 장착 구조물 공급계약…2339억 규모",
+            "summary": "한국항공우주산업(KAI)이 미국 보잉과 장기 공급계약을 연장하며 고부가가치 기체 구조물 사업 확대에 나선다. 글로벌 민항기 공급망 불확실성 속에서 안정적인 일감을 확보하고 사업 경쟁력을 강화하겠다는 전략이다.KAI는 지난 18일 보잉과 B787 엔진 장착 부품 및 조립품 24종에 대한 공급 연장 계약을 체결했다고 22일 밝혔다. 계약 규모는 약 2339억...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03965526645681144",
+            "market": "KR",
+            "source": "이데일리_기업",
+            "origin_publisher": "",
+            "published_at": "2026-12-22T13:31:20+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-22T04:34:35.941864+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-22T04:34:35.941864+00:00"
+      }
     }
   ],
   "activation": {
