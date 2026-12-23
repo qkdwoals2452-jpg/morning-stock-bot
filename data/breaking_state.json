@@ -1915,7 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "7df717a007177a49239b66fb081d6f7c56c921f7bf7aae9c1f6642d9a1265733",
       "7b57a1144c2b517fa1a56db05bc194b08435c8c1e299b8c07edb9b14091e0cdc",
       "20bff639e934db888334a005c5c2c5b911a89fdd8dffb305b7cf9e2cb94c9e5c",
       "adb8493b249901b99cca49a17310f6a85caf1fd3f623b1f76f64507ff5f782eb",
@@ -5595,8 +5594,8 @@
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 5,
       "https://www.anthropic.com/research/ai-changing-ai-research": 5,
       "https://www.anthropic.com/research/aligning-claude": 5,
-      "https://www.anthropic.com/news/piloting-a-speed-limit": 4,
-      "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 4,
+      "https://www.anthropic.com/news/piloting-a-speed-limit": 5,
+      "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 5,
       "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 4,
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 4,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 4,
