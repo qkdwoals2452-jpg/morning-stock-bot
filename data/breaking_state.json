@@ -2085,9 +2085,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "607976f6302fdd231a0f11c0126376907118dcdab209666905006f001e5323fa",
-      "ece99ab15553d75a4ebb0a73909fd176bedff799e5cfa7788336cb45fb44ab10",
-      "4d41c7aabd73d112d90bf3eeb091b239139a5aa8f008dd77f625fab2f6ea8cdb",
       "94880b56d3155568c6486ec0e3b3467c80135af6ad9de6a3fd5f90d1b9f27d3c",
       "ae0572fb0381c25fb449c1f6649f231aed93f78d7da167d2a67f711a91d3d220",
       "e6bb6f8a9d25dfa508664a3212c8b1f4108b0a73aa02dc85e6f2f2fd8210f3fd",
@@ -3188,11 +3185,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "69e5d5750ca4933b98eddcf22c2956e75d8ee45110a5023dce12832647132462",
-        "posted_at": "2026-12-22T01:20:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "cff1b7c5216dae36b25158c6512c7343620f1425cf5e6d82d9b6d534cb8464cb",
         "posted_at": "2026-12-22T01:30:00+09:00",
@@ -5950,7 +5942,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 544,
+      "pending_unverified": 543,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
@@ -5970,8 +5962,8 @@
       "https://www.anthropic.com/research/aligning-claude": 1,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 1,
       "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 1,
-      "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 0,
-      "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 0,
+      "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 1,
+      "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 1,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 0,
       "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 0,
       "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 0,
