@@ -2349,16 +2349,6 @@
     ],
     "pending": [
       {
-        "message_id": "36a12bf007ec48b54cbf450ffa95a8bde053075ac721480659676f353560da6b",
-        "posted_at": "2026-12-22T15:37:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "c4b3817a9839de059a558f2784536b6ad4ee2c192d7adad4205ec091e28d26e5",
-        "posted_at": "2026-12-22T15:38:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "395bd597aa2239d51ff8541e6af083e9070ef3fdac88d904ec8182c9827764a7",
         "posted_at": "2026-12-22T15:40:00+09:00",
         "urls": []
@@ -4109,13 +4099,13 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 348,
+      "pending_unverified": 346,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 24,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 25,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 24,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 24,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 24,
@@ -4124,7 +4114,7 @@
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 24,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 24,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 24,
-      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 23
+      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 24
     }
   }
 }
