@@ -1915,8 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "4facd34922536a5a4b645eba4a1d601738b9373807dbdf52dc3c9e067019e5fc",
-      "6da126e54821796ee4b8ab52e8c01f0846277ad27aff9da94df2d776e8f170ea",
       "298154fc4b113721d8c061fec0a3084eea18f59e62f62631b94fde0d892d6785",
       "e4a5f61eb05b87c6546effd861ae967d898619cd2a2d4871d2b158fa7be2acc6",
       "8af63eb60c4651b8f1dadbc7848e94edccb1a2575e38490274757d24951da840",
@@ -2846,26 +2844,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "e67c30db48004a52ddfef730b040ad051e9dcaa295c937d5632bbbfa478db19d",
-        "posted_at": "2026-12-22T08:34:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d89ef24f89f440fee4a2d32f982439a60b2cdd56c718c11cd3d7a06438bd54e9",
-        "posted_at": "2026-12-22T08:34:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "9a8ecbc043d9b8e7853b289b7bed6cc0352a1305511b47b2739d1a2c290f8e67",
-        "posted_at": "2026-12-22T08:35:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "c2c2ca5a703cf8fa441840bac96df8513f398e65c8e098ff6884e2584cc380ea",
-        "posted_at": "2026-12-22T08:36:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "2849d8a80c79113c846f4c1add16ad0a584459041864b97d91d8aab0502241b8",
         "posted_at": "2026-12-22T08:39:00+09:00",
@@ -5228,7 +5206,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 471,
+      "pending_unverified": 467,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5244,8 +5222,8 @@
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 9,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 9,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 9,
-      "https://www.anthropic.com/research/ai-changing-ai-research": 8,
-      "https://www.anthropic.com/research/aligning-claude": 8,
+      "https://www.anthropic.com/research/ai-changing-ai-research": 9,
+      "https://www.anthropic.com/research/aligning-claude": 9,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 8
     }
   }
