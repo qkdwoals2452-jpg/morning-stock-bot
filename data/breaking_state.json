@@ -2085,8 +2085,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "a847120ba6d14b03993a993557a7c59e032dbf82e463d14bbf5d9911c4462d54",
-      "03255bcf7a1af0af0edf03fe6ad65e3d19b9a2d1f2f26cd3d65d6fc84b876693",
       "7dc969b8d92f9d8643e4d65160eb05810bcfc7bde25da1c0afc9d5f77407db3f",
       "aebb8d6dc68de1b4dbf9bde44f6177a36ab7764e37f500b8d7d3e6bdb920be13",
       "8dc68a13fd09a3c49da1b2d028e2091f257380daa1e6afc5a740355d3b390975",
@@ -5904,8 +5902,8 @@
       "https://www.anthropic.com/news/piloting-a-speed-limit": 2,
       "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 2,
       "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 2,
-      "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 1,
-      "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 1,
+      "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 2,
+      "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 2,
       "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 1,
       "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 1,
       "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 1,
