@@ -2889,11 +2889,6 @@
     ],
     "pending": [
       {
-        "message_id": "c1aafecf9c28b6c9f1d5570702c9c3df0a430953a07052e39ae34044a958cbfa",
-        "posted_at": "2026-12-22T06:01:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "e4042fd094ea4ed34af7b9688af68d8d6241ec7358c989f5f76065d2b9fed8e9",
         "posted_at": "2026-12-22T06:05:00+09:00",
         "urls": []
@@ -5528,7 +5523,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 520,
+      "pending_unverified": 519,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5547,8 +5542,8 @@
       "https://www.anthropic.com/research/ai-changing-ai-research": 6,
       "https://www.anthropic.com/research/aligning-claude": 6,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 6,
-      "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 5,
-      "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 5,
+      "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 6,
+      "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 6,
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 5,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 5,
       "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 5,
