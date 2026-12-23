@@ -2,180 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "f39c875dd08387ee",
-      "seen_at": "2026-12-16T05:48:19.453187+00:00",
-      "event": {
-        "event_title": "버넥트, 서울시와 11억원 규모 공급 계약",
-        "event_key": "버넥트_CONTRACT_acef1802f46c",
-        "event_subject_key": "버넥트_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "KRW:1100000000"
-          ],
-          "counterparties": [
-            "서울시"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "버넥트, 서울시와 11억원 규모 공급 계약",
-              "state": "unknown"
-            },
-            {
-              "field": "summary",
-              "text": "버넥트(438700)는 서울시와 11억원 규모의 화재순찰로봇 및 통합관제시스템 공급 계약을 체결했다고 16일 공시했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "이는 지난해 매출액 대비 34.3%에 해당하며 계약 기간은 2027년 4월30일까지다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "버넥트, 서울시와 11억원 규모 공급 계약",
-            "summary": "버넥트(438700)는 서울시와 11억원 규모의 화재순찰로봇 및 통합관제시스템 공급 계약을 체결했다고 16일 공시했다. 이는 지난해 매출액 대비 34.3%에 해당하며 계약 기간은 2027년 4월30일까지다.",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03503046645679176",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-16T14:41:15+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-16T05:48:23.435049+00:00",
-        "delivery_key": "f165bad6f9ee7cb4a083",
-        "message_id": 3055
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-16T05:49:18.038599+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n버넥트, 서울시와 11억원 규모 공급 계약\n\n분석 종목 1개 / 검증 통과 0개\n연결 근거: 버넥트 (438700) · 기사상 사건 주체\n기사 기재 금액: 11억원\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=03503046645679176\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• 버넥트 (438700): 영업적자 제외\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "c3e281670f4c08aec0b4",
-        "message_id": 3057
-      }
-    },
-    {
-      "id": "c73b82b3c66e242e",
-      "seen_at": "2026-12-16T05:48:19.453187+00:00",
-      "event": {
-        "event_title": "럭스코, HD현대마린솔루션테크서 선박 전력설비 MRO 4건 수주",
-        "event_key": "럭스코_CONTRACT_ef5361a4aeab",
-        "event_subject_key": "럭스코_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "럭스코, HD현대마린솔루션테크서 선박 전력설비 MRO 4건 수주",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "기업공개(IPO)를 추진 중인 전력설비 전문기업 럭스코가 HD현대마린솔루션테크로부터 선박용 전력설비 고도화 유지·보수·정비(MRO) 프로젝트 4건을 수주했다고 16일 밝혔다.럭스코 CI.(사진=럭스코)이번 프로젝트는 선박 내 전력 계통을 보호하는 노후 차단기를 신규 제품으로 교체해 전력설비를 고도화하는 사업이다.",
-              "state": "planned"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "럭스코, HD현대마린솔루션테크서 선박 전력설비 MRO 4건 수주",
-            "summary": "기업공개(IPO)를 추진 중인 전력설비 전문기업 럭스코가 HD현대마린솔루션테크로부터 선박용 전력설비 고도화 유지·보수·정비(MRO) 프로젝트 4건을 수주했다고 16일 밝혔다.럭스코 CI.(사진=럭스코)이번 프로젝트는 선박 내 전력 계통을 보호하는 노후 차단기를 신규 제품으로 교체해 전력설비를 고도화하는 사업이다. 단순한 부품 교체를 넘어 전력설비의 구조와...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03493206645679176",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-16T14:39:41+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-16T05:48:26.702599+00:00",
-        "delivery_key": "991ea84da798b51fa617",
-        "message_id": 3056
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-16T05:50:06.400247+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n럭스코, HD현대마린솔루션테크서 선박 전력설비 MRO 4건 수주\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "a62be86727218058a889",
-        "message_id": 3058
-      }
-    },
-    {
       "id": "b8d5e32744bbbfe9",
       "seen_at": "2026-12-16T06:24:07.235833+00:00",
       "event": {
@@ -2085,7 +1911,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "e511f0696f7cf344704510cee9154f4368efab3b438b36e4c79f1efbd2000317",
       "d2831566abc07df6c4ebe2b69ebc0c7a1d55f6cf3e1bd2bef1bf3fb4c2358e00",
       "1bdffccdf67e9df1e4dcdd1a195d243fc7289ab26284c6b39c6b8a43a74c0cab",
       "d76587538a85aa8eb1a925cd7be330a65ffe64fb98e70062e2e74c062ae7461b",
@@ -5856,8 +5681,8 @@
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 3,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 3,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 3,
-      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 2,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 2,
+      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 3,
+      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 3,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 2,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 2,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 2,
