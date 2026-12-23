@@ -1835,7 +1835,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "44bbc8e899f72eba83c2bd76f8722ce5d670ba4a8d476970b2d358136ab9984c",
       "a2c71f8df060f53504843e3c9ab95b53e0037acc0d41e857d8edba189dfd2148",
       "7b312ad7674dc85fbd10b5a6fc9695d06f8bc8853b9c7c297d9cd19fe4bc0064",
       "4889a77a67952651389a70224d25d2a2acaee2a93f490622fa957f3006567252",
@@ -2655,11 +2654,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "6e0e026818b91cf73d10eacdb1b5bc4d3670f283c665934f0cec79caf01e1cba",
-        "posted_at": "2026-12-22T11:25:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "0a6aae53335d071f90efa5449614bf1213455601d92abbf18cac0fee3d8b9f96",
         "posted_at": "2026-12-22T11:44:00+09:00",
@@ -4710,7 +4704,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 406,
+      "pending_unverified": 405,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4720,8 +4714,8 @@
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 15,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 15,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 15,
-      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 14,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 14,
+      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 15,
+      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 15,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 14,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 14,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 14,
