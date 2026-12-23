@@ -1835,8 +1835,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "f585f3f1ceeba65af297d1a84f5e107219cafb83bdb2e2791a14cd5b2b292f5b",
-      "d5d6ccbeae89b1fe7ffe5e951d434a073a6792da0467cefadb59e68350279214",
       "8b85ae376a470a09ed261e424f1f61bce1263d071cf1affee15a75c09ec94b54",
       "a7b5ac51d9486384c9d8d208964ac7549f7ad34b996b83b3b7f3f125faca6ef9",
       "893a8631071de716855ba133fa4ece292bd809fd05ba3f1bd794c9af1604f0be",
@@ -2696,31 +2694,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "c9129021cf3403a24f60a6041bc6e057d3f5c4fe1ddb7c01efc04174ec37fc80",
-        "posted_at": "2026-12-22T10:14:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "156fba23b2541b9ded494d36285b9bd8ae20f49e181789199e20badbd2ccf50d",
-        "posted_at": "2026-12-22T10:14:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "f89ab295c0c7129ae579f832f6eda67e669945ad7b4c17361b7f2a9c6cd242d8",
-        "posted_at": "2026-12-22T10:15:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "2f1be145d1fac2ab1b17b5f1aca159a093ba75ad180af38856585c8b25d7b11f",
-        "posted_at": "2026-12-22T10:18:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "a051dad8ffd4a5225b9aa958c4b2c5f5f883644e99d4a7d83ce24cadf1e26301",
-        "posted_at": "2026-12-22T10:18:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "24c76fb1b6818c79c5fd63ba727e50c13cd5ecd9d970a7f2c3ec3000763773e8",
         "posted_at": "2026-12-22T10:23:00+09:00",
@@ -4853,7 +4826,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 426,
+      "pending_unverified": 421,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4870,8 +4843,8 @@
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 12,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 12,
       "https://www.anthropic.com/research/ai-changing-ai-research": 12,
-      "https://www.anthropic.com/research/aligning-claude": 11,
-      "https://www.anthropic.com/news/piloting-a-speed-limit": 11
+      "https://www.anthropic.com/research/aligning-claude": 12,
+      "https://www.anthropic.com/news/piloting-a-speed-limit": 12
     }
   }
 }
