@@ -1915,7 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "580d60b9ea2a915a4e9c15138417c4b8706dc575a79c740648f9df5e0ffb0ce5",
       "89eb71e64cb16cbb48d1e3b2007ee0324b9765f4dd6aef14ee89d5bfe45a2f3f",
       "690e86a6210f05876d86b598d317f4c8cd0ca3938121749e7445dedb85a958e4",
       "c6dfd207b9bff2d56dadcce3e021c289ad92d1c758d326a0fb53b7203cddbde9",
@@ -2873,11 +2872,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "1ac5d20cb0073a49d9be8095049e2a2a462b28c03ccef576fe588499ac3afb3d",
-        "posted_at": "2026-12-22T07:22:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "a640fe372ddebaf3d584f8ed9211cceaa08e63b1b2962522b15bf115d5c59bb2",
         "posted_at": "2026-12-22T07:27:00+09:00",
@@ -5406,14 +5400,14 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 499,
+      "pending_unverified": 498,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 7,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 7,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 8,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 8,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 7,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 7,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 7,
