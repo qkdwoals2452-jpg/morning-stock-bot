@@ -1835,9 +1835,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "79e57687e62193509640cd97fe5b1974f0efe1fd8bb4caaf9edeffcb055ac54b",
-      "a8d4a0eddce9eddf1985395a85cefe282c0fd4ba1a894e787c152770c7bfe65d",
-      "e7c0551750ef4fbfe5c662e05ba960efbf540c2be0402cf0eeb6c6932366acdb",
       "0e6dde7e88916a827078effd9a6052714be38b4e2863db7c586a999974065e18",
       "43a02647b24613976f748152b5dc6272089f2e1276245eb9fe6f390f72482ce5",
       "b8f2abcb6f7fed00425686e8f296e90b5b1ffd221212feb4352e5f15322e1359",
@@ -2662,26 +2659,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "1342d567296d9de8e567b638640001665bc0b3978be3a0e5b7e99ae4298b83c1",
-        "posted_at": "2026-12-22T11:13:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "36451253adc8c52352fb85106380b0f1a6706950c7038e27e9bd55d94e9dedaf",
-        "posted_at": "2026-12-22T11:14:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "7a5502b81404a798cc8efd7376f8700844c8d0b4356a81f647b8c6be4ce56b2e",
-        "posted_at": "2026-12-22T11:14:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "12aa8c1af308de3a0535536339764c0e91ec56764ddda2fdcf398fec4ce64742",
-        "posted_at": "2026-12-22T11:14:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "6e0e026818b91cf73d10eacdb1b5bc4d3670f283c665934f0cec79caf01e1cba",
         "posted_at": "2026-12-22T11:25:00+09:00",
@@ -4737,7 +4714,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 410,
+      "pending_unverified": 406,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4753,8 +4730,8 @@
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 14,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 14,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 14,
-      "https://www.anthropic.com/research/ai-changing-ai-research": 13,
-      "https://www.anthropic.com/research/aligning-claude": 13
+      "https://www.anthropic.com/research/ai-changing-ai-research": 14,
+      "https://www.anthropic.com/research/aligning-claude": 14
     }
   }
 }
