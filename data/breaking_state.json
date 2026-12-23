@@ -1575,11 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "c179d8a6bc88a14f3e6795240a1f8a8d4349c7af1bba2b8840ba3002067a7851",
-      "40f1a474b10e8698df1011b9a05766f4d163603569fdb2c186f8b1833b88951f",
-      "cc5100e01a8c4b2d0790e1a529f593ef7837c0c5aeafca3556de5ae574e8e516",
-      "f3ca9be2860dd172cf801351888ef710f46fbb5b2e427e998118b2c7ec8db715",
-      "00bde3f92382bc61b9316221b48a6c1dcdc2938d2b89402bcad13ee49d1df9ed",
       "69e5d5750ca4933b98eddcf22c2956e75d8ee45110a5023dce12832647132462",
       "022adb31e309e93a19c15d46e0d51688c20a06bfb0d452c21a397111a60597e1",
       "cff1b7c5216dae36b25158c6512c7343620f1425cf5e6d82d9b6d534cb8464cb",
@@ -4361,8 +4356,8 @@
     },
     "original_attempt_counts": {
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 19,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 18,
-      "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 18,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 19,
+      "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 19,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 18,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 18,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 18,
