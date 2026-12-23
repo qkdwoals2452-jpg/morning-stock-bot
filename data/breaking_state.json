@@ -2,93 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "c4787e6150f957d7",
-      "seen_at": "2026-12-16T14:44:55.382566+00:00",
-      "event": {
-        "event_title": "[美특징주]ST마이크로일렉트로닉스, 아마존과 공급 계약 체결에 급등",
-        "event_key": "아마존과_CONTRACT_4057a76bfb7a",
-        "event_subject_key": "아마존과_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [
-            "아마존",
-            "체결"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "[美특징주]ST마이크로일렉트로닉스, 아마존과 공급 계약 체결에 급등",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "아마존과 전략적 파트너십 확대에 나선 영향으로 풀이된다.16일(현지시간) 오전 9시37분 현재 ST마이크로일렉트로닉스는 전 거래일 대비 9.51%(3.80달러) 오른 43.76달러를 기록 중이다.ST마이크로일렉트로닉스는 아마존과 수십억 달러 규모의 계약을 체결했다고...",
-              "state": "signed"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "[美특징주]ST마이크로일렉트로닉스, 아마존과 공급 계약 체결에 급등",
-            "summary": "스위스 반도체 기업인 ST마이크로일렉트로닉스(STM) 미국 상장주식 주가가 급등하고 있다. 아마존과 전략적 파트너십 확대에 나선 영향으로 풀이된다.16일(현지시간) 오전 9시37분 현재 ST마이크로일렉트로닉스는 전 거래일 대비 9.51%(3.80달러) 오른 43.76달러를 기록 중이다.ST마이크로일렉트로닉스는 아마존과 수십억 달러 규모의 계약을 체결했다고...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=05123366645679176",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-16T23:40:52+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-16T14:44:58.914848+00:00",
-        "delivery_key": "9e0006891a4c15a3daae",
-        "message_id": 3066
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-16T14:45:13.816327+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n[美특징주]ST마이크로일렉트로닉스, 아마존과 공급 계약 체결에 급등\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "7f0c964fc37a0f2df33e",
-        "message_id": 3067
-      }
-    },
-    {
       "id": "62c231bc25ae5a93",
       "seen_at": "2026-12-16T15:14:57.182309+00:00",
       "event": {
@@ -1747,8 +1660,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "00e8b63b848d0cb5124e2ffa8e53603c0d92285fedccf0e056e621753847e1fd",
-      "b0e4af8f872868b5d4e8822cd8f1c05a2f5b551366394dcbbe2cbcf27334d22c",
       "bc199d9cd3a7ec997d86f1fa098e0d75a94e34ec322879eccb6d456e5e6a80fd",
       "a378284ba19171e32f5ca43fc7b26f43a4cc085c372e72cda196f2920ae97bf9",
       "26c1fae2c1e8fe40d724303694084293f9b35950c43314194243ee63414a6341",
@@ -4609,8 +4520,8 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 15,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 15,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 16,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 16,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 15,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 15,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 15,
