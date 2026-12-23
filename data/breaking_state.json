@@ -1915,7 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "5126056c5fa6d4cb2c41aed90377fcccca6bc03b39f2346025618a49a309f4c6",
       "be9bc38c4aaa0130c89af41a5c26b6ec0f6f8bd6a8b7ea434d3c15c06c440940",
       "d7e85739842b077a9f6a5917bc2800743fbb87e0e00c03dfc8bfa8e587589e30",
       "9440d5c463a2cb8c00005cf8d677303c50d84fe118d31d316f32c4d3b4b77a5b",
@@ -2920,16 +2919,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "b2320fd7ebbd1a4a2c7e6c02b53a0b327c0f053528b44de21fd5085b1ed82c7a",
-        "posted_at": "2026-12-22T04:33:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "c41e6ef89e21ea340069cd6f347f431abec87a73c9f4109f20c0c8e713160120",
-        "posted_at": "2026-12-22T04:36:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "29ead40286a124681cb6f420ecde1e1d51718c0ff9ecc275af215f1a902ea30a",
         "posted_at": "2026-12-22T04:40:00+09:00",
@@ -5607,14 +5596,14 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 529,
+      "pending_unverified": 527,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 4,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 4,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 5,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 5,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 4,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 4,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 4,
