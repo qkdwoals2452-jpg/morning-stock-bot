@@ -2355,21 +2355,6 @@
     ],
     "pending": [
       {
-        "message_id": "97f0e72b738823b4dafeeff8de4c220e739c802f9894ba4eb27624b2dd217f12",
-        "posted_at": "2026-12-22T14:20:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "bbb5a1c547c13a4c9f4893573e7b8eb69b71788b9f226d55b470160e4f66407b",
-        "posted_at": "2026-12-22T14:20:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "7ab0faa7fffeabb75029f3ca7a1a5c58275030b1cb325c9f9395dfe9dde9a4d5",
-        "posted_at": "2026-12-22T14:21:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "69cc84516504f30cd827c1db23ad358b5d0d016e077ea39e2486b6ac1fda7990",
         "posted_at": "2026-12-22T14:25:00+09:00",
         "urls": []
@@ -4290,13 +4275,13 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 383,
+      "pending_unverified": 380,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 21,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 22,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 21,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 21,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 21,
@@ -4305,7 +4290,7 @@
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 21,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 21,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 21,
-      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 20
+      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 21
     }
   }
 }
