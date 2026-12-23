@@ -1575,9 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "32ae4d52183b6acd68016bcb28636baeae86f78559e98708a6b92382dca3b90f",
-      "41930b1ec6736e7b0e212fa212e4156052cdcbc175fed7cefd0217c221ee5b66",
-      "3178fbaec11bd986f02bbb01d036c590892eacc3c454f6da43c43f6f49932b71",
       "a0575790b063cb4e00e80d76eef0c54d23f77b3e7b2e81fb765c64672794f4b8",
       "6142784fcb29bf53d4c427937c7545947bbb904c21e9d5603576d7aae19dbab6",
       "e40bdb184d6d359651f0f6b00e6d38a1560ba32bebe8ea0e35e35abad5bb7451",
@@ -4388,8 +4385,8 @@
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 18,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 18,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 18,
-      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 17,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 17,
+      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 18,
+      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 18,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 17,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 17,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 17,
