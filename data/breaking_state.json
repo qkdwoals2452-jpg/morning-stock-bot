@@ -2,82 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "b8d5e32744bbbfe9",
-      "seen_at": "2026-12-16T06:24:07.235833+00:00",
-      "event": {
-        "event_title": "영광와이케이엠씨, 66억원 설비 투자…반도체 부품 생산능력 확대",
-        "event_key": "영광와이케이엠씨_CAPEX_d37ea329c6bb",
-        "event_subject_key": "영광와이케이엠씨_CAPEX",
-        "event_facts": {
-          "amounts": [
-            "KRW:6600000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CAPEX",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "영광와이케이엠씨, 66억원 설비 투자…반도체 부품 생산능력 확대",
-            "summary": "반도체·디스플레이 장비 핵심부품 제조기업 영광와이케이엠씨(345290)가 반도체 장비부품 수요 확대에 대응해 66억원 규모의 신규 시설투자를 단행하고 생산능력 확충에 나선다고 16일 밝혔다.영광와이케이엠씨 CI.(사진=영광와이케이엠씨)영광와이케이엠씨는 지난달 30일 공시를 통해 66억원 규모의 신규 시설투자를 결정했다. 충남 아산시 둔포면 소재 사업장에 ...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03670326645679176",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-16T15:14:15+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CAPEX",
-              "실제 투자·CAPEX·생산능력 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CAPEX",
-          "실제 투자·CAPEX·생산능력 변화"
-        ],
-        "money_flow": [
-          "투자",
-          "CAPEX",
-          "반도체"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-16T06:24:10.704697+00:00",
-        "delivery_key": "f0590ee539641f16bbdb",
-        "message_id": 3059
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-16T06:24:53.666826+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n영광와이케이엠씨, 66억원 설비 투자…반도체 부품 생산능력 확대\n\n분석 종목 1개 / 검증 통과 0개\n연결 근거: 영광와이케이엠씨 (345290) · 기사상 사건 주체\n기사 기재 금액: 66억원\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=03670326645679176\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• 영광와이케이엠씨 (345290): 52주 고점 대비 낙폭 확인불가\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "905cce2e36293fe34b96",
-        "message_id": 3060
-      }
-    },
-    {
       "id": "41e8cde185fca276",
       "seen_at": "2026-12-16T12:04:56.189241+00:00",
       "event": {
@@ -1911,7 +1835,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "30ac7cd64a0d4dfb6a72833307d93f050395d310a6f2c7cab3b58007728dbef4",
       "e083f5150c1932c3a327fda227a31371a3f66ef461f2fc2a04f8a154fd435a3c",
       "61f76aa2870505510ea291c19cf4cd797f50648ed0582c39a1280dca345e1a65",
       "cf8a8f29967e6cd0d76a77f2f6b8301f43fad9c4b085189c8a3b3b4684262f6d",
@@ -5675,8 +5598,8 @@
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 3,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 3,
       "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 3,
-      "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 2,
-      "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 2,
+      "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 3,
+      "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 3,
       "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 2,
       "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 2,
       "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 2
