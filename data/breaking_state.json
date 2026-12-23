@@ -2886,11 +2886,6 @@
     ],
     "pending": [
       {
-        "message_id": "e0d50d52f33deddd04d594c49645e9ad03e6e5906a8bf4e63e6a51182f6da055",
-        "posted_at": "2026-12-22T06:09:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "b10f3880bc5c088d310e0378c78e1e81b84d42bfb905491f37811b9c7d0f255b",
         "posted_at": "2026-12-22T06:16:00+09:00",
         "urls": []
@@ -5515,7 +5510,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 518,
+      "pending_unverified": 517,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5538,8 +5533,8 @@
       "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 6,
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 6,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 6,
-      "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 5,
-      "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 5,
+      "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 6,
+      "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 6,
       "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 5,
       "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 5,
       "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 5,
