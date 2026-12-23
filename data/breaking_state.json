@@ -1807,6 +1807,81 @@
         "delivery_key": "1a46475e123f0cd0dac8",
         "message_id": 3109
       }
+    },
+    {
+      "id": "d50d10f0ce7f7d1b",
+      "seen_at": "2026-12-23T07:11:52.824449+00:00",
+      "event": {
+        "event_title": "장민영 IBK기업은행장 \"5년간 총 300조원 생산적 부문에 공급\"",
+        "event_key": "ibk_5_CONTRACT_5bc0ad568cf7",
+        "event_subject_key": "ibk_5_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:300000000000000"
+          ],
+          "counterparties": [
+            "부문"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [
+            "5"
+          ],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "장민영 IBK기업은행장 \"5년간 총 300조원 생산적 부문에 공급\"",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/202612238257i",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-23T15:28:56+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인",
+              "제목에 금액·상대가 함께 있는 공급 계약"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인",
+          "제목에 금액·상대가 함께 있는 공급 계약"
+        ],
+        "money_flow": [
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-23T07:11:52.824449+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-23T07:11:52.824449+00:00"
+      }
     }
   ],
   "activation": {
@@ -1835,11 +1910,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "3cda4d0019fd103d458139e977cd5d25f6f68219aff2e37ae07e84b035926bb4",
-      "c0ee1f931ffa60df57ef5a9fb56d8befa6e63859164637e208a037cbb1b5d23a",
-      "24193ac99e3ed3fca4d2d9240292e30e3803ddd6cb04f4ae5d14a5654066c337",
-      "b54e7a5febf528a6737ae95bfd57c487d448359d9b0600e77abdd281cb39eb98",
-      "f47642a08cf4f93f4e1ecd16460e1d74f05599c208a14c76d06b6630c55a695e",
       "9c7778be98ef8297a9e5632d5bd88c32cb4501578a63178040d81b6f6ad68904",
       "3d4df53889bc704b7669a8796c8b06d8065811dafa3ed9041ea4fb4660174ea6",
       "f5d2f5482b20c86923a184adeb752c481e99239e33e0519cc5876a7138015a45",
@@ -5556,8 +5626,8 @@
       "https://www.anthropic.com/research/ai-changing-ai-research": 4,
       "https://www.anthropic.com/research/aligning-claude": 4,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 4,
-      "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 3,
-      "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 3,
+      "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 4,
+      "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 4,
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 3,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 3,
       "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 3,
