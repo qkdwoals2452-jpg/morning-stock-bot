@@ -2085,8 +2085,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "498b5fa986bf40cb0ad104a26807d8aa4453369e983c7f0df7f8f7247e3f06df",
-      "e9b573774b4f36efc5e7d227d1c4c0c4c774638b87994895ea73be149f3ede12",
       "607976f6302fdd231a0f11c0126376907118dcdab209666905006f001e5323fa",
       "ece99ab15553d75a4ebb0a73909fd176bedff799e5cfa7788336cb45fb44ab10",
       "4d41c7aabd73d112d90bf3eeb091b239139a5aa8f008dd77f625fab2f6ea8cdb",
@@ -3190,16 +3188,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "cc5100e01a8c4b2d0790e1a529f593ef7837c0c5aeafca3556de5ae574e8e516",
-        "posted_at": "2026-12-22T01:12:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "f3ca9be2860dd172cf801351888ef710f46fbb5b2e427e998118b2c7ec8db715",
-        "posted_at": "2026-12-22T01:13:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "69e5d5750ca4933b98eddcf22c2956e75d8ee45110a5023dce12832647132462",
         "posted_at": "2026-12-22T01:20:00+09:00",
@@ -5962,7 +5950,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 546,
+      "pending_unverified": 544,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
@@ -5980,8 +5968,8 @@
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 1,
       "https://www.anthropic.com/research/ai-changing-ai-research": 1,
       "https://www.anthropic.com/research/aligning-claude": 1,
-      "https://www.anthropic.com/news/piloting-a-speed-limit": 0,
-      "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 0,
+      "https://www.anthropic.com/news/piloting-a-speed-limit": 1,
+      "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 1,
       "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 0,
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 0,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 0,
