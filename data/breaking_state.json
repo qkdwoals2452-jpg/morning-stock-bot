@@ -3199,16 +3199,6 @@
     ],
     "pending": [
       {
-        "message_id": "32ae4d52183b6acd68016bcb28636baeae86f78559e98708a6b92382dca3b90f",
-        "posted_at": "2026-12-22T00:50:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "41930b1ec6736e7b0e212fa212e4156052cdcbc175fed7cefd0217c221ee5b66",
-        "posted_at": "2026-12-22T00:50:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "a0575790b063cb4e00e80d76eef0c54d23f77b3e7b2e81fb765c64672794f4b8",
         "posted_at": "2026-12-22T00:57:00+09:00",
         "urls": []
@@ -5990,9 +5980,9 @@
       "file_id": "1pvAwz0FSgBjrHNtkPOmaKOQiXjQUDKLb",
       "modified_at": "2026-12-23T03:41:22.874Z",
       "last_posted_at": "2026-12-23T12:40:00+09:00",
-      "new_leads": 550,
+      "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 550,
+      "pending_unverified": 548,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
@@ -6000,8 +5990,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 1,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 1,
-      "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 0,
-      "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 0,
+      "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 1,
+      "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 1,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 0,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 0,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 0,
