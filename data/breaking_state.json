@@ -1915,8 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "ac9654c32b38ba43c4b8c5e846dbf1a297e96851ad12a3753da93e53d15ed336",
-      "707e17203298483863d51d969cf9c77fac7308580f372fecd814be0111c12d6e",
       "fc1491aa9845004aa35ae8f63deabaf3e17b76cc587ddcce1096c29b7845d260",
       "63b61495045fba16ae7a4eb7796db543f08acc782dc6565d8fa0d9e0b8401244",
       "580d60b9ea2a915a4e9c15138417c4b8706dc575a79c740648f9df5e0ffb0ce5",
@@ -2877,11 +2875,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "938cf43429d8616318f243ef8f69e36c592ef069bb34105d3841bc84b1e2fd3d",
-        "posted_at": "2026-12-22T06:52:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "4361e28a04228d1c656644d6c2dba666ef7f3dd9db07e3c986ed692348c38c84",
         "posted_at": "2026-12-22T06:57:00+09:00",
@@ -5457,7 +5450,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 508,
+      "pending_unverified": 507,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5473,8 +5466,8 @@
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 7,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 7,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 7,
-      "https://www.anthropic.com/research/ai-changing-ai-research": 6,
-      "https://www.anthropic.com/research/aligning-claude": 6,
+      "https://www.anthropic.com/research/ai-changing-ai-research": 7,
+      "https://www.anthropic.com/research/aligning-claude": 7,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 6,
       "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 6,
       "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 6,
