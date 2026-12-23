@@ -3195,7 +3195,11 @@
       "cf0530a558927f0b95c5f9e788dca0dfea16976c41f8624e38fdd7fd05a2a8ab",
       "7d7b342aa1287fbcdbd93bd8fc9b27a9c60c47fb5f9a76a682660686c8bb85a0",
       "c0157622d6cfc4361056e72807908fe0cd8af967fdd83cdc8fc937185fabfa48",
-      "09324863e1275e10ac06152fdaf9aaafe0e69df802c680bc0fc956c7946e62e5"
+      "09324863e1275e10ac06152fdaf9aaafe0e69df802c680bc0fc956c7946e62e5",
+      "1c8a960f9b061e043a17ef1d5197a53301fde42d87a1f6eb36834c3033ebae67",
+      "c549051d8fda576e5602929ed26eb40302f16b5e0107bc41f747b7533095e191",
+      "f05c5b2399a3042ab2e11e6507b401c59c0672ec9bc31372dc37bb315b5ac624",
+      "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
       {
@@ -5973,16 +5977,31 @@
         "message_id": "09324863e1275e10ac06152fdaf9aaafe0e69df802c680bc0fc956c7946e62e5",
         "posted_at": "2026-12-23T12:40:00+09:00",
         "urls": []
+      },
+      {
+        "message_id": "1c8a960f9b061e043a17ef1d5197a53301fde42d87a1f6eb36834c3033ebae67",
+        "posted_at": "2026-12-23T12:44:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "c549051d8fda576e5602929ed26eb40302f16b5e0107bc41f747b7533095e191",
+        "posted_at": "2026-12-23T12:48:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4",
+        "posted_at": "2026-12-23T12:49:00+09:00",
+        "urls": []
       }
     ],
     "last_scan": {
       "status": "ok",
-      "file_id": "1pvAwz0FSgBjrHNtkPOmaKOQiXjQUDKLb",
-      "modified_at": "2026-12-23T03:41:22.874Z",
-      "last_posted_at": "2026-12-23T12:40:00+09:00",
-      "new_leads": 0,
+      "file_id": "1tMEOMQYi3r9ndl2mXcSaUmBHdWdwqG99",
+      "modified_at": "2026-12-23T03:56:04.800Z",
+      "last_posted_at": "2026-12-23T12:49:00+09:00",
+      "new_leads": 3,
       "verified_articles": 0,
-      "pending_unverified": 548,
+      "pending_unverified": 551,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
@@ -5992,8 +6011,8 @@
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 1,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 1,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 1,
-      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 0,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 0,
+      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 1,
+      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 1,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 0,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 0,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 0,
