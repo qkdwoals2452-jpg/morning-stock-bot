@@ -1575,8 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "30bb9fa2881f8b660fc00cf748ef7e64c26de5a5baa113f6c0d4501d1db28819",
-      "5553fc500f3d80da4b16b6129cfc04f6667c652a2361811db44bb8c5cb6044bb",
       "9e1187340d6092bb39c1fb656e9635e06739dfc6ad2857bed39c988e994ba6cc",
       "bfe74b0ea6a1b84a9c267c7b2e1f319d1312538c0cc3a83e285d3c44764993f5",
       "32ae4d52183b6acd68016bcb28636baeae86f78559e98708a6b92382dca3b90f",
@@ -4388,8 +4386,8 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 17,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 17,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 18,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 18,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 17,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 17,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 17,
