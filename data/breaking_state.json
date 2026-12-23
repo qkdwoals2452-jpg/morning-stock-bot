@@ -1915,8 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "fc1491aa9845004aa35ae8f63deabaf3e17b76cc587ddcce1096c29b7845d260",
-      "63b61495045fba16ae7a4eb7796db543f08acc782dc6565d8fa0d9e0b8401244",
       "580d60b9ea2a915a4e9c15138417c4b8706dc575a79c740648f9df5e0ffb0ce5",
       "89eb71e64cb16cbb48d1e3b2007ee0324b9765f4dd6aef14ee89d5bfe45a2f3f",
       "690e86a6210f05876d86b598d317f4c8cd0ca3938121749e7445dedb85a958e4",
@@ -2875,33 +2873,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "9fa8185da69d82743be0ff0cf6f05ccbd747694fcd8b12fe8da009a1353a07d9",
-        "posted_at": "2026-12-22T07:09:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d46e9d3cbb1841d05ea56c5c6206328e5c8fdec1beef4bf560ee408b24f6a550",
-        "posted_at": "2026-12-22T07:09:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "544c0b376d422a1e7d462716764c987fee9798b9e09a376d0983a18eda87fd67",
-        "posted_at": "2026-12-22T07:10:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "391e17cc8880d3c9b9b6b266de9d6269594d18723f5ce310de4f942da8d2710c",
-        "posted_at": "2026-12-22T07:10:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "86da3823f90b9557aa49098897499d08236e235a37de6d88d8f887976389bc02",
-        "posted_at": "2026-12-22T07:13:00+09:00",
-        "urls": [
-          "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-        ]
-      },
       {
         "message_id": "6efc77732ce6d716b2d615ecf11b02f1594b21c9eab54fec3215d0bac942442c",
         "posted_at": "2026-12-22T07:16:00+09:00",
@@ -5440,7 +5411,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 505,
+      "pending_unverified": 500,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5464,11 +5435,10 @@
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 7,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 7,
       "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 7,
-      "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 6,
-      "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 6,
+      "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 7,
+      "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 7,
       "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 6,
-      "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 6,
-      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 6
+      "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 6
     }
   }
 }
