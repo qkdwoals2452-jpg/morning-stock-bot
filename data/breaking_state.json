@@ -2339,21 +2339,6 @@
     ],
     "pending": [
       {
-        "message_id": "fbd34dee77655e95cc9bb1431295df926873cca2f4340b2cb525f0a088683918",
-        "posted_at": "2026-12-22T16:41:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "82f7186b4613ce33c190963feaa91c8f536fb14c533ce72ebc7a2e0c7a4bba21",
-        "posted_at": "2026-12-22T16:42:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "b6d0a69e749e6ba593e1d5d5164bb68456767224316dd1f3c20dc30606b0b96a",
-        "posted_at": "2026-12-22T16:45:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "3b7ffd6c7ddbb4a5b3c9afefb7f7fdecce36215a4d8792f767490cb6a4527cc5",
         "posted_at": "2026-12-22T16:49:00+09:00",
         "urls": []
@@ -3989,7 +3974,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 326,
+      "pending_unverified": 323,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4002,8 +3987,8 @@
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 27,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 27,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 27,
-      "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 26,
-      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 26,
+      "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 27,
+      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 27,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 26
     }
   }
