@@ -1575,9 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "f956de1488fdacbbfcb7f3c08e3926df21cfef908723d806dc765a03d2481cc5",
-      "713afca44d0981b54ae16b7d3942e48b9627c54fde4ac84d825c69918a8a8e46",
-      "06e0dedb8796b5d1182c903b58a7a17b6d6b3406c24912e2763cb832c28eb3dc",
       "f9697ec0d2b9d0e14838e755fbc9558c25633cbf07150843fb257921e2bedc6b",
       "e138cdf8e24363c416862f28e216daf5bcfa55d2049c2a081c4598341cf8f20b",
       "b2320fd7ebbd1a4a2c7e6c02b53a0b327c0f053528b44de21fd5085b1ed82c7a",
@@ -2348,16 +2345,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "395bd597aa2239d51ff8541e6af083e9070ef3fdac88d904ec8182c9827764a7",
-        "posted_at": "2026-12-22T15:40:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "46f926bdf497cdbc7f77127ad34126100afa7a5707d38e682d89f4413ede65bd",
-        "posted_at": "2026-12-22T15:40:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "d50b21869a77567f1ff6ff981d56fa8541367947d863a79c9c6ffd5e1f13fe1f",
         "posted_at": "2026-12-22T15:45:00+09:00",
@@ -4099,15 +4086,15 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 346,
+      "pending_unverified": 344,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 25,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 24,
-      "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 24,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 25,
+      "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 25,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 24,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 24,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 24,
