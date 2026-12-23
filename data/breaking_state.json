@@ -1835,10 +1835,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "e083f5150c1932c3a327fda227a31371a3f66ef461f2fc2a04f8a154fd435a3c",
-      "61f76aa2870505510ea291c19cf4cd797f50648ed0582c39a1280dca345e1a65",
-      "cf8a8f29967e6cd0d76a77f2f6b8301f43fad9c4b085189c8a3b3b4684262f6d",
-      "8595d40c1ea5e18e144bbac36708f96ededffdb2d2e5f94a07e941317ca4286e",
       "c8afae6e7f9d53944fd6cbf5e7be20ffa6306e23ed72a79b8d113962003db6a5",
       "f129d49093b6dc1cc61368c96a8ffa27cd0e20df10692fba2a912722b53356c4",
       "d4e36623e1091ddccb5806bbf7da10a1c87be76337252417e3da0d4acb3a3720",
@@ -5580,7 +5576,7 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 3,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 4,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 3,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 3,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 3,
@@ -5602,7 +5598,7 @@
       "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 3,
       "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 3,
       "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 3,
-      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 2
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 3
     }
   }
 }
