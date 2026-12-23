@@ -1660,7 +1660,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "a378284ba19171e32f5ca43fc7b26f43a4cc085c372e72cda196f2920ae97bf9",
       "26c1fae2c1e8fe40d724303694084293f9b35950c43314194243ee63414a6341",
       "82f919c2e12145785ea9bb45f42229f11e6692cbbd78ef075f3d8be1a7cbaa44",
       "c8be0ec784a1ec1dc3994ce5a365004d9f4f4b82e1f8dd45671ce857a61e6183",
@@ -2468,18 +2467,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "fd93ea64106f8b8953fdf778a7a9b22c2a71eeade056ace2c9105eb6ff3a5514",
-        "posted_at": "2026-12-22T12:06:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "31f5ab652878ef51c5c279eb366ede5dedaee3596911482f7443fc78cb3d2441",
-        "posted_at": "2026-12-22T12:09:00+09:00",
-        "urls": [
-          "https://www.anthropic.com/research/aligning-claude"
-        ]
-      },
       {
         "message_id": "5b03a89bdd58c00c92e58af23e67d33b69a9dd2cf4daf255339a3e23c5c0e953",
         "posted_at": "2026-12-22T12:13:00+09:00",
@@ -4503,7 +4490,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 402,
+      "pending_unverified": 400,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4517,10 +4504,9 @@
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 16,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 16,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 16,
-      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 15,
-      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 15,
-      "https://www.anthropic.com/research/ai-changing-ai-research": 15,
-      "https://www.anthropic.com/research/aligning-claude": 15
+      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 16,
+      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 16,
+      "https://www.anthropic.com/research/ai-changing-ai-research": 15
     }
   }
 }
