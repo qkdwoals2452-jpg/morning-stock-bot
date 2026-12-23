@@ -1911,9 +1911,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "bd3a753d6149b6bb3e5ac1eb4cac1e160a2496ebe7b12154d0c07e5f3d3982e3",
-      "ddce2cec27e18d5bd4795e48c982036fad7e93f7546b3691aa87d52681549e8c",
-      "63bfef8e12024d3dfb8163d860e2f8a72c39631d4b4934f86cc89a3be211bd66",
       "e5431a2a4208f056623b5880797da98e38bff5a11adf8e539a538a256a41fed4",
       "ca90dba1c9dcb46535f660c234258900a592d9d6fa558d46cb2268241ad8a052",
       "708f44057e9e98981911269559e86bb6b4ebfb4f9b33d9b15cbad7676406c41a",
@@ -5674,8 +5671,8 @@
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 3,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 3,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 3,
-      "https://www.anthropic.com/research/ai-changing-ai-research": 2,
-      "https://www.anthropic.com/research/aligning-claude": 2,
+      "https://www.anthropic.com/research/ai-changing-ai-research": 3,
+      "https://www.anthropic.com/research/aligning-claude": 3,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 2,
       "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 2,
       "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 2,
