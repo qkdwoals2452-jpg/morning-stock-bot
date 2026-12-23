@@ -2847,16 +2847,6 @@
     ],
     "pending": [
       {
-        "message_id": "f697a023df6755adb033569fbc9940298fdda069361125baba36cac9c0283e5a",
-        "posted_at": "2026-12-22T08:26:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "c53dd000e0d755f4b39d7f3434d5ae171c0eb61164f40f3cbc3d01ea15db40d7",
-        "posted_at": "2026-12-22T08:28:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "33bd4fb34374c831c4a759c8efdf4597ad967ee1d20cb4f9f37bb5bf84f80f32",
         "posted_at": "2026-12-22T08:32:00+09:00",
         "urls": []
@@ -5243,7 +5233,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 474,
+      "pending_unverified": 472,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5255,8 +5245,8 @@
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 9,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 9,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 9,
-      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 8,
-      "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 8,
+      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 9,
+      "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 9,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 8,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 8,
       "https://www.anthropic.com/research/ai-changing-ai-research": 8,
