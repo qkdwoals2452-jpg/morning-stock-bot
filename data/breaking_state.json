@@ -1575,7 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "e40bdb184d6d359651f0f6b00e6d38a1560ba32bebe8ea0e35e35abad5bb7451",
       "564e7a5ceda9ef244582090b784ff351969a2269a62b44d4ceb8d4b73c4308e1",
       "9f350d68f971dc41e0773b22ea263631ad9d9f548989fef413ba276ac745df25",
       "1f38d8e93206679ee82e890764f3c3828ed073f4820e25444096ec56e2787bcd",
@@ -4382,8 +4381,8 @@
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 18,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 18,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 18,
-      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 17,
-      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 17,
+      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 18,
+      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 18,
       "https://www.anthropic.com/research/ai-changing-ai-research": 17
     }
   }
