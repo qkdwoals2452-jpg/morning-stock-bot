@@ -2344,16 +2344,6 @@
     ],
     "pending": [
       {
-        "message_id": "f41300ecb8e3e718881dbdf968cdff02998e176cfa61717f35819c74c6ae61cf",
-        "posted_at": "2026-12-22T16:17:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "f0eb43f844761bee3222a57ef9f984b687e4f2ce9ea692e4f20c9c1c5f2dfa67",
-        "posted_at": "2026-12-22T16:18:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "09da1d12e6a27cc948aec108f21f4951ba68427e366ace5b8583fe0bfe362ced",
         "posted_at": "2026-12-22T16:25:00+09:00",
         "urls": []
@@ -4034,7 +4024,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 334,
+      "pending_unverified": 332,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4045,8 +4035,8 @@
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 26,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 26,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 26,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 25,
-      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 25,
+      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 26,
+      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 26,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 25,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 25,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 25
