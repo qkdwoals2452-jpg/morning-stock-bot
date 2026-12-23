@@ -1835,7 +1835,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "096f5420e693ed9f4d09fb93070842252dcf4aee4861b9ee11a6e2ade789de21",
       "b15e764b06bc544a0f232ed51e62586460c3d84332b5cbc9f1fbcdc671712f16",
       "b803dabfb52719534f610a71ef1d370d8bebf1516dc2ff6a921723919b568726",
       "597482012ab801acc909bbd9314fb4f1549b85acc9341b20c41a4956373a74f6",
@@ -4760,8 +4759,8 @@
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 14,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 14,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 14,
-      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 13,
-      "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 13,
+      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 14,
+      "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 14,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 13,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 13,
       "https://www.anthropic.com/research/ai-changing-ai-research": 13,
