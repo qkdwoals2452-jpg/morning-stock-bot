@@ -1911,8 +1911,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "1bdffccdf67e9df1e4dcdd1a195d243fc7289ab26284c6b39c6b8a43a74c0cab",
-      "d76587538a85aa8eb1a925cd7be330a65ffe64fb98e70062e2e74c062ae7461b",
       "bd3a753d6149b6bb3e5ac1eb4cac1e160a2496ebe7b12154d0c07e5f3d3982e3",
       "ddce2cec27e18d5bd4795e48c982036fad7e93f7546b3691aa87d52681549e8c",
       "63bfef8e12024d3dfb8163d860e2f8a72c39631d4b4934f86cc89a3be211bd66",
@@ -2953,11 +2951,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "cf68af25eb3275e4191714c0e5ec7610e6b9a732e12157d2ac68cc4956a9eb6b",
-        "posted_at": "2026-12-22T03:01:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "f956de1488fdacbbfcb7f3c08e3926df21cfef908723d806dc765a03d2481cc5",
         "posted_at": "2026-12-22T03:40:00+09:00",
@@ -5665,7 +5658,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 534,
+      "pending_unverified": 533,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5679,8 +5672,8 @@
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 3,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 3,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 3,
-      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 2,
-      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 2,
+      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 3,
+      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 3,
       "https://www.anthropic.com/research/ai-changing-ai-research": 2,
       "https://www.anthropic.com/research/aligning-claude": 2,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 2,
