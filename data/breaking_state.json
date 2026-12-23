@@ -1915,7 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "9c7778be98ef8297a9e5632d5bd88c32cb4501578a63178040d81b6f6ad68904",
       "3d4df53889bc704b7669a8796c8b06d8065811dafa3ed9041ea4fb4660174ea6",
       "f5d2f5482b20c86923a184adeb752c481e99239e33e0519cc5876a7138015a45",
       "01fc8556537a85abc2a988ccfb12205f1cf03f7272acd1c490071c7d770daeed",
@@ -5633,8 +5632,8 @@
       "https://www.anthropic.com/news/piloting-a-speed-limit": 4,
       "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 4,
       "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 4,
-      "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 3,
-      "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 3,
+      "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 4,
+      "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 4,
       "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 3,
       "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 3,
       "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 3,
