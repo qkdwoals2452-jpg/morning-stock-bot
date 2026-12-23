@@ -2085,9 +2085,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "7e93df6698aea1013c506046278069a7021fa9144f237bf1a48d66d960a203cc",
-      "34a732708c11f6c2a7a8ff2a41d6e6001c0580b3e812d239030617a4e44b4f7a",
-      "feb2bf725317b5b286b6977acc8280b075421b4c45558ae29ded358658da2c88",
       "52ab347397052147ca7de8a413b345b0a8a1a74e9e12a1e481c3ec6ac01a7ed4",
       "ad537ff62e108d8cb32704af9a86551a2a3032d3690f4273237bfd4e2e538741",
       "d72d98e9287f2f53e9708a6ef48b332b1b158026f03b82104dc8fe9bf905f213",
@@ -3136,16 +3133,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "6a287c02932d0fb8ecd2c73ce6ce5ba74fc27522f1c516b6fba4225f6bdaabb5",
-        "posted_at": "2026-12-22T02:36:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "cfd6a045143ccbdeda5441354eb3050ceb4fa669a171d67abc8f1b2745f22a49",
-        "posted_at": "2026-12-22T02:36:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "d0a7f95a8608cff2ddb19de8de857ad7499c7d67b9002a65a65a2686edd5d82f",
         "posted_at": "2026-12-22T02:53:00+09:00",
@@ -5863,7 +5850,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 537,
+      "pending_unverified": 535,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5890,8 +5877,8 @@
       "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 2,
       "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 2,
       "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 2,
-      "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 1,
-      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 1
+      "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 2,
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 2
     }
   }
 }
