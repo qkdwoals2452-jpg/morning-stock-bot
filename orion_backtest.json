@@ -24,8 +24,8 @@
     "start_price": 20100.0,
     "return_basis": "reference_price_only",
     "reference_price_status": "available",
-    "current_price": 24000.0,
-    "current_return": 19.4,
+    "current_price": 23400.0,
+    "current_return": 16.42,
     "highest_price": 26350.0,
     "highest_return": 31.09,
     "lowest_price": 18610.0,
@@ -302,9 +302,15 @@
         "price": 24000.0,
         "return": 19.4,
         "price_source": "YAHOO_REGULAR_CLOSE"
+      },
+      {
+        "date": "2026-12-22",
+        "price": 23400.0,
+        "return": 16.42,
+        "price_source": "YAHOO_REGULAR_CLOSE"
       }
     ],
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-22",
     "checkpoint_method": "trading_sessions_v1",
     "checkpoint_dates": {
       "result_1d": "2026-10-13",
@@ -389,7 +395,7 @@
       "max_drawdown": -5.07
     },
     "current_price_source": "YAHOO_REGULAR_CLOSE",
-    "price_observed_at": "2026-12-22T12:40:09.937917+09:00",
+    "price_observed_at": "2026-12-23T12:03:11.299344+09:00",
     "checkpoint_price_sources": {
       "result_10d": "YAHOO_REGULAR_CLOSE",
       "result_20d": "YAHOO_REGULAR_CLOSE"
@@ -430,8 +436,8 @@
     "start_price_source": "YAHOO_REGULAR_CLOSE",
     "return_basis": "reference_price_only",
     "reference_price_status": "available",
-    "current_price": 61900.0,
-    "current_return": 139.0,
+    "current_price": 62600.0,
+    "current_return": 141.7,
     "highest_price": 72800.0,
     "highest_return": 181.08,
     "lowest_price": 25900.0,
@@ -579,9 +585,15 @@
         "price": 61900.0,
         "return": 139.0,
         "price_source": "YAHOO_REGULAR_CLOSE"
+      },
+      {
+        "date": "2026-12-22",
+        "price": 62600.0,
+        "return": 141.7,
+        "price_source": "YAHOO_REGULAR_CLOSE"
       }
     ],
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-22",
     "pre_news_activity": {
       "status": "ok",
       "volume_ratio": 1.8441,
@@ -675,7 +687,7 @@
       "max_drawdown": 0.0
     },
     "current_price_source": "YAHOO_REGULAR_CLOSE",
-    "price_observed_at": "2026-12-22T12:40:10.062337+09:00",
+    "price_observed_at": "2026-12-23T12:03:11.381101+09:00",
     "checkpoint_method": "trading_sessions_v1",
     "checkpoint_dates": {
       "result_1d": "2026-11-13",
@@ -736,8 +748,8 @@
     "start_price_source": "YAHOO_REGULAR_CLOSE",
     "return_basis": "reference_price_only",
     "reference_price_status": "available",
-    "current_price": 316000.0,
-    "current_return": 6.94,
+    "current_price": 313500.0,
+    "current_return": 6.09,
     "highest_price": 316000.0,
     "highest_return": 6.94,
     "lowest_price": 295500.0,
@@ -759,9 +771,15 @@
         "price": 316000.0,
         "return": 6.94,
         "price_source": "YAHOO_REGULAR_CLOSE"
+      },
+      {
+        "date": "2026-12-22",
+        "price": 313500.0,
+        "return": 6.09,
+        "price_source": "YAHOO_REGULAR_CLOSE"
       }
     ],
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-22",
     "pre_news_activity": {
       "status": "ok",
       "volume_ratio": 0.8508,
@@ -855,7 +873,7 @@
       "max_drawdown": 0.0
     },
     "current_price_source": "YAHOO_REGULAR_CLOSE",
-    "price_observed_at": "2026-12-22T12:40:10.256264+09:00",
+    "price_observed_at": "2026-12-23T12:03:11.471429+09:00",
     "checkpoint_method": "trading_sessions_v1",
     "checkpoint_dates": {
       "result_1d": "2026-12-21"
@@ -867,5 +885,156 @@
     "checkpoint_price_sources": {
       "result_1d": "YAHOO_REGULAR_CLOSE"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "recommended_at": "2026-12-23 12:07:33",
+    "date_timezone": "Asia/Seoul",
+    "theme": "기업 직접사건",
+    "theme_score": 80,
+    "rank": 1,
+    "name": "기아",
+    "code": "000270",
+    "score": 114.0,
+    "grade": "🧪 검증중",
+    "event_score": 80,
+    "frequency_score": 0,
+    "reasons": [
+      "사건 신호 80점",
+      "사업영역 후보",
+      "재무 우수",
+      "시장 반응 확인",
+      "20일선 위, 60일선 위, 120일선 아래, 장기 약세 주의, 20일 신고가 돌파, 120일선 아래(감점)",
+      "뉴스 사건 당사자 연결 확인(이익 효과 미확인)"
+    ],
+    "score_breakdown": {
+      "finance": 61.0,
+      "market": 20.0,
+      "business": 0,
+      "chart": 12.0,
+      "learning": 0.0,
+      "impact": 21
+    },
+    "score_version": "evidence_dedup_v3",
+    "grade_status": "uncalibrated",
+    "start_price": 107000.0,
+    "start_price_date": "2026-12-22",
+    "start_price_source": "YAHOO_REGULAR_CLOSE",
+    "return_basis": "reference_price_only",
+    "reference_price_status": "available",
+    "current_price": 107000.0,
+    "current_return": 0.0,
+    "highest_price": 107000.0,
+    "highest_return": 0.0,
+    "lowest_price": 107000.0,
+    "max_drawdown": 0.0,
+    "result_1d": null,
+    "result_3d": null,
+    "result_5d": null,
+    "result_10d": null,
+    "result_20d": null,
+    "price_history": [
+      {
+        "date": "2026-12-22",
+        "price": 107000.0,
+        "return": 0.0,
+        "price_source": "YAHOO_REGULAR_CLOSE"
+      }
+    ],
+    "last_updated": "2026-12-22",
+    "pre_news_activity": {
+      "status": "ok",
+      "volume_ratio": 0.8589,
+      "estimated_value_ratio": 0.8862,
+      "score_effect": 0,
+      "cutoff_policy": "strict_prior_calendar_day",
+      "value_method": "close_x_volume_estimate",
+      "reference_at": "2026-12-22T18:17:47+09:00",
+      "analysis_as_of": "2026-12-23T12:07:32.186170+09:00",
+      "observed_sessions": 25,
+      "required_sessions": 25,
+      "session_dates": [
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "baseline_sessions": 20,
+      "recent_sessions": 5,
+      "baseline_dates": [
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "recent_dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "baseline_avg_volume": 984505.85,
+      "recent_avg_volume": 845618.8,
+      "baseline_avg_estimated_value": 94105105700.0,
+      "recent_avg_estimated_value": 83398218780.0,
+      "last_session_date": "2026-12-21",
+      "reference_scope": "earliest_available_linked_article",
+      "news_link": "https://www.hankyung.com/article/2026122261431",
+      "news_source": "한국경제_경제",
+      "news_timezone_assumed_kst": false,
+      "data_source": "NAVER_daily_chart",
+      "observation_recorded_at": "2026-12-23T03:07:33.306642+00:00"
+    },
+    "legacy_price_snapshot": {
+      "reason": "observation_dates_and_price_session_unverified",
+      "price_history": [],
+      "current_price": 107000.0,
+      "current_return": 0.0,
+      "last_updated": null,
+      "highest_price": 107000.0,
+      "highest_return": 0.0,
+      "lowest_price": 107000.0,
+      "max_drawdown": 0.0
+    },
+    "current_price_source": "YAHOO_REGULAR_CLOSE",
+    "price_observed_at": "2026-12-23T12:07:33.313770+09:00"
   }
 ]

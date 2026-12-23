@@ -2214,6 +2214,11 @@
           "date": "2026-12-18",
           "close": 11020.0,
           "return_pct": 4.455
+        },
+        "5": {
+          "date": "2026-12-22",
+          "close": 11080.0,
+          "return_pct": 5.0237
         }
       },
       "base_date": "2026-12-15",
@@ -2260,6 +2265,11 @@
           "date": "2026-12-18",
           "close": 5150.0,
           "return_pct": 30.3797
+        },
+        "5": {
+          "date": "2026-12-22",
+          "close": 4755.0,
+          "return_pct": 20.3797
         }
       },
       "base_date": "2026-12-15",
@@ -2584,10 +2594,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-22",
+      "base_close": 7860.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -2604,6 +2617,34 @@
     "decision": "rejected_or_held",
     "stage": "finance",
     "reason": "부채비율 과다 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-22",
+      "base_close": 2735.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-23",
+      "127120",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "제이에스링크",
+    "code": "127120",
+    "decision_at": "2026-12-23T12:07:33.498924+09:00",
+    "recorded_at": "2026-12-23T12:07:33.498924+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
     "evidence": {},
     "provenance": {
       "source": "runtime_analysis"

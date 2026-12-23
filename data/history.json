@@ -1220,5 +1220,503 @@
         "recorded_at": "2026-12-22T12:43:18.056119+09:00",
         "date_timezone": "Asia/Seoul",
         "results": []
+    },
+    {
+        "date": "2026-12-23",
+        "recorded_at": "2026-12-23T12:07:33.307353+09:00",
+        "date_timezone": "Asia/Seoul",
+        "results": [
+            {
+                "theme": {
+                    "name": "기업 직접사건",
+                    "analysis_route": "DIRECT_EVENT",
+                    "candidate_codes": [
+                        "000270"
+                    ],
+                    "articles": [
+                        {
+                            "title": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파…중국車 공세에 맞불",
+                            "summary": "",
+                            "link": "https://www.hankyung.com/article/2026122261431",
+                            "market": "KR",
+                            "source": "한국경제_경제",
+                            "origin_publisher": "",
+                            "published_at": "2026-12-22T18:17:47+09:00",
+                            "event_score_raw": 80,
+                            "event_reasons": [
+                                "사건신분:CONFIRMED",
+                                "사건유형:CAPEX",
+                                "실제 투자·CAPEX·생산능력 변화"
+                            ]
+                        }
+                    ],
+                    "score": 80,
+                    "event_score": 80,
+                    "frequency_score": 0,
+                    "event_keys": [
+                        "기아_CAPEX_6311ed6c6132"
+                    ],
+                    "reason": "기사에 확인된 국내 상장사 직접사건 검증"
+                },
+                "ranked": [
+                    {
+                        "name": "기아",
+                        "code": "000270",
+                        "sector": "자동차용 엔진 및 자동차 제조업",
+                        "theme_score": 0,
+                        "event_score": 80,
+                        "relation_score": 100,
+                        "finance": {
+                            "score": 61,
+                            "memo": "PER 저평가, PBR 저평가, 영업이익률 양호, 부채 안정, Champion 73점",
+                            "per": 6.09,
+                            "pbr": 0.67,
+                            "op_margin": 7.07,
+                            "debt_ratio": 59.94,
+                            "quality": {
+                                "score": 73,
+                                "grade": "B",
+                                "sales_growth": 63.38,
+                                "profit_growth": 79.21,
+                                "roe_avg": 15.22,
+                                "roe_min": 12.35,
+                                "op_margin": 7.95,
+                                "debt_ratio": 61.76,
+                                "memo": "Champion Score 73점",
+                                "records": [
+                                    {
+                                        "year": 2021,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2021,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20220321000650"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2021,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 69862366000000,
+                                        "op": 5065685000000,
+                                        "net_income": 4760311000000,
+                                        "equity": 34912556000000,
+                                        "roe": 13.63,
+                                        "op_margin": 7.25,
+                                        "debt_ratio": 91.48
+                                    },
+                                    {
+                                        "year": 2022,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2022,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20230309000734"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2022,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 86559029000000,
+                                        "op": 7233120000000,
+                                        "net_income": 5408976000000,
+                                        "equity": 39343081000000,
+                                        "roe": 13.75,
+                                        "op_margin": 8.36,
+                                        "debt_ratio": 87.35
+                                    },
+                                    {
+                                        "year": 2023,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2023,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20240312000909"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2023,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 99808420000000,
+                                        "op": 11607873000000,
+                                        "net_income": 8777817000000,
+                                        "equity": 46558235000000,
+                                        "roe": 18.85,
+                                        "op_margin": 11.63,
+                                        "debt_ratio": 73.18
+                                    },
+                                    {
+                                        "year": 2024,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2024,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20250313001390"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2024,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 107448752000000,
+                                        "op": 12667139000000,
+                                        "net_income": 9775005000000,
+                                        "equity": 55840309000000,
+                                        "roe": 17.51,
+                                        "op_margin": 11.79,
+                                        "debt_ratio": 66.11
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2025,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20260312001224"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2025,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 114140919000000,
+                                        "op": 9078148000000,
+                                        "net_income": 7554174000000,
+                                        "equity": 61190464000000,
+                                        "roe": 12.35,
+                                        "op_margin": 7.95,
+                                        "debt_ratio": 61.76
+                                    }
+                                ],
+                                "reason": [
+                                    "5년 매출 성장 우수",
+                                    "5년 영업이익 성장 우수",
+                                    "5년 평균 ROE 양호 15.22%",
+                                    "ROE 안정성 보통",
+                                    "최근 흑자",
+                                    "부채비율 안정"
+                                ]
+                            },
+                            "report": {
+                                "status": "ok",
+                                "year": 2026,
+                                "report_code": "11014",
+                                "fs_div": "CFS",
+                                "basis": "year_to_date",
+                                "receipt_numbers": [
+                                    "20261116001529"
+                                ],
+                                "attempts": [
+                                    {
+                                        "year": 2026,
+                                        "report_code": "11014",
+                                        "fs_div": "CFS",
+                                        "status": "000"
+                                    }
+                                ]
+                            },
+                            "exclude": false,
+                            "exclude_reason": ""
+                        },
+                        "market": {
+                            "score": 20,
+                            "memo": "상승 반응, 거래대금 양호",
+                            "change_rate": 3.68,
+                            "volume": 1154977,
+                            "trading_value": 123582539000,
+                            "trading_date": "20261222",
+                            "trading_value_is_estimate": true,
+                            "close_price": 107000.0,
+                            "price_date": "2026-12-22",
+                            "price_source": "YAHOO_REGULAR_CLOSE"
+                        },
+                        "verify": {
+                            "pass": true,
+                            "score": 0,
+                            "stage": "connection",
+                            "memo": "KRX 등록 업종·기사 직접 사건 당사자 확인(산업 수혜 미확정)",
+                            "matched": [
+                                "자동차용 엔진 및 자동차 제조업"
+                            ],
+                            "source": "KRX_LIST_AND_EVENT_ARTICLE",
+                            "sector": "자동차용 엔진 및 자동차 제조업",
+                            "event_connection": {
+                                "pass": true,
+                                "role": "EVENT_ACTOR",
+                                "evidence": [
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CAPEX",
+                                        "text": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파…중국車 공세에 맞불",
+                                        "source": "한국경제_경제",
+                                        "link": "https://www.hankyung.com/article/2026122261431",
+                                        "published_at": "2026-12-22T18:17:47+09:00",
+                                        "amount_text": []
+                                    },
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CAPEX",
+                                        "text": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파",
+                                        "source": "한국경제_경제",
+                                        "link": "https://www.hankyung.com/article/2026122261431",
+                                        "published_at": "2026-12-22T18:17:47+09:00",
+                                        "amount_text": []
+                                    }
+                                ],
+                                "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                            }
+                        },
+                        "company": {
+                            "score": 0,
+                            "exclude": false,
+                            "memo": "KRX 등록 업종·기사 직접 사건 당사자 확인(산업 수혜 미확정)",
+                            "matched": {
+                                "business": [
+                                    "자동차용 엔진 및 자동차 제조업"
+                                ]
+                            },
+                            "source": "KRX_LIST_AND_EVENT_ARTICLE"
+                        },
+                        "chart": {
+                            "score": 12,
+                            "memo": "20일선 위, 60일선 위, 120일선 아래, 장기 약세 주의, 20일 신고가 돌파, 120일선 아래(감점)",
+                            "details": {
+                                "current": 107000.0,
+                                "price_date": "2026-12-22",
+                                "price_source": "YAHOO_REGULAR_CLOSE",
+                                "ma20": 98370.0,
+                                "ma60": 101570.0,
+                                "ma120": 117638.33,
+                                "high_52w": 212500.0,
+                                "high_52w_start_exclusive": "2025-12-23",
+                                "high_52w_end": "2026-12-22",
+                                "high_52w_invalid_dates": [],
+                                "high_52w_gap": -49.65,
+                                "price_corrections": []
+                            },
+                            "trend_below_ma120": true
+                        },
+                        "learning": {
+                            "score": 0,
+                            "memo": "검증 표본 부족",
+                            "sample_count": 0,
+                            "status": "no_verified_outcomes",
+                            "minimum_samples": 5,
+                            "horizon": 5,
+                            "average_return": null,
+                            "excluded": {},
+                            "source": "completed_trading_checkpoints"
+                        },
+                        "impact": {
+                            "score": 70,
+                            "raw_score": 70,
+                            "event_connection": {
+                                "pass": true,
+                                "role": "EVENT_ACTOR",
+                                "evidence": [
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CAPEX",
+                                        "text": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파…중국車 공세에 맞불",
+                                        "source": "한국경제_경제",
+                                        "link": "https://www.hankyung.com/article/2026122261431",
+                                        "published_at": "2026-12-22T18:17:47+09:00",
+                                        "amount_text": []
+                                    },
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CAPEX",
+                                        "text": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파",
+                                        "source": "한국경제_경제",
+                                        "link": "https://www.hankyung.com/article/2026122261431",
+                                        "published_at": "2026-12-22T18:17:47+09:00",
+                                        "amount_text": []
+                                    }
+                                ],
+                                "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                            },
+                            "memo": "뉴스 사건 당사자 연결 확인(이익 효과 미확인)",
+                            "matched": [],
+                            "strong_matched": [],
+                            "customer_matched": [],
+                            "reasons": [
+                                "기사의 사건 당사자 기업명 확인"
+                            ],
+                            "exclude": false,
+                            "exclude_reason": ""
+                        },
+                        "final_score": 114.0,
+                        "score_version": "evidence_dedup_v3",
+                        "score_breakdown": {
+                            "finance": 61.0,
+                            "market": 20.0,
+                            "business": 0,
+                            "chart": 12.0,
+                            "learning": 0.0,
+                            "impact": 21
+                        },
+                        "score_excluded": {
+                            "article_frequency": 0.0,
+                            "direct_mention": 100.0
+                        },
+                        "score_policy": "impact_included_capped_30pct",
+                        "score_unit": "heuristic_ranking_points_not_probability",
+                        "grade_status": "uncalibrated",
+                        "grade": "🧪 검증중",
+                        "reason": [
+                            "사건 신호 80점",
+                            "사업영역 후보",
+                            "재무 우수",
+                            "시장 반응 확인",
+                            "20일선 위, 60일선 위, 120일선 아래, 장기 약세 주의, 20일 신고가 돌파, 120일선 아래(감점)",
+                            "뉴스 사건 당사자 연결 확인(이익 효과 미확인)"
+                        ],
+                        "event_connection": {
+                            "pass": true,
+                            "role": "EVENT_ACTOR",
+                            "evidence": [
+                                {
+                                    "role": "EVENT_ACTOR",
+                                    "event_type": "CAPEX",
+                                    "text": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파…중국車 공세에 맞불",
+                                    "source": "한국경제_경제",
+                                    "link": "https://www.hankyung.com/article/2026122261431",
+                                    "published_at": "2026-12-22T18:17:47+09:00",
+                                    "amount_text": []
+                                },
+                                {
+                                    "role": "EVENT_ACTOR",
+                                    "event_type": "CAPEX",
+                                    "text": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파",
+                                    "source": "한국경제_경제",
+                                    "link": "https://www.hankyung.com/article/2026122261431",
+                                    "published_at": "2026-12-22T18:17:47+09:00",
+                                    "amount_text": []
+                                }
+                            ],
+                            "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                        },
+                        "pre_news_activity": {
+                            "status": "ok",
+                            "volume_ratio": 0.8589,
+                            "estimated_value_ratio": 0.8862,
+                            "score_effect": 0,
+                            "cutoff_policy": "strict_prior_calendar_day",
+                            "value_method": "close_x_volume_estimate",
+                            "reference_at": "2026-12-22T18:17:47+09:00",
+                            "analysis_as_of": "2026-12-23T12:07:32.186170+09:00",
+                            "observed_sessions": 25,
+                            "required_sessions": 25,
+                            "session_dates": [
+                                "2026-11-17",
+                                "2026-11-18",
+                                "2026-11-19",
+                                "2026-11-20",
+                                "2026-11-23",
+                                "2026-11-24",
+                                "2026-11-25",
+                                "2026-11-26",
+                                "2026-11-27",
+                                "2026-11-30",
+                                "2026-12-01",
+                                "2026-12-02",
+                                "2026-12-03",
+                                "2026-12-04",
+                                "2026-12-07",
+                                "2026-12-08",
+                                "2026-12-09",
+                                "2026-12-10",
+                                "2026-12-11",
+                                "2026-12-14",
+                                "2026-12-15",
+                                "2026-12-16",
+                                "2026-12-17",
+                                "2026-12-18",
+                                "2026-12-21"
+                            ],
+                            "baseline_sessions": 20,
+                            "recent_sessions": 5,
+                            "baseline_dates": [
+                                "2026-11-17",
+                                "2026-11-18",
+                                "2026-11-19",
+                                "2026-11-20",
+                                "2026-11-23",
+                                "2026-11-24",
+                                "2026-11-25",
+                                "2026-11-26",
+                                "2026-11-27",
+                                "2026-11-30",
+                                "2026-12-01",
+                                "2026-12-02",
+                                "2026-12-03",
+                                "2026-12-04",
+                                "2026-12-07",
+                                "2026-12-08",
+                                "2026-12-09",
+                                "2026-12-10",
+                                "2026-12-11",
+                                "2026-12-14"
+                            ],
+                            "recent_dates": [
+                                "2026-12-15",
+                                "2026-12-16",
+                                "2026-12-17",
+                                "2026-12-18",
+                                "2026-12-21"
+                            ],
+                            "baseline_avg_volume": 984505.85,
+                            "recent_avg_volume": 845618.8,
+                            "baseline_avg_estimated_value": 94105105700.0,
+                            "recent_avg_estimated_value": 83398218780.0,
+                            "last_session_date": "2026-12-21",
+                            "reference_scope": "earliest_available_linked_article",
+                            "news_link": "https://www.hankyung.com/article/2026122261431",
+                            "news_source": "한국경제_경제",
+                            "news_timezone_assumed_kst": false,
+                            "data_source": "NAVER_daily_chart",
+                            "observation_recorded_at": "2026-12-23T03:07:33.306642+00:00"
+                        }
+                    }
+                ]
+            }
+        ]
     }
 ]
