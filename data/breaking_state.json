@@ -2085,11 +2085,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "d74632968fb154150c8f67b92296861e9739df1e8c3ee127989e669b9f91c7c1",
-      "1a69eaf32ca657526eaf39d1f15528bbc67812d56ff4de11911d83333f3adbcd",
-      "be955938c90675b9dc665bfa67dd92bb13f64da632974204064214b907181590",
-      "099cf8c5f388a9cb9c7948d94dba8856b75adf5c9da40f84261f5ce4b91afbb4",
-      "50f4c94321e71b87957322abf88abf46091fa479b164f44eaa357734371b6cb5",
       "ca9da6c906003e7f7b367d432d72b3e64c53e14457591f28cbaa4849a70e4c69",
       "149f00994092b66afe1ddd1d8df7e876e7a546cad8bbab2e9dc290711bd3292d",
       "7db84d9c122433f6051304afb17c5102bc7bef2c7788041be2457fdb6f5b0508",
@@ -5911,8 +5906,8 @@
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 2,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 2,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 2,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 1,
-      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 1,
+      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 2,
+      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 2,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 1,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 1,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 1,
