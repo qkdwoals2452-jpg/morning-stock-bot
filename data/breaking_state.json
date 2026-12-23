@@ -1575,7 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "7c24c4736ba98a55fff238ac8f4a4548253534ebe1449053825616ca439b0a0c",
       "6a287c02932d0fb8ecd2c73ce6ce5ba74fc27522f1c516b6fba4225f6bdaabb5",
       "0aea7214395175f23c076f2a87427cb6f810c6c5927197b60cb55e27e74854d8",
       "cfd6a045143ccbdeda5441354eb3050ceb4fa669a171d67abc8f1b2745f22a49",
@@ -2354,16 +2353,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "69cc84516504f30cd827c1db23ad358b5d0d016e077ea39e2486b6ac1fda7990",
-        "posted_at": "2026-12-22T14:25:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "bcf46f1df126e5ef277b98fb19c8bb54ce57142082d0dc053ee0c7f24c190140",
-        "posted_at": "2026-12-22T14:29:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "6bfc6f1062c6e34d1000de11b88006990296ad0e3852db6d2af0d366914b8620",
         "posted_at": "2026-12-22T14:32:00+09:00",
@@ -4275,15 +4264,15 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 380,
+      "pending_unverified": 378,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 22,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 21,
-      "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 21,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 22,
+      "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 22,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 21,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 21,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 21,
