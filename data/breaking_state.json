@@ -1835,14 +1835,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "c837888a327d6c938a367aea75e54fefa4640272c0590efc90aee04d4f74bb9b",
-      "e57199f367934fc6a255ca8dfc86a5cd6a1c7bf58f9bb07d4115d642a395f133",
-      "5f84a93022f5cdc57a9493887c5d6fa5d11da076eff20ce3d86a940fb0ec763d",
-      "46b1b803e5f1fd54197651ab404dd26792527f63c4fe4e21bd46836196f82342",
-      "e4bd8312ad7b37b05384f7ee510a13b5a425953d3ceb5e80e09a87c0bf0277af",
-      "48b9a77cc74e78fbac086230a387a4db138c1ae73ec9d5406653eec85d08fd31",
-      "ebdbed78447e734250763c32949882095ae88791a65a41b01f2eccc55ac9e8fa",
-      "f6b329146a7922ecfdd52f8ad1d770caf672c5c8a6a5418250ca6ae45a2c0783",
       "6e4c9ffa5326a3ff499c6879655f07182fb77bb9e871661b736362352971afa3",
       "3d685ee15125dca3f96841ddcb992c64ee6ebd7e5bb77c1666538da34071dea7",
       "998600f3a84b239b36c5d0192c6593ff1ca40b3780b4dde3b34fa5223faca940",
@@ -2747,31 +2739,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "0df98e2ab7ea7a5e9fc9bb1a65a484fa712c7c60405946ed8c201054ef160b8d",
-        "posted_at": "2026-12-22T09:11:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "693473bf6c5f0b81a8c65d5f0fab66eb1e259b8148f00203ead61a4150436c41",
-        "posted_at": "2026-12-22T09:12:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "72ed0ecbffd3b986fcd88d12e006b764c4a8740f4d000b21278eedb495500e36",
-        "posted_at": "2026-12-22T09:13:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "603a9fd269862681290eeb74197d6c11035adfe751f9524f06f8ce8908a31eaf",
-        "posted_at": "2026-12-22T09:13:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "5919e265290568ffa368b10ac9e665db54bf5f8e256971df6e7136f2cb148be2",
-        "posted_at": "2026-12-22T09:13:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "26b2c727614d2c570001520c8b5c20042715f11b60bcff3fdcbedc4138c9527d",
         "posted_at": "2026-12-22T09:14:00+09:00",
@@ -5039,7 +5006,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 453,
+      "pending_unverified": 448,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5056,8 +5023,8 @@
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 10,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 10,
       "https://www.anthropic.com/research/ai-changing-ai-research": 10,
-      "https://www.anthropic.com/research/aligning-claude": 9,
-      "https://www.anthropic.com/news/piloting-a-speed-limit": 9
+      "https://www.anthropic.com/research/aligning-claude": 10,
+      "https://www.anthropic.com/news/piloting-a-speed-limit": 10
     }
   }
 }
