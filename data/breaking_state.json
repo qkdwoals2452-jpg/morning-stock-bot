@@ -2085,13 +2085,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "8fb82c629dfa3ad82c7ec16dca503f2d0dd00ed73ff6cdcfdba4ebfe7aa942d9",
-      "bef8ca917393c4a2e1b1b4682200b70fa0b9d8cd69fe1e91fef8b58cc48fef63",
-      "e3b8736b4855a6eb3b27e05be0926ff637aacc61d83f110f23dd5f2921ea0cd8",
-      "e0c677c29b13f3ecf71d81ca7ee5854033f14f95195da3ffbb3c88e95c36452e",
-      "495dbc7087ab6442c2342782acec43ff272afb6a1a25d8ac4c0e8227275196f5",
-      "a4a689f695620c4e39fbc08759838cfbf5993923aa0668ab1e861ab2371d223a",
-      "5006a1789c2896383ea5ad2cec0d1e172e6a54f5d13f0296b6b2257b6abfee9d",
       "f3dccd30416016d88dbd082f1411706bb4dfc45b27cf97413e15fb65b614b9ff",
       "928c70c00ac87e61be272f8da11274dd0af729070a9540b169f2202c1cbaff6b",
       "a1ff203b1dc24e87a63a24952698cff080579d424b0daa4c7e364a7d1ed4242f",
@@ -5933,7 +5926,7 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 1,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 2,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 1,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 1,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 1,
@@ -5955,7 +5948,7 @@
       "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 1,
       "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 1,
       "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 1,
-      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 0
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 1
     }
   }
 }
