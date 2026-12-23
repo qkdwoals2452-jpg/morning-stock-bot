@@ -1835,9 +1835,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "6e4c9ffa5326a3ff499c6879655f07182fb77bb9e871661b736362352971afa3",
-      "3d685ee15125dca3f96841ddcb992c64ee6ebd7e5bb77c1666538da34071dea7",
-      "998600f3a84b239b36c5d0192c6593ff1ca40b3780b4dde3b34fa5223faca940",
       "1b008a4572a661686c9f00f1003a186ea76d3acf78a6dc03897aa9a13234b370",
       "33846fb79707a4d39a8f4ee48f5851dbea14e0a05ade11505ddf3a1c5cf4c63d",
       "3e43675dc3e68456023120cef08c9b83c77519de6ba7c5bd14fb211f7cd584b1",
@@ -2739,36 +2736,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "26b2c727614d2c570001520c8b5c20042715f11b60bcff3fdcbedc4138c9527d",
-        "posted_at": "2026-12-22T09:14:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "f041d545df1ab0b75733ad77e7185c69966f36bf1cca3ff3664b3ec863027dcd",
-        "posted_at": "2026-12-22T09:14:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "9e608c33fb7cb9bc31a4e346ca3a41b78edde8487c971f603f6be9b89d80f921",
-        "posted_at": "2026-12-22T09:17:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "bf9b5e152d9d693bbdd92a322832984082ad1c6a2475d2f4579d17415fd1bea2",
-        "posted_at": "2026-12-22T09:17:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e25bef49ab76a28fc1b789166819b76d0f473b8fe7a86981f1c9dc9fdd49676f",
-        "posted_at": "2026-12-22T09:18:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "67dc1a7d3df82a79f3b7eb97f5863e7fb4f2824eb3057d222bca6d0fb977ad41",
-        "posted_at": "2026-12-22T09:18:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "8b2843bbc56e3e8974c3d163a7a12985ea7ca6045c08031d1dc1ff7563292577",
         "posted_at": "2026-12-22T09:21:00+09:00",
@@ -5006,14 +4973,14 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 448,
+      "pending_unverified": 442,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 10,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 10,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 11,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 11,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 10,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 10,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 10,
