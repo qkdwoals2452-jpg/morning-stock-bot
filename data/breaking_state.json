@@ -1835,9 +1835,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "09fe3dddc4e867a785727e431570133dd6c6875821883e991960b565b93850a8",
-      "a10b5b1031bbff73d57f7de0d5e09bbfaf0ce1db128c1b6fb2077ff9cef4bb22",
-      "45ce56b3d05e7fd7108451403671e5e6ec366419516e9d7f41bdf1554a5147ca",
       "3cda4d0019fd103d458139e977cd5d25f6f68219aff2e37ae07e84b035926bb4",
       "c0ee1f931ffa60df57ef5a9fb56d8befa6e63859164637e208a037cbb1b5d23a",
       "24193ac99e3ed3fca4d2d9240292e30e3803ddd6cb04f4ae5d14a5654066c337",
@@ -2853,11 +2850,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "e138cdf8e24363c416862f28e216daf5bcfa55d2049c2a081c4598341cf8f20b",
-        "posted_at": "2026-12-22T04:00:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "b2320fd7ebbd1a4a2c7e6c02b53a0b327c0f053528b44de21fd5085b1ed82c7a",
         "posted_at": "2026-12-22T04:33:00+09:00",
@@ -5545,7 +5537,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 530,
+      "pending_unverified": 529,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5560,8 +5552,8 @@
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 4,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 4,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 4,
-      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 3,
-      "https://www.anthropic.com/research/ai-changing-ai-research": 3,
+      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 4,
+      "https://www.anthropic.com/research/ai-changing-ai-research": 4,
       "https://www.anthropic.com/research/aligning-claude": 3,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 3,
       "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 3,
