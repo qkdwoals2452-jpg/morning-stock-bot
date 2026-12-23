@@ -2085,9 +2085,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "81a6c710fef1a8bd329a1a234a4371ef0d378efda6dbacc720f5c8ca0de8dc9c",
-      "56fc8781f38e1174074d39b996215c608cc52885fd836776999f46e68e12b8b5",
-      "2e28e05cfa4b1fc59c72e394c1cece319bf046172b234eb2f9cfc9609ea9b73f",
       "498b5fa986bf40cb0ad104a26807d8aa4453369e983c7f0df7f8f7247e3f06df",
       "e9b573774b4f36efc5e7d227d1c4c0c4c774638b87994895ea73be149f3ede12",
       "607976f6302fdd231a0f11c0126376907118dcdab209666905006f001e5323fa",
@@ -3193,18 +3190,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "1f38d8e93206679ee82e890764f3c3828ed073f4820e25444096ec56e2787bcd",
-        "posted_at": "2026-12-22T01:08:00+09:00",
-        "urls": [
-          "https://www.reuters.com/business/retail-consumer/once-shunned-chinese-brands-become-prized-tenants-shanghais-luxury-malls-2026-12-19/"
-        ]
-      },
-      {
-        "message_id": "c179d8a6bc88a14f3e6795240a1f8a8d4349c7af1bba2b8840ba3002067a7851",
-        "posted_at": "2026-12-22T01:10:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "cc5100e01a8c4b2d0790e1a529f593ef7837c0c5aeafca3556de5ae574e8e516",
         "posted_at": "2026-12-22T01:12:00+09:00",
@@ -5977,7 +5962,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 548,
+      "pending_unverified": 546,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
@@ -5993,8 +5978,8 @@
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 1,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 1,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 1,
-      "https://www.anthropic.com/research/ai-changing-ai-research": 0,
-      "https://www.anthropic.com/research/aligning-claude": 0,
+      "https://www.anthropic.com/research/ai-changing-ai-research": 1,
+      "https://www.anthropic.com/research/aligning-claude": 1,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 0,
       "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 0,
       "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 0,
@@ -6005,8 +5990,7 @@
       "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 0,
       "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 0,
       "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 0,
-      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 0,
-      "https://www.reuters.com/business/retail-consumer/once-shunned-chinese-brands-become-prized-tenants-shanghais-luxury-malls-2026-12-19/": 0
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 0
     }
   }
 }
