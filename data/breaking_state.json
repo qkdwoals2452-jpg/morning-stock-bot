@@ -1915,10 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "748b48513256189b302761854cd53a6431d29673be5801567d3f0a8c6d26bdd5",
-      "06b04f00dde760dd3ebc44b83a0f2cc64fa735393297f134a35b7a4b1d61d245",
-      "27e0a2760bfd3d8f0119d3fe51d3009c25f38235ea18ee72b6cd62af5c7b1299",
-      "cdfa37bc683fa87963a5af809e1b265ad57ed7dbd96c17359ca321520eeecaad",
       "15f7ecb519294177c1b1edd208d3c74ea3a3b1ce8f93827b65a93043428a52e3",
       "38f8bed41923b68a7238594dbd312b13763c6ca72cb99894ced2cc83e003ad05",
       "7c6bec55e6dc0b65874f87726dbbdd8de449826ebe257224d595a226f87ad914",
@@ -2903,21 +2899,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "fd4579041afd6626e41502fc7de52deaa316eda0c4b1e517cf7d3e5f935bf4b1",
-        "posted_at": "2026-12-22T05:17:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "2988325034b12bf0f50201535eda5b57f812723385cac26431f4e850054375ea",
-        "posted_at": "2026-12-22T05:17:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "b7f7bd5680e588395151334576a2042137cf57f38f8a692bdd2865cda2bbc3ad",
-        "posted_at": "2026-12-22T05:21:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "fd2d4ea39973757131206dc6a41b24cef58653de038a2637e6e1218e54b2d2f4",
         "posted_at": "2026-12-22T05:37:00+09:00",
@@ -5568,7 +5549,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 525,
+      "pending_unverified": 522,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5592,8 +5573,8 @@
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 5,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 5,
       "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 5,
-      "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 4,
-      "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 4,
+      "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 5,
+      "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 5,
       "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 4,
       "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 4,
       "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 4
