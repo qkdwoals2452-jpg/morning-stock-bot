@@ -2874,11 +2874,6 @@
     ],
     "pending": [
       {
-        "message_id": "6efc77732ce6d716b2d615ecf11b02f1594b21c9eab54fec3215d0bac942442c",
-        "posted_at": "2026-12-22T07:16:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "1ac5d20cb0073a49d9be8095049e2a2a462b28c03ccef576fe588499ac3afb3d",
         "posted_at": "2026-12-22T07:22:00+09:00",
         "urls": []
@@ -5411,7 +5406,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 500,
+      "pending_unverified": 499,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5437,8 +5432,8 @@
       "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 7,
       "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 7,
       "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 7,
-      "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 6,
-      "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 6
+      "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 7,
+      "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 7
     }
   }
 }
