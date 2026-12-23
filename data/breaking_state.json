@@ -1915,7 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "7aa9a3ce1fd96a21f6f8dc8140cff24b7f5f846c7562258a244e8036b0e4e14a",
       "ef288e74ef1a7835c548020af2c730993ce820b604c6824b7a082c3706b9b00b",
       "b84bb652b590eac08c944a929f0c1d57f12d81ce756f12092fe88ebff9c6f3e0",
       "4facd34922536a5a4b645eba4a1d601738b9373807dbdf52dc3c9e067019e5fc",
@@ -2849,45 +2848,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "a4e1eef83ee9e302ffa7d113bd771255187d894a654862e922438a797585f608",
-        "posted_at": "2026-12-22T08:09:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "041918380e63be1660bbf98044eaebcc1eff873d667bcc6d6ee65a315f387bb5",
-        "posted_at": "2026-12-22T08:09:00+09:00",
-        "urls": [
-          "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
-          "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/",
-          "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/",
-          "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
-          "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/",
-          "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/",
-          "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/",
-          "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/"
-        ]
-      },
-      {
-        "message_id": "e547b4314ee452146bf902add1541476e52eabecbc9290a8e63dbf821dc5bddc",
-        "posted_at": "2026-12-22T08:10:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "3563b0ddbe4eecd45bac4b9a8a5cc905c92ed076569c0bce9557c35de9a976c0",
-        "posted_at": "2026-12-22T08:13:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "5cafcbaea655a4a981519e9fc0dcf9b79697b95acd408d353bb2ddb5ca921798",
-        "posted_at": "2026-12-22T08:13:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "5b9a0b0ac357182bbc33091ce9250ecaa143bfd0843c20d21b0646990b8a2712",
-        "posted_at": "2026-12-22T08:13:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "90e740854d4db7b0924e5c6cb6ac77592bd3c10bf9f8f3bddb38798e82410c9b",
         "posted_at": "2026-12-22T08:15:00+09:00",
@@ -5312,14 +5272,14 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 485,
+      "pending_unverified": 479,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 8,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 8,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 9,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 9,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 8,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 8,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 8,
@@ -5331,15 +5291,7 @@
       "https://www.anthropic.com/research/ai-changing-ai-research": 8,
       "https://www.anthropic.com/research/aligning-claude": 8,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 8,
-      "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 8,
-      "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 8,
-      "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 8,
-      "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 8,
-      "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 8,
-      "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 8,
-      "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 8,
-      "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 7,
-      "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 7
+      "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 8
     }
   }
 }
