@@ -1915,17 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "db586009f8d0d90d0859abaa1f91477a3d805fd4f04b688cb7ab257c676dc945",
-      "41f37a7eed617026427e45c38085682973b7a2eea8e460076eca74edf22d48a1",
-      "e8d9ce3711b1309c8e0b7a5fa40c50f24f204189770919f9331452359b4e3376",
-      "767ea84acbb19fb1dbed9b59622a2c651dfe7038074c5be6bc448f3e5fe70a7f",
-      "f880457629fa8080421deae9185015c96bb11e5923f724f3d9d4b3551c004f62",
-      "9e14a979757393e933766a77e4d47ef0475b3700d2421bd2910baa71269c8c3e",
-      "f0cdb229950a46d4ff8fcc334c20b4ed415fb7b854d365082f2dd85a8ef80c9e",
-      "9519ac70ae9e1136e8e8ddcf0d6cd3f146c59dbe6c51a6311c72673ca57bd02f",
-      "e3453fd668e7ec010c1e2e920f0eec2652925553abfa351e682fc5951e843c6a",
-      "8295d583a5622cf6702fe30bf564dd04f19777f32da870dd98da743eafa62a3d",
-      "9cfae6a02a841b501bfa42fa8e55954f396965a6790d28fdf90648d5d56c1f52",
       "7aa9a3ce1fd96a21f6f8dc8140cff24b7f5f846c7562258a244e8036b0e4e14a",
       "ef288e74ef1a7835c548020af2c730993ce820b604c6824b7a082c3706b9b00b",
       "b84bb652b590eac08c944a929f0c1d57f12d81ce756f12092fe88ebff9c6f3e0",
@@ -2860,11 +2849,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "35c74c8c3e905b647795723bf31b2452187e2c5c2a9d95d4e0a104e0a46712df",
-        "posted_at": "2026-12-22T08:08:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "a4e1eef83ee9e302ffa7d113bd771255187d894a654862e922438a797585f608",
         "posted_at": "2026-12-22T08:09:00+09:00",
@@ -5328,7 +5312,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 486,
+      "pending_unverified": 485,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5352,8 +5336,8 @@
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 8,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 8,
       "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 8,
-      "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 7,
-      "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 7,
+      "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 8,
+      "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 8,
       "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 7,
       "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 7
     }
