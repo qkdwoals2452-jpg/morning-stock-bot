@@ -2085,7 +2085,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "94880b56d3155568c6486ec0e3b3467c80135af6ad9de6a3fd5f90d1b9f27d3c",
       "ae0572fb0381c25fb449c1f6649f231aed93f78d7da167d2a67f711a91d3d220",
       "e6bb6f8a9d25dfa508664a3212c8b1f4108b0a73aa02dc85e6f2f2fd8210f3fd",
       "b413556d949f39d21e8614536ef6daf50e78919c2ad42b8364dcb35b33aeb558",
@@ -5945,7 +5944,7 @@
       "pending_unverified": 543,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
-      "file_stale": false
+      "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 1,
@@ -5964,8 +5963,8 @@
       "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 1,
       "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 1,
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 1,
-      "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 0,
-      "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 0,
+      "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/": 1,
+      "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 1,
       "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 0,
       "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 0,
       "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 0,
