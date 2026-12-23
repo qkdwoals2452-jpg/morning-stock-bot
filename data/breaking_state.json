@@ -2085,9 +2085,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "e6bb6f8a9d25dfa508664a3212c8b1f4108b0a73aa02dc85e6f2f2fd8210f3fd",
-      "b413556d949f39d21e8614536ef6daf50e78919c2ad42b8364dcb35b33aeb558",
-      "da2134fca3a3c6e79847b02711fa7e1b2796e28dd0d1db46d77e3ffd1460d679",
       "8fb82c629dfa3ad82c7ec16dca503f2d0dd00ed73ff6cdcfdba4ebfe7aa942d9",
       "bef8ca917393c4a2e1b1b4682200b70fa0b9d8cd69fe1e91fef8b58cc48fef63",
       "e3b8736b4855a6eb3b27e05be0926ff637aacc61d83f110f23dd5f2921ea0cd8",
@@ -3183,11 +3180,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "c868d1396078ed67b1942ceff3c31139a3b99609e919d456ed834f3018025e1a",
-        "posted_at": "2026-12-22T01:35:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "4370b6336579df13dfb95039e92e882763afddc5d22dc4d01dd7f34acaf6aba1",
         "posted_at": "2026-12-22T01:45:00+09:00",
@@ -5935,7 +5927,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 542,
+      "pending_unverified": 541,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5961,8 +5953,8 @@
       "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/": 1,
       "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/": 1,
       "https://www.reuters.com/business/autos-transportation/boeing-sees-ge-engine-issue-fix-key-777x-certification-2026-12-21/": 1,
-      "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 0,
-      "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 0,
+      "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/": 1,
+      "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/": 1,
       "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 0
     }
   }
