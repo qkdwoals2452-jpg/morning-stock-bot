@@ -1575,8 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "c1aafecf9c28b6c9f1d5570702c9c3df0a430953a07052e39ae34044a958cbfa",
-      "e4042fd094ea4ed34af7b9688af68d8d6241ec7358c989f5f76065d2b9fed8e9",
       "e0d50d52f33deddd04d594c49645e9ad03e6e5906a8bf4e63e6a51182f6da055",
       "b10f3880bc5c088d310e0378c78e1e81b84d42bfb905491f37811b9c7d0f255b",
       "b6f8d7e9fd1551a058b5b1e40951e4302397826df47c5d2b785031ad50e5536f",
@@ -2329,16 +2327,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "a5f1d2bf0eb198488287fccdac4b0dd8c0169ba3491637e5924462155c7be63b",
-        "posted_at": "2026-12-22T18:01:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "c803d121aa2021fe59bb5b07ad4f64982149a7f1ac0eff6da69b814db3310028",
-        "posted_at": "2026-12-22T18:04:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "3eb215c448d65a3dc709655026fb417201b3a02af81ca2980ae31e0810364144",
         "posted_at": "2026-12-22T18:09:00+09:00",
@@ -3870,13 +3858,13 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 304,
+      "pending_unverified": 302,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 30,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 31,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 30,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 30,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 30,
@@ -3885,7 +3873,7 @@
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 30,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 30,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 30,
-      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 29
+      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 30
     }
   }
 }
