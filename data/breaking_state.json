@@ -1835,9 +1835,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "4249fcb55a257872ec36fdf3f3c3268f1ef70426ac87fd0310e33eb711d8b0ec",
-      "469c721a49f87d59754aa89b7395322e5fbc2057082f3a8579add597cce0f28e",
-      "1946b309a52e12c9f30475737a1fdac35c209715cc0fef45dcdc3840d3e01fd6",
       "be993caccba36ffc83c7f46e86c4431d35a098c6b3140218255cedd66271ca28",
       "c9544a625d8c8e29e0364c27a7c675da638f9c437260a498bc116d8f8d66fa77",
       "77f693a069991424cf7feedcba26e2d8222af24273a1c8440c8b59effc0b36fe",
@@ -4943,8 +4940,8 @@
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 11,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 11,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 11,
-      "https://www.anthropic.com/research/ai-changing-ai-research": 10,
-      "https://www.anthropic.com/research/aligning-claude": 10,
+      "https://www.anthropic.com/research/ai-changing-ai-research": 11,
+      "https://www.anthropic.com/research/aligning-claude": 11,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 10
     }
   }
