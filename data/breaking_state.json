@@ -1575,11 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "33bd4fb34374c831c4a759c8efdf4597ad967ee1d20cb4f9f37bb5bf84f80f32",
-      "e67c30db48004a52ddfef730b040ad051e9dcaa295c937d5632bbbfa478db19d",
-      "925653b34b622811fe93f052e6b676e4ab9b193c1453f858bd19e00f63fab164",
-      "d89ef24f89f440fee4a2d32f982439a60b2cdd56c718c11cd3d7a06438bd54e9",
-      "9a8ecbc043d9b8e7853b289b7bed6cc0352a1305511b47b2739d1a2c290f8e67",
       "c2c2ca5a703cf8fa441840bac96df8513f398e65c8e098ff6884e2584cc380ea",
       "2849d8a80c79113c846f4c1add16ad0a584459041864b97d91d8aab0502241b8",
       "5fc103a465d136d038c40bad782587b3e7cb4906c3aa980260a8bbc4b611f89c",
@@ -2261,16 +2256,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "e906c3885afe79402602fb4596ff1f221bfee0a1a266da324ae5a887a30bd20a",
-        "posted_at": "2026-12-22T20:32:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "348cd143697c20633a53dcac23585e0eb4f32911fb61b5eaad733c2dbfad77d1",
-        "posted_at": "2026-12-22T20:34:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "17f65f49444be3d3ac111e0ef3f2b1fa8734e938acd967f4eb478f7fcdc5fbcf",
         "posted_at": "2026-12-22T20:36:00+09:00",
@@ -3675,7 +3660,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 279,
+      "pending_unverified": 277,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3686,8 +3671,8 @@
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 37,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 37,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 37,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 36,
-      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 36,
+      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 37,
+      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 37,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 36,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 36
     }
