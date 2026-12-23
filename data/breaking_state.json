@@ -2289,21 +2289,6 @@
     ],
     "pending": [
       {
-        "message_id": "7ec08c602e406c351cc9198e2ea5cd2161baf4d9611cdf99671231972aa2785c",
-        "posted_at": "2026-12-22T19:46:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e041ea989b54bbce6ea084e661b0476f27e4937a43672ef133124b90ee4bfd4d",
-        "posted_at": "2026-12-22T19:47:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "bf1c7c5f838de45f658893b1c93d38f266dc0c605f5eae3559fdbfbde351b6ee",
-        "posted_at": "2026-12-22T19:47:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "97a28181e293ba09818c50c58996b770d268de965ddbf721c0959427da980d0c",
         "posted_at": "2026-12-22T19:53:00+09:00",
         "urls": []
@@ -3747,7 +3732,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 288,
+      "pending_unverified": 285,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3758,8 +3743,8 @@
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 35,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 35,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 35,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 34,
-      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 34,
+      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 35,
+      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 35,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 34,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 34
     }
