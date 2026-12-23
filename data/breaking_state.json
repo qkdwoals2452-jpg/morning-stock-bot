@@ -1915,7 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "4de2e303ffca7822c6f3826bd31b0467d3bd61992ab3ee27a1a0df3a771ae3c1",
       "85038a7b6dc6dc7f2343e27a7922ccd2ac638d0f8b3687224f5c8e10ce602042",
       "7f2cc5b064eb7358db6c6e15f21173373e70d12417ccefbcd9b5f9a6e71632bc",
       "e653991a4224dd5e58dcd8b0fdf1ae112772c7646112359e75c27b461a2ee33d",
@@ -2889,11 +2888,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "7d45ce4c4a8ba3db33d497e08499b974766f6ac74e581969a647980cf3ab63e0",
-        "posted_at": "2026-12-22T05:56:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "c1aafecf9c28b6c9f1d5570702c9c3df0a430953a07052e39ae34044a958cbfa",
         "posted_at": "2026-12-22T06:01:00+09:00",
@@ -5534,7 +5528,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 521,
+      "pending_unverified": 520,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5551,8 +5545,8 @@
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 6,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 6,
       "https://www.anthropic.com/research/ai-changing-ai-research": 6,
-      "https://www.anthropic.com/research/aligning-claude": 5,
-      "https://www.anthropic.com/news/piloting-a-speed-limit": 5,
+      "https://www.anthropic.com/research/aligning-claude": 6,
+      "https://www.anthropic.com/news/piloting-a-speed-limit": 6,
       "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 5,
       "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 5,
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 5,
