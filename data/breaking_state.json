@@ -1575,10 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "c2c2ca5a703cf8fa441840bac96df8513f398e65c8e098ff6884e2584cc380ea",
-      "2849d8a80c79113c846f4c1add16ad0a584459041864b97d91d8aab0502241b8",
-      "5fc103a465d136d038c40bad782587b3e7cb4906c3aa980260a8bbc4b611f89c",
-      "2fbe346ca66846f993cec3eb0f44de76cfac3023fb06502f042ded9eab608668",
       "facae69e6365503f6e6cec86903b98eeee3e80bdc2efbcb481e9feb5ebd42dc6",
       "c99415997f004157411e7579e59a675cbfab89dab2a0b100273ae3dc6f144f69",
       "8c227d2449ce2e593d0f62b7fd42cc3c1048c3fd003082e0917f514214c2c265",
@@ -2256,21 +2252,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "17f65f49444be3d3ac111e0ef3f2b1fa8734e938acd967f4eb478f7fcdc5fbcf",
-        "posted_at": "2026-12-22T20:36:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "c05ea6c1397e606ce92bd8b75803dd5adfc36b1ff9cbfaa51154c92a254742a5",
-        "posted_at": "2026-12-22T20:37:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "3201f7f8cf24bc12b4a95696cc3b19b41c79db3dabc09ccad86ecf19bf5066eb",
-        "posted_at": "2026-12-22T20:40:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "334f3005e8eadb07663a5a98faa595d278be773d3667ea09551341ed09a7bee0",
         "posted_at": "2026-12-22T20:42:00+09:00",
@@ -3660,7 +3641,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 277,
+      "pending_unverified": 274,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3673,8 +3654,8 @@
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 37,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 37,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 37,
-      "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 36,
-      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 36
+      "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 37,
+      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 37
     }
   }
 }
