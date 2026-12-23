@@ -1575,8 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "1bc8ad546416f91c312717b74c4d51c0b41a7fcbd3b60f8c97be3021e705e3af",
-      "360151d857c570afaa5a30dfddd5a3329e0d75113d9f63a885709f754aa9ea96",
       "9fa8185da69d82743be0ff0cf6f05ccbd747694fcd8b12fe8da009a1353a07d9",
       "d46e9d3cbb1841d05ea56c5c6206328e5c8fdec1beef4bf560ee408b24f6a550",
       "b3e6ab66619ef67e6440587ec9b78edc97b325ce111f0f1505ce100ebf660d0a",
@@ -3791,8 +3789,8 @@
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 33,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 33,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 33,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 32,
-      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 32,
+      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 33,
+      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 33,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 32,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 32
     }
