@@ -1915,17 +1915,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "298154fc4b113721d8c061fec0a3084eea18f59e62f62631b94fde0d892d6785",
-      "e4a5f61eb05b87c6546effd861ae967d898619cd2a2d4871d2b158fa7be2acc6",
-      "8af63eb60c4651b8f1dadbc7848e94edccb1a2575e38490274757d24951da840",
-      "64c31a083cf469f102deb38dd9036f447f870e0b23aafe3a4be583c5bc42967a",
-      "f3464c5930068928138b6ce4f53876c0f4552c29c56e965a1ae3a66cd2dc2935",
-      "f09d35b9094768083e0acddc46b032130b4acda916268ac156cd90c44a4752f8",
-      "dcdd7d6ce83d08bdc07b7d5d7fdbe6086e99f4c9b5f51e5a4c77d8de16d2849b",
-      "53fc8618e996a8493b734808eeb65c0ac20a29e5abebbbaaa90a5bafb54911cd",
-      "646a01ae40303f52c80b3eb856b0beee421376455df76eb18777ac330f19b3da",
-      "15b4ce7e42db0a7bbde0c6fbfde2e9ce615a18fa20d71b6cc6b89eab2db7c380",
-      "846d29b67da4c575d09e47296bddf49c0e7000441c5ff6be9e0f9914ba15a4ed",
       "6f995d070b5a70ef2ef519dc7deefa1b338075f2feb72542793f3b75a9dfc32c",
       "1138d7f76f7cf21b67ba2a191f25e5b2ac36964ebd9725d72354acbf82d7b377",
       "84c4e9eed3235a71409f579d3626af448b9536d4c6e5b6f13828fb3f34f53808",
@@ -2844,11 +2833,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "1bb6b99e5bcb389b8f7873f5d871245d65e3c46e619d86339410d06037f59e55",
-        "posted_at": "2026-12-22T08:51:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "4b9044b5061f9c64c39fac6f135c2031a9c7483828ea2b2bc7f485edde676721",
         "posted_at": "2026-12-22T08:54:00+09:00",
@@ -5166,7 +5150,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 459,
+      "pending_unverified": 458,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5175,8 +5159,8 @@
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 10,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 10,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 10,
-      "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 9,
-      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 9,
+      "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 10,
+      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 10,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 9,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 9,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 9,
