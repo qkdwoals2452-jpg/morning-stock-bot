@@ -2085,8 +2085,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "149f00994092b66afe1ddd1d8df7e876e7a546cad8bbab2e9dc290711bd3292d",
-      "7db84d9c122433f6051304afb17c5102bc7bef2c7788041be2457fdb6f5b0508",
       "580b9fc05a0ae02001d6f932f92026ef812cb1bdb7250ece5885a45bb5820ba6",
       "6347d30c59b7a68a59ee2e2a8fbf6f5338a454c8a6d61608c582c10d50b60407",
       "475976282c1b2cdf5c6df162c2717f14f3e09fac9103b7304658173943ba28dc",
@@ -5904,8 +5902,8 @@
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 2,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 2,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 2,
-      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 1,
-      "https://www.anthropic.com/research/ai-changing-ai-research": 1,
+      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 2,
+      "https://www.anthropic.com/research/ai-changing-ai-research": 2,
       "https://www.anthropic.com/research/aligning-claude": 1,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 1,
       "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 1,
