@@ -2085,7 +2085,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "580b9fc05a0ae02001d6f932f92026ef812cb1bdb7250ece5885a45bb5820ba6",
       "6347d30c59b7a68a59ee2e2a8fbf6f5338a454c8a6d61608c582c10d50b60407",
       "475976282c1b2cdf5c6df162c2717f14f3e09fac9103b7304658173943ba28dc",
       "a73dc34d469738692cb1fcb404f9a2ef00e3837100a8a0b1c3febefbd62e588f",
@@ -5904,8 +5903,8 @@
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 2,
       "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 2,
       "https://www.anthropic.com/research/ai-changing-ai-research": 2,
-      "https://www.anthropic.com/research/aligning-claude": 1,
-      "https://www.anthropic.com/news/piloting-a-speed-limit": 1,
+      "https://www.anthropic.com/research/aligning-claude": 2,
+      "https://www.anthropic.com/news/piloting-a-speed-limit": 2,
       "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/?utm=": 1,
       "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/": 1,
       "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/": 1,
