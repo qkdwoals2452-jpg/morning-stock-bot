@@ -2,86 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "41e8cde185fca276",
-      "seen_at": "2026-12-16T12:04:56.189241+00:00",
-      "event": {
-        "event_title": "TSMC,텍사스 삼성공장 옆에 30조원투자…삼성에 남은 \"5년의 승부\"",
-        "event_key": "TSMC_CAPEX_1e79ad6be054",
-        "event_subject_key": "TSMC_CAPEX",
-        "event_facts": {
-          "amounts": [
-            "KRW:30000000000000"
-          ],
-          "counterparties": [
-            "삼성",
-            "옆"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": [
-            "삼성공장"
-          ]
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CAPEX",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "TSMC,텍사스 삼성공장 옆에 30조원투자…삼성에 남은 \"5년의 승부\"",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/202612164842i",
-            "market": "KR",
-            "source": "한국경제_경제",
-            "origin_publisher": "",
-            "published_at": "2026-12-16T20:26:07+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CAPEX",
-              "구체적 투자 금액과 확정 투자 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CAPEX",
-          "구체적 투자 금액과 확정 투자 행동 확인"
-        ],
-        "money_flow": [
-          "투자",
-          "CAPEX"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-16T12:04:59.617685+00:00",
-        "delivery_key": "4a1c369235fb4e705e57",
-        "message_id": 3062
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-16T12:05:15.039284+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\nTSMC,텍사스 삼성공장 옆에 30조원투자…삼성에 남은 &quot;5년의 승부&quot;\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "0d0c2a644026c2909db9",
-        "message_id": 3063
-      }
-    },
-    {
       "id": "c544f38bd264396b",
       "seen_at": "2026-12-16T14:39:54.474946+00:00",
       "event": {
@@ -1915,8 +1835,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "81ad181fd08364ba2c5616fe277467b99824461ccb56fa4380b1a69cedb044dd",
-      "38c2b19d2dcbb27acbcad07e2c88e25ef08585c84ba9e89cf295bbeb50f65369",
       "c837888a327d6c938a367aea75e54fefa4640272c0590efc90aee04d4f74bb9b",
       "e57199f367934fc6a255ca8dfc86a5cd6a1c7bf58f9bb07d4115d642a395f133",
       "5f84a93022f5cdc57a9493887c5d6fa5d11da076eff20ce3d86a940fb0ec763d",
@@ -2829,16 +2747,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "6e5ed9d1a91bb167c293017eca6f4329dbec6d4c6df1249459b07f466e82e018",
-        "posted_at": "2026-12-22T09:05:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e3fb279727fda1f1697c0b0ff63d04f50615d5bfabc1ae36c5f0fe03e65fc2bb",
-        "posted_at": "2026-12-22T09:08:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "0df98e2ab7ea7a5e9fc9bb1a65a484fa712c7c60405946ed8c201054ef160b8d",
         "posted_at": "2026-12-22T09:11:00+09:00",
@@ -5131,7 +5039,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 455,
+      "pending_unverified": 453,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5146,8 +5054,8 @@
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 10,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 10,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 10,
-      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 9,
-      "https://www.anthropic.com/research/ai-changing-ai-research": 9,
+      "https://www.reuters.com/jp/world/interview/T6W47ZQU3NMHVDDID7SZHW2LEI-2026-12-22/": 10,
+      "https://www.anthropic.com/research/ai-changing-ai-research": 10,
       "https://www.anthropic.com/research/aligning-claude": 9,
       "https://www.anthropic.com/news/piloting-a-speed-limit": 9
     }
