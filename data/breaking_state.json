@@ -1527,6 +1527,81 @@
         "delivery_key": "ecc6073b9063d7bc2bbe",
         "message_id": 3117
       }
+    },
+    {
+      "id": "dc0a1ab94041c28d",
+      "seen_at": "2026-12-24T06:17:38.167379+00:00",
+      "event": {
+        "event_title": "상폐 몰렸던 파두, 이젠 한번에 472억 수주 '잭팟'…상대는",
+        "event_key": "472억_CONTRACT_c51e11ad9fda",
+        "event_subject_key": "472억_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:47200000000"
+          ],
+          "counterparties": [
+            "한번"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "상폐 몰렸던 파두, 이젠 한번에 472억 수주 '잭팟'…상대는",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "상폐 몰렸던 파두, 이젠 한번에 472억 수주 '잭팟'…상대는",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/202612240792i",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-24T14:30:27+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-24T06:17:38.167379+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-24T06:17:38.167379+00:00"
+      }
     }
   ],
   "activation": {
@@ -1555,11 +1630,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "a783916947d55caa1dca7514756a5e8ff533731cb0172770abe6d825e0bd6dd5",
-      "2abd1b6eb46870d621744fd926945785b0c7ca255d57f3bf18f731bf6e1c47e9",
-      "672489cf55a7dc8163129ccc5b67ceb06d8d520103f7c2333b2e0cd66d2beac9",
-      "8ad105d9ec5cb07586882ca20f88a786a4f0f092b44c4326a441ad5f544fd610",
-      "134e1f759314247a8a2cc40cf8e700efbaf72f94bbaaa81e0125c76ae15ffd21",
       "d0e4ff9cec915c801f876de011a1320e1e6c5e767c2f26c78319735ec9606eb6",
       "005095028532ba2de56a62b2e12fd41f21d14d25d0db915ba41d84383dd0eae3",
       "2c3d37cb749162f3ffb1de65e209b028672e5a34444e532b7d60b106e47632a7",
@@ -5134,8 +5204,8 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 9,
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 9,
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 10,
+      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 10,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 9,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 9,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 9,
