@@ -1558,9 +1558,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "4810254bf52f679a20d14af5e49ac745207643768c45332b484168ec3ab9316a",
-      "99b369e2650ec9bd806f2a62d85fb798035d0594c1b235d03b8bf971ff49b197",
-      "aacb1efdfe6755059278887dc6f2c95a39be7975d8f460e8c45891a2d7db95a3",
       "6abcefd0f4bea214df0e96b4b9aff738385893f268c112578e607f1a06a764b5",
       "6a2d3abdb277228dae19a98670ccde139cd686e03d10461dd52cdc925f51bfc3",
       "823a923c6bda72f32c678f31b37cd3a1050937bd3e4b628994fe98831558f200",
@@ -5041,8 +5038,8 @@
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 15,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 15,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 15,
-      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 14,
-      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 14,
+      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 15,
+      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 15,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 14,
       "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 14,
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 46,
