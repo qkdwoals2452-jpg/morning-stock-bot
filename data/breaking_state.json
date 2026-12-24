@@ -1562,9 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "5ee3b4383556e07ba8effcf953ae8d2c5cfa3c3e4cfbe48a7762a54f15826193",
-      "968b4c1bd0e6bdeb8df746fd6a383b01b0dc67a08fcb04cb564a6808c738375d",
-      "ffe76af60c78e90828acba91ad609c633c9e03926006e1a5e69e19dcdde3530a",
       "31c4e3e5049b37554874e9204fd682408be0b9ac7bddf335295ef51bc430f753",
       "a112c9ee519ccfff82b1ae3740eb0430986a0129879780641f5bcc31a7ab9416",
       "e8e47bcd5dfac76c0b3ea84a33d44feb0fe0447510fb078f61d8ead87f533456",
@@ -3329,8 +3326,8 @@
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 52,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 52,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 52,
-      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 51,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 51
+      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 52,
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 52
     }
   }
 }
