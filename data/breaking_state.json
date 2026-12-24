@@ -1562,7 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "7a0f20f7414a9ed8ace1c0632b771de69dfdfbfc497b402102fedaf113cda41e",
       "657def25c82c1b078197cc950bb12c1aaf508491adfadb85378baeb5d6804519",
       "4e8f22541ad14f160aa5930954733dc93668058b6393e81ee3e9735a3e534f72",
       "688f4d2f98d7427f36db3d5c063310797eac06049c9eb91040ad8ce293560373",
@@ -3600,8 +3599,8 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 44,
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 44,
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 45,
+      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 45,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 44,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 44,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 44,
