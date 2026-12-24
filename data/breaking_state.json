@@ -2307,11 +2307,6 @@
     ],
     "pending": [
       {
-        "message_id": "a2ae7c6082352e8e74e63ba6c85c8f615a89da0a942a26a70d569ca059ae2e16",
-        "posted_at": "2026-12-23T14:18:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "ab7090df44ba920c7cb705ba8b64e2a0c5a3b686ac79829047a1e363475a2ce4",
         "posted_at": "2026-12-23T14:26:00+09:00",
         "urls": []
@@ -3822,7 +3817,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 299,
+      "pending_unverified": 298,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3836,8 +3831,8 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 36,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 36,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 36,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 35,
-      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 35
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 36,
+      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 36
     }
   }
 }
