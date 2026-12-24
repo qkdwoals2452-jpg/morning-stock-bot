@@ -1562,9 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "d7bc48a3eb80e5c2d528ddbe7e884392f5b95db9be27ce737bac1867615bd640",
-      "c11bb475bbc2e93cde300da7c8340970b49f043fb8f627539e7d9e6b0e89a92e",
-      "cda97b9943b34a88b1dbe623aeb105d9f6c9276fbbf431171904086258d4a8f4",
       "5dcd3d46d0dd4f00ed62e9051707965c3870f1ce386cc3ef26c26e202e4b1121",
       "87a95e2df1a43250f2fe3132b2789c811effeb969d801752e4c80cfe1b557818",
       "ee76d3b56b8b8786ee25e1a880cf9eb09f5c1dbd3df0b0282df526dfae1f8ad8",
@@ -2373,21 +2370,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "2da887fc996a193a0acc302d816d389aad09102ade44ecb99deb36de716e26a6",
-        "posted_at": "2026-12-23T10:29:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "5adacd57a97da814240f65065a14c807063b96e56196034b5eb42ae0f6d74f24",
-        "posted_at": "2026-12-23T10:31:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "4615dc2076f95ba90ba95dc70ee54fbd4f7cb96cb75c4c5077bd82631c88103d",
-        "posted_at": "2026-12-23T10:33:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "461fa659bdde082d5b7c7d323a6aa892763d240bf7d8f77cf74884bf34b573ea",
         "posted_at": "2026-12-23T10:36:00+09:00",
@@ -4344,7 +4326,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 390,
+      "pending_unverified": 387,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4356,8 +4338,8 @@
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 27,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 27,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 27,
-      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 26,
-      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 26,
+      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 27,
+      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 27,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 26,
       "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 26
     }
