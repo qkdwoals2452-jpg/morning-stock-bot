@@ -1444,6 +1444,84 @@
         "delivery_key": "fa45f00823a47ebb688f",
         "message_id": 3114
       }
+    },
+    {
+      "id": "dec397ebd652c6f7",
+      "seen_at": "2026-12-24T05:40:26.939388+00:00",
+      "event": {
+        "event_title": "‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박",
+        "event_key": "949억_CONTRACT_aa2a6b6758d8",
+        "event_subject_key": "949억_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:94900000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "동아쏘시오그룹의 바이오의약품 위탁생산(CMO) 전문기업 비티젠(옛 에스티젠바이오)이 올해 950억원에 육박하는 위탁생산 계약을 확보했다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박",
+            "summary": "동아쏘시오그룹의 바이오의약품 위탁생산(CMO) 전문기업 비티젠(옛 에스티젠바이오)이 올해 950억원에 육박하는 위탁생산 계약을 확보했다. 그룹 계열사 물량을 소화하며 쌓아온 상업 생산 경험과 품질 경쟁력을 토대로 국내외 고객사를 다변화하며 독자적인 성장 기반을 다지고 있다.비티젠 (사진=비티젠)동아제약(옛 동아쏘시오홀딩스(000640))은 자회사 비티젠이...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03896646645681800",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-24T14:35:03+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-24T05:40:26.939388+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-24T05:40:26.939388+00:00"
+      }
     }
   ],
   "activation": {
@@ -1472,9 +1550,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "23a2a1a6703245dfec6f4664300fbae37dda7ce293d1bc8d228cb48d9f2a7370",
-      "2f5537415a81b11c5bedbe86a140bfc7d1dd5b8d670eb4c6aae29e869b1335c2",
-      "e6c5d2b58d3a91b81e1692f2eabca6ad69704843da6ca7b918c1bb21a55ea032",
       "574eaf51f8d0a6aac4be72bdc43331ea743cd8d7854b820c82f503c2b4aac52a",
       "a36f3b01a669800584d6c028675df52771f67a2c9d512fb84447b92a13ec5e48",
       "dfb500075e135b496dabfb44611ff6715220bff7304c53590f73701657bf14db",
@@ -2484,16 +2559,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "48a1c5eec2cb1f1ec04e32a2dfcf59c2a03bcc51fe3b866467a274af5dbe1f19",
-        "posted_at": "2026-12-23T02:37:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "f2310df049d7a89f6d8e8ab5e25ee3b978a01f45411dd895ad10b1415cbc6a0b",
-        "posted_at": "2026-12-23T02:40:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "0667d2a238b137b173e0fcd5385fe5bd354c23bab189af9744c129496a818327",
         "posted_at": "2026-12-23T02:59:00+09:00",
@@ -5099,7 +5164,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 517,
+      "pending_unverified": 515,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5107,8 +5172,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 8,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 8,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 7,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 7,
+      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 8,
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 8,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 7,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 7,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 7,
