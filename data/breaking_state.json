@@ -1562,9 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "3bf2fe1a3b8ff72634d89905828a8bc95a00268b3dd8480b44697eb728c86bb7",
-      "5c544fb25502fdc70ea3cec5b9b4984704804cdffdb0acbb9535e05e0da22b06",
-      "2f52eed3930c8a076b2085e3aa9dd64c90acfd516fad0622263213ea2c5506ac",
       "cf8836be96d86fdf7696eaf8acb5f30f50f981d785cea4fc1894b5e752d3eef9",
       "db0b49c4e10a3e1cb9c7fe82d1fe4915aaaba1036c228a6c592062d7351f1300",
       "2a74e824bf04cb6f158ddcbda8677e0794d4c42980a9589a1807ec9c86d0cbd3",
@@ -2342,36 +2339,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "e638962b5ed00f92da6e6b2987cac33b04b025891542e3b3633d9ea33d729a76",
-        "posted_at": "2026-12-23T11:39:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e9cdeba89d826f89bfca7bdebfef1847b1367d985e96ea6ece065d0f09189c8a",
-        "posted_at": "2026-12-23T11:39:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "acfee984a2823480aafef4f86b3e7bdddc3dbeb7b97928e915d589461e470e8c",
-        "posted_at": "2026-12-23T11:39:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "88331541cbe3aefe86b9897b9bc4dad4cefd2423909cc4eba7053e670c63d4eb",
-        "posted_at": "2026-12-23T11:40:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "ca314d29bb7d7279c13c190e161cf06fceb940a3d31fe21c64f2ff6659470909",
-        "posted_at": "2026-12-23T11:40:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d006aa231ce0dc351e2f6e368d6c9ec7dfbac894dd3dd626af49e070f43b0b82",
-        "posted_at": "2026-12-23T11:41:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "5d5e54ac7ffbd05288112238791aa84268ff584bd41f4ecbf310550c89ac5c9b",
         "posted_at": "2026-12-23T11:44:00+09:00",
@@ -4163,7 +4130,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 360,
+      "pending_unverified": 354,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4173,8 +4140,8 @@
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 30,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 30,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 30,
-      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 29,
-      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 29,
+      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 30,
+      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 30,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 29,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 29,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 29,
