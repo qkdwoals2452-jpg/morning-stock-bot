@@ -1562,9 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "7ec08c602e406c351cc9198e2ea5cd2161baf4d9611cdf99671231972aa2785c",
-      "e041ea989b54bbce6ea084e661b0476f27e4937a43672ef133124b90ee4bfd4d",
-      "bf1c7c5f838de45f658893b1c93d38f266dc0c605f5eae3559fdbfbde351b6ee",
       "97a28181e293ba09818c50c58996b770d268de965ddbf721c0959427da980d0c",
       "6dabbfe6099827cf3f1365152d1fcb2ec8682a1cda42a732f83a4bf71e747cf8",
       "33bcd585721bf2e3fc50e3dd77363721963a6ca23fff73a85ceab1c6a9342281",
@@ -2445,26 +2442,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "a388dd8f1d181ae406164df28a277b6e3efc4aaa4ed7a702129df41528a90dad",
-        "posted_at": "2026-12-23T07:43:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "c1be1fcf8ef4edc0ce1ea68afe312bd8e7d067ef467eb4448ac0e30d3245f459",
-        "posted_at": "2026-12-23T07:43:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "073e817171da7f4066c74bf0db75c8edc0d4b6be01302f4819d893ce38242465",
-        "posted_at": "2026-12-23T07:46:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "735140b73561a0678ef95838487a51b18e4c15b3686f4d7910aceffbd4daab53",
-        "posted_at": "2026-12-23T07:47:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "88a7e766cb0f7c68307b0ddc49255628d442c4ea5066bcecae50d70cdab42304",
         "posted_at": "2026-12-23T07:48:00+09:00",
@@ -4795,7 +4772,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 464,
+      "pending_unverified": 460,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4809,8 +4786,8 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 20,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 20,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 20,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 19,
-      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 19,
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 20,
+      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 20,
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 46,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 46,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 46,
