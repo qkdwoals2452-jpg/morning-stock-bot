@@ -2443,26 +2443,6 @@
     ],
     "pending": [
       {
-        "message_id": "88a7e766cb0f7c68307b0ddc49255628d442c4ea5066bcecae50d70cdab42304",
-        "posted_at": "2026-12-23T07:48:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "286433d59a4b8952700ca5e960a22588a7aa97006ee0b91c782f458432340e6a",
-        "posted_at": "2026-12-23T07:48:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "a0941e2020c22bb7cdda3e536ed53b4030474839cb06427a1acbc36cfcae9b26",
-        "posted_at": "2026-12-23T07:51:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "b5e1b5a5524d24b6d3c52dfe3cb6876a6dfbd2903b38bc138243fd75204da53b",
-        "posted_at": "2026-12-23T07:52:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "6c9abc371e08eddeefc1b74d720e684b1806a3408a6c5fca9d9d83efa2092e14",
         "posted_at": "2026-12-23T07:53:00+09:00",
         "urls": []
@@ -4772,14 +4752,14 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 460,
+      "pending_unverified": 456,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 20,
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 20,
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 21,
+      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 21,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 20,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 20,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 20,
