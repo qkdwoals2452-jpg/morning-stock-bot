@@ -2,99 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "4c8df0cb3e39194a",
-      "seen_at": "2026-12-17T08:29:52.868388+00:00",
-      "event": {
-        "event_title": "제너셈, SK하이닉스와 80억원 규모 공급 계약",
-        "event_key": "제너셈_CONTRACT_186f1037450f",
-        "event_subject_key": "제너셈_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "KRW:8000000000"
-          ],
-          "counterparties": [
-            "sk하이닉스"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "제너셈, SK하이닉스와 80억원 규모 공급 계약",
-              "state": "unknown"
-            },
-            {
-              "field": "summary",
-              "text": "제너셈(217190)은 SK하이닉스와 80억원 규모의 반도체 후공정 장비 공급 계약을 체결했다고 17일 공시했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "이는 지난해 매출액 대비 14.1%에 해당하며 계약기간은 2027년 4월30일까지다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "제너셈, SK하이닉스와 80억원 규모 공급 계약",
-            "summary": "제너셈(217190)은 SK하이닉스와 80억원 규모의 반도체 후공정 장비 공급 계약을 체결했다고 17일 공시했다. 이는 지난해 매출액 대비 14.1%에 해당하며 계약기간은 2027년 4월30일까지다.",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04159046645679504",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-17T17:25:29+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-17T08:29:56.819291+00:00",
-        "delivery_key": "9c8c9b49489f9ceb7c33",
-        "message_id": 3077
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-17T08:31:09.011635+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n제너셈, SK하이닉스와 80억원 규모 공급 계약\n\n분석 종목 2개 / 검증 통과 0개\n연결 근거: SK하이닉스 (000660) · 기사상 거래 상대방\n기사 기재 금액: 80억원\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=04159046645679504\">사건 당사자 근거 원문</a>\n연결 근거: 제너셈 (217190) · 기사상 사건 주체\n기사 기재 금액: 80억원\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=04159046645679504\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• SK하이닉스 (000660): 대형주·지주사 참고용 제외\n• 제너셈 (217190): 거래대금 30억 미만\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "cec9e8566c69dacf64c8",
-        "message_id": 3078
-      }
-    },
-    {
       "id": "7c4dd3b73d2697ca",
       "seen_at": "2026-12-17T09:29:50.561790+00:00",
       "event": {
@@ -5132,8 +5039,8 @@
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 15,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 15,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 15,
-      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 14,
-      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 14,
+      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 15,
+      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 15,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 14,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 14,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 14,
