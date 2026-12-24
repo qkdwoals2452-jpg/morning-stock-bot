@@ -1472,8 +1472,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "c312d3bd1135f37856581e2c5676569c0a687555037c255cf33824348785a9c4",
-      "67d64e1d50d0f3be1035835fc4a5300d23dd9ccc436e28d5e2bc444165fd564c",
       "7c6ea2b9fe7610da95845f5716018af221c7972058800beb8213e1f8e0a994d0",
       "1a5cd80bb6c100c482b917119d4a265e33b427cace29b1db31ea214aabe1b6fc",
       "c2b0d08fbd3aad008c206ebcd422a8dd7810c1aad716878c65bdf657e014e349",
@@ -5122,8 +5120,8 @@
     ],
     "last_scan": {
       "status": "ok",
-      "file_id": "101RQH2z17e5YTS4VM8VGrLf1vez8NhkD",
-      "modified_at": "2026-12-24T04:27:05.948Z",
+      "file_id": "1ZxhGYAuGH-hofdSv9lIHUz2-67mYWxGf",
+      "modified_at": "2026-12-24T04:39:15.236Z",
       "last_posted_at": "2026-12-24T13:24:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
@@ -5139,8 +5137,8 @@
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 5,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 5,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 5,
-      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 4,
-      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 4,
+      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 5,
+      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 5,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 4,
       "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 4,
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 46,
