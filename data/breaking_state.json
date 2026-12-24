@@ -1558,9 +1558,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "8c67887d67a068bcc0d3a8d6c93e622cd79721ce9dd10032b481a9971a7dedf6",
-      "10d98968a72a05c54ea212cd29fab7f9922156ab4c0971e9246a782a4dc43c34",
-      "132debd5868ef2d0c48a2d0285e75ac3fa7e965bd9151228087f07b297417fcb",
       "92df520aab322bf6590dee313835fa33d21edbb83b838a8b0f9874844c4f9977",
       "c791a009a6a6fc75bfe6b35cc157957221898238ff636488913e748d6e45fac3",
       "98515e45c39c20974a0fec338eb78d9d6bf5697e507db5d14d2cc06bc888b6f9",
@@ -4998,8 +4995,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 17,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 17,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 16,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 16,
+      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 17,
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 17,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 16,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 16,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 16,
