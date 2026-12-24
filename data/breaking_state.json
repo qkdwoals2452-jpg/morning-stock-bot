@@ -2283,23 +2283,6 @@
     ],
     "pending": [
       {
-        "message_id": "fdfa62f83416fd372553d7454d96f7c481df638752cdd47b871c0b05f66403cd",
-        "posted_at": "2026-12-23T17:56:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "53b2cb09e1a1acbe6c2130836d0ceff643719a73c57f4c301d26a281f975455e",
-        "posted_at": "2026-12-23T17:56:00+09:00",
-        "urls": [
-          "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
-        ]
-      },
-      {
-        "message_id": "3453f38d844ab747e0c4e9e9c6e4bb6d948b8cb220d6f7f3966e47fb1807a0cb",
-        "posted_at": "2026-12-23T17:57:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "32bbde6d0fb4aa8c3a504c301f2ef44ee553cc8c9eaccbb3b3bc85f583ceaa39",
         "posted_at": "2026-12-23T18:05:00+09:00",
         "urls": []
@@ -3568,7 +3551,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 253,
+      "pending_unverified": 250,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3580,10 +3563,9 @@
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 45,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 45,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 45,
-      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 44,
-      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 44,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 44,
-      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 44
+      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 45,
+      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 45,
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 44
     }
   }
 }
