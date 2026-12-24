@@ -2309,6 +2309,11 @@
           "date": "2026-12-21",
           "close": 7470.0,
           "return_pct": -17.0
+        },
+        "5": {
+          "date": "2026-12-23",
+          "close": 7370.0,
+          "return_pct": -18.1111
         }
       },
       "base_date": "2026-12-16",
@@ -2355,6 +2360,11 @@
           "date": "2026-12-21",
           "close": 340000.0,
           "return_pct": 8.2803
+        },
+        "5": {
+          "date": "2026-12-23",
+          "close": 343500.0,
+          "return_pct": 9.3949
         }
       },
       "base_date": "2026-12-16",
@@ -2394,6 +2404,11 @@
           "date": "2026-12-21",
           "close": 1823.0,
           "return_pct": -17.1364
+        },
+        "5": {
+          "date": "2026-12-23",
+          "close": 1880.0,
+          "return_pct": -14.5455
         }
       },
       "base_date": "2026-12-16",
@@ -2597,7 +2612,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-23",
+          "close": 8110.0,
+          "return_pct": 3.1807
+        }
+      },
       "base_date": "2026-12-22",
       "base_close": 7860.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
@@ -2625,7 +2646,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-23",
+          "close": 3010.0,
+          "return_pct": 10.0548
+        }
+      },
       "base_date": "2026-12-22",
       "base_close": 2735.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
@@ -2645,6 +2672,34 @@
     "decision": "rejected_or_held",
     "stage": "finance",
     "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-23",
+      "base_close": 27500.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-24",
+      "005930",
+      "policy",
+      "대형주·지주사 참고용 제외"
+    ],
+    "name": "삼성전자",
+    "code": "005930",
+    "decision_at": "2026-12-24T12:02:01.201575+09:00",
+    "recorded_at": "2026-12-24T12:02:01.201575+09:00",
+    "decision": "rejected_or_held",
+    "stage": "policy",
+    "reason": "대형주·지주사 참고용 제외",
     "evidence": {},
     "provenance": {
       "source": "runtime_analysis"

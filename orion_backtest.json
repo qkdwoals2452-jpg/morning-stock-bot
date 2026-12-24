@@ -24,8 +24,8 @@
     "start_price": 20100.0,
     "return_basis": "reference_price_only",
     "reference_price_status": "available",
-    "current_price": 23400.0,
-    "current_return": 16.42,
+    "current_price": 23700.0,
+    "current_return": 17.91,
     "highest_price": 26350.0,
     "highest_return": 31.09,
     "lowest_price": 18610.0,
@@ -308,9 +308,15 @@
         "price": 23400.0,
         "return": 16.42,
         "price_source": "YAHOO_REGULAR_CLOSE"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 23700.0,
+        "return": 17.91,
+        "price_source": "YAHOO_REGULAR_CLOSE"
       }
     ],
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "checkpoint_method": "trading_sessions_v1",
     "checkpoint_dates": {
       "result_1d": "2026-10-13",
@@ -395,7 +401,7 @@
       "max_drawdown": -5.07
     },
     "current_price_source": "YAHOO_REGULAR_CLOSE",
-    "price_observed_at": "2026-12-23T12:03:11.299344+09:00",
+    "price_observed_at": "2026-12-24T12:00:06.860056+09:00",
     "checkpoint_price_sources": {
       "result_10d": "YAHOO_REGULAR_CLOSE",
       "result_20d": "YAHOO_REGULAR_CLOSE"
@@ -436,8 +442,8 @@
     "start_price_source": "YAHOO_REGULAR_CLOSE",
     "return_basis": "reference_price_only",
     "reference_price_status": "available",
-    "current_price": 62600.0,
-    "current_return": 141.7,
+    "current_price": 65800.0,
+    "current_return": 154.05,
     "highest_price": 72800.0,
     "highest_return": 181.08,
     "lowest_price": 25900.0,
@@ -591,9 +597,15 @@
         "price": 62600.0,
         "return": 141.7,
         "price_source": "YAHOO_REGULAR_CLOSE"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 65800.0,
+        "return": 154.05,
+        "price_source": "YAHOO_REGULAR_CLOSE"
       }
     ],
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "pre_news_activity": {
       "status": "ok",
       "volume_ratio": 1.8441,
@@ -687,7 +699,7 @@
       "max_drawdown": 0.0
     },
     "current_price_source": "YAHOO_REGULAR_CLOSE",
-    "price_observed_at": "2026-12-23T12:03:11.381101+09:00",
+    "price_observed_at": "2026-12-24T12:00:06.929955+09:00",
     "checkpoint_method": "trading_sessions_v1",
     "checkpoint_dates": {
       "result_1d": "2026-11-13",
@@ -748,14 +760,14 @@
     "start_price_source": "YAHOO_REGULAR_CLOSE",
     "return_basis": "reference_price_only",
     "reference_price_status": "available",
-    "current_price": 313500.0,
-    "current_return": 6.09,
-    "highest_price": 316000.0,
-    "highest_return": 6.94,
+    "current_price": 318500.0,
+    "current_return": 7.78,
+    "highest_price": 318500.0,
+    "highest_return": 7.78,
     "lowest_price": 295500.0,
     "max_drawdown": 0.0,
     "result_1d": 6.94,
-    "result_3d": null,
+    "result_3d": 7.78,
     "result_5d": null,
     "result_10d": null,
     "result_20d": null,
@@ -777,9 +789,15 @@
         "price": 313500.0,
         "return": 6.09,
         "price_source": "YAHOO_REGULAR_CLOSE"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 318500.0,
+        "return": 7.78,
+        "price_source": "YAHOO_REGULAR_CLOSE"
       }
     ],
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "pre_news_activity": {
       "status": "ok",
       "volume_ratio": 0.8508,
@@ -873,17 +891,20 @@
       "max_drawdown": 0.0
     },
     "current_price_source": "YAHOO_REGULAR_CLOSE",
-    "price_observed_at": "2026-12-23T12:03:11.471429+09:00",
+    "price_observed_at": "2026-12-24T12:00:06.999937+09:00",
     "checkpoint_method": "trading_sessions_v1",
     "checkpoint_dates": {
-      "result_1d": "2026-12-21"
+      "result_1d": "2026-12-21",
+      "result_3d": "2026-12-23"
     },
     "checkpoint_status": "pending",
     "checkpoint_observed_at": {
-      "result_1d": "2026-12-22T12:40:10.384739+09:00"
+      "result_1d": "2026-12-22T12:40:10.384739+09:00",
+      "result_3d": "2026-12-24T12:00:07.213922+09:00"
     },
     "checkpoint_price_sources": {
-      "result_1d": "YAHOO_REGULAR_CLOSE"
+      "result_1d": "YAHOO_REGULAR_CLOSE",
+      "result_3d": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -922,10 +943,10 @@
     "start_price_source": "YAHOO_REGULAR_CLOSE",
     "return_basis": "reference_price_only",
     "reference_price_status": "available",
-    "current_price": 107000.0,
-    "current_return": 0.0,
-    "highest_price": 107000.0,
-    "highest_return": 0.0,
+    "current_price": 109900.0,
+    "current_return": 2.71,
+    "highest_price": 109900.0,
+    "highest_return": 2.71,
     "lowest_price": 107000.0,
     "max_drawdown": 0.0,
     "result_1d": null,
@@ -939,9 +960,15 @@
         "price": 107000.0,
         "return": 0.0,
         "price_source": "YAHOO_REGULAR_CLOSE"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 109900.0,
+        "return": 2.71,
+        "price_source": "YAHOO_REGULAR_CLOSE"
       }
     ],
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "pre_news_activity": {
       "status": "ok",
       "volume_ratio": 0.8589,
@@ -1035,6 +1062,9 @@
       "max_drawdown": 0.0
     },
     "current_price_source": "YAHOO_REGULAR_CLOSE",
-    "price_observed_at": "2026-12-23T12:07:33.313770+09:00"
+    "price_observed_at": "2026-12-24T12:00:07.076412+09:00",
+    "checkpoint_method": "trading_sessions_v1",
+    "checkpoint_dates": {},
+    "checkpoint_status": "pending"
   }
 ]
