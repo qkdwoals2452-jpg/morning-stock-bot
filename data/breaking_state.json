@@ -2284,16 +2284,6 @@
     ],
     "pending": [
       {
-        "message_id": "7d96b242fe75ac60aef687c0dcd08fde7d64103c40f6cf5046444d1b4191ddd7",
-        "posted_at": "2026-12-23T17:26:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "a8bfd5eacdd6486eb2b9ac99071a47f019a45486e569fa39f9e40748fa3cffd0",
-        "posted_at": "2026-12-23T17:30:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "fe55d9798f3b22488e3e24246582e539589a6a5a24aa1ed335d9469a4b25b33a",
         "posted_at": "2026-12-23T17:46:00+09:00",
         "urls": []
@@ -3604,7 +3594,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 260,
+      "pending_unverified": 258,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3614,8 +3604,8 @@
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 44,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 44,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 44,
-      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 43,
-      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 43,
+      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 44,
+      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 44,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 43,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 43,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 43,
