@@ -1,6 +1,8 @@
 import requests
 import re
 
+from theme_engine import CYBER_SECURITY_VERIFY_WORDS
+
 HEADERS = {
     "User-Agent": "Mozilla/5.0"
 }
@@ -19,7 +21,8 @@ THEME_VERIFY_WORDS = {
     "우주항공": ["우주", "위성", "위성통신", "발사체", "항공우주"],
     "자율주행": ["자율주행", "ADAS", "전장", "센서", "카메라", "라이다"],
     "방산": ["방산", "미사일", "레이더", "유도무기", "항공"],
-    "원전": ["원전", "원자력", "SMR", "발전", "터빈"]
+    "원전": ["원전", "원자력", "SMR", "발전", "터빈"],
+    "사이버보안": list(CYBER_SECURITY_VERIFY_WORDS)
 }
 
 

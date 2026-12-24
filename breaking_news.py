@@ -23,7 +23,11 @@ from company_identity_engine import COMPANY_ALIASES, has_company_mention
 
 UTC = timezone.utc
 KST = ZoneInfo('Asia/Seoul')
-TYPES = {'CAPEX', 'CONTRACT', 'M&A', 'EARNINGS', 'PRODUCTION', 'POLICY', 'FOMC'}
+ALERT_TYPES = {'CAPEX', 'CONTRACT', 'M&A', 'EARNINGS', 'PRODUCTION', 'POLICY', 'FOMC'}
+# INCIDENT(해킹·유출·보안 규제, 점수 60 상한)는 단독 즉시 발송 대상이 아니라
+# 섹터 레이더 촉매로만 쓰는 관측용 유형이다. 5분 속보로 보내지 않는다.
+RADAR_OBSERVED_TYPES = {'INCIDENT'}
+TYPES = ALERT_TYPES | RADAR_OBSERVED_TYPES
 BOOTSTRAP_MINUTES = 30
 RETENTION_DAYS = 7
 # 전송 원장 고착 복구: 30분이 지나도 결과가 없는 예약은 미확정으로 확정하고,
@@ -106,11 +110,15 @@ def article_time(article):
 
 
 def qualified(event):
-    return (event.get('event_score', 0) >= 70 and event.get('event_type') in TYPES
+    event_type = event.get('event_type')
+    # INCIDENT는 점수와 무관하게 단독 속보로 발송하지 않는다(레이더 관측용).
+    if event_type in RADAR_OBSERVED_TYPES:
+        return False
+    return (event.get('event_score', 0) >= 70 and event_type in ALERT_TYPES
             and headline_action(event)
             and bool(domestic_evidence(event))
             and event.get('evidence_strength') in {'STRONG', 'MEDIUM'}
-            and (event.get('event_type') != 'EARNINGS'
+            and (event_type != 'EARNINGS'
                  or event.get('evidence_strength') == 'STRONG'))
 
 
@@ -386,6 +394,11 @@ def scan(state, news, now):
              and timedelta(0) <= now - article_time(a) <= timedelta(hours=36)]
     added = baseline = 0
     for event in build_events(dated):
+        if event.get('event_type') in RADAR_OBSERVED_TYPES:
+            # INCIDENT는 단독 속보로 보내지 않고 섹터 레이더 촉매로만 관측한다.
+            print('BREAKING RADAR-ONLY OBSERVE:', event.get('event_type'),
+                  event.get('event_score'), event.get('event_title', '')[:200])
+            continue
         if not headline_action(event):
             print('BREAKING HEADLINE REJECT:', event.get('event_type'), event.get('event_title', '')[:200])
         if not qualified(event):

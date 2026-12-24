@@ -46,6 +46,10 @@ from chart_engine import (
     get_price_history,
 )
 from pre_news_activity_engine import parse_timestamp
+from theme_engine import (
+    CYBER_SECURITY_CATALYST_KEYWORDS,
+    CYBER_SECURITY_EXCLUDE_TITLE_TERMS,
+)
 
 SEOUL = ZoneInfo("Asia/Seoul")
 HEADERS = {"User-Agent": "Mozilla/5.0"}
@@ -107,16 +111,10 @@ THEME_UNIVERSES: dict[str, dict] = {
             {"name": "써니전자", "code": "004770"},
         ],
         # 촉매 뉴스 키워드(제목 + 요약 스니펫에서 찾는다).
-        "catalyst_keywords": (
-            "해킹", "침해사고", "유출", "보안", "랜섬웨어", "사이버", "양자암호",
-            "양자내성암호", "PQC", "전자금융감독규정", "정보보호", "제로트러스트",
-            "취약점", "디도스", "DDoS", "피싱", "악성코드",
-        ),
+        # theme_engine의 공용 사전을 그대로 쓴다(INCIDENT 사건 판별과 같은 단어).
+        "catalyst_keywords": CYBER_SECURITY_CATALYST_KEYWORDS,
         # 시황 기사('특징주', '급등' 등)와 정치 테마는 촉매로 세지 않는다.
-        "catalyst_exclude_title_terms": (
-            "특징주", "급등", "급락", "상한가", "강세", "약세", "수혜주", "관련주",
-            "들썩", "주가", "안철수", "윤석열", "이재명", "대선", "탄핵", "파면", "선거",
-        ),
+        "catalyst_exclude_title_terms": CYBER_SECURITY_EXCLUDE_TITLE_TERMS,
         # 투자경고·투자주의 지정 관련 기사 제목에서 추격 주의 배지를 띄운다.
         "chase_warning_terms": ("투자경고", "투자주의종목", "투자경고종목"),
     },

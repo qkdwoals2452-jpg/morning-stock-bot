@@ -153,6 +153,53 @@ CONCEPT_EXPANSION = {
 }
 
 
+# ---------------------------------------------------------------- 사이버보안 공용 사전
+# 테마 기사 매칭(theme_engine) · 섹터 레이더 촉매(sector_radar_engine) ·
+# 사업 검증(company_verify_engine) · INCIDENT 사건 판별(event_understanding_engine)이
+# 같은 단어를 공유한다. 단독 추천 문턱(70)과 무관한 촉매·관측 라인에서만 쓴다.
+CYBER_SECURITY_EN_KEYWORDS = (
+    "hacked", "hacking", "cyberattack", "cyber attack", "data breach",
+    "ransomware", "malware", "zero-day", "zero day",
+)
+
+# 섹터 레이더 촉매 뉴스 키워드(제목 + 요약 스니펫에서 찾는다).
+# '유출'·'보안'은 넓게 쓰는 촉매 전용 단어다(INCIDENT 판별에는 넣지 않는다).
+CYBER_SECURITY_CATALYST_KEYWORDS = (
+    "해킹", "침해사고", "유출", "보안", "랜섬웨어", "사이버", "양자암호",
+    "양자내성암호", "PQC", "전자금융감독규정", "정보보호", "제로트러스트",
+    "취약점", "디도스", "DDoS", "피싱", "악성코드",
+) + CYBER_SECURITY_EN_KEYWORDS
+
+# 테마 기사 매칭(제목)용: 광범위 단어 '유출'·'보안' 대신 사건·수요를 직접 가리키는
+# 단어만 쓰고, 보안 인증·제품 용어를 더한다.
+CYBER_SECURITY_THEME_KEYWORDS = tuple(
+    word for word in CYBER_SECURITY_CATALYST_KEYWORDS if word not in ("유출", "보안")
+) + ("보안주", "EDR", "NAC", "방화벽", "VPN",
+     "개인정보 유출", "개인신용정보 유출", "고객정보 유출", "정보 유출")
+
+# 사업내용 검증(THEME_VERIFY_WORDS)용 단어.
+CYBER_SECURITY_VERIFY_WORDS = (
+    "보안", "정보보호", "사이버보안", "인증", "암호", "관제", "방화벽", "보안솔루션",
+)
+
+# 시황 기사('특징주','급등','강세')·정치 테마('안철수','대선','탄핵')는 촉매도 사건도 아니다.
+CYBER_SECURITY_EXCLUDE_TITLE_TERMS = (
+    "특징주", "급등", "급락", "상한가", "강세", "약세", "수혜주", "관련주",
+    "들썩", "주가", "안철수", "윤석열", "이재명", "대선", "탄핵", "파면", "선거",
+)
+
+# INCIDENT(60점, 추천 문턱 70 미만) 사건 판별 키워드.
+# 제목·요약의 공백을 제거한 본문에서 찾는다("침해 사고"="침해사고").
+# '보안'·'유출'·'취약점' 단독 단어는 여기 넣지 않는다(문맥 패턴으로만 인정).
+CYBER_SECURITY_INCIDENT_KEYWORDS = (
+    "해킹", "침해사고", "사이버공격", "사이버위협", "해킹사고",
+    "개인정보유출", "개인신용정보유출", "고객정보유출", "정보유출",
+    "랜섬웨어", "악성코드", "디도스", "DDoS", "제로데이",
+    "보안취약점", "양자내성암호", "양자암호", "PQC", "전자금융감독규정",
+    "보안의무화", "망분리", "불법침입",
+)
+
+
 THEME_ARTICLE_KEYWORDS = {
     "바이오": ["바이오", "치료제", "의약품", "신약", "임상", "biopharma", "therapeutic"],
     "의료기기": ["의료기기", "의료용 기기", "뉴로테크", "신경조절", "자기자극",
@@ -245,6 +292,8 @@ THEME_ARTICLE_KEYWORDS = {
     "2차전지": [
         "battery", "lithium", "배터리", "2차전지",
     ],
+
+    "사이버보안": list(CYBER_SECURITY_THEME_KEYWORDS),
 }
 
 

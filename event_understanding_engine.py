@@ -1,7 +1,53 @@
 import re
 import os
 
+from theme_engine import (
+    CYBER_SECURITY_EN_KEYWORDS,
+    CYBER_SECURITY_EXCLUDE_TITLE_TERMS,
+    CYBER_SECURITY_INCIDENT_KEYWORDS,
+)
+
 _LOGGED_ARTICLE_ROLES = set()
+
+# INCIDENT(침해사고·정보 유출·보안 규제) 문맥 패턴. 공백을 제거한 본문에 적용한다.
+_INCIDENT_KOREAN_PATTERNS = (
+    r"보안(?:규제|의무화)",
+    r"(?:정보보호|사이버보안|사이버)(?:규제|의무화)",
+    r"(?:개인정보|개인신용정보|고객정보|신용정보|정보)[가-힣]{0,4}유출",
+    r"(?:보안|정보보호|사이버보안).{0,8}예산.{0,6}(?:확대|증액|편성|증가)",
+    r"(?:보안|해킹|사이버|제로데이).{0,10}취약점",
+    r"취약점.{0,8}(?:노출|악용|발견|보고|패치|공격|해킹|피해|사고)",
+)
+_INCIDENT_ENGLISH_PATTERN = re.compile(
+    r"\bhack(?:ed|ing|s)?\b|\bcyber[\s-]?attacks?\b"
+    r"|\b(?:data|security|personal\s+data)\s+(?:breach|leak)\b"
+    r"|\bransomware\b|\bmalware\b|\bspyware\b|\bddos\b|\bzero[\s-]day\b"
+    r"|\bpqc\b|\bpost[\s-]quantum\b"
+    r"|\bvulnerabilit(?:y|ies)\b.{0,40}\b(?:security|exploit\w*|zero[\s-]day|patch\w*|attack\w*|hack\w*)\b"
+    r"|\b(?:security|exploit\w*|zero[\s-]day|patch\w*|attack\w*|hack\w*)\b.{0,40}\bvulnerabilit(?:y|ies)\b"
+)
+
+
+def detect_cyber_incident(title, summary=""):
+    """침해사고·정보 유출·보안 규제 기사인지 판별한다(INCIDENT 60점 촉매).
+
+    시황('특징주','급등','강세')·정치('안철수','대선','탄핵') 제목은 사건이 아니라
+    반응이므로 제외한다(섹터 레이더 촉매 제외 규칙과 같은 목록).
+    """
+    title_text = normalize_text(title)
+    if not title_text:
+        return False
+    if contains_any(title_text, CYBER_SECURITY_EXCLUDE_TITLE_TERMS):
+        return False
+    spaced = normalize_text(f"{title} {summary}")
+    compact = re.sub(r"\s+", "", spaced)
+    if any(str(keyword).lower() in compact for keyword in CYBER_SECURITY_INCIDENT_KEYWORDS):
+        return True
+    if any(re.search(pattern, compact) for pattern in _INCIDENT_KOREAN_PATTERNS):
+        return True
+    if any(str(term).lower() in spaced for term in CYBER_SECURITY_EN_KEYWORDS):
+        return True
+    return bool(_INCIDENT_ENGLISH_PATTERN.search(spaced))
 
 
 # ---------------------------------------------------------
@@ -913,6 +959,13 @@ def assess_event_evidence(article, event_info):
         return {
             "evidence_strength": "STRONG",
             "evidence_reason": "확정 정책·생산 행동 확인"
+        }
+
+    # 사이버 침해사고·유출·보안 규제: 촉매 관측용이며 추천 문턱 미만으로 고정한다.
+    if event_type == "INCIDENT":
+        return {
+            "evidence_strength": "MEDIUM",
+            "evidence_reason": "침해사고·유출·보안규제 보도(촉매 관측용, 추천 문턱 미만)"
         }
 
     return {
@@ -2363,7 +2416,22 @@ def understand_event(article):
 
 
     # =====================================================
-    # 7. 어느 조건에도 해당하지 않으면 사건으로 만들지 않는다.
+    # 7. 사이버 침해사고·정보 유출·보안 규제 → INCIDENT
+    #
+    # 추천 문턱(70) 미만(60점) 촉매로만 인정한다. 단독 추천·속보로는 나가지 않는다.
+    # 가장 뒤에 판정해 계약·실적·투자 같은 직접 사건이 있으면 그 유형을 우선한다.
+    # =====================================================
+
+    if detect_cyber_incident(title, summary):
+        return {
+            "is_real_event": True,
+            "event_type": "INCIDENT",
+            "article_role": article_role,
+            "reason": "사이버 침해사고·정보 유출·보안 규제 사건(추천 문턱 미만 촉매)"
+        }
+
+    # =====================================================
+    # 8. 어느 조건에도 해당하지 않으면 사건으로 만들지 않는다.
     # =====================================================
 
     return {
