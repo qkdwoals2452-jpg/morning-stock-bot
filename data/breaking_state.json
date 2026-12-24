@@ -1575,8 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "6bd45994ee86471a3099e59e6cbb5144b867d09b0a1931c7b688b99b20d3543b",
-      "38cdcb53b2a05f6c6f776da4a05e41e51d753366349038e3713a1003e0f0af8f",
       "268a2a97e9585f7bbee73e6f32072b8b67e8e8eb85c3ff2c57cd7f8e516a767f",
       "a2c8ce2219fcbc46d5d96f6732eeaf242e564f235b6301611ec33befdcef2060",
       "c9129021cf3403a24f60a6041bc6e057d3f5c4fe1ddb7c01efc04174ec37fc80",
@@ -2199,21 +2197,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "19fd6f175b2cf4e614a874ce82cd2611224ae55daf5449fb7ae231061acfc79d",
-        "posted_at": "2026-12-22T22:07:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "91009e38f7a2ae0aa036b20ff4f47ec45c9d467e5ffd9963426446df14e7c9e0",
-        "posted_at": "2026-12-22T22:08:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "7c72e341c96240a06741eb7ffa61ffdc5777b1747d02443cff6ecff714a33990",
-        "posted_at": "2026-12-22T22:10:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "34cb9745c5e740393261dc5417b06acb79974dd1f47988ae7735646f586ad902",
         "posted_at": "2026-12-22T22:12:00+09:00",
@@ -3448,14 +3431,14 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 246,
+      "pending_unverified": 243,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 41,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 41,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 42,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 42,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 41,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 41,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 41,
