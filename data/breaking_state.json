@@ -1555,12 +1555,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "1cd9264f6e21e021a1ce8d286d7ba59ebec99637c4ae9e833d39cf9e3a0a56aa",
-      "9137e2e242ea079deab96545851aa6fa1a65b549922741aa904c157f6d09f6ca",
-      "28d138040471dc7fe727669f44cc5a944bbc62fa8aef2a2f025c8f5057082157",
-      "acf517318681650e0076d70040f4a48c0449e092e9548ddcaae6014424bf695b",
-      "e3f000d251d052829dfecd2db9ab1a8bf3a462920209907a0cc16151a1e652de",
-      "b684743ae36920a9a2a9f6077b56cf1075f74ed74b228e189d7864ef347d62fc",
       "63557e9eb81de50ac6dca1670399104b5afa1d4837ad2f724f48973db50863e1",
       "6ab7cebdf2b9a952f435ae4f0fc972c2c629e0f47ef33a30295ebf3f3aab27e9",
       "d9fcbc578559f7240f188e85b39a3a728b3cb2b074e0fa798f4a80e00ced88d4",
@@ -5178,8 +5172,8 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 8,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 8,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 8,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 7,
-      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 7,
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 8,
+      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 8,
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 46,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 46,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 46,
