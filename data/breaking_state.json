@@ -1575,11 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "01c8e864ed6c5145497df562e1e53b7e05f556893dc822b20df8133c4da840fd",
-      "944e8f0ce1598dd4304cc13cd9091d74ec623e62b642b840f2a1f1a841a45217",
-      "7673108de54857959f5f1a17fd390548da61ae0536343f434aaad531c3108d57",
-      "6716583cf4abba5c84edffa326e4533731cb98c934ecfd8a3e7aa2f0ca426170",
-      "05059c639dc8ee67174945cd5c54767d645cc6ea0e32c14b4a211ae8e7b3ed39",
       "f64419d5a559c422ce7cf4f43077748ca35ae66349afb7a1c1d3c5a50831088d",
       "352fc7728be47fea8e8f386507a5e07ac2d0fa6a441ff89652ac8af737a26240",
       "104c75e14b44bff85e6d628d47aa14f457db0dcc048d274b4c018d6be10fc2e7",
@@ -3523,8 +3518,8 @@
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 40,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 40,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 40,
-      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 39,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 39,
+      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 40,
+      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 40,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 39,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 39,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 39
