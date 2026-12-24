@@ -2,99 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "7aa647e5e4022815",
-      "seen_at": "2026-12-17T01:41:51.579401+00:00",
-      "event": {
-        "event_title": "케이조선, 석유화학제품운반선 4척 수주…2900억 규모",
-        "event_key": "케이조선_CONTRACT_7982f4c9ce25",
-        "event_subject_key": "케이조선_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:290000000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "케이조선, 석유화학제품운반선 4척 수주…2900억 규모",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "케이조선이 주력 선종인 석유화학제품운반선의 잇따른 수주에 힘입어 올해 수주 목표를 두 배 가까이 초과 달성했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "안정적인 일감을 확보한 만큼 고부가가치 선박과 신규 사업으로 영역을 넓혀 나간다는 구상이다.케이조선은 최근 유럽과 아시아 소재 선사 2곳으로부터 5만톤(t)급 석유화학제품운반선(PC선) 총 4척을 수주했다고 17일 밝혔다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "계약 규모는 약 29...",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "케이조선, 석유화학제품운반선 4척 수주…2900억 규모",
-            "summary": "케이조선이 주력 선종인 석유화학제품운반선의 잇따른 수주에 힘입어 올해 수주 목표를 두 배 가까이 초과 달성했다. 안정적인 일감을 확보한 만큼 고부가가치 선박과 신규 사업으로 영역을 넓혀 나간다는 구상이다.케이조선은 최근 유럽과 아시아 소재 선사 2곳으로부터 5만톤(t)급 석유화학제품운반선(PC선) 총 4척을 수주했다고 17일 밝혔다. 계약 규모는 약 29...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02499366645679504",
-            "market": "KR",
-            "source": "이데일리_기업",
-            "origin_publisher": "",
-            "published_at": "2026-12-17T10:34:18+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-17T01:41:55.652190+00:00",
-        "delivery_key": "f9ef470d001bc9d963bb",
-        "message_id": 3070
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-17T01:42:14.418702+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n케이조선, 석유화학제품운반선 4척 수주…2900억 규모\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "5018a8f1ca0395e5e4f3",
-        "message_id": 3071
-      }
-    },
-    {
       "id": "d8324d029b562b03",
       "seen_at": "2026-12-17T02:06:51.130025+00:00",
       "event": {
@@ -2180,11 +2087,6 @@
     ],
     "pending": [
       {
-        "message_id": "ee76d3b56b8b8786ee25e1a880cf9eb09f5c1dbd3df0b0282df526dfae1f8ad8",
-        "posted_at": "2026-12-22T22:37:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "4fc5152223eebb0fa8a208e269bfe8a898a8293d5cba35b3c82c508197a03f37",
         "posted_at": "2026-12-22T22:42:00+09:00",
         "urls": []
@@ -3358,7 +3260,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 232,
+      "pending_unverified": 231,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3367,8 +3269,8 @@
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 43,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 43,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 43,
-      "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 42,
-      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 42,
+      "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 43,
+      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 43,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 42,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 42,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 42,
