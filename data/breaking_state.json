@@ -2297,21 +2297,6 @@
     ],
     "pending": [
       {
-        "message_id": "8d8db741ede88d1dac3ba85bd460211c74f198ed87c565248cb8c787400734a9",
-        "posted_at": "2026-12-23T15:41:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e1fa8033c66146eb6ff101ce51eea7f90b684f5108e4964e4cf9377a9230b074",
-        "posted_at": "2026-12-23T15:42:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d107a27e0872d8938f0e6e9e0495b16aaf77c348228d80611f86ec3468156566",
-        "posted_at": "2026-12-23T15:43:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "2cbcd6ae969fcf5ea82f984af03587f00f9a9debe4d8f39b0ceb946dbdd9ac75",
         "posted_at": "2026-12-23T15:49:00+09:00",
         "urls": []
@@ -3717,7 +3702,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 280,
+      "pending_unverified": 277,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3725,8 +3710,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 40,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 40,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 39,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 39,
+      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 40,
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 40,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 39,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 39,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 39,
