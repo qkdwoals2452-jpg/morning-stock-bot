@@ -386,7 +386,7 @@ def run(news_override=None, notify=True, track_history=True):
                 reject(stock, 'finance', finance.get('exclude_reason', '재무 기준 미달'))
 
                 continue
-            market = get_market_score(stock, price_cache=regular_price_cache)
+            market = get_market_score(stock, price_cache=regular_price_cache, include_supply=True)
             chart = get_chart_score(stock, price_cache=regular_price_cache)
             learning = get_learning_score(stock)
             # A proven participant uses the same evidence on every route.

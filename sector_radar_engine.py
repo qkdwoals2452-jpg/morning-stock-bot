@@ -27,6 +27,11 @@
 추격 주의 배지: 대장주(거래대금 상위 3)가 당일 상한가(>= +29.5%)이거나 5거래일
 누적 >= +40%, 60일 저점 대비 >= +100%이거나 최근 기사 제목에서 투자경고 키워드가
 잡히면 붙인다.
+
+추격 등급(개편안 C, 관측·표시용 score_effect=0): 대장주마다
+  FIRST_IGNITION(🟢 초기 점화) / EXTENDED(🟡 추세 연장) / EXHAUSTED(🔴 과열·추격 주의)
+등급과 지속성 태그(SUSTAINED / SINGLE_SPIKE / UNKNOWN), 거래대금·거래량 20일 배수를
+계산해 카드에 표시한다. 추천 점수·순위·원장과는 무관하다.
 """
 import html
 import math
@@ -73,6 +78,43 @@ LEADER_COUNT = 3
 LIMIT_UP_THRESHOLD = 29.5       # KRX 상한가(+30%) 근사
 RUN5_CHASE_THRESHOLD = 40.0     # 5거래일 누적 +40%
 FROM_LOW60_CHASE_THRESHOLD = 100.0  # 60일 저점 대비 +100%
+
+# 추격 등급(개편안 C) — 관측·표시용, 추천 점수에는 반영하지 않는다(score_effect=0).
+CHASE_FIRST_IGNITION = "FIRST_IGNITION"
+CHASE_EXTENDED = "EXTENDED"
+CHASE_EXHAUSTED = "EXHAUSTED"
+CHASE_UNCLASSIFIED = "UNCLASSIFIED"
+CHASE_STAGE_LABELS = {
+    CHASE_FIRST_IGNITION: "🟢 초기 점화",
+    CHASE_EXTENDED: "🟡 추세 연장",
+    CHASE_EXHAUSTED: "🔴 과열·추격 주의",
+    CHASE_UNCLASSIFIED: "⚪ 관찰",
+}
+CHASE_SUMMARY_WORDS = {
+    CHASE_FIRST_IGNITION: "🟢 초기 점화 우세",
+    CHASE_EXTENDED: "🟡 추세 연장 우세",
+    CHASE_EXHAUSTED: "🔴 과열 우세",
+    CHASE_UNCLASSIFIED: "⚪ 관찰",
+}
+IGNITION_RUN5_MAX = 25.0            # 초기 점화: 5일 누적 < +25%
+IGNITION_FROM_LOW60_MAX = 60.0      # 초기 점화: 60일 저점 대비 < +60%
+IGNITION_VALUE_MULTIPLE_MIN = 2.0   # 초기 점화: 거래대금 배수 >= 2.0배
+EXTENDED_RUN5_MIN = 25.0            # 추세 연장: 5일 누적 25%~40%
+EXTENDED_FROM_LOW60_MIN = 60.0      # 추세 연장: 60일 저점 대비 60%~100%
+NEAR_LIMIT_UP_MIN = 20.0            # 추세 연장: 상한가 직전 +20%~+29.4%
+
+# 지속성 태그 (D+1 지속 vs 단발 급등)
+PERSISTENCE_SUSTAINED = "SUSTAINED"
+PERSISTENCE_SINGLE_SPIKE = "SINGLE_SPIKE"
+PERSISTENCE_UNKNOWN = "UNKNOWN"
+PERSISTENCE_LABELS = {
+    PERSISTENCE_SUSTAINED: "연속 2일↑ 지속(SUSTAINED)",
+    PERSISTENCE_SINGLE_SPIKE: "단발 급등·되돌림 주의(SINGLE_SPIKE)",
+    PERSISTENCE_UNKNOWN: "지속성 미확인(UNKNOWN)",
+}
+PERSISTENCE_VALUE_RETENTION = 0.5   # 당일 거래대금 >= 전일의 50%면 '유지'
+SINGLE_SPIKE_SURGE_PCT = 10.0       # 단발 급등으로 볼 당일 상승률
+UPPER_SHADOW_RATIO_PCT = 5.0        # 고가 대비 종가가 5% 이상 낮으면 윗꼬리
 
 # 종목 데이터가 너무 비면 판정하지 않는다.
 MIN_COVERAGE_RATIO = 0.5
@@ -181,7 +223,11 @@ def _normalize_bars(rows):
         volume = _to_number(row.get("volume", row.get("vol")))
         if close is None or close <= 0 or volume is None or volume < 0:
             continue
-        by_date[day] = {"date": day, "close": close, "volume": volume}
+        bar = {"date": day, "close": close, "volume": volume}
+        high = _to_number(row.get("high"))
+        if high is not None and high >= close:
+            bar["high"] = high
+        by_date[day] = bar
     return [by_date[day] for day in sorted(by_date)]
 
 
@@ -196,6 +242,10 @@ def _signal_date(histories):
     return sorted(counts.items(), key=lambda item: (item[1], item[0]), reverse=True)[0][0]
 
 
+def _is_number(value):
+    return not isinstance(value, bool) and isinstance(value, (int, float)) and math.isfinite(value)
+
+
 def _stock_snapshot(name, code, bars, index):
     """신호일(index) 기준 등락률·거래대금 배수·5일 누적·60일 저점 대비를 계산한다."""
     close = bars[index]["close"]
@@ -205,18 +255,24 @@ def _stock_snapshot(name, code, bars, index):
     trading_value = close * volume
 
     baseline = None
+    volume_baseline = None
     if index >= BASELINE_SESSIONS:
         window = bars[index - BASELINE_SESSIONS:index]
         baseline = mean(bar["close"] * bar["volume"] for bar in window)
         if baseline <= 0:
             baseline = None
+        volume_baseline = mean(bar["volume"] for bar in window)
+        if volume_baseline <= 0:
+            volume_baseline = None
     value_multiple = round(trading_value / baseline, 2) if baseline else None
+    volume_multiple = round(volume / volume_baseline, 2) if volume_baseline else None
 
     run_5d = (round((close / bars[index - 5]["close"] - 1) * 100, 1)
               if index >= 5 and bars[index - 5]["close"] else None)
     lows = [bar["close"] for bar in bars[max(0, index - 59):index + 1]]
     low_60d = min(lows) if lows else None
     from_low_60d = round((close / low_60d - 1) * 100, 1) if low_60d else None
+    persistence = classify_persistence(bars, index)
 
     return {
         "name": name,
@@ -228,12 +284,156 @@ def _stock_snapshot(name, code, bars, index):
         "trading_value": trading_value,
         "baseline_avg_trading_value": baseline,
         "value_multiple": value_multiple,
+        "baseline_avg_volume": volume_baseline,
+        "volume_multiple": volume_multiple,
         "run_5d": run_5d,
         "low_60d": round(low_60d, 4) if low_60d else None,
         "from_low_60d": from_low_60d,
         "is_limit_up": change_rate is not None and change_rate >= LIMIT_UP_THRESHOLD,
         "supply": None,
+        "persistence_tag": persistence["tag"],
+        "persistence_label": persistence["label"],
+        "persistence_reasons": persistence["reasons"],
     }
+
+
+# ---------------------------------------------------------------- 추격 등급·지속성
+def chase_stage_label(stage):
+    return CHASE_STAGE_LABELS.get(stage, CHASE_STAGE_LABELS[CHASE_UNCLASSIFIED])
+
+
+def classify_chase_stage(*, change_rate, run_5d, from_low_60d, value_multiple,
+                         supply=None, warning=False):
+    """추격 등급(초기 점화 / 추세 연장 / 과열·추격 주의)을 판정한다.
+
+    - EXHAUSTED : 당일 상한가(>= +29.5%) OR 5일 누적 >= +40% OR 60일 저점 대비 >= +100%
+                  OR 투자경고·투자주의 키워드 감지
+    - EXTENDED  : 5일 누적 25%~40% OR 60일 저점 대비 60%~100% OR 상한가 직전(+20%~+29.4%)
+    - FIRST_IGNITION : 5일 누적 < +25%, 60일 저점 대비 < +60%, 상한가 아님, 투자경고 아님,
+                  거래대금 배수 >= 2.0배, (수급이 확인된 경우) 기관+외국인 순매수 > 0
+    - UNCLASSIFIED(⚪ 관찰) : 위 어느 것도 아니거나 판정에 필요한 값이 없는 경우
+
+    supply(기관·외국인 순매수)가 없으면 수급 조건은 보류하고 나머지 조건으로 판정한다.
+    반환: {"stage", "label", "reasons"}
+    """
+    exhausted = []
+    if _is_number(change_rate) and change_rate >= LIMIT_UP_THRESHOLD:
+        exhausted.append(f"당일 상한가(+{change_rate:.2f}%)")
+    if _is_number(run_5d) and run_5d >= RUN5_CHASE_THRESHOLD:
+        exhausted.append(f"5일 누적 +{run_5d:.1f}%")
+    if _is_number(from_low_60d) and from_low_60d >= FROM_LOW60_CHASE_THRESHOLD:
+        exhausted.append(f"60일 저점 대비 +{from_low_60d:.0f}%")
+    if warning:
+        exhausted.append("투자경고·투자주의 키워드 감지")
+    if exhausted:
+        return {"stage": CHASE_EXHAUSTED, "label": chase_stage_label(CHASE_EXHAUSTED),
+                "reasons": exhausted}
+
+    extended = []
+    if _is_number(run_5d) and EXTENDED_RUN5_MIN <= run_5d < RUN5_CHASE_THRESHOLD:
+        extended.append(f"5일 누적 +{run_5d:.1f}% (25~40% 구간)")
+    if _is_number(from_low_60d) and EXTENDED_FROM_LOW60_MIN <= from_low_60d < FROM_LOW60_CHASE_THRESHOLD:
+        extended.append(f"60일 저점 대비 +{from_low_60d:.1f}% (60~100% 구간)")
+    if _is_number(change_rate) and NEAR_LIMIT_UP_MIN <= change_rate < LIMIT_UP_THRESHOLD:
+        extended.append(f"상한가 직전(+{change_rate:.2f}%)")
+    if extended:
+        return {"stage": CHASE_EXTENDED, "label": chase_stage_label(CHASE_EXTENDED),
+                "reasons": extended}
+
+    missing = [name for name, value in (("5일 누적", run_5d), ("60일 저점 대비", from_low_60d),
+                                        ("당일 등락", change_rate), ("거래대금 배수", value_multiple))
+               if not _is_number(value)]
+    if missing:
+        return {"stage": CHASE_UNCLASSIFIED, "label": chase_stage_label(CHASE_UNCLASSIFIED),
+                "reasons": [f"{name} 확인불가" for name in missing]}
+
+    if value_multiple < IGNITION_VALUE_MULTIPLE_MIN:
+        return {"stage": CHASE_UNCLASSIFIED, "label": chase_stage_label(CHASE_UNCLASSIFIED),
+                "reasons": [f"거래대금 배수 {value_multiple:.2f}배 (기준 {IGNITION_VALUE_MULTIPLE_MIN:.1f}배 미달)"]}
+
+    supply_net = None
+    if isinstance(supply, dict) and _is_number(supply.get("foreign_net")) \
+            and _is_number(supply.get("institution_net")):
+        supply_net = supply["foreign_net"] + supply["institution_net"]
+    if supply_net is not None and supply_net <= 0:
+        return {"stage": CHASE_UNCLASSIFIED, "label": chase_stage_label(CHASE_UNCLASSIFIED),
+                "reasons": [f"기관+외국인 순매도 {supply_net:+,}주"]}
+
+    reasons = [f"5일 누적 {run_5d:+.1f}%", f"60일 저점 대비 +{from_low_60d:.1f}%",
+               f"거래대금 {value_multiple:.2f}배"]
+    reasons.append(f"기관+외국인 순매수 {supply_net:+,}주" if supply_net is not None else "수급 미확인")
+    return {"stage": CHASE_FIRST_IGNITION, "label": chase_stage_label(CHASE_FIRST_IGNITION),
+            "reasons": reasons}
+
+
+def persistence_label(tag):
+    return PERSISTENCE_LABELS.get(tag, PERSISTENCE_LABELS[PERSISTENCE_UNKNOWN])
+
+
+def classify_persistence(bars, index, *, previous_record=None):
+    """D+1 지속성 태그: SUSTAINED(연속 2일↑ 양봉·거래대금 유지) /
+    SINGLE_SPIKE(단발 급등·윗꼬리·되돌림 주의) / UNKNOWN.
+
+    previous_record: 직전 거래일 레이더 기록({'date','change_rate'})가 있으면
+    이전 거래일이 없는 일봉에서도 전일 등락을 보완한다.
+    """
+    def result(tag, reasons):
+        return {"tag": tag, "label": persistence_label(tag), "reasons": reasons}
+
+    if not bars or not isinstance(index, int) or index < 1 or index >= len(bars):
+        return result(PERSISTENCE_UNKNOWN, ["이전 거래일 없음"])
+    today, prev = bars[index], bars[index - 1]
+    today_close, prev_close = _to_number(today.get("close")), _to_number(prev.get("close"))
+    if not today_close or not prev_close:
+        return result(PERSISTENCE_UNKNOWN, ["종가 확인불가"])
+    today_change = round((today_close / prev_close - 1) * 100, 2)
+    prev_change = None
+    if index >= 2 and _to_number(bars[index - 2].get("close")):
+        prev_change = round((prev_close / bars[index - 2]["close"] - 1) * 100, 2)
+    elif isinstance(previous_record, dict) and previous_record.get("date") == prev.get("date") \
+            and _is_number(previous_record.get("change_rate")):
+        prev_change = float(previous_record["change_rate"])
+
+    today_value = today_close * _to_number(today.get("volume")) if _is_number(today.get("volume")) else None
+    prev_volume = _to_number(prev.get("volume"))
+    prev_value = prev_close * prev_volume if _is_number(prev_volume) else None
+    high = _to_number(today.get("high"))
+    upper_shadow = round((high - today_close) / today_close * 100, 2) if high and high >= today_close else None
+
+    if upper_shadow is not None and upper_shadow >= UPPER_SHADOW_RATIO_PCT \
+            and today_change >= SINGLE_SPIKE_SURGE_PCT:
+        return result(PERSISTENCE_SINGLE_SPIKE,
+                      [f"당일 +{today_change:.2f}% 급등 후 윗꼬리 -{upper_shadow:.1f}%"])
+    if prev_change is not None and today_change > 0 and prev_change > 0 \
+            and today_value and prev_value and today_value >= prev_value * PERSISTENCE_VALUE_RETENTION:
+        return result(PERSISTENCE_SUSTAINED,
+                      [f"2일 연속 상승({prev_change:+.2f}% → {today_change:+.2f}%)", "거래대금 유지"])
+    if prev_change is not None and prev_change <= 0 and today_change >= SINGLE_SPIKE_SURGE_PCT:
+        return result(PERSISTENCE_SINGLE_SPIKE,
+                      [f"전일 보합·하락 뒤 당일 +{today_change:.2f}% 단발 급등"])
+    if prev_change is not None and prev_change >= SINGLE_SPIKE_SURGE_PCT and today_change < 0:
+        return result(PERSISTENCE_SINGLE_SPIKE,
+                      [f"전일 +{prev_change:.2f}% 급등 뒤 당일 {today_change:.2f}% 되돌림"])
+    return result(PERSISTENCE_UNKNOWN, ["연속성 근거 부족"])
+
+
+def summarize_chase_stages(leaders):
+    """대장주 추격 등급 분포와 섹터 종합 등급(가장 위험한 등급 기준)."""
+    counts = {CHASE_FIRST_IGNITION: 0, CHASE_EXTENDED: 0, CHASE_EXHAUSTED: 0,
+              CHASE_UNCLASSIFIED: 0}
+    for leader in leaders or []:
+        stage = leader.get("chase_stage") if isinstance(leader, dict) else None
+        if stage in counts:
+            counts[stage] += 1
+    if counts[CHASE_EXHAUSTED]:
+        overall = CHASE_EXHAUSTED
+    elif counts[CHASE_EXTENDED]:
+        overall = CHASE_EXTENDED
+    elif counts[CHASE_FIRST_IGNITION]:
+        overall = CHASE_FIRST_IGNITION
+    else:
+        overall = CHASE_UNCLASSIFIED
+    return {"overall": overall, "label": CHASE_SUMMARY_WORDS[overall], "counts": counts}
 
 
 # ---------------------------------------------------------------- 수급(네이버)
@@ -281,14 +481,18 @@ def fetch_supply_trend(code, *, timeout=(5, 10)):
         return []
 
 
-def _supply_for_date(rows, signal):
+def supply_for_date(rows, signal):
+    """수급 행 목록에서 기준일('YYYY-MM-DD' 또는 'YYYYMMDD') 행을 찾는다. 없으면 None."""
     if not rows or not signal:
         return None
-    compact = signal.replace("-", "")
+    compact = str(signal).replace("-", "")
     for row in rows:
-        if str(row.get("date")) == compact:
+        if isinstance(row, dict) and str(row.get("date")) == compact:
             return row
     return None
+
+
+_supply_for_date = supply_for_date
 
 
 # ---------------------------------------------------------------- 일봉 수집
@@ -439,6 +643,7 @@ def _empty_result(theme_key, theme, status, as_of, universe_count, note=None):
         "catalyst_unconfirmed": True,
         "chase_warning": False,
         "chase_reasons": [],
+        "chase_summary": None,
         "conditions": {
             "breadth": False, "average": False, "value_multiple": False,
             "gain10": False, "supply": None, "catalyst": None,
@@ -529,7 +734,7 @@ def evaluate_theme_radar(theme_key, histories, *, supply_provider=None, news=Non
             except Exception as exc:
                 print("SECTOR RADAR SUPPLY ERROR:", leader["code"], type(exc).__name__)
                 rows = None
-        supply_row = _supply_for_date(rows, signal)
+        supply_row = supply_for_date(rows, signal)
         if supply_row is not None:
             leader["supply"] = {
                 "foreign_net": supply_row["foreign_net"],
@@ -563,9 +768,25 @@ def evaluate_theme_radar(theme_key, histories, *, supply_provider=None, news=Non
             chase_reasons.append(f"{leader['name']} 5일 누적 +{leader['run_5d']:.1f}%")
         if leader["from_low_60d"] is not None and leader["from_low_60d"] >= FROM_LOW60_CHASE_THRESHOLD:
             chase_reasons.append(f"{leader['name']} 60일 저점 대비 +{leader['from_low_60d']:.0f}%")
-    for title in _investment_warning_titles(news, theme, now, catalyst_window_hours,
-                                            [leader["name"] for leader in leaders])[:2]:
+    leader_names = [leader["name"] for leader in leaders]
+    warning_titles = _investment_warning_titles(news, theme, now, catalyst_window_hours,
+                                                leader_names)[:2]
+    for title in warning_titles:
         chase_reasons.append(f"투자경고 키워드: {title}")
+
+    # 대장주별 추격 등급(개편안 C) — 관측·표시용, 점수·순위와 무관(score_effect=0).
+    theme_wide_warning = bool(warning_titles) and not any(
+        name in title for title in warning_titles for name in leader_names)
+    for leader in leaders:
+        leader_warning = theme_wide_warning or any(leader["name"] in title for title in warning_titles)
+        classified = classify_chase_stage(
+            change_rate=leader["change_rate"], run_5d=leader["run_5d"],
+            from_low_60d=leader["from_low_60d"], value_multiple=leader["value_multiple"],
+            supply=leader.get("supply"), warning=leader_warning)
+        leader["chase_stage"] = classified["stage"]
+        leader["chase_label"] = classified["label"]
+        leader["chase_reasons"] = classified["reasons"]
+    chase_summary = summarize_chase_stages(leaders)
 
     conditions = {
         "breadth": breadth_ratio is not None and breadth_ratio >= BREADTH_RATIO_MIN,
@@ -619,6 +840,7 @@ def evaluate_theme_radar(theme_key, histories, *, supply_provider=None, news=Non
         "catalyst_unconfirmed": catalyst_count < CATALYST_MIN_COUNT,
         "chase_warning": bool(chase_reasons),
         "chase_reasons": chase_reasons,
+        "chase_summary": chase_summary,
         "conditions": conditions,
         "triggered": triggered,
         "notes": notes,
@@ -747,6 +969,19 @@ def format_sector_radar_card(radar):
     theme_name = html.escape(str(radar.get("theme_name") or ""))
     lines = [f"📡 어제의 쏠림 — {theme_name} · {_format_signal_date(radar.get('as_of'))}"]
 
+    leaders = radar.get("leaders") or []
+    summary = radar.get("chase_summary")
+    if not summary and any(stock.get("chase_stage") for stock in leaders):
+        summary = summarize_chase_stages(leaders)
+    if summary:
+        counts = summary.get("counts") or {}
+        lines.append(
+            f"어제의 쏠림 등급: {summary.get('label')} — "
+            f"🟢 초기 점화 {counts.get(CHASE_FIRST_IGNITION, 0)} · "
+            f"🟡 추세 연장 {counts.get(CHASE_EXTENDED, 0)} · "
+            f"🔴 과열·추격 주의 {counts.get(CHASE_EXHAUSTED, 0)}"
+        )
+
     breadth = radar.get("breadth") or {}
     universe = radar.get("universe_count") or 0
     evaluated = radar.get("evaluated_count") or 0
@@ -778,11 +1013,26 @@ def format_sector_radar_card(radar):
                            f"외국인 {_format_shares(supply.get('foreign_net'))}")
         else:
             supply_text = "수급 미확인"
-        lines.append(
-            f"{index}. {link} {change_text}{limit_text} · "
-            f"거래대금 {_format_trading_value(stock.get('trading_value'))} ({stock_multiple_text})"
-            f" · {supply_text}"
-        )
+        if stock.get("chase_stage"):
+            lines.append(
+                f"{index}. {link} {change_text}{limit_text} · "
+                f"거래대금 {_format_trading_value(stock.get('trading_value'))}"
+                f" · {supply_text}"
+            )
+            label = stock.get("chase_label") or chase_stage_label(stock["chase_stage"])
+            volume_multiple = stock.get("volume_multiple")
+            multiple_text = (f"거래대금 {stock_multiple_text} · "
+                             f"거래량 {volume_multiple:.1f}배" if _is_number(volume_multiple)
+                             else f"거래대금 {stock_multiple_text} · 거래량 확인불가")
+            persistence_text = (stock.get("persistence_label")
+                                or persistence_label(stock.get("persistence_tag")))
+            lines.append(f"   {label} · {multiple_text} · {persistence_text}")
+        else:
+            lines.append(
+                f"{index}. {link} {change_text}{limit_text} · "
+                f"거래대금 {_format_trading_value(stock.get('trading_value'))} ({stock_multiple_text})"
+                f" · {supply_text}"
+            )
 
     catalysts = radar.get("catalysts") or []
     if catalysts:
