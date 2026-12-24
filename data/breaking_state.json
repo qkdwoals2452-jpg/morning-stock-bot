@@ -1520,11 +1520,12 @@
         "message_id": 3116
       },
       "analysis": {
-        "phase": "sending",
+        "phase": "sent",
         "attempts": 0,
-        "phase_at": "2026-12-24T05:40:52.095182+00:00",
+        "phase_at": "2026-12-24T05:40:53.884746+00:00",
         "message": "🔎 ORION 후속 검증 · 2차\n\n‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "ecc6073b9063d7bc2bbe"
+        "delivery_key": "ecc6073b9063d7bc2bbe",
+        "message_id": 3117
       }
     }
   ],
