@@ -2,98 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "d8324d029b562b03",
-      "seen_at": "2026-12-17T02:06:51.130025+00:00",
-      "event": {
-        "event_title": "미래컴퍼니, 24억원 규모 반도체 제조장비 공급 계약",
-        "event_key": "미래컴퍼니_CONTRACT_921cc4744176",
-        "event_subject_key": "미래컴퍼니_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "KRW:2400000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "미래컴퍼니, 24억원 규모 반도체 제조장비 공급 계약",
-              "state": "unknown"
-            },
-            {
-              "field": "summary",
-              "text": "미래컴퍼니(049950)는 삼성전자와 24억원 규모의 반도체 제조 장비 공급 계약을 체결했다고 17일 공시했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "이는 지난해 매출액 대비 5.9%에 해당하며 계약기간은 31일까지다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "미래컴퍼니, 24억원 규모 반도체 제조장비 공급 계약",
-            "summary": "미래컴퍼니(049950)는 삼성전자와 24억원 규모의 반도체 제조 장비 공급 계약을 체결했다고 17일 공시했다. 이는 지난해 매출액 대비 5.9%에 해당하며 계약기간은 31일까지다.",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02604326645679504",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-17T10:58:19+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망",
-          "반도체"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-17T02:06:54.879513+00:00",
-        "delivery_key": "1f33a0a88fd65722a4d9",
-        "message_id": 3072
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-17T02:08:03.115746+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n미래컴퍼니, 24억원 규모 반도체 제조장비 공급 계약\n\n분석 종목 2개 / 검증 통과 0개\n연결 근거: 미래컴퍼니 (049950) · 기사상 사건 주체\n기사 기재 금액: 24억원\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=02604326645679504\">사건 당사자 근거 원문</a>\n연결 근거: 삼성전자 (005930) · 기사상 거래 상대방\n기사 기재 금액: 24억원\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=02604326645679504\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• 미래컴퍼니 (049950): 거래대금 30억 미만\n• 삼성전자 (005930): 대형주·지주사 참고용 제외\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "332aa17fd5242596c4ef",
-        "message_id": 3073
-      }
-    },
-    {
       "id": "5d428bf68f7993b5",
       "seen_at": "2026-12-17T07:28:48.975909+00:00",
       "event": {
@@ -2079,41 +1987,6 @@
     ],
     "pending": [
       {
-        "message_id": "e2adfe309da6878b7fea46ef74310d0414ce819bf966ee41a3623271a20750fb",
-        "posted_at": "2026-12-22T23:02:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "dde965fa59f813ad37ded2bdbafe759ee0750a1279c2b5fd772517db4b94eb52",
-        "posted_at": "2026-12-22T23:03:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "8d5854da3d2b3f657f37c1934573c1125a7462e397258060a26cf93294d2d688",
-        "posted_at": "2026-12-22T23:03:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "402c3ffc36b6358bc6126cb7a18fb4c2480b8d49c628b5c9583a657c129d48f8",
-        "posted_at": "2026-12-22T23:04:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "8e4d59f2bf392522355306c5a680cfa3a456f357c97361b274f9ddfde4863892",
-        "posted_at": "2026-12-22T23:04:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "8ea7cc57ca681dc1dbb110857dce477c3790fc06cb9cc3c20f31e4ed8cf98a64",
-        "posted_at": "2026-12-22T23:04:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "69149efe631469826024508d793a9a4cb972a87f52680c16750541ee1d8cde59",
-        "posted_at": "2026-12-22T23:05:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "6fea8d56db913b65d74f122fb9850b7dddcdce059dc3776798a81d89bad87957",
         "posted_at": "2026-12-22T23:08:00+09:00",
         "urls": []
@@ -3227,7 +3100,7 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 226,
+      "pending_unverified": 219,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3237,8 +3110,8 @@
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 44,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 44,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 44,
-      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 43,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 43,
+      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 44,
+      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 44,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 43,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 43,
       "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 43
