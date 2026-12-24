@@ -1562,7 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "71b6bd00fe89429d04875231d81618774603d2a3e8eee08ab5aa815f8f703b0a",
       "ac710597f5ebb0ca19e0667b9c0d00d97d9c3f54684e3048e0d2b423f56c724d",
       "c5220c60b9ed3fe35984072deb30a811d4f4aae9dc7a42e3207899dac6ec2d14",
       "983c0c899286c5db20a24d56dc8f65a16ab86403175db6045427b134cbf7f044",
@@ -2317,16 +2316,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "665a773103cf41b6c4271226dce8627a95e2ded51a2c807d16dcd83298545610",
-        "posted_at": "2026-12-23T13:04:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "a67c5eb5bddf0bf68cdfab16aafeecccdcdb52037a70157ff99c3359e89cfc69",
-        "posted_at": "2026-12-23T13:06:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "ff4fe2d0d231e11eaa754a0cff408aa2c0592358b152fff05ce398dd923f648d",
         "posted_at": "2026-12-23T13:14:00+09:00",
@@ -3983,7 +3972,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 329,
+      "pending_unverified": 327,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3997,8 +3986,8 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 33,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 33,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 33,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 32,
-      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 32
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 33,
+      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 33
     }
   }
 }
