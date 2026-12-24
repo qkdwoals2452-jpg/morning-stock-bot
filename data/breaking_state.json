@@ -1472,8 +1472,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "11fe7bae9e5e61e99ee3bdbe5489b11d2f4ddbb3d59cb305254b1c2934e204c9",
-      "3b78e2fa7330b25da42a8a5fabd6140ee61769ae923427f772be59b9fca86d57",
       "651b446a2a010bb77c7042e5816851dc712dee0a475218a21f6d1ed780d9b290",
       "96e131a96c9d07f01c132cdec5d0d53ad4ed30ff0cb2c668b401a1b3d8ed094b",
       "aebfd65f4350dc0e23109d773499f9ff4b105b6b06c5096f875a82891812347f",
@@ -2491,7 +2489,16 @@
       "a331576b9da723ed06d7a130d141a86bd7532473a82b4caef58f7cb0ad2ece5f",
       "d1539ad5828881c13df0ff0449d4639400e3d0f0b6a5a993f2660113d147607e",
       "16a9a6932e3ab6310802d5056351719dd3d779104918e0b40146924a3069112f",
-      "ee78e20f7be8132eb937d05f16c10d20244d3acd0ec6f3a2b392efffc64f0c1d"
+      "ee78e20f7be8132eb937d05f16c10d20244d3acd0ec6f3a2b392efffc64f0c1d",
+      "1468a9ac60a93c6c26320619ca12855b915ed02cba4c64b8a724ad9345845944",
+      "8d288797f164bb8cd6f29eb3eacd3ea957cfb6f105f19b3f18fe0d62f277b704",
+      "b5ee864e21655475d34bc997cc72438bc8f78465cde9f8d51db17ac2fd0175b0",
+      "4bca85b8c5f0e5e5dda2bb47c529b6b133865e15f26b9e0b969faa9d6c51f24a",
+      "c4b042c23baa77be010eb020eecd7e75572afca813b41cb9e75f33f8633fc77d",
+      "aa0da869b54b5cd349eb9847988c8db49bf604496722a54bfeae27c0ab6e5b11",
+      "43d7e182f3ec55364b6564edf99df05b197dd08bcee3d5179c57810c110711dc",
+      "594a1ccc5e1de94c8977550eac28d3a99b0d1da27eec862e6d1727673ec405e3",
+      "e777612e90eca5315fa4b4c0a7146ebdfed18cab370a9954165eb8fc5695e52a"
     ],
     "pending": [
       {
@@ -5090,23 +5097,48 @@
         "message_id": "ee78e20f7be8132eb937d05f16c10d20244d3acd0ec6f3a2b392efffc64f0c1d",
         "posted_at": "2026-12-24T13:08:00+09:00",
         "urls": []
+      },
+      {
+        "message_id": "1468a9ac60a93c6c26320619ca12855b915ed02cba4c64b8a724ad9345845944",
+        "posted_at": "2026-12-24T13:13:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "b5ee864e21655475d34bc997cc72438bc8f78465cde9f8d51db17ac2fd0175b0",
+        "posted_at": "2026-12-24T13:18:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "4bca85b8c5f0e5e5dda2bb47c529b6b133865e15f26b9e0b969faa9d6c51f24a",
+        "posted_at": "2026-12-24T13:22:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "aa0da869b54b5cd349eb9847988c8db49bf604496722a54bfeae27c0ab6e5b11",
+        "posted_at": "2026-12-24T13:23:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "594a1ccc5e1de94c8977550eac28d3a99b0d1da27eec862e6d1727673ec405e3",
+        "posted_at": "2026-12-24T13:24:00+09:00",
+        "urls": []
       }
     ],
     "last_scan": {
       "status": "ok",
-      "file_id": "16w0H5Udawuk-7TsN2dmvIYvWbH8LFWNe",
-      "modified_at": "2026-12-24T04:11:26.272Z",
-      "last_posted_at": "2026-12-24T13:08:00+09:00",
-      "new_leads": 0,
+      "file_id": "101RQH2z17e5YTS4VM8VGrLf1vez8NhkD",
+      "modified_at": "2026-12-24T04:27:05.948Z",
+      "last_posted_at": "2026-12-24T13:24:00+09:00",
+      "new_leads": 5,
       "verified_articles": 0,
-      "pending_unverified": 515,
+      "pending_unverified": 520,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 4,
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 4,
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 5,
+      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 5,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 4,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 4,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 4,
