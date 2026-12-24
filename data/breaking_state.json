@@ -1562,12 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "0a2f9a164348d73d60d4dc6c4a9fa51fe6e4e14ad4cb8947478a41f2ed3d9895",
-      "21764e23338ad897db85ebf4701bac99248551dce5fd0d34c4fac82c133d6001",
-      "c424191f9da194a38361ecf66fd0695c3e8fd68df0891623ea9bee9926f7784a",
-      "032571b5de58aaf5facea0d29fa8b1b79066e74928912590b005dac1b58293ca",
-      "7f01e58b9734abdd70f895cb7c419b32ef45430f3f7713299e0e5659e97b8a7f",
-      "b6e21499649e6c586b37c9c664f6d4bcf77234e1f407b789879296b43cd292a8",
       "7efe938d571b9eac1c56bedeb5dd5c358e5020f5496af96f24e7b87f284d15c5",
       "eda9aa7d66acad9869749977f072e7ddf02a1605c001bb19755e9a40a9fd947d",
       "be1df0884ab9e606207739bb58bd2885f77cfd589f7de762322229dee5285ec9",
@@ -3344,7 +3338,7 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 51,
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 52,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 51,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 51,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 51,
@@ -3352,7 +3346,7 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 51,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 51,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 51,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 50
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 51
     }
   }
 }
