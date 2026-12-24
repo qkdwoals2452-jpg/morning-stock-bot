@@ -1472,7 +1472,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "0c5ee5986a49eaa67ee279210352c35f45ea08764bbf2f4ff37ecd4883eb707c",
       "11fe7bae9e5e61e99ee3bdbe5489b11d2f4ddbb3d59cb305254b1c2934e204c9",
       "3b78e2fa7330b25da42a8a5fabd6140ee61769ae923427f772be59b9fca86d57",
       "651b446a2a010bb77c7042e5816851dc712dee0a475218a21f6d1ed780d9b290",
@@ -2495,11 +2494,6 @@
       "ee78e20f7be8132eb937d05f16c10d20244d3acd0ec6f3a2b392efffc64f0c1d"
     ],
     "pending": [
-      {
-        "message_id": "a36ec730c41325e6cd203a0d0dd45bca5823306a6ce378d44c760b7fc2f91bfd",
-        "posted_at": "2026-12-23T01:19:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "9ab9ca17ea3170d2190fb8b1cfeabf3182d066a0a45e00af012d9af0a986d012",
         "posted_at": "2026-12-23T02:02:00+09:00",
@@ -5105,7 +5099,7 @@
       "last_posted_at": "2026-12-24T13:08:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 516,
+      "pending_unverified": 515,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
@@ -5119,8 +5113,8 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 4,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 4,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 4,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 3,
-      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 3,
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 4,
+      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 4,
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 46,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 46,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 46,
