@@ -1607,6 +1607,100 @@
         "delivery_key": "a9ab2ac1bc9fd85e11c8",
         "message_id": 3119
       }
+    },
+    {
+      "id": "2a17f5e2e8caf20a",
+      "seen_at": "2026-12-24T07:17:39.080744+00:00",
+      "event": {
+        "event_title": "제이티, SK하이닉스와 47억 규모 반도체 장비 공급계약",
+        "event_key": "제이티_CONTRACT_6290ccca9370",
+        "event_subject_key": "제이티_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:4700000000"
+          ],
+          "counterparties": [
+            "sk하이닉스"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "제이티, SK하이닉스와 47억 규모 반도체 장비 공급계약",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "제이티(089790)는 SK하이닉스(000660)와 46억8000만원 규모의 반도체 검사·분류 장비(Sorter) 공급계약을 체결했다고 24일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약금액은 지난해 매출액의 12.19%에 해당한다.",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "계약기간은 지난 23일부터 내년 9월 30일까지다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "제이티, SK하이닉스와 47억 규모 반도체 장비 공급계약",
+            "summary": "제이티(089790)는 SK하이닉스(000660)와 46억8000만원 규모의 반도체 검사·분류 장비(Sorter) 공급계약을 체결했다고 24일 공시했다. 계약금액은 지난해 매출액의 12.19%에 해당한다. 계약기간은 지난 23일부터 내년 9월 30일까지다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04214806645681800",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-24T16:09:23+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망",
+          "반도체"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-24T07:17:39.080744+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-24T07:17:39.080744+00:00"
+      }
     }
   ],
   "activation": {
@@ -1635,7 +1729,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "f41300ecb8e3e718881dbdf968cdff02998e176cfa61717f35819c74c6ae61cf",
       "f0eb43f844761bee3222a57ef9f984b687e4f2ce9ea692e4f20c9c1c5f2dfa67",
       "09da1d12e6a27cc948aec108f21f4951ba68427e366ace5b8583fe0bfe362ced",
       "246fb0f46194ee92f16f617a0a5e979fc68c9ca154f11adf89b1dc5cb77cf33a",
@@ -5172,8 +5265,8 @@
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 12,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 12,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 12,
-      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 11,
-      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 11,
+      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 12,
+      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 12,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 11,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 11,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 11,
