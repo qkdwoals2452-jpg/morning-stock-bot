@@ -1562,8 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "9bb85d1493a7854570171eadc3a47e17d9d1568a63a331141c204c8f1ed1670b",
-      "94cf92f53edeb4232ac396f6f374cbe2cb794ac0a322d4b17db2f717edee957e",
       "24bfa68e41b7d9886243cf416116fc74b86ba69a77207073e007cd61e1d93acb",
       "044e2ff52844fdc1ae895103cff66b5cb0a10f645bf3a1e00b29ad64545df93c",
       "13230a7fbebab22a4194b5ee9214e9276abfa4466335c3b6e47078ce5f9af480",
@@ -2395,11 +2393,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "7469c659e20385176b9db08011abf8af29e1480a4bbdaf964b9dfdcb0ecc8605",
-        "posted_at": "2026-12-23T09:54:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "900fe3b34e854f901a451e5b876ed737677ed1eddb2a1ed27cfe7f992bab8a07",
         "posted_at": "2026-12-23T10:03:00+09:00",
@@ -4431,7 +4424,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 403,
+      "pending_unverified": 402,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4439,8 +4432,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 26,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 26,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 25,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 25,
+      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 26,
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 26,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 25,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 25,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 25,
