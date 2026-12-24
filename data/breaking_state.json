@@ -1575,7 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "6e5ed9d1a91bb167c293017eca6f4329dbec6d4c6df1249459b07f466e82e018",
       "e3fb279727fda1f1697c0b0ff63d04f50615d5bfabc1ae36c5f0fe03e65fc2bb",
       "0df98e2ab7ea7a5e9fc9bb1a65a484fa712c7c60405946ed8c201054ef160b8d",
       "eaaad4f755fd5639e2695f5a4406e25ee52278bb752f79e4328a8eabacb25c6b",
@@ -2239,51 +2238,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "cba426e97fb9e0c8a2c2ee2fa2ce5d5338cd4d52aabdf8667fe077431453e8f7",
-        "posted_at": "2026-12-22T21:01:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "151705a2264f89d5e07f44d3dc4f93a7b9552e56a114b69345779181e3eec32e",
-        "posted_at": "2026-12-22T21:02:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "59d0b15f91cabfc9ab376e04e80dd1779b3bfb78a6cd5e9b99d51ffe2c79ed43",
-        "posted_at": "2026-12-22T21:02:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e30d3920e63d260e558af8f2fed2b649a37a491a149497c9367eebecb987ea9e",
-        "posted_at": "2026-12-22T21:03:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e849f9e0ee12e615745611d66d7401ec66a51cbcbd4dfb7c0314476350f7210e",
-        "posted_at": "2026-12-22T21:03:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "2d608fd27e88f3c048b5982cc09c7290c5731f6388b65ac03212fa7d54b5944a",
-        "posted_at": "2026-12-22T21:04:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "cb5b036e2587d72505d28458ea67adfb51c8cc29a992bd31d67a81a3e68e8738",
-        "posted_at": "2026-12-22T21:04:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d2ab34469595917bde9f161228f7909e9cdb75a063ad32ca645c998e5253c8aa",
-        "posted_at": "2026-12-22T21:05:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "74e01ea5c62f2f0af2ef5460812aa65049050d9e5d28da74593867941ec1cab9",
-        "posted_at": "2026-12-22T21:05:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "dceb97afdcc59e84e1fe2e4f554740d5022aa69e0bf3070faf1579d519745a9b",
         "posted_at": "2026-12-22T21:06:00+09:00",
@@ -3588,13 +3542,13 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 266,
+      "pending_unverified": 257,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 38,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 39,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 38,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 38,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 38,
@@ -3602,7 +3556,7 @@
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 38,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 38,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 38,
-      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 37
+      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 38
     }
   }
 }
