@@ -2295,11 +2295,6 @@
     ],
     "pending": [
       {
-        "message_id": "ce339b554730a20bd9e5d824dfd4202e455a0b516e0a0f7856432d51007a929c",
-        "posted_at": "2026-12-23T16:26:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "c6b00d7193bc1be001efba7e8fca4c5c05d0787ab33d9d93ae364140824fa638",
         "posted_at": "2026-12-23T16:44:00+09:00",
         "urls": []
@@ -3655,14 +3650,14 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 268,
+      "pending_unverified": 267,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 41,
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 41,
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 42,
+      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 42,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 41,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 41,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 41,
