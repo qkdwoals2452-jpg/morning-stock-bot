@@ -1562,12 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "bf83357eb8caa9387494d25036b00475a6691144231895118f4ae7c0769b21b2",
-      "c2eabd97dbc560d29379b68fa71ce41f99a4d17510da57911f06e1a335edf6e8",
-      "a5326f623f2456bd4e34a883bfd034886524907a4839325944bbed0dedde38ff",
-      "dee67ac912151cf6ace5ecfee885092122f3e937cb21dad10043e2b13d4de7df",
-      "a7feb92e23d7288ac708f268592012fbe75e6081b264b8cf4ae5d21f2e11fc83",
-      "ef727549843f3bd5f76157c0b498f44d0d3398b492c1fb69681bb88ac2581f1d",
       "82fdbc91492fd3ecd7e6fea53648e4875cb648aef8110db6862a4187a8abe385",
       "81ac684ba1ca22f9fb2c686c3bdf2fbc648516dd1fb27f7ca30e90abc26863ce",
       "bc9b3377c0392e55760a30c316a8efb0557e984e60ab1d591ab1cb633a5e3629",
@@ -2251,11 +2245,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "debde4125c9986dd436b64d99b6f6ba0907c46deb1ce09129f8d6184d94096af",
-        "posted_at": "2026-12-23T19:08:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "262b5373621b29235f752e571e75a6724885dc8e3ce70a25f4411f9a7a746494",
         "posted_at": "2026-12-23T19:13:00+09:00",
@@ -3460,7 +3449,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 238,
+      "pending_unverified": 237,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3473,8 +3462,8 @@
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 48,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 48,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 48,
-      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 47,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 47
+      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 48,
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 48
     }
   }
 }
