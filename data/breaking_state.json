@@ -2399,16 +2399,6 @@
     ],
     "pending": [
       {
-        "message_id": "d17747d194003025e95f60e25a2e72e7ecd21e00cefc79feca08f635b74a241d",
-        "posted_at": "2026-12-23T09:27:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "1fd434d8591934eee4c82e731e50761b7548dde7b39b17fee2930d5bceb9a30a",
-        "posted_at": "2026-12-23T09:28:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "4c747c238bd131d1a62a9e1bf4f201bd2a6ee8287f7b98fe7b909443d332f74b",
         "posted_at": "2026-12-23T09:32:00+09:00",
         "urls": []
@@ -4474,14 +4464,14 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 411,
+      "pending_unverified": 409,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 24,
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 24,
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 25,
+      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 25,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 24,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 24,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 24,
