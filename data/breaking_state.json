@@ -2,83 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "7c4dd3b73d2697ca",
-      "seen_at": "2026-12-17T09:29:50.561790+00:00",
-      "event": {
-        "event_title": "목표수익률 年4.2% 미래기금 국내외 주식에 6조원 투자한다",
-        "event_key": "6조원_CAPEX_8a6cca1cee9f",
-        "event_subject_key": "6조원_CAPEX",
-        "event_facts": {
-          "amounts": [
-            "KRW:6000000000000"
-          ],
-          "counterparties": [
-            "주식"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CAPEX",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "목표수익률 年4.2% 미래기금 국내외 주식에 6조원 투자한다",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/2026121771551",
-            "market": "KR",
-            "source": "한국경제_경제",
-            "origin_publisher": "",
-            "published_at": "2026-12-17T17:51:02+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CAPEX",
-              "구체적 투자 금액과 확정 투자 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CAPEX",
-          "구체적 투자 금액과 확정 투자 행동 확인"
-        ],
-        "money_flow": [
-          "투자",
-          "CAPEX"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-17T09:29:54.664107+00:00",
-        "delivery_key": "d855c8d2a3d6f8d98261",
-        "message_id": 3079
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-17T09:30:17.738477+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n목표수익률 年4.2% 미래기금 국내외 주식에 6조원 투자한다\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "e0989fcb0e357ca1ff4d",
-        "message_id": 3080
-      }
-    },
-    {
       "id": "6e6fedbd5ad0aba4",
       "seen_at": "2026-12-18T00:08:22.483785+00:00",
       "event": {
@@ -1530,6 +1453,82 @@
         "delivery_key": "7be2e9dcd22cf063664a",
         "message_id": 3121
       }
+    },
+    {
+      "id": "70a05c5aaf59bfd5",
+      "seen_at": "2026-12-24T09:32:41.089117+00:00",
+      "event": {
+        "event_title": "LIG D&A, 방사청서 총 3200억 계약 수주",
+        "event_key": "계약_CONTRACT_1ff84174a28f",
+        "event_subject_key": "계약_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:320000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "LIG D&A, 방사청서 총 3200억 계약 수주",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "LIG D&A, 방사청서 총 3200억 계약 수주",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/2026122414241",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-24T18:12:26+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-24T09:32:41.089117+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-24T09:32:41.089117+00:00"
+      }
     }
   ],
   "activation": {
@@ -2452,16 +2451,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "7caf5cc3de0b0f7de7b363485ca4d53adf713f051c5859c551bf1c7b17740e85",
-        "posted_at": "2026-12-23T06:28:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "cd3b19404b21a55cc83e57c53c0143704afd2e4fffb6649f8471b0c0cc9e0d87",
-        "posted_at": "2026-12-23T06:30:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "006e83ca9665d8b631d6986f4a8390b5c0e7876488d1fc09bad0a7fd8fff9d14",
         "posted_at": "2026-12-23T06:34:00+09:00",
@@ -4962,7 +4951,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 496,
+      "pending_unverified": 494,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4976,8 +4965,8 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 17,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 17,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 17,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 16,
-      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 16,
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 17,
+      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 17,
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 46,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 46,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 46,
