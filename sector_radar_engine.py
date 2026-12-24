@@ -1,0 +1,811 @@
+"""섹터 쏠림 레이더 — 08:00 KST 아침 브리핑에 붙는 '어제의 쏠림' 카드.
+
+기존 추천 점수·순위·원장(data/history.json, data/rejected_candidates.json)과 완전히
+분리된 관측 라인이다(score_effect = 0). 테마 유니버스(첫 세트: 사이버보안 23종목)의
+어제 정규장 일봉·거래대금·외국인/기관 수급·촉매 뉴스를 모아, 아래 6개 발화 조건을
+모두 만족할 때만 카드 한 장을 만든다. 조건을 하나라도 못 채우면 카드 대신 로그 요약만
+남기고 아침 브리핑은 건드리지 않는다.
+
+발화 조건 (전부 충족 시 triggered=True):
+  1. 브레드스  : +5% 이상 상승 종목 비율 >= 35% (평가 가능한 종목 기준)
+  2. 평균 등락 : 테마 평균 등락률 >= +3.0%
+  3. 거래대금  : 테마 합산 거래대금 >= 직전 20거래일 평균 x 2.0
+                 또는 대장주(거래대금 상위 3) 중 하나 >= 20거래일 평균 x 3.0
+  4. 리더십    : +10% 이상 상승 종목 >= 1개
+  5. 수급 확인 : (조회 성공 시) 상위 3종목의 (기관+외국인) 합계 순매수 > 0
+  6. 촉매 뉴스 : 최근 36시간 수집 기사에서 테마 키워드 매칭 >= 2건
+
+조건 보류(held) 정책 — 정직하게 표시하고 봇이 멈추지 않게 한다:
+  - 수급 API 실패/부분 실패: 상위 3종목 수급을 모두 확인하지 못하면 그 종목 묶음의
+    수급은 'unverified_supply=True'로 표시하고, 수급 조건은 보류(None)한다. 즉 수급
+    때문에 발화가 막히거나 통과하지 않고, 다른 조건만으로 판정한 뒤 카드에
+    '수급 미확인'을 적는다. 조회가 성공한 경우에만 합계 > 0을 조건으로 강제한다.
+  - 촉매 뉴스: 기본(require_catalyst=True)은 2건 미만이면 발화하지 않는다.
+    디버그용 require_catalyst=False에서는 촉매 조건을 보류(None)하고
+    'catalyst_unconfirmed=True'로 표시해 수치 쏠림만 따로 확인할 수 있다.
+
+추격 주의 배지: 대장주(거래대금 상위 3)가 당일 상한가(>= +29.5%)이거나 5거래일
+누적 >= +40%, 60일 저점 대비 >= +100%이거나 최근 기사 제목에서 투자경고 키워드가
+잡히면 붙인다.
+"""
+import html
+import math
+import os
+import re
+from collections import Counter
+from datetime import date, datetime, time, timedelta
+from statistics import mean
+from zoneinfo import ZoneInfo
+
+import requests
+
+from chart_engine import (
+    HEADERS as CHART_HEADERS,
+    _normalize_price_history,
+    _regular_session_rows,
+    get_price_history,
+)
+from pre_news_activity_engine import parse_timestamp
+
+SEOUL = ZoneInfo("Asia/Seoul")
+HEADERS = {"User-Agent": "Mozilla/5.0"}
+
+ENABLED_ENV = "ORION_SECTOR_RADAR_ENABLED"
+
+# ---------------------------------------------------------------- 발화 임계값
+BASELINE_SESSIONS = 20          # 직전 20거래일 평균 거래대금
+BREADTH_UP_THRESHOLD = 5.0      # '+5% 이상' 상승 종목
+BREADTH_RATIO_MIN = 0.35        # 종목 비율 35%
+AVERAGE_CHANGE_MIN = 3.0        # 테마 평균 등락률 +3.0%
+VALUE_MULTIPLE_MIN = 2.0        # 테마 합산 거래대금 배수
+LEADER_VALUE_MULTIPLE_MIN = 3.0 # 대장주 거래대금 배수
+GAIN10_THRESHOLD = 10.0         # '+10% 이상' 상승 종목
+GAIN10_COUNT_MIN = 1
+CATALYST_MIN_COUNT = 2
+CATALYST_WINDOW_HOURS = 36
+LEADER_COUNT = 3
+
+# 추격 주의 배지 기준
+LIMIT_UP_THRESHOLD = 29.5       # KRX 상한가(+30%) 근사
+RUN5_CHASE_THRESHOLD = 40.0     # 5거래일 누적 +40%
+FROM_LOW60_CHASE_THRESHOLD = 100.0  # 60일 저점 대비 +100%
+
+# 종목 데이터가 너무 비면 판정하지 않는다.
+MIN_COVERAGE_RATIO = 0.5
+
+NAVER_STOCK_URL = "https://m.stock.naver.com/domestic/stock/{code}/total"
+NAVER_TREND_URL = "https://m.stock.naver.com/api/stock/{code}/trend"
+
+# 테마 유니버스. 새 테마는 같은 모양의 항목을 추가한다.
+# stocks 순서·구성은 work/orion-ahnlab-analysis.md §6 '사이버보안 23종목' 그대로다.
+THEME_UNIVERSES: dict[str, dict] = {
+    "cyber_security": {
+        "name": "사이버보안",
+        "stocks": [
+            {"name": "안랩", "code": "053800"},
+            {"name": "지니언스", "code": "263860"},
+            {"name": "파수AI", "code": "150900"},
+            {"name": "이글루", "code": "067920"},
+            {"name": "라온시큐어", "code": "042510"},
+            {"name": "엑스게이트", "code": "356680"},
+            {"name": "윈스테크넷", "code": "136540"},
+            {"name": "모니터랩", "code": "434480"},
+            {"name": "샌즈랩", "code": "411080"},
+            {"name": "한싹", "code": "430690"},
+            {"name": "SGA솔루션즈", "code": "184230"},
+            {"name": "드림시큐리티", "code": "203650"},
+            {"name": "휴네시온", "code": "290270"},
+            {"name": "한국정보인증", "code": "053300"},
+            {"name": "아우토크립트", "code": "331740"},
+            {"name": "페스카로", "code": "0015S0"},
+            {"name": "한국전자인증", "code": "041460"},
+            {"name": "파이오링크", "code": "170790"},
+            {"name": "수산아이앤티", "code": "050960"},
+            {"name": "트루엔", "code": "417790"},
+            {"name": "시큐레터", "code": "418250"},
+            {"name": "엔키화이트햇", "code": "0091L0"},
+            {"name": "써니전자", "code": "004770"},
+        ],
+        # 촉매 뉴스 키워드(제목 + 요약 스니펫에서 찾는다).
+        "catalyst_keywords": (
+            "해킹", "침해사고", "유출", "보안", "랜섬웨어", "사이버", "양자암호",
+            "양자내성암호", "PQC", "전자금융감독규정", "정보보호", "제로트러스트",
+            "취약점", "디도스", "DDoS", "피싱", "악성코드",
+        ),
+        # 시황 기사('특징주', '급등' 등)와 정치 테마는 촉매로 세지 않는다.
+        "catalyst_exclude_title_terms": (
+            "특징주", "급등", "급락", "상한가", "강세", "약세", "수혜주", "관련주",
+            "들썩", "주가", "안철수", "윤석열", "이재명", "대선", "탄핵", "파면", "선거",
+        ),
+        # 투자경고·투자주의 지정 관련 기사 제목에서 추격 주의 배지를 띄운다.
+        "chase_warning_terms": ("투자경고", "투자주의종목", "투자경고종목"),
+    },
+}
+
+
+# ---------------------------------------------------------------- 숫자·시각 유틸
+def _finite_number(value):
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    return value if math.isfinite(value) else None
+
+
+def _to_number(value):
+    """',' '+' '%'가 섞인 문자열(네이버 수급 응답)까지 숫자로 바꾼다."""
+    number = _finite_number(value)
+    if number is not None:
+        return float(number)
+    if isinstance(value, bool) or value is None:
+        return None
+    try:
+        parsed = float(str(value).replace(",", "").replace("%", "").replace("+", "").strip())
+    except (TypeError, ValueError):
+        return None
+    return parsed if math.isfinite(parsed) else None
+
+
+def _as_seoul_time(now):
+    if now is None:
+        return datetime.now(SEOUL)
+    if now.tzinfo is None:
+        raise ValueError("섹터 레이더 기준시각에 시간대 필요")
+    return now.astimezone(SEOUL)
+
+
+def _cutoff_date(now):
+    """chart_engine과 같은 규칙: 15:30 KST 전이면 당일을 빼고 어제까지가 완료 거래일이다."""
+    today = now.date()
+    return today if now.time() >= time(15, 30) else today - timedelta(days=1)
+
+
+def sector_radar_enabled(value=None):
+    """환경변수 ORION_SECTOR_RADAR_ENABLED(기본 '1') 해석."""
+    if value is None:
+        value = os.environ.get(ENABLED_ENV, "1")
+    return str(value).strip().lower() not in ("0", "false", "no", "off")
+
+
+# ---------------------------------------------------------------- 일봉 정리
+def _normalize_bars(rows):
+    """일봉을 날짜 오름차순 {'date','close','volume'}로 정리한다. 모호한 행은 버린다."""
+    by_date = {}
+    for row in rows or []:
+        if not isinstance(row, dict):
+            continue
+        raw_day = str(row.get("date") or row.get("localDate") or "").strip()
+        if re.fullmatch(r"[0-9]{8}", raw_day):
+            day = f"{raw_day[:4]}-{raw_day[4:6]}-{raw_day[6:8]}"
+        elif re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", raw_day):
+            day = raw_day
+        else:
+            continue
+        close = _to_number(row.get("close"))
+        volume = _to_number(row.get("volume", row.get("vol")))
+        if close is None or close <= 0 or volume is None or volume < 0:
+            continue
+        by_date[day] = {"date": day, "close": close, "volume": volume}
+    return [by_date[day] for day in sorted(by_date)]
+
+
+def _signal_date(histories):
+    """가장 최근 완료 거래일. 여러 종목의 마지막 날짜 중 가장 많이 겹치는 날을 쓴다."""
+    counts = Counter()
+    for bars in histories.values():
+        if bars:
+            counts[bars[-1]["date"]] += 1
+    if not counts:
+        return None
+    return sorted(counts.items(), key=lambda item: (item[1], item[0]), reverse=True)[0][0]
+
+
+def _stock_snapshot(name, code, bars, index):
+    """신호일(index) 기준 등락률·거래대금 배수·5일 누적·60일 저점 대비를 계산한다."""
+    close = bars[index]["close"]
+    volume = bars[index]["volume"]
+    previous = bars[index - 1]["close"] if index >= 1 else None
+    change_rate = round((close / previous - 1) * 100, 2) if previous else None
+    trading_value = close * volume
+
+    baseline = None
+    if index >= BASELINE_SESSIONS:
+        window = bars[index - BASELINE_SESSIONS:index]
+        baseline = mean(bar["close"] * bar["volume"] for bar in window)
+        if baseline <= 0:
+            baseline = None
+    value_multiple = round(trading_value / baseline, 2) if baseline else None
+
+    run_5d = (round((close / bars[index - 5]["close"] - 1) * 100, 1)
+              if index >= 5 and bars[index - 5]["close"] else None)
+    lows = [bar["close"] for bar in bars[max(0, index - 59):index + 1]]
+    low_60d = min(lows) if lows else None
+    from_low_60d = round((close / low_60d - 1) * 100, 1) if low_60d else None
+
+    return {
+        "name": name,
+        "code": code,
+        "date": bars[index]["date"],
+        "close": round(close, 4),
+        "volume": volume,
+        "change_rate": change_rate,
+        "trading_value": trading_value,
+        "baseline_avg_trading_value": baseline,
+        "value_multiple": value_multiple,
+        "run_5d": run_5d,
+        "low_60d": round(low_60d, 4) if low_60d else None,
+        "from_low_60d": from_low_60d,
+        "is_limit_up": change_rate is not None and change_rate >= LIMIT_UP_THRESHOLD,
+        "supply": None,
+    }
+
+
+# ---------------------------------------------------------------- 수급(네이버)
+def parse_supply_rows(payload):
+    """네이버 모바일 trend 응답을 날짜 오름차순 수급 행으로 바꾼다."""
+    if not isinstance(payload, list):
+        return []
+    by_date = {}
+    for row in payload:
+        if not isinstance(row, dict):
+            continue
+        raw_day = str(row.get("bizdate") or "").strip()
+        if not re.fullmatch(r"[0-9]{8}", raw_day):
+            continue
+        foreign = _to_number(row.get("foreignerPureBuyQuant"))
+        institution = _to_number(row.get("organPureBuyQuant"))
+        if foreign is None or institution is None:
+            continue
+        individual = _to_number(row.get("individualPureBuyQuant"))
+        ratio = _to_number(row.get("foreignerHoldRatio"))
+        by_date[raw_day] = {
+            "date": raw_day,
+            "foreign_net": int(round(foreign)),
+            "institution_net": int(round(institution)),
+            "individual_net": int(round(individual)) if individual is not None else None,
+            "foreign_hold_ratio": ratio,
+        }
+    return [by_date[day] for day in sorted(by_date)]
+
+
+def fetch_supply_trend(code, *, timeout=(5, 10)):
+    """외국인·기관·개인 순매수(네이버 모바일 trend). 실패는 빈 목록과 로그."""
+    if not isinstance(code, str) or not re.fullmatch(r"[0-9A-Z]{6}", code) or code == "000000":
+        return []
+    try:
+        res = requests.get(NAVER_TREND_URL.format(code=code),
+                           params={"pageSize": 20, "page": 1},
+                           headers=HEADERS, timeout=timeout)
+        res.raise_for_status()
+        rows = parse_supply_rows(res.json())
+        print("SECTOR RADAR SUPPLY:", code, len(rows), rows[-1]["date"] if rows else "")
+        return rows
+    except Exception as exc:
+        print("SECTOR RADAR SUPPLY ERROR:", code, type(exc).__name__)
+        return []
+
+
+def _supply_for_date(rows, signal):
+    if not rows or not signal:
+        return None
+    compact = signal.replace("-", "")
+    for row in rows:
+        if str(row.get("date")) == compact:
+            return row
+    return None
+
+
+# ---------------------------------------------------------------- 일봉 수집
+def _fetch_alnum_yahoo_history(code, *, now):
+    """신규 상장 알파뉴메릭 코드(예: 0091L0)용 Yahoo 정규장 일봉.
+
+    chart_engine.get_price_history는 6자리 숫자 코드만 받으므로, 같은 Yahoo 요청·
+    같은 정규장 검증(_regular_session_rows/_normalize_price_history)을 그대로 쓴다.
+    """
+    now = _as_seoul_time(now)
+    end = now.date()
+    start = end - timedelta(days=400)
+    cutoff = _cutoff_date(now)
+    params = {
+        "period1": int(datetime.combine(start, time.min, SEOUL).timestamp()),
+        "period2": int(datetime.combine(cutoff + timedelta(days=1), time.min, SEOUL).timestamp()),
+        "interval": "1d", "includePrePost": "false",
+    }
+    source = "YAHOO_REGULAR_CLOSE"
+    for suffix in (".KQ", ".KS"):
+        symbol = code + suffix
+        try:
+            res = requests.get("https://query1.finance.yahoo.com/v8/finance/chart/" + symbol,
+                               params=params, headers=CHART_HEADERS, timeout=7)
+            res.raise_for_status()
+            raw = _regular_session_rows(res.json(), symbol)
+            prices = _normalize_price_history(raw, start, cutoff, source, 260)
+            if prices:
+                print("SECTOR RADAR HISTORY:", code, symbol, len(prices), prices[-1]["date"])
+                return prices
+        except Exception as exc:
+            print("SECTOR RADAR HISTORY ERROR:", code, suffix, type(exc).__name__)
+    return []
+
+
+def fetch_daily_history(code, *, now=None, cache=None):
+    """ORION 기존 소스(Yahoo 정규장 일봉)를 재사용해 종목 일봉을 가져온다."""
+    if not isinstance(code, str) or len(code) != 6 or not re.fullmatch(r"[0-9A-Z]{6}", code) \
+            or code == "000000":
+        return []
+    if code.isdigit():
+        try:
+            return get_price_history(code, now=now, cache=cache)
+        except Exception as exc:
+            print("SECTOR RADAR HISTORY ERROR:", code, type(exc).__name__)
+            return []
+    return _fetch_alnum_yahoo_history(code, now=now)
+
+
+# ---------------------------------------------------------------- 촉매 뉴스
+def _title_has_any(text, terms):
+    lowered = str(text or "").lower()
+    return [term for term in terms if term and term.lower() in lowered]
+
+
+def match_catalyst_news(news, theme, now, window_hours=CATALYST_WINDOW_HOURS):
+    """최근 window_hours 안의 기사 중 테마 촉매 키워드가 잡히는 기사를 고른다.
+
+    - 시황 기사('특징주', '급등' 등)와 정치 테마 제목은 촉매로 세지 않는다(제목 기준).
+    - 본문 대신 RSS 요약(summary)만 있으므로 제목 + 요약 스니펫에서 키워드를 찾는다.
+    - 게시 시각을 해석할 수 없거나 창 밖이면 세지 않는다.
+    - 같은 링크(링크가 없으면 제목)는 한 번만 센다.
+    """
+    keywords = theme.get("catalyst_keywords") or ()
+    exclude_terms = theme.get("catalyst_exclude_title_terms") or ()
+    end = now
+    start = now - timedelta(hours=window_hours)
+    matched, seen = [], set()
+    for article in news or []:
+        if not isinstance(article, dict):
+            continue
+        title = str(article.get("title") or "").strip()
+        if not title:
+            continue
+        stamp, _ = parse_timestamp(article.get("published_at"), article.get("source", ""))
+        if stamp is None or stamp > end or stamp < start:
+            continue
+        if _title_has_any(title, exclude_terms):
+            continue
+        text = title + " " + str(article.get("summary") or "")
+        hits = _title_has_any(text, keywords)
+        if not hits:
+            continue
+        key = str(article.get("link") or title).strip()
+        if key in seen:
+            continue
+        seen.add(key)
+        matched.append({
+            "title": title,
+            "link": str(article.get("link") or "").strip(),
+            "source": str(article.get("source") or ""),
+            "market": str(article.get("market") or ""),
+            "published_at": stamp.isoformat(),
+            "keywords": hits,
+        })
+    matched.sort(key=lambda item: item["published_at"], reverse=True)
+    return matched
+
+
+def _investment_warning_titles(news, theme, now, window_hours, leader_names):
+    """최근 기사 제목에서 투자경고 키워드 + (대장주 이름 또는 테마 키워드)를 찾는다."""
+    terms = theme.get("chase_warning_terms") or ()
+    keywords = theme.get("catalyst_keywords") or ()
+    related_terms = tuple(leader_names) + tuple(keywords)
+    start = now - timedelta(hours=window_hours)
+    hits, seen = [], set()
+    for article in news or []:
+        if not isinstance(article, dict):
+            continue
+        title = str(article.get("title") or "").strip()
+        if not title or not _title_has_any(title, terms):
+            continue
+        if not _title_has_any(title, related_terms):
+            continue
+        stamp, _ = parse_timestamp(article.get("published_at"), article.get("source", ""))
+        if stamp is None or stamp > now or stamp < start:
+            continue
+        if title in seen:
+            continue
+        seen.add(title)
+        hits.append(title)
+    return hits
+
+
+# ---------------------------------------------------------------- 테마 평가
+def _empty_result(theme_key, theme, status, as_of, universe_count, note=None):
+    return {
+        "theme_key": theme_key,
+        "theme_name": theme["name"],
+        "score_effect": 0,
+        "status": status,
+        "as_of": as_of,
+        "universe_count": universe_count,
+        "evaluated_count": 0,
+        "missing": [],
+        "breadth": {"up5_count": 0, "up5_ratio": None, "up10_count": 0, "up_count": 0},
+        "average_change": None,
+        "theme_trading_value": None,
+        "theme_baseline_trading_value": None,
+        "theme_value_multiple": None,
+        "leader_value_multiple": None,
+        "leaders": [],
+        "supply": {"status": "unavailable", "available": False, "net_sum": None},
+        "supply_available": False,
+        "unverified_supply": True,
+        "catalysts": [],
+        "catalyst_count": 0,
+        "catalyst_unconfirmed": True,
+        "chase_warning": False,
+        "chase_reasons": [],
+        "conditions": {
+            "breadth": False, "average": False, "value_multiple": False,
+            "gain10": False, "supply": None, "catalyst": None,
+        },
+        "triggered": False,
+        "notes": [note] if note else [],
+    }
+
+
+def evaluate_theme_radar(theme_key, histories, *, supply_provider=None, news=None, now=None,
+                         require_catalyst=True, catalyst_window_hours=CATALYST_WINDOW_HOURS):
+    """한 테마의 유니버스 일봉을 받아 레이더 판정 결과를 만든다(네트워크 없음).
+
+    histories: {종목코드: [{'date': 'YYYY-MM-DD'|'YYYYMMDD', 'close': ...,
+                             'volume': ...}, ...]}
+    supply_provider: 종목코드 -> 수급 행 목록(네이버 trend 형식). None이면 수급 미확인.
+    """
+    theme = THEME_UNIVERSES.get(theme_key)
+    if theme is None:
+        raise ValueError("알 수 없는 테마: " + str(theme_key))
+    now = _as_seoul_time(now)
+    cutoff = _cutoff_date(now).isoformat()
+
+    universe = list(theme["stocks"])
+    universe_count = len(universe)
+    universe_codes = {stock["code"] for stock in universe}
+    normalized = {}
+    for code, rows in (histories or {}).items():
+        if code in universe_codes:
+            # 기준시각 이후(미래) 일봉은 판정에 쓰지 않는다.
+            normalized[code] = [bar for bar in _normalize_bars(rows) if bar["date"] <= cutoff]
+    signal = _signal_date(normalized)
+
+    snapshots, missing = [], []
+    for stock in universe:
+        bars = normalized.get(stock["code"]) or []
+        dates = [bar["date"] for bar in bars]
+        if signal is None or signal not in dates:
+            reason = "신호일 시세 없음" if bars else "시세 없음"
+            missing.append({"code": stock["code"], "name": stock["name"], "reason": reason})
+            continue
+        index = dates.index(signal)
+        if index < 1:
+            missing.append({"code": stock["code"], "name": stock["name"], "reason": "이전 거래일 없음"})
+            continue
+        snapshots.append(_stock_snapshot(stock["name"], stock["code"], bars, index))
+
+    if not snapshots or (universe_count and len(snapshots) / universe_count < MIN_COVERAGE_RATIO):
+        result = _empty_result(theme_key, theme, "insufficient_data", signal, universe_count,
+                               note="유효 종목 부족")
+        result["missing"] = missing
+        result["evaluated_count"] = len(snapshots)
+        return result
+
+    changes = [snapshot["change_rate"] for snapshot in snapshots
+               if snapshot["change_rate"] is not None]
+    up5 = [snapshot for snapshot in snapshots
+           if snapshot["change_rate"] is not None and snapshot["change_rate"] >= BREADTH_UP_THRESHOLD]
+    up10 = [snapshot for snapshot in snapshots
+            if snapshot["change_rate"] is not None and snapshot["change_rate"] >= GAIN10_THRESHOLD]
+    up = [snapshot for snapshot in snapshots
+          if snapshot["change_rate"] is not None and snapshot["change_rate"] > 0]
+    evaluated_count = len(snapshots)
+    average_change = round(mean(changes), 2) if changes else None
+    breadth_ratio = round(len(up5) / evaluated_count, 4) if evaluated_count else None
+
+    theme_trading_value = sum(snapshot["trading_value"] for snapshot in snapshots)
+    baseline_eligible = [snapshot for snapshot in snapshots
+                         if snapshot["baseline_avg_trading_value"]]
+    theme_baseline = (sum(snapshot["baseline_avg_trading_value"] for snapshot in baseline_eligible)
+                      if baseline_eligible else None)
+    baseline_value = sum(snapshot["trading_value"] for snapshot in baseline_eligible)
+    theme_value_multiple = (round(baseline_value / theme_baseline, 2)
+                            if theme_baseline else None)
+
+    ranked = sorted(snapshots, key=lambda item: (-(item["trading_value"] or 0),
+                                                 -(item["change_rate"] or 0), item["name"]))
+    leaders = ranked[:LEADER_COUNT]
+    leader_value_multiple = max((leader["value_multiple"] for leader in leaders
+                                 if leader["value_multiple"] is not None), default=None)
+
+    # 상위 3종목 수급(기관+외국인)만 조회한다.
+    for leader in leaders:
+        rows = None
+        if supply_provider is not None:
+            try:
+                rows = supply_provider(leader["code"])
+            except Exception as exc:
+                print("SECTOR RADAR SUPPLY ERROR:", leader["code"], type(exc).__name__)
+                rows = None
+        supply_row = _supply_for_date(rows, signal)
+        if supply_row is not None:
+            leader["supply"] = {
+                "foreign_net": supply_row["foreign_net"],
+                "institution_net": supply_row["institution_net"],
+                "individual_net": supply_row.get("individual_net"),
+                "foreign_hold_ratio": supply_row.get("foreign_hold_ratio"),
+            }
+    available_leaders = [leader for leader in leaders if leader.get("supply")]
+    supply_available = bool(leaders) and len(available_leaders) == len(leaders)
+    if supply_available:
+        supply_status = "ok"
+        supply_net_sum = sum(leader["supply"]["foreign_net"] + leader["supply"]["institution_net"]
+                             for leader in leaders)
+        supply_condition = supply_net_sum > 0
+    else:
+        supply_status = "partial" if available_leaders else "unavailable"
+        supply_net_sum = (sum(leader["supply"]["foreign_net"] + leader["supply"]["institution_net"]
+                              for leader in available_leaders) if available_leaders else None)
+        supply_condition = None  # 조건 보류 — 수급 미확인으로 표시
+    unverified_supply = not supply_available
+
+    catalysts = match_catalyst_news(news, theme, now, catalyst_window_hours)
+    catalyst_count = len(catalysts)
+    catalyst_condition = (catalyst_count >= CATALYST_MIN_COUNT) if require_catalyst else None
+
+    chase_reasons = []
+    for leader in leaders:
+        if leader["is_limit_up"]:
+            chase_reasons.append(f"{leader['name']} 상한가(+{leader['change_rate']:.2f}%)")
+        if leader["run_5d"] is not None and leader["run_5d"] >= RUN5_CHASE_THRESHOLD:
+            chase_reasons.append(f"{leader['name']} 5일 누적 +{leader['run_5d']:.1f}%")
+        if leader["from_low_60d"] is not None and leader["from_low_60d"] >= FROM_LOW60_CHASE_THRESHOLD:
+            chase_reasons.append(f"{leader['name']} 60일 저점 대비 +{leader['from_low_60d']:.0f}%")
+    for title in _investment_warning_titles(news, theme, now, catalyst_window_hours,
+                                            [leader["name"] for leader in leaders])[:2]:
+        chase_reasons.append(f"투자경고 키워드: {title}")
+
+    conditions = {
+        "breadth": breadth_ratio is not None and breadth_ratio >= BREADTH_RATIO_MIN,
+        "average": average_change is not None and average_change >= AVERAGE_CHANGE_MIN,
+        "value_multiple": (
+            (theme_value_multiple is not None and theme_value_multiple >= VALUE_MULTIPLE_MIN)
+            or (leader_value_multiple is not None
+                and leader_value_multiple >= LEADER_VALUE_MULTIPLE_MIN)
+        ),
+        "gain10": len(up10) >= GAIN10_COUNT_MIN,
+        "supply": supply_condition,
+        "catalyst": catalyst_condition,
+    }
+    triggered = all(value is not False for value in conditions.values())
+
+    notes = []
+    if unverified_supply:
+        notes.append(f"수급 확인 불가({supply_status}) — 수급 조건 보류")
+    if catalyst_count < CATALYST_MIN_COUNT:
+        notes.append(f"촉매 {catalyst_count}건 — 기준 {CATALYST_MIN_COUNT}건 미달")
+    if missing:
+        notes.append(f"데이터 미확인 {len(missing)}종목")
+
+    return {
+        "theme_key": theme_key,
+        "theme_name": theme["name"],
+        "score_effect": 0,
+        "status": "ok",
+        "as_of": signal,
+        "universe_count": universe_count,
+        "evaluated_count": evaluated_count,
+        "missing": missing,
+        "breadth": {
+            "up5_count": len(up5),
+            "up5_ratio": breadth_ratio,
+            "up10_count": len(up10),
+            "up_count": len(up),
+        },
+        "average_change": average_change,
+        "theme_trading_value": theme_trading_value,
+        "theme_baseline_trading_value": theme_baseline,
+        "theme_value_multiple": theme_value_multiple,
+        "leader_value_multiple": leader_value_multiple,
+        "leaders": leaders,
+        "supply": {"status": supply_status, "available": supply_available,
+                   "net_sum": supply_net_sum},
+        "supply_available": supply_available,
+        "unverified_supply": unverified_supply,
+        "catalysts": catalysts,
+        "catalyst_count": catalyst_count,
+        "catalyst_unconfirmed": catalyst_count < CATALYST_MIN_COUNT,
+        "chase_warning": bool(chase_reasons),
+        "chase_reasons": chase_reasons,
+        "conditions": conditions,
+        "triggered": triggered,
+        "notes": notes,
+    }
+
+
+# ---------------------------------------------------------------- 수집 오케스트레이션
+def build_sector_radar(*, now=None, news=None, price_cache=None,
+                       history_fetcher=None, supply_fetcher=None,
+                       require_catalyst=True, theme_keys=None):
+    """모든 테마의 레이더를 만든다. 종목·테마 단위 예외는 격리한다(봇을 멈추지 않는다)."""
+    now = _as_seoul_time(now)
+    keys = list(theme_keys) if theme_keys else list(THEME_UNIVERSES.keys())
+    getter = history_fetcher or (lambda code: fetch_daily_history(code, now=now, cache=price_cache))
+    supplier = supply_fetcher or fetch_supply_trend
+    supply_cache = {}
+
+    def supply_provider(code):
+        if code not in supply_cache:
+            try:
+                supply_cache[code] = supplier(code) or []
+            except Exception as exc:
+                print("SECTOR RADAR SUPPLY ERROR:", code, type(exc).__name__)
+                supply_cache[code] = []
+        return supply_cache[code]
+
+    histories = {}
+    for key in keys:
+        if key not in THEME_UNIVERSES:
+            print("SECTOR RADAR UNKNOWN THEME:", key)
+            continue
+        for stock in THEME_UNIVERSES[key]["stocks"]:
+            code = stock["code"]
+            if code in histories:
+                continue
+            try:
+                histories[code] = getter(code) or []
+            except Exception as exc:
+                print("SECTOR RADAR HISTORY ERROR:", code, type(exc).__name__)
+                histories[code] = []
+
+    radars = []
+    for key in keys:
+        if key not in THEME_UNIVERSES:
+            continue
+        theme = THEME_UNIVERSES[key]
+        theme_histories = {stock["code"]: histories.get(stock["code"], [])
+                           for stock in theme["stocks"]}
+        try:
+            radar = evaluate_theme_radar(key, theme_histories, supply_provider=supply_provider,
+                                         news=news, now=now, require_catalyst=require_catalyst)
+        except Exception as exc:
+            print("SECTOR RADAR ERROR:", key, type(exc).__name__)
+            continue
+        radars.append(radar)
+        _log_radar_summary(radar)
+    return radars
+
+
+def _log_radar_summary(radar):
+    """발화 여부와 조건 판정을 로그 한 줄로 남긴다(카드 생략 시 디버그 근거)."""
+    print("SECTOR RADAR:", radar.get("theme_key"), radar.get("as_of"),
+          "status=" + str(radar.get("status")),
+          "triggered=" + str(radar.get("triggered")),
+          "evaluated=" + str(radar.get("evaluated_count")) + "/" + str(radar.get("universe_count")),
+          "avg=" + str(radar.get("average_change")),
+          "breadth=" + str((radar.get("breadth") or {}).get("up5_count")),
+          "theme_mult=" + str(radar.get("theme_value_multiple")),
+          "leader_mult=" + str(radar.get("leader_value_multiple")),
+          "catalysts=" + str(radar.get("catalyst_count")),
+          "conditions=" + str(radar.get("conditions")))
+
+
+def build_sector_radar_summary(radars):
+    """project_status에 담을 요약(테마별 결과 + 발화 카드 목록)."""
+    radars = radars or []
+    cards = [card for card in (format_sector_radar_card(radar) for radar in radars) if card]
+    return {
+        "as_of": next((radar.get("as_of") for radar in radars if radar.get("as_of")), None),
+        "themes": radars,
+        "triggered_themes": [radar.get("theme_name") for radar in radars
+                             if radar.get("triggered")],
+        "cards": cards,
+    }
+
+
+# ---------------------------------------------------------------- 카드 포맷
+def _format_trading_value(value):
+    number = _finite_number(value)
+    if number is None:
+        return "확인불가"
+    if number >= 1_0000_0000_0000:
+        jo = int(number // 1_0000_0000_0000)
+        eok = int(round((number - jo * 1_0000_0000_0000) / 1_0000_0000))
+        if eok >= 10000:
+            jo, eok = jo + 1, 0
+        return f"{jo}조 {eok:,}억" if eok else f"{jo}조"
+    if number >= 1_0000_0000:
+        return f"{number / 1_0000_0000:,.0f}억"
+    if number >= 1_0000:
+        return f"{number / 1_0000:,.0f}만원"
+    return f"{number:,.0f}원"
+
+
+def _format_shares(value):
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return "확인불가"
+    if abs(value) >= 10000:
+        return f"{value / 10000:+.2f}만주"
+    return f"{int(value):+,}주"
+
+
+def _format_signal_date(value):
+    try:
+        day = date.fromisoformat(str(value))
+    except (TypeError, ValueError):
+        return str(value or "")
+    weekday = "월화수목금토일"[day.weekday()]
+    return f"{day.isoformat()}({weekday})"
+
+
+def format_sector_radar_card(radar):
+    """발화한 레이더만 텔레그램 HTML 카드로 만든다. 발화하지 않으면 빈 문자열."""
+    if not isinstance(radar, dict) or radar.get("status") != "ok" or not radar.get("triggered"):
+        return ""
+    theme_name = html.escape(str(radar.get("theme_name") or ""))
+    lines = [f"📡 어제의 쏠림 — {theme_name} · {_format_signal_date(radar.get('as_of'))}"]
+
+    breadth = radar.get("breadth") or {}
+    universe = radar.get("universe_count") or 0
+    evaluated = radar.get("evaluated_count") or 0
+    coverage = f" (평가 {evaluated}/{universe})" if evaluated != universe else ""
+    average = radar.get("average_change")
+    average_text = f"{average:+.2f}%" if isinstance(average, (int, float)) else "확인불가"
+    multiple = radar.get("theme_value_multiple")
+    multiple_text = f"20일 평균 {multiple:.1f}배" if multiple is not None else "20일 평균 확인불가"
+    lines.append(
+        f"브레드스 {breadth.get('up5_count', 0)}/{universe} +5%↑{coverage} · 평균 {average_text}"
+        f" · 거래대금 {_format_trading_value(radar.get('theme_trading_value'))} ({multiple_text})"
+    )
+    lines.append(f"+10%↑ {breadth.get('up10_count', 0)}종목 · 상승 {breadth.get('up_count', 0)}종목")
+
+    lines.append("대장주 3 (거래대금 순)")
+    for index, stock in enumerate(radar.get("leaders") or [], 1):
+        name = html.escape(str(stock.get("name") or stock.get("code") or "이름 미확인"))
+        code = html.escape(str(stock.get("code") or ""), quote=True)
+        link = f'<a href="{NAVER_STOCK_URL.format(code=code)}">{name}</a>' if code else name
+        change = stock.get("change_rate")
+        change_text = f"{change:+.2f}%" if isinstance(change, (int, float)) else "등락 확인불가"
+        limit_text = " 상한가" if stock.get("is_limit_up") else ""
+        stock_multiple = stock.get("value_multiple")
+        stock_multiple_text = (f"{stock_multiple:.1f}배" if stock_multiple is not None
+                               else "배수 확인불가")
+        supply = stock.get("supply")
+        if supply:
+            supply_text = (f"기관 {_format_shares(supply.get('institution_net'))}·"
+                           f"외국인 {_format_shares(supply.get('foreign_net'))}")
+        else:
+            supply_text = "수급 미확인"
+        lines.append(
+            f"{index}. {link} {change_text}{limit_text} · "
+            f"거래대금 {_format_trading_value(stock.get('trading_value'))} ({stock_multiple_text})"
+            f" · {supply_text}"
+        )
+
+    catalysts = radar.get("catalysts") or []
+    if catalysts:
+        shown = []
+        for article in catalysts[:3]:
+            title = str(article.get("title") or "").strip()
+            if len(title) > 60:
+                title = title[:59] + "…"
+            escaped = html.escape(title)
+            href = str(article.get("link") or "").strip()
+            if href:
+                shown.append(f'<a href="{html.escape(href, quote=True)}">{escaped}</a>')
+            else:
+                shown.append(escaped)
+        lines.append(f"촉매 {radar.get('catalyst_count', len(catalysts))}건: " + " / ".join(shown))
+    else:
+        lines.append("촉매 미확인 — 수치·수급만으로 발화")
+
+    if radar.get("chase_warning"):
+        reasons = ", ".join(str(reason) for reason in (radar.get("chase_reasons") or []))
+        lines.append(f"⚠️ 추격 주의 — 첫날이 아닙니다: {reasons}")
+    if radar.get("unverified_supply"):
+        lines.append("※ 수급 확인 불가 — 수급 조건 보류(수치만으로 발화)")
+    return "\n".join(lines)

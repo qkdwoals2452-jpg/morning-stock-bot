@@ -190,6 +190,12 @@ def send_telegram(
     if drawdown_watch:
         msg += drawdown_watch + '\n'
 
+    # 섹터 쏠림 레이더는 발화한 날에만('어제의 쏠림' 카드) 붙는다.
+    sector_radar = project_status.get('sector_radar') or {}
+    for card in sector_radar.get('cards') or []:
+        if card:
+            msg += card + '\n\n'
+
     watch = project_status.get('supply_chain_watch', {})
     if watch.get('status') == 'evidence_unavailable':
         msg += "🔎 공급망 자료 확인불가 · 관계 판정 보류\n"

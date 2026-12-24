@@ -183,6 +183,7 @@ class KrxStartupTests(unittest.TestCase):
                 status = {'degraded': 'krx_unavailable', 'source': 'none',
                           'attempts': 3, 'error': 'ReadTimeout', 'cached_at': None, 'count': 0}
                 with patch.multiple(main, **downstream), \
+                        patch.dict(os.environ, {'ORION_SECTOR_RADAR_ENABLED': '0'}), \
                         patch.object(main, 'load_korean_stocks', return_value=[]), \
                         patch.object(main, 'last_load_status', return_value=status), \
                         contextlib.redirect_stdout(io.StringIO()):

@@ -23,6 +23,7 @@ from memory_learning_engine import get_learning_score, save_prediction
 from telegram_bot import send_telegram
 from pre_news_activity_engine import get_pre_news_activity
 from supply_chain_engine import build_supply_chain_watch
+from sector_radar_engine import build_sector_radar, build_sector_radar_summary, sector_radar_enabled
 
 
 def _finite_number(value):
@@ -570,6 +571,18 @@ def run(news_override=None, notify=True, track_history=True):
         track_rejections(analysis_status['excluded'], price_cache=regular_price_cache)
     project_status['analysis_status'] = analysis_status
     print('운영 분석 결과:', analysis_status)
+
+    # =====================================================
+    # ORION 섹터 쏠림 레이더 — '어제의 쏠림' 카드
+    # 추천 점수·원장과 분리된 별도 라인. 실패해도 본 브리핑은 그대로 나간다.
+    # =====================================================
+    project_status['sector_radar'] = None
+    if sector_radar_enabled():
+        try:
+            radars = build_sector_radar(news=us_news + kr_news, price_cache=regular_price_cache)
+            project_status['sector_radar'] = build_sector_radar_summary(radars)
+        except Exception as exc:
+            print('SECTOR RADAR ERROR:', type(exc).__name__)
 
     if notify:
         send_telegram(final_results, project_status)

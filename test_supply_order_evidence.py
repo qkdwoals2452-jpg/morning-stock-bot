@@ -234,6 +234,7 @@ class SupplyOrderEvidenceTests(unittest.TestCase):
                     build_supply_chain_watch=lambda events, stocks: build_supply_chain_watch(events, stocks,
                         as_of=NOW, order_evidence={'schema_version': 1, 'orders': [self.order]}))
                 with patch.multiple(main, **calls), patch.object(finance, 'get_finance_score') as finance_call, \
+                        patch.dict(os.environ, {'ORION_SECTOR_RADAR_ENABLED': '0'}), \
                         contextlib.redirect_stdout(io.StringIO()):
                     main.run()
                 results, status = sender.call_args.args

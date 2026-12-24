@@ -1,0 +1,39 @@
+name: ORION Sector Radar Check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - sector_radar_engine.py
+      - main.py
+      - telegram_bot.py
+      - tests/test_sector_radar.py
+      - fixtures/sector_radar_cyber_security.json
+      - .github/workflows/sector-radar-check.yml
+  pull_request:
+    paths:
+      - sector_radar_engine.py
+      - main.py
+      - telegram_bot.py
+      - tests/test_sector_radar.py
+      - fixtures/sector_radar_cyber_security.json
+      - .github/workflows/sector-radar-check.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sector-radar-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: pip install -r requirements.txt
+      - name: Sector radar fixtures and ORION main/telegram regressions
+        run: python -m unittest -v tests.test_sector_radar test_drawdown_watch test_event_analysis_route test_krx_startup test_supply_chain_bridge test_supply_order_evidence test_score_history
+      - name: Full unittest discovery (716 existing + sector radar)
+        run: python -m unittest discover

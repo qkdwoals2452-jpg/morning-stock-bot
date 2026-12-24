@@ -137,7 +137,9 @@ class RunRouteHarness:
                         return routes + copies
 
                     calls['build_analysis_routes'] = Mock(side_effect=duplicated)
+                # 단위 테스트에서는 섹터 레이더의 외부 시세 조회를 끈다.
                 with patch.multiple(module, **calls), \
+                        patch.dict(os.environ, {'ORION_SECTOR_RADAR_ENABLED': '0'}), \
                         patch.object(finance_module, 'get_finance_score', finance), \
                         contextlib.redirect_stdout(io.StringIO()):
                     results, status = module.run(news_override=[dict(ARTICLE)],

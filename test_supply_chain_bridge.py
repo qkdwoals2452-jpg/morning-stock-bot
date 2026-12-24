@@ -239,6 +239,7 @@ class SupplyChainBridgeTests(unittest.TestCase):
                 finance = importlib.import_module('finance_engine')
                 with contextlib.ExitStack() as stack:
                     stack.enter_context(contextlib.redirect_stdout(io.StringIO()))
+                    stack.enter_context(patch.dict(os.environ, {'ORION_SECTOR_RADAR_ENABLED': '0'}))
                     stack.enter_context(patch.object(main, 'load_korean_stocks', return_value=STOCKS))
                     stack.enter_context(patch.object(main, 'get_us_news', return_value=[article()]))
                     stack.enter_context(patch.object(main, 'get_korea_news', return_value=[]))
