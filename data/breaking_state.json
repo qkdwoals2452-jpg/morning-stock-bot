@@ -1482,11 +1482,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "45f8407ed47f857ca5d41495c49717b00073f2b498318d9980fc42d8fd6f969f",
-      "ae7186bcbd6700b7be17c099fdca9358abe88bc048b35658cd7f76842410dc6c",
-      "e8b37d3dae57bf8a8e02e995ae6628e2890394df3b8fe291a8ae5b118deb158b",
-      "52b40cf5511ddbcabcd5a21e471a39060603400067ef631a815b1d2b85ccd9a6",
-      "82bc0d7298cd1994ce3fac7078423f8333bada91c47964359e365a7573dac0fe",
       "01131af640e9956021153a21732ac139e5295bff23189a870d84c7a4d4d39cae",
       "21ff6afd94dabeebd0f01ab3aba30930d6cc5eab1a4b7de23259678c54a38323",
       "1342d567296d9de8e567b638640001665bc0b3978be3a0e5b7e99ae4298b83c1",
@@ -3238,8 +3233,8 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 43,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 43,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 44,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 44,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 43,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 43,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 43,
