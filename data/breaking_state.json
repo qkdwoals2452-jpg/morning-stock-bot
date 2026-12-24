@@ -1514,9 +1514,10 @@
         "money_flow": []
       },
       "notice": {
-        "phase": "sending",
-        "phase_at": "2026-12-24T05:40:28.628771+00:00",
-        "delivery_key": "eb83f505a44b1d03177e"
+        "phase": "sent",
+        "phase_at": "2026-12-24T05:40:30.357289+00:00",
+        "delivery_key": "eb83f505a44b1d03177e",
+        "message_id": 3116
       },
       "analysis": {
         "phase": "ready",
