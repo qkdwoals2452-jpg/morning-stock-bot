@@ -1562,9 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "97a28181e293ba09818c50c58996b770d268de965ddbf721c0959427da980d0c",
-      "6dabbfe6099827cf3f1365152d1fcb2ec8682a1cda42a732f83a4bf71e747cf8",
-      "33bcd585721bf2e3fc50e3dd77363721963a6ca23fff73a85ceab1c6a9342281",
       "e8917ce1e092f2eb8561a901d37a3a93735ab77ec41e769a8be098fe762e6186",
       "c7840228e57718a26ff3714767489fc030a1549bf8b4e0d59f346e76c6ce5344",
       "547ab3e967775db29d27eadee74bd5de66f21ffdb44cf143944116ceff83b40f",
@@ -2442,30 +2439,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "6c9abc371e08eddeefc1b74d720e684b1806a3408a6c5fca9d9d83efa2092e14",
-        "posted_at": "2026-12-23T07:53:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "b1e6dadc5547f2235b80a2f3564e9559e36372ce4c99dee408969695518949ae",
-        "posted_at": "2026-12-23T07:53:00+09:00",
-        "urls": [
-          "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
-          "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
-          "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/",
-          "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/",
-          "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/",
-          "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/",
-          "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/",
-          "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/"
-        ]
-      },
-      {
-        "message_id": "02640aa95878b5bb8cae12ea981add52ab7eb8f88942633c67aa945fe2359fed",
-        "posted_at": "2026-12-23T07:54:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "456efa025d97fcb2ab676a6f8dcf2b362ef7fb2af0a8e9cf84e2904900a53411",
         "posted_at": "2026-12-23T08:00:00+09:00",
@@ -4752,7 +4725,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 456,
+      "pending_unverified": 453,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4760,22 +4733,14 @@
     "original_attempt_counts": {
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 21,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 21,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 20,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 20,
+      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 21,
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 21,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 20,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 20,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 20,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 20,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 20,
-      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 20,
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 46,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 46,
-      "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 46,
-      "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 46,
-      "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 45,
-      "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 45,
-      "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 45,
-      "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 45
+      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 20
     }
   }
 }
