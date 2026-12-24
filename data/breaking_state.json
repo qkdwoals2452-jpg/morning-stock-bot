@@ -1575,13 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "ce74e5945deb65349ccc50b5fc7b05df9cb6050d383dcff804f1b65d914db9c9",
-      "7e0b7d458d6c38bcb408f8f50e8177674b8d92c191d367927f704719a666cea6",
-      "296e232159cdcfa31d978ad8279be8484a4ba65469370e305fe4cb40ba01e08c",
-      "c50fc0881c33dcc3d8225cbd42b36000830c161517ff22e6baab11c9f4abf2d4",
-      "4208c402dc6c30a76ecd72bee1c2528a42d1657e1e3620ab53eaa9565b0c5a84",
-      "cac21876a8ad36e0b0ad456ae46753aabaf4de0892b805f762336b3d421b07e1",
-      "6aa6475043793a2a4e06d343a46877fb13d5216edb8d7f803a695c7b188f12d2",
       "68f61be4f928c353266462c0b683865f842b297c854963ff232323ee46d91b4e",
       "489754978c9052790662caf6ffa031d5e11239727d576174fac6cc3bfbaa75e3",
       "abba993761bac7f08f929495a864c89c3647fd889b31a3a95069a75cd14d0784",
@@ -2186,16 +2179,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "81604952588072b8092e8b90d3ecc254fa93dbf6fa707acd6d4d2274d5444cf0",
-        "posted_at": "2026-12-22T22:28:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "213d39c01d095bb179696945aa1c124dfef123186cd9b534309b1062fa2b1e60",
-        "posted_at": "2026-12-22T22:28:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "d7bc48a3eb80e5c2d528ddbe7e884392f5b95db9be27ce737bac1867615bd640",
         "posted_at": "2026-12-22T22:33:00+09:00",
@@ -3395,13 +3378,13 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 238,
+      "pending_unverified": 236,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 42,
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 43,
       "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 42,
       "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 42,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 42,
@@ -3409,7 +3392,7 @@
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 42,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 42,
       "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 42,
-      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 41
+      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 42
     }
   }
 }
