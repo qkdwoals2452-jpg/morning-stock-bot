@@ -2399,36 +2399,6 @@
     ],
     "pending": [
       {
-        "message_id": "8f1067feee8b9083f040480f869926d28dff8b1ef0bcfbcbdc147153b8378137",
-        "posted_at": "2026-12-23T09:20:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d4f8dfeeb01f22cdc3f82090252c363d43ee90d04d013942b3e03b29c4373f43",
-        "posted_at": "2026-12-23T09:20:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "5aed50cd86e80bce408603d0e354e8d309f3abe7010f1121568f1216495da1dd",
-        "posted_at": "2026-12-23T09:20:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "6848b59a0b02110609487cadc23a04c07f6c4be1990b2c7598bc9013ee1124b5",
-        "posted_at": "2026-12-23T09:22:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "f406af1c9767a75aaabaf76fdc58c3d7f5088d04f8f1fcf5f1ffa411a4705875",
-        "posted_at": "2026-12-23T09:23:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "bdb351c0273b9c74054cd4cf07a78966144d526f3e27df16e526fbd6a7ce50db",
-        "posted_at": "2026-12-23T09:23:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "d17747d194003025e95f60e25a2e72e7ecd21e00cefc79feca08f635b74a241d",
         "posted_at": "2026-12-23T09:27:00+09:00",
         "urls": []
@@ -4504,7 +4474,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 417,
+      "pending_unverified": 411,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4518,8 +4488,8 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 24,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 24,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 24,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 23,
-      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 23
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 24,
+      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 24
     }
   }
 }
