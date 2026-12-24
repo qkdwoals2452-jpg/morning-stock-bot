@@ -2283,21 +2283,6 @@
     ],
     "pending": [
       {
-        "message_id": "a0b0a790c253f43ac3d10e9b6ee5d18918f4a918606246d69cfb36b249aa371b",
-        "posted_at": "2026-12-23T17:51:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "0744c5db1d378d0fd91ae3ed980159c35a8f5dca922cc60b7e4ff9f0a714a554",
-        "posted_at": "2026-12-23T17:51:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "70535a467e4f0684959b2d337cc44ce65863d1322e890a8c5eb92b44c3dec586",
-        "posted_at": "2026-12-23T17:55:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "fdfa62f83416fd372553d7454d96f7c481df638752cdd47b871c0b05f66403cd",
         "posted_at": "2026-12-23T17:56:00+09:00",
         "urls": []
@@ -3583,7 +3568,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 256,
+      "pending_unverified": 253,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3593,8 +3578,8 @@
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 45,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 45,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 45,
-      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 44,
-      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 44,
+      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 45,
+      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 45,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 44,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 44,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 44,
