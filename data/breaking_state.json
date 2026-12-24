@@ -1575,7 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "e3fb279727fda1f1697c0b0ff63d04f50615d5bfabc1ae36c5f0fe03e65fc2bb",
       "0df98e2ab7ea7a5e9fc9bb1a65a484fa712c7c60405946ed8c201054ef160b8d",
       "eaaad4f755fd5639e2695f5a4406e25ee52278bb752f79e4328a8eabacb25c6b",
       "693473bf6c5f0b81a8c65d5f0fab66eb1e259b8148f00203ead61a4150436c41",
@@ -2238,11 +2237,6 @@
       "3aac6a040de7b75e67d88929aed6e865e7cbe14ddc3b1a1f624886bd3749d4b4"
     ],
     "pending": [
-      {
-        "message_id": "dceb97afdcc59e84e1fe2e4f554740d5022aa69e0bf3070faf1579d519745a9b",
-        "posted_at": "2026-12-22T21:06:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "f31fd2827cd94ff722548959be06fc4cebf1ebcbea1ba2dfc8a05bd96b748c22",
         "posted_at": "2026-12-22T21:12:00+09:00",
@@ -3542,15 +3536,15 @@
       "last_posted_at": "2026-12-23T12:49:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 257,
+      "pending_unverified": 256,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/": 39,
-      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 38,
-      "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 38,
+      "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/": 39,
+      "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/": 39,
       "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/": 38,
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 38,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 38,
