@@ -1635,8 +1635,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "d0e4ff9cec915c801f876de011a1320e1e6c5e767c2f26c78319735ec9606eb6",
-      "005095028532ba2de56a62b2e12fd41f21d14d25d0db915ba41d84383dd0eae3",
       "2c3d37cb749162f3ffb1de65e209b028672e5a34444e532b7d60b106e47632a7",
       "243e535407be7c70817d77fa8a1a8e7b3902af420111580b8ea94cfc65f6189a",
       "63e96ef76aed81be7b3a11d474d430b6ef2ee93e7c96976648ac0464deb2c913",
@@ -2608,16 +2606,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "54ab2908cac34b615213b1b4d5132baf7c50fcb0ed379193677884a853124cef",
-        "posted_at": "2026-12-23T03:19:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "8d95764f8a032576f94dcad761e39f2e33ac271b5c0fb36b5faceeb1c84cd8c5",
-        "posted_at": "2026-12-23T03:22:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "7e563cf0741881b02df90b56ab0249ea9c1e966ceeac519fca446f84e63a53a1",
         "posted_at": "2026-12-23T04:11:00+09:00",
@@ -5203,7 +5191,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 513,
+      "pending_unverified": 511,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -5211,8 +5199,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 10,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 10,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 9,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 9,
+      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 10,
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 10,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 9,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 9,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 9,
