@@ -1562,7 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "9af0a2d2cf66cd45f22557410d48277f5838871dc681b8eaa9798203a0cd880a",
       "798b5b1186047d22ac5ae5dbab5838ea592d334a3e1ea1daf1aaa53da899f9f4",
       "aa1b785ab7c3e900e9031061473e9875cd618a633066fe86f056f47a1fe9a79b",
       "cba426e97fb9e0c8a2c2ee2fa2ce5d5338cd4d52aabdf8667fe077431453e8f7",
@@ -2416,16 +2415,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "454c1fd965d3eaf05f6f8f5d01ca5a5d205857688eb53db99a78c9a3ed03e799",
-        "posted_at": "2026-12-23T08:49:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "a6964ef8f2bb525e7b1bb3a495920e6aa6526988c51a1a7e6e6ce604c73056d2",
-        "posted_at": "2026-12-23T08:50:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "dd039002cf412892a974ef219d494f9a3236955bf1a48d5c3ae97704aa26d508",
         "posted_at": "2026-12-23T08:54:00+09:00",
@@ -4592,7 +4581,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 431,
+      "pending_unverified": 429,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4604,8 +4593,8 @@
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 23,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 23,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 23,
-      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 22,
-      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 22,
+      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 23,
+      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 23,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 22,
       "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 22
     }
