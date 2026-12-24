@@ -1575,8 +1575,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "8b2843bbc56e3e8974c3d163a7a12985ea7ca6045c08031d1dc1ff7563292577",
-      "fef4735c635dc45ed0e2bf668ebb2f63545b185c6feb8a7ac9d2b2b46e11793d",
       "eb5d4ec327bd3b82a7a1e7d1dd3504c77a0e2b3949bcea31b4f8b5524988f33b",
       "af186a1126e2b9f0a2bd0e3060ef7d6dcd3d1d697f1cd36b3333190c9384d0f4",
       "01c8e864ed6c5145497df562e1e53b7e05f556893dc822b20df8133c4da840fd",
@@ -3530,8 +3528,8 @@
       "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/": 39,
       "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/": 39,
       "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/": 39,
-      "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 38,
-      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 38
+      "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/": 39,
+      "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/": 39
     }
   }
 }
