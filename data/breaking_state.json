@@ -2263,11 +2263,6 @@
     ],
     "pending": [
       {
-        "message_id": "25ffb80bcfc0d88196c298a7bf0e9814804f2d0f48f584ff14f39d1ffe3b3cf2",
-        "posted_at": "2026-12-23T18:46:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "debde4125c9986dd436b64d99b6f6ba0907c46deb1ce09129f8d6184d94096af",
         "posted_at": "2026-12-23T19:08:00+09:00",
         "urls": []
@@ -3476,13 +3471,13 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 239,
+      "pending_unverified": 238,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 47,
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 48,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 47,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 47,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 47,
@@ -3490,7 +3485,7 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 47,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 47,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 47,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 46
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 47
     }
   }
 }
