@@ -1362,6 +1362,83 @@
         "delivery_key": "327cd6c4b71238f7b91a",
         "message_id": 3112
       }
+    },
+    {
+      "id": "75883e2ece045838",
+      "seen_at": "2026-12-24T02:56:57.067892+00:00",
+      "event": {
+        "event_title": "삼성전자 180조 투자…AI 인프라 수주 쓸어담을 '이곳' 뜬다",
+        "event_key": "180조_CONTRACT_3f8d0ac553a7",
+        "event_subject_key": "180조_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:180000000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "삼성전자 180조 투자…AI 인프라 수주 쓸어담을 '이곳' 뜬다",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "삼성전자 180조 투자…AI 인프라 수주 쓸어담을 '이곳' 뜬다",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/202612240157i",
+            "market": "KR",
+            "source": "한국경제_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-24T10:28:04+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": [
+          "AI",
+          "투자",
+          "CAPEX"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-24T02:56:57.067892+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-24T02:56:57.067892+00:00"
+      }
     }
   ],
   "activation": {
@@ -1390,7 +1467,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "07ad2a0d132f643a05400464dfe8faa4c8faf71366d44b2f3dfbc769c465fff4",
       "c646d212a7dbe426cff9271e9ebfffd6a2f8c7703bf114c5f5b208870c732a50",
       "1b71a99185edea6b552bfb31737c1e58b3210eecaa0a33b2569d7845ee46cf3c",
       "fd93ea64106f8b8953fdf778a7a9b22c2a71eeade056ace2c9105eb6ff3a5514",
@@ -2422,11 +2498,6 @@
       "15050efe86c7deb2053bd1f4594d1ece36f1960183b528d3bff87a918be621a3"
     ],
     "pending": [
-      {
-        "message_id": "3fbb2e1187e5e651e268c93665e0fc3a03d874eddb6c4e636c7ca4e7d422bc21",
-        "posted_at": "2026-12-22T23:52:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "42d99ebe5af23d887d3c16d24d4a8debadbace2e920fec7ae2b27178b8e12cc8",
         "posted_at": "2026-12-23T00:04:00+09:00",
@@ -5077,9 +5148,9 @@
       "file_id": "12tD60K-8LmWic_1ITyg5Sf75gATZtVMj",
       "modified_at": "2026-12-24T02:50:27.322Z",
       "last_posted_at": "2026-12-24T11:43:00+09:00",
-      "new_leads": 316,
+      "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 525,
+      "pending_unverified": 524,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
@@ -5087,8 +5158,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 1,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 1,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 0,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 0,
+      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 1,
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 1,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 0,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 0,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 0,
