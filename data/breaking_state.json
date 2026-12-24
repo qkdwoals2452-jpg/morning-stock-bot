@@ -1472,9 +1472,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "7c6ea2b9fe7610da95845f5716018af221c7972058800beb8213e1f8e0a994d0",
-      "1a5cd80bb6c100c482b917119d4a265e33b427cace29b1db31ea214aabe1b6fc",
-      "c2b0d08fbd3aad008c206ebcd422a8dd7810c1aad716878c65bdf657e014e349",
       "cb6b24d4faae6a7f869ebfe56af9d49b7a2d5e1631d44221695a3774a1c10c08",
       "b24cd1a81490c640375d9f293fcdfea74331ebf2b0208eccad56934797d3d908",
       "97f0e72b738823b4dafeeff8de4c220e739c802f9894ba4eb27624b2dd217f12",
@@ -2492,7 +2489,11 @@
       "aa0da869b54b5cd349eb9847988c8db49bf604496722a54bfeae27c0ab6e5b11",
       "43d7e182f3ec55364b6564edf99df05b197dd08bcee3d5179c57810c110711dc",
       "594a1ccc5e1de94c8977550eac28d3a99b0d1da27eec862e6d1727673ec405e3",
-      "e777612e90eca5315fa4b4c0a7146ebdfed18cab370a9954165eb8fc5695e52a"
+      "e777612e90eca5315fa4b4c0a7146ebdfed18cab370a9954165eb8fc5695e52a",
+      "68df396652bc995dc1e80a7bb0ad51962efec3d7afd73a3fd0812ab38544c97c",
+      "0ea567335b63ddbace30a825154ba6ff7508a45bb3b77d34116d6ba53b2c71ad",
+      "b1bcf40e7f658012ef4fcb8a187ecbd4323627d6dd30de803a3b8ad20491cc43",
+      "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
       {
@@ -5116,16 +5117,26 @@
         "message_id": "594a1ccc5e1de94c8977550eac28d3a99b0d1da27eec862e6d1727673ec405e3",
         "posted_at": "2026-12-24T13:24:00+09:00",
         "urls": []
+      },
+      {
+        "message_id": "68df396652bc995dc1e80a7bb0ad51962efec3d7afd73a3fd0812ab38544c97c",
+        "posted_at": "2026-12-24T13:41:00+09:00",
+        "urls": []
+      },
+      {
+        "message_id": "b1bcf40e7f658012ef4fcb8a187ecbd4323627d6dd30de803a3b8ad20491cc43",
+        "posted_at": "2026-12-24T13:42:00+09:00",
+        "urls": []
       }
     ],
     "last_scan": {
       "status": "ok",
-      "file_id": "1ZxhGYAuGH-hofdSv9lIHUz2-67mYWxGf",
-      "modified_at": "2026-12-24T04:39:15.236Z",
-      "last_posted_at": "2026-12-24T13:24:00+09:00",
-      "new_leads": 0,
+      "file_id": "1qPndi3IT3dVyMEe1lQhWHZ3tOeO6Dv--",
+      "modified_at": "2026-12-24T04:49:07.130Z",
+      "last_posted_at": "2026-12-24T13:42:00+09:00",
+      "new_leads": 2,
       "verified_articles": 0,
-      "pending_unverified": 520,
+      "pending_unverified": 522,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": false
@@ -5133,8 +5144,8 @@
     "original_attempt_counts": {
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 6,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 6,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 5,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 5,
+      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 6,
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 6,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 5,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 5,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 5,
