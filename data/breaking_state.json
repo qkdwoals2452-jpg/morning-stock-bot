@@ -1562,8 +1562,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "5ce37a9e98b516245f62c06500dc1ba6fddc3335e8fff80fba76672d0925827c",
-      "9227962a53c67300343b36c7d02207f48fb684777a005933e1f142d01fe16256",
       "e85e5cc7f7fb7b34e17c2505d9bd4a28ffd038b539ac0758cea2e709cb7a506f",
       "ee868c8239485f9238178d96569437ce0b4748c5c0f6f5e74b9e135a4151ca9a",
       "4cd1563929ad2546d1e706897f088c26c91abaa0a6c707b4d3c677513cf96c36",
@@ -2291,11 +2289,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "88fe95b54153e7f4d986f83c6df3a4d8dd94ec89fa26a3e9766411d412162f01",
-        "posted_at": "2026-12-23T16:48:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "5aea779d4e66c8f55975606a415ff03b8b1400aa3dc8a63846251a8727d3f806",
         "posted_at": "2026-12-23T17:01:00+09:00",
@@ -3642,7 +3635,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 266,
+      "pending_unverified": 265,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3656,8 +3649,8 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 42,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 42,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 42,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 41,
-      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 41
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 42,
+      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/": 42
     }
   }
 }
