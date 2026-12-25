@@ -1297,11 +1297,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "c93eb84108cb9dca8dc3195177a5741ebaf708c96bd2eef5ed0381b78bd1d46c",
-      "6479c45b88d2259c55702cf4fa264c2f8c07459b1c2b638f5576f0bba0b7bb2f",
-      "0c418d2a34ab1cbc8c8439e2f0738a412c372ee8e29b465848ceab92855ae1a7",
-      "8d8db741ede88d1dac3ba85bd460211c74f198ed87c565248cb8c787400734a9",
-      "e1fa8033c66146eb6ff101ce51eea7f90b684f5108e4964e4cf9377a9230b074",
       "d107a27e0872d8938f0e6e9e0495b16aaf77c348228d80611f86ec3468156566",
       "2cbcd6ae969fcf5ea82f984af03587f00f9a9debe4d8f39b0ceb946dbdd9ac75",
       "b27ea7ea99bfe5e6b4d08d030bd133dfb2b505c80ff13cce2aa6cf0d8da57838",
@@ -2418,7 +2413,7 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 71,
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 72,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 71,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 71,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 71,
@@ -2426,7 +2421,7 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 71,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 71,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 71,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 70
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 71
     }
   }
 }
