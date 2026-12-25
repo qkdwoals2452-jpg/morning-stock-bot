@@ -2,99 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "6e6fedbd5ad0aba4",
-      "seen_at": "2026-12-18T00:08:22.483785+00:00",
-      "event": {
-        "event_title": "나노, 한국동서발전과 39억 규모 수주 계약",
-        "event_key": "나노_CONTRACT_8a8727e0227d",
-        "event_subject_key": "나노_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:3900000000"
-          ],
-          "counterparties": [
-            "한국동서발전"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "나노, 한국동서발전과 39억 규모 수주 계약",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "나노(187790)가 한국동서발전으로부터 약 39억원 규모의 화력발전소 탈질설비용 촉매 제작·공급 프로젝트를 수주했다고 18일 밝혔다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "이번 계약은 2027년 진행되는 국내 발전사 프로젝트 중 단일 건으로는 최대 규모로 국내 발전 시장 내 나노의 기술력과 안정적인 공급 역량을 재확인했다는 평가다.(사진=나노)탈질촉매는 화력발전소와 산업시설에서 배출되는 핵...",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "나노, 한국동서발전과 39억 규모 수주 계약",
-            "summary": "나노(187790)가 한국동서발전으로부터 약 39억원 규모의 화력발전소 탈질설비용 촉매 제작·공급 프로젝트를 수주했다고 18일 밝혔다. 이번 계약은 2027년 진행되는 국내 발전사 프로젝트 중 단일 건으로는 최대 규모로 국내 발전 시장 내 나노의 기술력과 안정적인 공급 역량을 재확인했다는 평가다.(사진=나노)탈질촉매는 화력발전소와 산업시설에서 배출되는 핵...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02128726645679832",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-18T08:59:39+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-18T00:08:25.838247+00:00",
-        "delivery_key": "b77e974dd9e303112446",
-        "message_id": 3081
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-18T00:09:25.482533+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n나노, 한국동서발전과 39억 규모 수주 계약\n\n분석 종목 1개 / 검증 통과 0개\n연결 근거: 나노 (187790) · 기사상 사건 주체\n기사 기재 금액: 39억\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=02128726645679832\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• 나노 (187790): 영업적자 제외\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "9a0c9dc9921e38b6294c",
-        "message_id": 3082
-      }
-    },
-    {
       "id": "6cfc3d5e145ee8f1",
       "seen_at": "2026-12-18T01:58:23.894405+00:00",
       "event": {
@@ -1562,7 +1469,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "441b272fdf17f9a7bd1dd47a2a7228ec17ac3056d401364dd2c13531976f9590",
       "988e74edc28a849c74ec260b14613449c84c284d3dd86bd7abd101d5d8b9b0c8",
       "b2d53f15ef0dff2be31a72782c912b13a2194195ed2dffe05d706ad00848df4a",
       "67d885ad2b7f3cd7842b708b70f226836183cb62101fbb5ff7dfbd881afebc52",
@@ -2162,11 +2068,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "663e1aab90af8a21933aa9e1b10e0f8d05b60e1f57356444e779f3feea30ee70",
-        "posted_at": "2026-12-23T21:07:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "411b032e064eee943a8d48214e2e88cabc5111b8ab3b5da3196fdbe430ec20e7",
         "posted_at": "2026-12-23T21:23:00+09:00",
@@ -3246,7 +3147,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 213,
+      "pending_unverified": 212,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3255,8 +3156,8 @@
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 54,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 54,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 54,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 53,
-      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 53,
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 54,
+      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 54,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 53,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 53,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 53,
