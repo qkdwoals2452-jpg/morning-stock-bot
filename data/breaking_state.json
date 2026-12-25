@@ -1509,11 +1509,6 @@
     ],
     "pending": [
       {
-        "message_id": "9e0a0be2b5a1915bf93e225ccd42609b92236d8444be380b74b77cc8db1adf2d",
-        "posted_at": "2026-12-24T08:56:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "cb0b7bb7365b648a7abc37d77952a85b44be7440f95b268eb482237fb30b0dcc",
         "posted_at": "2026-12-24T09:03:00+09:00",
         "urls": []
@@ -1898,13 +1893,13 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 76,
+      "pending_unverified": 75,
       "original_urls_attempted": 1,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 94
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 95
     }
   }
 }
