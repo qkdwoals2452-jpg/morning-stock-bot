@@ -28,18 +28,110 @@ _INCIDENT_ENGLISH_PATTERN = re.compile(
 )
 
 
-def detect_cyber_incident(title, summary=""):
-    """침해사고·정보 유출·보안 규제 기사인지 판별한다(INCIDENT 60점 촉매).
+# ---------------------------------------------------------------- INCIDENT 노이즈 필터
+# 2026-12-25 실전 로그(Morning Stock Bot run 51712567262)의 B 60 INCIDENT 오탐 3건.
+# 1) 보안 솔루션 광고·홍보: '... Ransomware Protection Starts Now With SpyHunter Anti-Malware'
+# 2) 뉴스레터·칼럼의 곁가지 언급: 'AI Is Killing Jobs...' 제목과 무관한 요약 문구
+#    'Plus, bosses are freaking out about cyberattacks, ...'만으로 Incident가 됐다.
+# 3) CSR·시상: '토스증권 보안팀, 해킹방어 대회 상금 600만원 기부'
+# 실제 침해사고·유출·규제를 놓치지 않도록 '사건을 보고하는 문장'일 때만 인정한다.
 
-    시황('특징주','급등','강세')·정치('안철수','대선','탄핵') 제목은 사건이 아니라
-    반응이므로 제외한다(섹터 레이더 촉매 제외 규칙과 같은 목록).
+# 광고·홍보 제목의 행동 유도 문구(구매·체험·가입·할인·후원 표시).
+_SECURITY_AD_CTA_PATTERNS = (
+    r"\bstarts?\s+now\b",
+    r"\b(?:free|start)\s+(?:trial|scan|assessment|demo|consultation)\b",
+    r"\b(?:download|install|try|buy|shop|order|subscribe)\s+(?:now|today|free|it)\b",
+    r"\b(?:learn\s+more|sign\s+up|register\s+now|book\s+a\s+demo|request\s+a\s+demo|contact\s+us)\b",
+    r"\b\d+\s*%\s*off\b|\bpromo\s+code\b|\bcoupon\b|\bdiscount\b",
+    r"\bsponsored\b|\badvertorial\b|\bpartner\s+content\b|\bpaid\s+post\b",
+    r"무료\s*(?:체험|상담|진단|다운로드)|지금\s*(?:시작|신청)|상담\s*문의|도입\s*문의|할인\s*코드",
+)
+# 보안 제품·솔루션 카테고리 단어(그 자체로는 광고 근거가 아니다).
+_SECURITY_PRODUCT_PATTERN = re.compile(
+    r"\b(?:anti[-\s]?malware|anti[-\s]?virus|antivirus|ransomware\s+protection|endpoint\s+protection"
+    r"|cyber\s*protection|security\s+(?:software|solution|platform|suite)|vpn|password\s+manager)\b"
+)
+# 제품·솔루션을 파는 홍보 문장(직접 판매·보호 약속).
+_SECURITY_AD_PITCH_PATTERNS = (
+    r"\bprotect\s+(?:your|yourself|your\s+business|your\s+company|your\s+data)\b",
+    r"\bdon'?t\s+let\b.{0,80}\b(?:shut\s+down|ruin|cost\s+you|destroy|steal)\b",
+    r"\b(?:protection|security)\s+starts\s+(?:now|here|today|with)\b",
+    r"\bwith\s+[a-z0-9][\w.+-]*(?:\s+[a-z0-9][\w.+-]*){0,3}\s+anti[-\s]?malware\b",
+    r"\b(?:best|top)\s+(?:anti[-\s]?virus|anti[-\s]?malware|vpn|password\s+manager|security\s+software)\b",
+)
+# 제품·솔루션 단어 + 독자에게 말을 거는 2인칭 광고 문구.
+_SECURITY_AD_AUDIENCE_PATTERN = re.compile(r"\b(?:your|yourself|you)\b")
+
+# CSR·기부·시상·대회·교육 행사 제목 표시.
+_INCIDENT_CSR_EVENT_PATTERNS = (
+    r"기부|성금|후원|봉사|장학|상금|시상|입상|우승|표창|감사패",
+    r"수상(?!한)",
+    r"대회|공모전|경진|해커톤|캠프|교육|훈련|연수|세미나|컨퍼런스|박람회|발표회|간담회",
+    r"\b(?:donat(?:e|es|ed|ion)|charity|fundraiser|sponsor(?:s|ed|ship)?|scholarship)\b",
+    r"\b(?:award(?:s|ed)?|contest|competition|hackathon|ctf|capture\s+the\s+flag)\b",
+    r"\b(?:summit|conference|webinar|training|workshop|drill|exercise)\b",
+)
+# 제목에 실제 피해·사고가 함께 적혔으면 CSR·행사 표시가 있어도 사건으로 본다.
+_INCIDENT_HARM_PATTERNS = (
+    r"유출|피해|탈취|침해사고|공격|감염|장애|마비|노출|당했|뚫렸|해킹당|사고|적발|검거|체포|기소",
+    r"\b(?:breach|leak(?:ed)?|victims?|hit\s+by|suffered)\b",
+)
+
+# 요약 스니펫에서 다른 주제를 곁들이는 뉴스레터 문장("Plus, ...")은 사건 근거에서 뺀다.
+_SUMMARY_ADDENDUM_PATTERN = re.compile(
+    r"^(?:plus|also|and\s+also|in\s+other\s+news|additionally|by\s+the\s+way)\b"
+)
+
+# 요약에서만 사건 단어가 잡힐 때는 제목이 그 사건 주제여야 한다.
+# (제목이 전혀 다른 주제인 기사의 요약 곁가지 문구로 Incident를 만들지 않는다.)
+_INCIDENT_TITLE_CONTEXT_PATTERN = re.compile(
+    r"고객|개인정보|개인신용|신용정보|민감정보|정보|데이터|보안|사이버|해킹|침해|유출|공격|취약"
+    r"|랜섬|악성|디도스|제로데이|피싱|규제|감독|의무화|전산|네트워크|서버|시스템|계정"
+    r"|비밀번호|사고|피해|해커|공지|은행|증권|통신|플랫폼"
+    r"|\b(?:cyber|hack\w*|breach\w*|leak\w*|data|secur\w*|privacy|ransom\w*|malware|spyware"
+    r"|phishing|ddos|vulnerab\w*|attack\w*|regulat\w*|compliance|incident|outage|server"
+    r"|network|system|account|password|bank|financial|disclosure)\b"
+)
+
+
+def _is_security_product_promotion(title):
+    """안티멀웨어·보안 솔루션 광고·홍보 기사인지 판별한다(제목 기준).
+
+    제품 단어(antivirus·anti-malware 등)만으로는 광고로 보지 않는다.
+    ('Hackers use fake antivirus pop-ups...' 같은 실제 사고 보도는 남긴다.)
+    구매·체험 유도 문구, 보호 약속, 'with <제품> anti-malware' 홍보 구조,
+    또는 제품 단어 + 2인칭 광고 문구가 함께 있을 때만 홍보로 판별한다.
     """
-    title_text = normalize_text(title)
-    if not title_text:
+    if any(re.search(pattern, title) for pattern in _SECURITY_AD_CTA_PATTERNS):
+        return True
+    if any(re.search(pattern, title) for pattern in _SECURITY_AD_PITCH_PATTERNS):
+        return True
+    return bool(_SECURITY_PRODUCT_PATTERN.search(title)
+                and _SECURITY_AD_AUDIENCE_PATTERN.search(title))
+
+
+def _is_csr_or_event_notice(title):
+    """기부·시상·해킹방어 대회 같은 CSR·행사 기사인지 판별한다(제목 기준)."""
+    if not any(re.search(pattern, title) for pattern in _INCIDENT_CSR_EVENT_PATTERNS):
         return False
-    if contains_any(title_text, CYBER_SECURITY_EXCLUDE_TITLE_TERMS):
+    return not any(re.search(pattern, title) for pattern in _INCIDENT_HARM_PATTERNS)
+
+
+def _incident_summary_evidence(summary):
+    """요약 스니펫 중 뉴스레터 곁가지 문장("Plus, ...")을 뺀 본문."""
+    spaced = normalize_text(summary)
+    if not spaced:
+        return ""
+    sentences = re.split(r"(?<=[.!?。])\s+|\n+", spaced)
+    kept = [s for s in sentences if s.strip() and not _SUMMARY_ADDENDUM_PATTERN.match(s.strip())]
+    return " ".join(kept)
+
+
+def _matches_incident_evidence(text):
+    """텍스트 하나에서 침해사고·유출·보안 규제 신호를 찾는다."""
+    spaced = normalize_text(text)
+    if not spaced:
         return False
-    spaced = normalize_text(f"{title} {summary}")
     compact = re.sub(r"\s+", "", spaced)
     if any(str(keyword).lower() in compact for keyword in CYBER_SECURITY_INCIDENT_KEYWORDS):
         return True
@@ -48,6 +140,38 @@ def detect_cyber_incident(title, summary=""):
     if any(str(term).lower() in spaced for term in CYBER_SECURITY_EN_KEYWORDS):
         return True
     return bool(_INCIDENT_ENGLISH_PATTERN.search(spaced))
+
+
+def detect_cyber_incident(title, summary=""):
+    """침해사고·정보 유출·보안 규제 기사인지 판별한다(INCIDENT 60점 촉매).
+
+    시황('특징주','급등','강세')·정치('안철수','대선','탄핵') 제목은 사건이 아니라
+    반응이므로 제외한다(섹터 레이더 촉매 제외 규칙과 같은 목록).
+
+    노이즈 제외(2026-12-25 실전 오탐):
+    - 보안 제품 광고·홍보 제목은 사건이 아니다.
+    - 기부·시상·대회(해킹방어 대회 상금 기부 등)는 사건이 아니다(실제 피해가 함께 적힌 경우만 허용).
+    - 제목에서 사건이 확인되면 인정한다. 제목에 사건 신호가 없어 요약에서만 잡히는 경우에는
+      ① 뉴스레터 곁가지 문장("Plus, ...")을 빼고, ② 제목이 그 사건 주제인 기사만 인정한다.
+    """
+    title_text = normalize_text(title)
+    if not title_text:
+        return False
+    if contains_any(title_text, CYBER_SECURITY_EXCLUDE_TITLE_TERMS):
+        return False
+    if _is_security_product_promotion(title_text):
+        return False
+    if _is_csr_or_event_notice(title_text):
+        return False
+    if _matches_incident_evidence(title):
+        return True
+    # 제목에 사건 단어가 없을 때: 요약 본문(뉴스레터 곁가지 제외)이 같은 주제일 때만 보조 증거로 쓴다.
+    summary_evidence = _incident_summary_evidence(summary)
+    if not summary_evidence:
+        return False
+    if not _INCIDENT_TITLE_CONTEXT_PATTERN.search(title_text):
+        return False
+    return _matches_incident_evidence(summary_evidence)
 
 
 # ---------------------------------------------------------

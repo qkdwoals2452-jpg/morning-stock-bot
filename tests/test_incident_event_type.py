@@ -67,6 +67,21 @@ EXCLUDED_TITLES = [
 ]
 
 
+# 2026-12-25 Morning Stock Bot run 51712567262 실전 오탑 표본.
+# WSJ 뉴스레터 요약의 'Plus, ...' 곁가지 문구가 cyberattack 단어를 포함해 INCIDENT로 잡혔었다.
+AI_JOBS_TITLE = "AI Is Killing Jobs, Just Not in the Way We Expected"
+AI_JOBS_NEWSLETTER_SUMMARY = (
+    "Plus, bosses are freaking out about cyberattacks, and a CEO's untimely death "
+    "underscores the importance of succession planning"
+)
+AD_TITLE = (
+    "Don't Let One File Shut Down Your Business: Ransomware Protection Starts Now "
+    "With SpyHunter Anti-Malware"
+)
+CSR_TITLE = "토스증권 보안팀, 해킹방어 대회 상금 600만원 기부"
+REAL_WARNING_TITLE = "Demand for cash jumps in Canada after cyber-attack warning"
+
+
 def article(title, *, summary="", market="KR", source="연합뉴스", link=None,
             published_at=None):
     return {
@@ -150,6 +165,93 @@ class IncidentUnderstandingTests(unittest.TestCase):
         self.assertEqual(important_events, [])
         self.assertEqual(build_event_analysis_themes(events), [])
         self.assertEqual(build_analysis_routes(events, [], [], news, 3), [])
+
+
+class IncidentNoiseFilterTests(unittest.TestCase):
+    """2026-12-25 실전 오탑 표본: 진짜 사건 1건은 남기고 노이즈 3건을 제외한다."""
+
+    def test_2026_12_25_real_headlines_keep_one_exclude_three(self):
+        real = article(REAL_WARNING_TITLE, market="US", source="YahooFinance")
+        result = understand_event(real)
+        self.assertTrue(result["is_real_event"], REAL_WARNING_TITLE)
+        self.assertEqual(result["event_type"], "INCIDENT")
+        self.assertEqual(calc_event_score(real)[0], 60)
+
+        noise = [
+            article(AI_JOBS_TITLE, summary=AI_JOBS_NEWSLETTER_SUMMARY,
+                    market="US", source="WallStreetJournal"),
+            article(AD_TITLE, market="US", source="YahooFinance"),
+            article(CSR_TITLE),
+        ]
+        for item in noise:
+            with self.subTest(title=item["title"]):
+                self.assertFalse(detect_cyber_incident(item["title"], item["summary"]),
+                                 item["title"])
+                result = understand_event(item)
+                self.assertFalse(result["is_real_event"], item["title"])
+                self.assertEqual(result["event_type"], "NO_EVENT", item["title"])
+                self.assertEqual(calc_event_score(item)[0], 0, item["title"])
+
+    def test_newsletter_plus_addendum_in_summary_is_not_incident_evidence(self):
+        # 제목은 AI·고용 칼럼이고, 사이버공격은 요약의 곁가지 문장에만 나온다.
+        self.assertFalse(detect_cyber_incident(AI_JOBS_TITLE, AI_JOBS_NEWSLETTER_SUMMARY))
+        # 곁가지 문장이 'Plus,'로 시작하지 않아도 제목 주제와 무관한 요약 언급은 사건이 아니다.
+        self.assertFalse(detect_cyber_incident(
+            "Fed holds rates steady as inflation cools",
+            "Bosses are freaking out about cyberattacks, a separate survey shows."))
+        # 반대로 제목이 사건 주제이고 요약 본문이 유출을 확인하면 여전히 INCIDENT다.
+        self.assertTrue(detect_cyber_incident(
+            "하나저축은행 고객정보 사고 공지", "개인신용정보 유출 확인"))
+        # 'Plus,' 문장을 빼고 남은 요약 문장이 사건을 보고하면 인정한다.
+        self.assertTrue(detect_cyber_incident(
+            "하나저축은행 공지문",
+            "고객 개인정보 유출이 확인됐다. Plus, other banks reported no issue."))
+
+    def test_security_product_ads_excluded_but_attack_reports_kept(self):
+        for title in (
+            AD_TITLE,
+            "Protect Your Business From Ransomware — Free Trial of Acme Anti-Malware",
+            "Why Your Company Needs Endpoint Protection Now",
+            "Best Antivirus Software for Small Business in 2027",
+            "Get Protected: Norton AntiVirus Keeps Your Data Safe",
+        ):
+            with self.subTest(title=title):
+                self.assertFalse(detect_cyber_incident(title), title)
+                self.assertEqual(understand_event(article(title))["event_type"],
+                                 "NO_EVENT", title)
+        # 제품 이름이 보도에 나오더라도 실제 공격·유출·취약점 기사는 남긴다.
+        for title in (
+            "Hackers use fake antivirus pop-ups to spread malware, Microsoft warns",
+            "Hospital hit by ransomware attack; patient records leaked",
+            "Cisco patches zero-day vulnerability exploited in attacks",
+        ):
+            with self.subTest(title=title):
+                self.assertTrue(detect_cyber_incident(title), title)
+                self.assertEqual(understand_event(article(title))["event_type"],
+                                 "INCIDENT", title)
+
+    def test_csr_donation_and_hacking_contest_titles_excluded(self):
+        for title in (
+            CSR_TITLE,
+            "○○은행 보안팀, 해킹방어 대회 상금 1억원 기부",
+            "A사, 사이버보안 공모전 대상 수상",
+            "금융보안원, 해킹 대응 모의훈련 실시",
+            "Toss Securities security team donates hacking contest prize to charity",
+            "Cybersecurity firm sponsors national hacking competition",
+        ):
+            with self.subTest(title=title):
+                self.assertFalse(detect_cyber_incident(title), title)
+                self.assertEqual(understand_event(article(title))["event_type"],
+                                 "NO_EVENT", title)
+        # 실제 피해가 제목에 함께 적힌 기사는 기부·상금 표현이 있어도 사건으로 본다.
+        for title in (
+            "해킹으로 고객정보 유출된 ○○은행, 피해 고객에 기부금 전달",
+            "○○은행, 해킹 공격 피해… 보안팀 대회 상금도 기부",
+        ):
+            with self.subTest(title=title):
+                self.assertTrue(detect_cyber_incident(title), title)
+                self.assertEqual(understand_event(article(title))["event_type"],
+                                 "INCIDENT", title)
 
 
 class CyberSecurityThemeDictionaryTests(unittest.TestCase):
