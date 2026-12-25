@@ -1202,7 +1202,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "785d1e57e793175cc33193fd5adbfa18045a8605d76266ae26e6a36d1037834f",
       "14abc6e4a0361aed56a6fa3018a92b1240a902a6c74f7e3d9af34804460e6ae7",
       "aed67973c12a0fc65460b84981762107c66673268b3048cac13dd3ce1f149b36",
       "bc21691ead12e1d6b52c43c9d1bd2372f9e0a2639ac0481afb31e90390f84fa4",
@@ -1493,36 +1492,6 @@
     ],
     "pending": [
       {
-        "message_id": "41215031ad6b54b63129ba7f9f7468af33cfb744fef2d2e1996dec48ba41664f",
-        "posted_at": "2026-12-24T09:50:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "81d387f51eadb0653efc165d5b6fa25055bab66670c3db567e89f006deb94080",
-        "posted_at": "2026-12-24T09:50:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e98a79c4328dac2ca6ac4bb510b9d1f1eff56aceeb3c33c1890cd08a5450707a",
-        "posted_at": "2026-12-24T09:51:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "5aaa81968debc1339dea49e67ca03e6ba2c09ff72416c096f4e5d5b432aaa637",
-        "posted_at": "2026-12-24T09:51:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "00674bde8e9557ff0e1d673daef5d450014efeb3073594be44e65b9c9475ba6e",
-        "posted_at": "2026-12-24T09:52:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "efb9999bd6ebea41494105456a8fcac7ec533b3202173abced81171a40922da6",
-        "posted_at": "2026-12-24T09:52:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "5fa7c6ab87230b67c3c55cf7f3a34af18a0a276a848df2aaec2a61f452616864",
         "posted_at": "2026-12-24T09:57:00+09:00",
         "urls": []
@@ -1782,13 +1751,13 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 56,
+      "pending_unverified": 50,
       "original_urls_attempted": 1,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 105
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 106
     }
   }
 }
