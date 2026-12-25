@@ -1202,8 +1202,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "a8c08bc1169117d9d55d226348cf07f19a136d77564beba4f4758e8c4dd9a09b",
-      "d85c5f8341371dbdf3919f55c39c93df90e1e2a4f0c2057ebfeff15686f3fff1",
       "f022acb04b2597d735c5f1c62610edf36ea6d430beb4e6c8ae32c11708f04a3d",
       "32b223be0c7114bd4ae414d1e0071b539e107527bc48525f28989d4ab0b40edd",
       "2a85a0f75c95cd42f4c0196ca91d92030cd93bebba67f7e0ecca53db822edbc6",
@@ -1534,11 +1532,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "41be4e01f9951f751bd7ad5c1a7f4c918b91913dd8032d1f317bc3730d2f10e0",
-        "posted_at": "2026-12-24T07:41:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "970a6cb6c065236542bb4442e03944df5e33ce19ce382564db7506673ad6a70a",
         "posted_at": "2026-12-24T07:45:00+09:00",
@@ -2103,7 +2096,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 110,
+      "pending_unverified": 109,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -2116,8 +2109,8 @@
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 82,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 82,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 82,
-      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 81,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 81
+      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 82,
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 82
     }
   }
 }
