@@ -1388,12 +1388,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "1b6471a9822a3cbf415f32c27536b41e63ee095b023c1cd190cb57bfae89a93e",
-      "1fcb3a2e1e7b8ac943379d030be2a4f5b6d59d602ba655b99f9c4d5f30836b29",
-      "8506006e16934f1ccf00d898ff5b16327b14e45b474a53d2fd85bf199f9debba",
-      "ea4d1e2a2e611103ab775b185ea9434c2c392bebf03d2be0ebccc8789bfa453e",
-      "0120b0d5516844579a77177091143d60651457563628a5f906a7dae7f6575c9c",
-      "ef1d57cd56d99c56b90cbd8b427a14984958849eff17cadf42f0cc0844bf63d7",
       "a2ae7c6082352e8e74e63ba6c85c8f615a89da0a942a26a70d569ca059ae2e16",
       "ab7090df44ba920c7cb705ba8b64e2a0c5a3b686ac79829047a1e363475a2ce4",
       "3df444513abc26775557dd2ed6c4155a1d0098d6d3004f83a19d7e275f987d72",
@@ -2567,8 +2561,8 @@
     },
     "original_attempt_counts": {
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 68,
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 67,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 67,
+      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 68,
+      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 68,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 67,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 67,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 67,
