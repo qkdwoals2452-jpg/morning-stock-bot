@@ -1469,9 +1469,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "03732ecee329eac31699d31b07d2bba97eebf78306db42f6a1e6c93b0b1679e5",
-      "3f629750f058585909dbbe3e301a791eea63d028a6b4ed81bf02d41b07ff99bf",
-      "0f02295f35f0028d3190994499684b302b3e52e2742c6b1573ea7ffe9da847a4",
       "3849ff7edce2dfa9fe109a711d6e73f1adf19646da56f1c818c0934f764011ef",
       "7e4533f1b310b86dc8713753908912a89d0ce0e633bcb611b201250b435354b3",
       "b4b08a6561f394b3214c0a78507f3ad85df48be267cde2da7d56d1aebf476d86",
@@ -2010,26 +2007,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "e2b6fa1acfd7cd540b3cda3cd63a6fd1a1229ccf6ea4b489972222fb5a588b9c",
-        "posted_at": "2026-12-23T22:43:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "6599a417d84c44f106067f225f1c139ec20d43bf9624de5eab05ff741c06d76d",
-        "posted_at": "2026-12-23T22:43:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "4d13c00419cc9e4457a72deaf4a46f5850725998bdbf549a99847647c49e4f3c",
-        "posted_at": "2026-12-23T22:44:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "2b2eaf5d7b8e9d343d6af9f0db8d003c581d5be01103b0e40d804e4e357a277e",
-        "posted_at": "2026-12-23T22:46:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "92aa441f9576bb3b2b29a6d80b6c924229a374c1fc75e31164024dcc42bc42cf",
         "posted_at": "2026-12-23T22:49:00+09:00",
@@ -2939,7 +2916,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 182,
+      "pending_unverified": 178,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -2950,8 +2927,8 @@
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 58,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 58,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 58,
-      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 57,
-      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 57,
+      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 58,
+      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 58,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 57,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 57
     }
