@@ -1297,7 +1297,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "1f009cf751c5dea7189bd28ebdc4504dc5e4c618da6c4ff53b236d03ad2df2a3",
       "af15ad23196820ab5e7337bfc3002015e8d6fcd4f9c5a821844fd1321cf7069f",
       "2f1cd8c9c23d5c2bac51a860697386b56ee91fc5715724e01ea2b5f26494f038",
       "372e302d3bdec412d7f3ee4ef62bef47a08771384a53407c3228e928808fff67",
@@ -2465,8 +2464,8 @@
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 69,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 69,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 69,
-      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 68,
-      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 68,
+      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 69,
+      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 69,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 68,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 68,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 68
