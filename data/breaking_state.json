@@ -1419,21 +1419,6 @@
     ],
     "pending": [
       {
-        "message_id": "4bca85b8c5f0e5e5dda2bb47c529b6b133865e15f26b9e0b969faa9d6c51f24a",
-        "posted_at": "2026-12-24T13:22:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "aa0da869b54b5cd349eb9847988c8db49bf604496722a54bfeae27c0ab6e5b11",
-        "posted_at": "2026-12-24T13:23:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "594a1ccc5e1de94c8977550eac28d3a99b0d1da27eec862e6d1727673ec405e3",
-        "posted_at": "2026-12-24T13:24:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "68df396652bc995dc1e80a7bb0ad51962efec3d7afd73a3fd0812ab38544c97c",
         "posted_at": "2026-12-24T13:41:00+09:00",
         "urls": []
@@ -1451,7 +1436,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 5,
+      "pending_unverified": 2,
       "original_urls_attempted": 0,
       "original_pages_verified": 0,
       "file_stale": true
