@@ -2,84 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "f72fe3f02c3187cf",
-      "seen_at": "2026-12-18T07:26:55.037221+00:00",
-      "event": {
-        "event_title": "SNT에너지, 648억원 규모 분당복합발전소 배열회수보일러 수주",
-        "event_key": "SNT에너지_CONTRACT_84d635f9040e",
-        "event_subject_key": "SNT에너지_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "KRW:64800000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "SNT에너지, 648억원 규모 분당복합발전소 배열회수보일러 수주",
-              "state": "signed"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "SNT에너지, 648억원 규모 분당복합발전소 배열회수보일러 수주",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/202612189078i",
-            "market": "KR",
-            "source": "한국경제_경제",
-            "origin_publisher": "",
-            "published_at": "2026-12-18T15:21:15+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-18T07:26:58.639385+00:00",
-        "delivery_key": "7be33cb8f41ed11d08f2",
-        "message_id": 3088
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-18T07:27:32.397990+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\nSNT에너지, 648억원 규모 분당복합발전소 배열회수보일러 수주\n\n분석 종목 1개 / 검증 통과 0개\n연결 근거: SNT에너지 (100840) · 기사상 사건 주체\n기사 기재 금액: 648억원\n<a href=\"https://www.hankyung.com/article/202612189078i\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• SNT에너지 (100840): 52주 고점 대비 -60% 이하\n2026-12-18 정규장 일봉 · 종가 26,950원 / 120일선 28,437.92원 / 52주 고점 67,400원 / 고점 대비 -60.01%\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "f88f73e88a9f29b59ee8",
-        "message_id": 3089
-      }
-    },
-    {
       "id": "e7e5776c6722290e",
       "seen_at": "2026-12-18T09:01:55.618550+00:00",
       "event": {
@@ -1297,8 +1219,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "ce339b554730a20bd9e5d824dfd4202e455a0b516e0a0f7856432d51007a929c",
-      "c40910ec6ff760578af428ed15433ec2fe9fabcc24e16e9ce12f3324953a8b7c",
       "c6b00d7193bc1be001efba7e8fca4c5c05d0787ab33d9d93ae364140824fa638",
       "88fe95b54153e7f4d986f83c6df3a4d8dd94ec89fa26a3e9766411d412162f01",
       "68326e9da2704252e4ba45543be2efd7ef6663fd4648d31d56206f5311dc9bda",
@@ -2393,7 +2313,7 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 73,
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 74,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 73,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 73,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 73,
@@ -2401,7 +2321,7 @@
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 73,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 73,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 73,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 72
+      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 73
     }
   }
 }
