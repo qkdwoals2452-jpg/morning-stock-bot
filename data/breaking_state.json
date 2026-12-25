@@ -1530,30 +1530,6 @@
     ],
     "pending": [
       {
-        "message_id": "3bd43178f8d4e3304081f6c593de52d7191a8caa3ebe527ad7b111e9afbcc1a8",
-        "posted_at": "2026-12-24T08:01:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "8c2a7c9e17392e433088378b79c5213146abf914269e31ee1b7ac8566b658b17",
-        "posted_at": "2026-12-24T08:01:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "61dffeed594d6dec3c138cd3e413fd81760486b55e565b5cfbdc7a04402c0807",
-        "posted_at": "2026-12-24T08:01:00+09:00",
-        "urls": [
-          "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
-          "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
-          "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
-          "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/",
-          "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/",
-          "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/",
-          "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/",
-          "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/"
-        ]
-      },
-      {
         "message_id": "c32daa9aeb5d49b31347a930cfd93fa0a4b8e683e3c5af253e2df91a50e78ce4",
         "posted_at": "2026-12-24T08:07:00+09:00",
         "urls": []
@@ -2043,21 +2019,13 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 99,
-      "original_urls_attempted": 2,
+      "pending_unverified": 96,
+      "original_urls_attempted": 1,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 83,
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 83,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 83,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 83,
-      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 83,
-      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 83,
-      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 82,
-      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 82,
-      "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 82
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 84
     }
   }
 }
