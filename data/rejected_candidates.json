@@ -2680,7 +2680,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-24",
+          "close": 24050.0,
+          "return_pct": -12.5455
+        }
+      },
       "base_date": "2026-12-23",
       "base_close": 27500.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
@@ -2697,6 +2703,34 @@
     "code": "005930",
     "decision_at": "2026-12-24T12:02:01.201575+09:00",
     "recorded_at": "2026-12-24T12:02:01.201575+09:00",
+    "decision": "rejected_or_held",
+    "stage": "policy",
+    "reason": "대형주·지주사 참고용 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-24",
+      "base_close": 183700.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-25",
+      "005930",
+      "policy",
+      "대형주·지주사 참고용 제외"
+    ],
+    "name": "삼성전자",
+    "code": "005930",
+    "decision_at": "2026-12-25T11:55:41.387165+09:00",
+    "recorded_at": "2026-12-25T11:55:41.387165+09:00",
     "decision": "rejected_or_held",
     "stage": "policy",
     "reason": "대형주·지주사 참고용 제외",
