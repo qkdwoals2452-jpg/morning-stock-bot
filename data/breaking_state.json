@@ -1202,11 +1202,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "14abc6e4a0361aed56a6fa3018a92b1240a902a6c74f7e3d9af34804460e6ae7",
-      "aed67973c12a0fc65460b84981762107c66673268b3048cac13dd3ce1f149b36",
-      "bc21691ead12e1d6b52c43c9d1bd2372f9e0a2639ac0481afb31e90390f84fa4",
-      "e8db540dc9268bbc118241c895bdfbd6c4945c9516403132e17bc922d7e30780",
-      "c3e4ced237acffe8de3dc298db51cd3a9c994441010f6e768edb59b8fc663e95",
       "01330202c828b853eddf09bd734249d771fd197c7387a1e54ca0c11417453912",
       "08194fb0d19fb938f6a7557ccb68b49a3be87179cb3c7223e412c1e1061651bf",
       "c8712c2999732d4afb2864a0324535b65dad53f8a0121f74889091f17dced1ba",
@@ -1492,21 +1487,6 @@
     ],
     "pending": [
       {
-        "message_id": "5fa7c6ab87230b67c3c55cf7f3a34af18a0a276a848df2aaec2a61f452616864",
-        "posted_at": "2026-12-24T09:57:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "9624c40e32af408d9a890e457f2e381fd680ce6c9ad12c840f38dd0c87e412eb",
-        "posted_at": "2026-12-24T09:57:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "2dd6a269a1633b08448ffff704deb9fe684384b510877a399c008043d26fa4a7",
-        "posted_at": "2026-12-24T09:58:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "8c19754fe6e6ddcd2ca46b9a9a6d9f236168e29beda599a0a134936797dd3bb6",
         "posted_at": "2026-12-24T10:01:00+09:00",
         "urls": []
@@ -1751,13 +1731,13 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 50,
+      "pending_unverified": 47,
       "original_urls_attempted": 1,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 106
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 107
     }
   }
 }
