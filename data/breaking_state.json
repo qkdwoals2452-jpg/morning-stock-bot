@@ -1219,7 +1219,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "350d1f4757266b49e5ebcfb508e6fb48d61bb6e40a5fbde684f0f3d161a7d58e",
       "7d96b242fe75ac60aef687c0dcd08fde7d64103c40f6cf5046444d1b4191ddd7",
       "e26d9b5c7ce77ef06bd35c351cef3a4cd30975db7c7da5cf63c53a96bb483b1e",
       "a8bfd5eacdd6486eb2b9ac99071a47f019a45486e569fa39f9e40748fa3cffd0",
@@ -2306,8 +2305,8 @@
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 76,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 76,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 76,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 75,
-      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 75,
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 76,
+      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 76,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 75,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 75,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 75,
