@@ -1202,15 +1202,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "2060606616c810f1adf0e4906c6f9c70ff50e9cd19627c58d4f6a1687d4e2d55",
-      "003af5c3e3fffb7bb57c03b90dcf692efef9e05ea3465df63914e890e9c91e05",
-      "8736e54b7d00e3b5be4d8cd7fd34b1d0905667a357c9d27293a01c0623f5d858",
-      "86e260c5f09f664e743af3527bd8384c0525ef06d7217deb07772cf1594139b4",
-      "300e2ffb83b063b06ea076a406f9f4a931cad0533439dbd5bd233479884eaa83",
-      "fca9fd3584380f25c3c927ed21fcf084345f6f4597a60218efe571bd673af777",
-      "c59c4f5e0f1b80e1469568edaa8c612fd6f8cbdf4a8b0fe94d7c3d6d438efdd4",
-      "4e902c750f8148895eb9f9b3b869ae1ef6f62574f1e1530dda271af1e39ddb43",
-      "e00ae273e06022e5fcb78d62f7ed1da88c678aca990ebf689cbc46245e3a647c",
       "8155da70aafdcf2fc80133189f5b6a76b9ee90acad9b111d963c3a209fdd42ad",
       "00af19ab3b68725b450002fd3c1b68a89f523cad2b576ab85a3e544685157a0a",
       "97ac542f3e39b528fd9b909ae8c061ef6381bedfb3d9f5f98f985bf57fb63997",
@@ -1521,16 +1512,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "6dfd13c876f60e48fc783c629ecce1460baf87983d23f3a1260fb2f924ee22ed",
-        "posted_at": "2026-12-24T08:40:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "7fae7804573aaa17e42d221bcda4ca11ccf148d9f18e314b952c434f22898dcb",
-        "posted_at": "2026-12-24T08:41:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "199deba424b6f2e9a75d50555850e60860b06fb1c3dda9846c8bb3a35d6c6ae9",
         "posted_at": "2026-12-24T08:45:00+09:00",
@@ -1941,13 +1922,13 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 82,
+      "pending_unverified": 80,
       "original_urls_attempted": 1,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 91
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 92
     }
   }
 }
