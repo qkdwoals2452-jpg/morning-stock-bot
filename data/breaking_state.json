@@ -1202,11 +1202,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "01048707370d591837e62403bf2efe89d7aba6d12278904550401aecd0191c58",
-      "207bcd87698137095d8333a773ccda24080e823e50f4e9692925d7b61d28d054",
-      "ff9bab31ae08afe1afdd53a9ff384e5303e81ca4b09b657ebcb1c69bc6a705aa",
-      "25e6ce3bfbe252207ef065844f7679b27cf9a5e14793313f70864c5a3fd46b10",
-      "14e74ab5c69f2a1e2f9ab52e42ea121fdaf2ca36b25a40e410742104047b94ba",
       "d1807e2c83ae37753884b800c1ab08df9761e0a991e06fada0b187e17d878f6a",
       "4b3ec91fd25ce5ed93eb3b9e6b3f483fc049acf54321d60492f44c63e3b0c9c5",
       "42611d402259caa3da81ba873900d2d3ab282f674004e51236e3d21125618399",
@@ -2149,8 +2144,8 @@
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 81,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 81,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 81,
-      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 80,
-      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 80,
+      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 81,
+      "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 81,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 80
     }
   }
