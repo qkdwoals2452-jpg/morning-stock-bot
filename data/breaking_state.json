@@ -1469,10 +1469,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "4615dc2076f95ba90ba95dc70ee54fbd4f7cb96cb75c4c5077bd82631c88103d",
-      "68124d7b527559ebaf02117593115534c0c929ad960ad1514bb4360ce0e8567e",
-      "461fa659bdde082d5b7c7d323a6aa892763d240bf7d8f77cf74884bf34b573ea",
-      "58a769b6e6cbb73f61a9e55c9da7867fcb6df3740737d490c1b704c844c7f5a6",
       "0c60545350722120f8dce6b7ca48ec188e0eed655a7fb5b3e6a19cfaccbf5c94",
       "c3049b3b55e763b54dd85215e1a912f25ff85d95f2f652f32e80ab1ba5d1df5b",
       "909aed2d04ab2ae12a975c28fecd5c26fcc19989bff601e9db37830c9b47ee37",
@@ -2021,36 +2017,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "607e30d49e904f6bf44abca7d3f3e5019093b29372e8576dc9839751eda20155",
-        "posted_at": "2026-12-23T22:33:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "484f06ce6b59210b9ea8e54c08797c9c9a6ecd3828f6fb2b0834a487c99b56b6",
-        "posted_at": "2026-12-23T22:33:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "737651647f5d9e8b4aaa227cb30372b6513ee1b716fdd88d4d3834722b926329",
-        "posted_at": "2026-12-23T22:33:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "c2b73c018abfc9790263fc685138e1e69d5427fa04d8843a9e69400898cc69ee",
-        "posted_at": "2026-12-23T22:34:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "bac21ef2a8d424d953adc1e94150a848e5b24a163f1620925d96302a6b0ca5b2",
-        "posted_at": "2026-12-23T22:34:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "57405a41de956a62c03870f87d637f46b8bf19fb275199699c3dcfc09b71af5c",
-        "posted_at": "2026-12-23T22:36:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "017a56df6ff428f17aa84551685ae4e84ca2221e0a8fada3e5bffdf7e0a35567",
         "posted_at": "2026-12-23T22:38:00+09:00",
@@ -3000,15 +2966,15 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 192,
+      "pending_unverified": 186,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 58,
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 57,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 57,
+      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 58,
+      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 58,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 57,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 57,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 57,
