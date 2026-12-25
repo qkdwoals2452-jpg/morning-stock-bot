@@ -2,97 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "0536355f6788e3a4",
-      "seen_at": "2026-12-18T05:25:51.167353+00:00",
-      "event": {
-        "event_title": "고려아연, 페루 광산기업과 10년 공급계약…핵심광물 공급망 강화",
-        "event_key": "고려아연_CONTRACT_2eb226fd62ae",
-        "event_subject_key": "고려아연_CONTRACT",
-        "event_facts": {
-          "amounts": [],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [
-            "10"
-          ],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "고려아연, 페루 광산기업과 10년 공급계약…핵심광물 공급망 강화",
-              "state": "unknown"
-            },
-            {
-              "field": "summary",
-              "text": "고려아연이 페루 광산기업과 10년간의 아연정광 공급계약을 체결했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "글로벌 핵심광물 확보 경쟁이 치열해지는 가운데 안정적인 원료 조달 기반을 마련하고 국가 경제안보 강화에도 기여한다는 구상이다.고려아연은 17일(현지시간) 페루 대통령궁에서 현지 광산기업 SIMSA와 장기 아연정광 구매계약을 체결했다고 18일 밝혔다.",
-              "state": "signed"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "고려아연, 페루 광산기업과 10년 공급계약…핵심광물 공급망 강화",
-            "summary": "고려아연이 페루 광산기업과 10년간의 아연정광 공급계약을 체결했다. 글로벌 핵심광물 확보 경쟁이 치열해지는 가운데 안정적인 원료 조달 기반을 마련하고 국가 경제안보 강화에도 기여한다는 구상이다.고려아연은 17일(현지시간) 페루 대통령궁에서 현지 광산기업 SIMSA와 장기 아연정광 구매계약을 체결했다고 18일 밝혔다. 체결식에는 이재명 대통령과 케이코 후지...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03093046645679832",
-            "market": "KR",
-            "source": "이데일리_기업",
-            "origin_publisher": "",
-            "published_at": "2026-12-18T14:20:56+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-18T05:25:54.440069+00:00",
-        "delivery_key": "8e1f2fc79dd0509a0bdb",
-        "message_id": 3086
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-18T05:27:23.254141+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n고려아연, 페루 광산기업과 10년 공급계약…핵심광물 공급망 강화\n\n분석 종목 1개 / 검증 통과 1개\n연결 근거: 고려아연 (010130) · 기사상 사건 주체\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=03093046645679832\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n• 고려아연 (010130): 61.0점\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "e2c00ffec9711c2ba3b2",
-        "message_id": 3087
-      }
-    },
-    {
       "id": "f72fe3f02c3187cf",
       "seen_at": "2026-12-18T07:26:55.037221+00:00",
       "event": {
@@ -1388,8 +1297,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "ab7090df44ba920c7cb705ba8b64e2a0c5a3b686ac79829047a1e363475a2ce4",
-      "3df444513abc26775557dd2ed6c4155a1d0098d6d3004f83a19d7e275f987d72",
       "1f009cf751c5dea7189bd28ebdc4504dc5e4c618da6c4ff53b236d03ad2df2a3",
       "af15ad23196820ab5e7337bfc3002015e8d6fcd4f9c5a821844fd1321cf7069f",
       "2f1cd8c9c23d5c2bac51a860697386b56ee91fc5715724e01ea2b5f26494f038",
@@ -2559,8 +2466,8 @@
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 68,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 68,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 68,
-      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 67,
-      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 67,
+      "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 68,
+      "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 68,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 67,
       "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/": 67
     }
