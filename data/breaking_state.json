@@ -1388,9 +1388,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "f5c113e1abc58c85a268daa8c441d21c4a9aea98be32644d9b39894138ff20f1",
-      "636ca90022f9a3af3123492b43cdb591a60e7e0be1a11065c3e804988dfda6b4",
-      "d7ec2965053ea22f76c7759d5d7b2bf63fb4edb4dfc6faef0fce0653dc165bcc",
       "7788622baadce59f2d2eb91de4fd52f2ef25bd49b51b99aac429dcc24f39c83b",
       "7b1a47514a5c8e0411f9a15c49ada5b3ae653fe5ecb28d9b347026caf7cb6bad",
       "35fd6da5a75b048e927a20ba1b0067ad5c27b0d982ce23cd6c64351d1d85e1ea",
@@ -1887,11 +1884,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "121cde0f609ee9f3ed68229b16776100b26bf9f142bae235e4e7de9d38af2ca0",
-        "posted_at": "2026-12-24T00:00:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "9e86e46f1d3e6dfed6b18c299dd860988dbc561d6a12d2bb143ea37596cd08ad",
         "posted_at": "2026-12-24T00:04:00+09:00",
@@ -2751,15 +2743,15 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 169,
+      "pending_unverified": 168,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 62,
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 61,
-      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 61,
+      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 62,
+      "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 62,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 61,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 61,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 61,
