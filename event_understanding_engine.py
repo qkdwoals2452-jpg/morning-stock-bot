@@ -117,8 +117,23 @@ def _is_csr_or_event_notice(title):
     return not any(re.search(pattern, title) for pattern in _INCIDENT_HARM_PATTERNS)
 
 
-def _incident_summary_evidence(summary):
-    """요약 스니펫 중 뉴스레터 곁가지 문장("Plus, ...")을 뺀 본문."""
+def is_cyber_incident_noise_title(title):
+    """보안 제품 광고·홍보 또는 CSR·기부·시상·대회 제목인지 판별한다.
+
+    detect_cyber_incident(INCIDENT)와 sector_radar_engine.match_catalyst_news
+    (섹터 레이더 촉매)가 같은 노이즈 규칙을 공유한다.
+    """
+    title_text = normalize_text(title)
+    if not title_text:
+        return False
+    return _is_security_product_promotion(title_text) or _is_csr_or_event_notice(title_text)
+
+
+def strip_newsletter_addendum(summary):
+    """요약 스니펫 중 뉴스레터 곁가지 문장("Plus, ...")을 뺀 본문(소문자 정규화).
+
+    INCIDENT 판별과 섹터 레이더 촉매 매칭이 함께 쓴다.
+    """
     spaced = normalize_text(summary)
     if not spaced:
         return ""
@@ -159,14 +174,12 @@ def detect_cyber_incident(title, summary=""):
         return False
     if contains_any(title_text, CYBER_SECURITY_EXCLUDE_TITLE_TERMS):
         return False
-    if _is_security_product_promotion(title_text):
-        return False
-    if _is_csr_or_event_notice(title_text):
+    if is_cyber_incident_noise_title(title_text):
         return False
     if _matches_incident_evidence(title):
         return True
     # 제목에 사건 단어가 없을 때: 요약 본문(뉴스레터 곁가지 제외)이 같은 주제일 때만 보조 증거로 쓴다.
-    summary_evidence = _incident_summary_evidence(summary)
+    summary_evidence = strip_newsletter_addendum(summary)
     if not summary_evidence:
         return False
     if not _INCIDENT_TITLE_CONTEXT_PATTERN.search(title_text):

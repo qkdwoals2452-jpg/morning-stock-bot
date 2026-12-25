@@ -38,6 +38,7 @@ FIXTURE_PATH = ROOT / "fixtures" / "sector_radar_cyber_security.json"
 NOW_1126 = datetime.fromisoformat("2026-11-26T08:00:00+09:00")
 NOW_1119 = datetime.fromisoformat("2026-11-19T08:00:00+09:00")
 NOW_0405 = datetime.fromisoformat("2025-04-05T08:00:00+09:00")
+NOW_1226 = datetime.fromisoformat("2026-12-26T08:00:00+09:00")
 
 THEME = THEME_UNIVERSES["cyber_security"]
 ANLAB = "053800"
@@ -67,6 +68,20 @@ NEWS_1125 = [
      "source": "한국경제", "published_at": "2026-11-25T09:00:00+09:00",
      "link": "https://example.test/news/6", "summary": ""},
 ]
+
+# 2026-12-25 Morning Stock Bot run 51712567262 실전 표본.
+# 실제 사이버 공격 경고 1건은 촉매로 남고, 광고·뉴스레터 곁가지·CSR 3건은 촉매에서 빠져야 한다.
+CANADA_CYBER_WARNING_TITLE = "Demand for cash jumps in Canada after cyber-attack warning"
+SPYHUNTER_AD_TITLE = (
+    "Don't Let One File Shut Down Your Business: Ransomware Protection Starts Now "
+    "With SpyHunter Anti-Malware"
+)
+AI_JOBS_TITLE = "AI Is Killing Jobs, Just Not in the Way We Expected"
+AI_JOBS_NEWSLETTER_SUMMARY = (
+    "Plus, bosses are freaking out about cyberattacks, and a CEO's untimely death "
+    "underscores the importance of succession planning"
+)
+TOSS_CSR_TITLE = "토스증권 보안팀, 해킹방어 대회 상금 600만원 기부"
 
 
 def fixture_histories():
@@ -384,6 +399,78 @@ class SectorRadarConditionRuleTests(unittest.TestCase):
         self.assertTrue(radar["chase_warning"])
         self.assertIn("투자경고 키워드: 안랩, KRX 투자경고종목 지정예고", radar["chase_reasons"])
         self.assertIn("추격 주의", format_sector_radar_card(radar))
+
+
+class SectorRadarCatalystNoiseFilterTests(unittest.TestCase):
+    """섹터 레이더 촉매에 INCIDENT 노이즈 필터(광고·CSR·뉴스레터 곁가지)를 적용한 회귀 테스트."""
+
+    def news_1225(self, *items):
+        return [
+            {"title": title, "summary": summary, "market": market, "source": source,
+             "link": "https://example.test/catalyst-1225/" + str(index),
+             "published_at": "2026-12-25T10:00:00+09:00"}
+            for index, (title, summary, market, source) in enumerate(items)
+        ]
+
+    def test_2026_12_25_real_headlines_keep_canada_exclude_three(self):
+        news = self.news_1225(
+            (CANADA_CYBER_WARNING_TITLE, "", "US", "YahooFinance"),
+            (SPYHUNTER_AD_TITLE, "", "US", "YahooFinance"),
+            (AI_JOBS_TITLE, AI_JOBS_NEWSLETTER_SUMMARY, "US", "WallStreetJournal"),
+            (TOSS_CSR_TITLE, "", "KR", "연합뉴스"),
+        )
+        matched = match_catalyst_news(news, THEME, NOW_1226)
+        self.assertEqual([item["title"] for item in matched], [CANADA_CYBER_WARNING_TITLE])
+        self.assertEqual(matched[0]["keywords"], ["cyber attack"])
+
+        # 레이더 판정에서도 촉매는 1건뿐이라 2건 문턱에 못 미쳐 발화하지 않는다.
+        radar = evaluate_theme_radar("cyber_security", fixture_histories(),
+                                     supply_provider=supply_1125().get, news=news, now=NOW_1226)
+        self.assertEqual(radar["catalyst_count"], 1)
+        self.assertEqual([item["title"] for item in radar["catalysts"]],
+                         [CANADA_CYBER_WARNING_TITLE])
+        self.assertIs(radar["conditions"]["catalyst"], False)
+        self.assertFalse(radar["triggered"])
+
+    def test_security_product_ads_and_csr_notices_are_not_catalysts(self):
+        news = self.news_1225(
+            (SPYHUNTER_AD_TITLE, "", "US", "YahooFinance"),
+            ("Protect Your Business From Ransomware — Free Trial of Acme Anti-Malware", "", "US", "ad"),
+            ("Best Antivirus Software for Small Business in 2027", "", "US", "ad"),
+            (TOSS_CSR_TITLE, "", "KR", "연합뉴스"),
+            ("○○은행 보안팀, 해킹방어 대회 상금 1억원 기부", "", "KR", "fixture"),
+            ("A사, 사이버보안 공모전 대상 수상", "", "KR", "fixture"),
+            ("금융보안원, 해킹 대응 모의훈련 실시", "", "KR", "fixture"),
+        )
+        self.assertEqual(match_catalyst_news(news, THEME, NOW_1226), [])
+
+    def test_real_attack_reports_and_harm_titles_stay_catalysts(self):
+        news = self.news_1225(
+            ("Hackers use fake antivirus pop-ups to spread malware, Microsoft warns", "", "US", "Microsoft"),
+            ("Hospital hit by ransomware attack; patient records leaked", "", "US", "fixture"),
+            ("해킹으로 고객정보 유출된 ○○은행, 피해 고객에 기부금 전달", "", "KR", "fixture"),
+        )
+        matched = match_catalyst_news(news, THEME, NOW_1226)
+        self.assertEqual(len(matched), 3)
+
+    def test_newsletter_plus_addendum_is_not_catalyst_evidence(self):
+        news = self.news_1225(
+            (AI_JOBS_TITLE, AI_JOBS_NEWSLETTER_SUMMARY, "US", "WallStreetJournal"),
+        )
+        self.assertEqual(match_catalyst_news(news, THEME, NOW_1226), [])
+
+        # 'Plus,' 문장을 빼고 남은 요약 본문이 사건을 보고하면 촉매로 인정한다.
+        news = self.news_1225(
+            ("하나저축은행 공지문", "고객 개인정보 유출이 확인됐다. Plus, other banks reported no issue.",
+             "KR", "fixture"),
+            ("하나저축은행 고객정보 사고 공지", "개인신용정보 유출 확인", "KR", "fixture"),
+        )
+        self.assertEqual(len(match_catalyst_news(news, THEME, NOW_1226)), 2)
+
+    def test_existing_2026_11_25_catalysts_are_kept(self):
+        matched = match_catalyst_news(NEWS_1125, THEME, NOW_1126)
+        self.assertEqual([item["title"] for item in matched], [
+            NEWS_1125[2]["title"], NEWS_1125[1]["title"], NEWS_1125[0]["title"]])
 
 
 class SectorRadarSupplyParsingTests(unittest.TestCase):

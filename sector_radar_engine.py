@@ -50,6 +50,10 @@ from chart_engine import (
     _regular_session_rows,
     get_price_history,
 )
+from event_understanding_engine import (
+    is_cyber_incident_noise_title,
+    strip_newsletter_addendum,
+)
 from pre_news_activity_engine import parse_timestamp
 from theme_engine import (
     CYBER_SECURITY_CATALYST_KEYWORDS,
@@ -543,16 +547,30 @@ def fetch_daily_history(code, *, now=None, cache=None):
 
 
 # ---------------------------------------------------------------- 촉매 뉴스
+_HYPHEN_PATTERN = re.compile(r"[-\u2010-\u2015]")
+
+
 def _title_has_any(text, terms):
     lowered = str(text or "").lower()
     return [term for term in terms if term and term.lower() in lowered]
+
+
+def _catalyst_keyword_hits(text, keywords):
+    """촉매 키워드 매칭. 'cyber-attack' 같은 붙임표 표기도 같은 말로 본다."""
+    hits = _title_has_any(text, keywords)
+    if hits:
+        return hits
+    return _title_has_any(_HYPHEN_PATTERN.sub(" ", str(text or "")), keywords)
 
 
 def match_catalyst_news(news, theme, now, window_hours=CATALYST_WINDOW_HOURS):
     """최근 window_hours 안의 기사 중 테마 촉매 키워드가 잡히는 기사를 고른다.
 
     - 시황 기사('특징주', '급등' 등)와 정치 테마 제목은 촉매로 세지 않는다(제목 기준).
+    - 보안 제품 광고·홍보와 기부·시상·대회(CSR·행사) 제목도 촉매로 세지 않는다
+      (INCIDENT 판별과 같은 노이즈 필터 is_cyber_incident_noise_title 재사용).
     - 본문 대신 RSS 요약(summary)만 있으므로 제목 + 요약 스니펫에서 키워드를 찾는다.
+      다만 뉴스레터 곁가지 문장("Plus, ...")은 요약 근거에서 빼고 본다.
     - 게시 시각을 해석할 수 없거나 창 밖이면 세지 않는다.
     - 같은 링크(링크가 없으면 제목)는 한 번만 센다.
     """
@@ -572,8 +590,10 @@ def match_catalyst_news(news, theme, now, window_hours=CATALYST_WINDOW_HOURS):
             continue
         if _title_has_any(title, exclude_terms):
             continue
-        text = title + " " + str(article.get("summary") or "")
-        hits = _title_has_any(text, keywords)
+        if is_cyber_incident_noise_title(title):
+            continue
+        summary = strip_newsletter_addendum(article.get("summary") or "")
+        hits = _catalyst_keyword_hits(title + " " + summary, keywords)
         if not hits:
             continue
         key = str(article.get("link") or title).strip()
