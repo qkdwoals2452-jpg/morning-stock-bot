@@ -1202,8 +1202,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "8e9bd7f527f558e2286f0452c05ea0bc1c920395ea290f271640bb1d0a3c0ad3",
-      "223113bc7d14036ba6c11aeef27711601a23afff2c993be9b04dec04f0d670ec",
       "fcce2c12ac52f41099a625fced3f5acc9355d1c5e8105891d9544539e0962d10",
       "1e7b83eee78c4f673642a701ef7b0c1de9191568a52efb6715da9852981ed298",
       "e83bc7866e1a6d6122296bc95217cffe1ec1df1d9ac094a90ad89672e456a9f5",
@@ -1554,11 +1552,6 @@
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
     "pending": [
-      {
-        "message_id": "4625d627162880da6a32fe4af171471b5d393351f513ff7fbe6229955d1e373b",
-        "posted_at": "2026-12-24T06:15:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "17653d8ad40a1f75fc6bbdb18c3ec0fbb04011e6509cac3e53c7daf6ff231f42",
         "posted_at": "2026-12-24T06:19:00+09:00",
@@ -2223,14 +2216,14 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 130,
+      "pending_unverified": 129,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 78,
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 78,
+      "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 79,
+      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 79,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 78,
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 78,
       "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 78,
