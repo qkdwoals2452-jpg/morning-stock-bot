@@ -2,99 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "e7e5776c6722290e",
-      "seen_at": "2026-12-18T09:01:55.618550+00:00",
-      "event": {
-        "event_title": "포스코퓨처엠, 글로벌 배터리·완성차사와 음극재 공급 계약…4200억 규모",
-        "event_key": "포스코퓨처엠_CONTRACT_cdb812997072",
-        "event_subject_key": "포스코퓨처엠_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:420000000000"
-          ],
-          "counterparties": [
-            "완성차사"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "포스코퓨처엠, 글로벌 배터리·완성차사와 음극재 공급 계약…4200억 규모",
-              "state": "unknown"
-            },
-            {
-              "field": "summary",
-              "text": "글로벌 공급망 재편에 대응한 원료 조달 경쟁력을 바탕으로 추가 수주에 나선다는 구상이다.포스코퓨처엠은 18일 글로벌 배터리 기업과 4200억원 규모의 음극재 장기 공급계약을 체결했다고 밝혔다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "계약 기간과 고객사명은 경영상 비밀 유지를 위해 계약 종료...",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "포스코퓨처엠, 글로벌 배터리·완성차사와 음극재 공급 계약…4200억 규모",
-            "summary": "포스코퓨처엠이 글로벌 배터리·완성차 기업과 잇따라 협력 관계를 구축하며 고객 다변화에 속도를 내고 있다. 글로벌 공급망 재편에 대응한 원료 조달 경쟁력을 바탕으로 추가 수주에 나선다는 구상이다.포스코퓨처엠은 18일 글로벌 배터리 기업과 4200억원 규모의 음극재 장기 공급계약을 체결했다고 밝혔다. 계약 기간과 고객사명은 경영상 비밀 유지를 위해 계약 종료...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03945846645679832",
-            "market": "KR",
-            "source": "이데일리_기업",
-            "origin_publisher": "",
-            "published_at": "2026-12-18T17:56:22+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-18T09:01:59.615443+00:00",
-        "delivery_key": "27916c798a0ed22144e8",
-        "message_id": 3090
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-18T09:02:56.531335+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n포스코퓨처엠, 글로벌 배터리·완성차사와 음극재 공급 계약…4200억 규모\n\n분석 종목 1개 / 검증 통과 1개\n연결 근거: 포스코퓨처엠 (003670) · 기사상 사건 주체\n기사 기재 금액: 4200억\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=03945846645679832\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n• 포스코퓨처엠 (003670): 42.0점\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "9ee8ab27955556c7fd64",
-        "message_id": 3091
-      }
-    },
-    {
       "id": "fdfbc45d0a2d8972",
       "seen_at": "2026-12-21T06:08:31.427334+00:00",
       "event": {
@@ -1654,16 +1561,6 @@
     ],
     "pending": [
       {
-        "message_id": "691315e2ca1dfe5224c2422ea54ee42310c620f9ce36ecaca377faa6ace23b4f",
-        "posted_at": "2026-12-24T06:02:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "b2d21be095553d9bccefbc6c81113d4a94f0ee90a6c806c8f8574676f1a46e8e",
-        "posted_at": "2026-12-24T06:03:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "a7771ac3d6b1126dea9fe4a5f87c00dcc8d33ca5196a9dfd438b11713f091978",
         "posted_at": "2026-12-24T06:08:00+09:00",
         "urls": []
@@ -2342,7 +2239,7 @@
       "last_posted_at": "2026-12-24T13:42:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 134,
+      "pending_unverified": 132,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -2351,8 +2248,8 @@
       "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm=": 78,
       "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/": 78,
       "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/": 78,
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 77,
-      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 77,
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/": 78,
+      "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/": 78,
       "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/": 77,
       "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/": 77,
       "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/": 77,
