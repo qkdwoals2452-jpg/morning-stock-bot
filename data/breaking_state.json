@@ -1202,8 +1202,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "68df396652bc995dc1e80a7bb0ad51962efec3d7afd73a3fd0812ab38544c97c",
-      "0ea567335b63ddbace30a825154ba6ff7508a45bb3b77d34116d6ba53b2c71ad",
       "b1bcf40e7f658012ef4fcb8a187ecbd4323627d6dd30de803a3b8ad20491cc43",
       "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
     ],
