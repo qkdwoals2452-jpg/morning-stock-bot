@@ -1201,10 +1201,7 @@
   },
   "kakao_source": {
     "initialized": true,
-    "known_ids": [
-      "b1bcf40e7f658012ef4fcb8a187ecbd4323627d6dd30de803a3b8ad20491cc43",
-      "7824ade828b0d0edf1ef6f736501e9e3c498bf0e7dbcdb8a092ffba8ca4da15e"
-    ],
+    "known_ids": [],
     "pending": [],
     "last_scan": {
       "status": "ok",
