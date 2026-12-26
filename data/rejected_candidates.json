@@ -2744,5 +2744,37 @@
       "interpretation": "exclusion_audit_not_tradable_return",
       "checkpoints": {}
     }
+  },
+  {
+    "key": [
+      "2026-12-26",
+      "009150",
+      "chart",
+      "52주 고점 대비 -60% 이하"
+    ],
+    "name": "삼성전기",
+    "code": "009150",
+    "decision_at": "2026-12-26T11:47:07.617846+09:00",
+    "recorded_at": "2026-12-26T11:47:07.617846+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "52주 고점 대비 -60% 이하",
+    "evidence": {
+      "price_date": "2026-12-24",
+      "price_source": "YAHOO_REGULAR_CLOSE",
+      "current": 940000.0,
+      "ma120": 1223875.0,
+      "high_52w": 2417000.0,
+      "high_52w_gap": -61.11
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
   }
 ]
