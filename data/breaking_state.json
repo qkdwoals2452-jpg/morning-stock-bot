@@ -1251,6 +1251,79 @@
         "delivery_key": "8d382fc0d90520f8b490",
         "message_id": 3129
       }
+    },
+    {
+      "id": "6445c4abfb7fd765",
+      "seen_at": "2026-12-27T13:10:04.213959+00:00",
+      "event": {
+        "event_title": "KB금융, 생산적 금융에 올들어 총 25조원 공급",
+        "event_key": "KB금융_CONTRACT_1afdcd87f196",
+        "event_subject_key": "KB금융_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:25000000000000"
+          ],
+          "counterparties": [
+            "금융"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "MEDIUM",
+        "evidence_reason": "계약 관련 행동은 확인되나 확정 근거 강도는 중간",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "KB금융, 생산적 금융에 올들어 총 25조원 공급",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/2026122740921",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-27T17:28:45+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인",
+              "제목에 금액·상대가 함께 있는 공급 계약"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인",
+          "제목에 금액·상대가 함께 있는 공급 계약"
+        ],
+        "money_flow": [
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-27T13:10:04.213959+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-27T13:10:04.213959+00:00"
+      }
     }
   ],
   "activation": {
