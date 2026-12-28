@@ -1404,6 +1404,77 @@
         "delivery_key": "8b3f628662854b200c88",
         "message_id": 3137
       }
+    },
+    {
+      "id": "6e99648978ec6ca4",
+      "seen_at": "2026-12-28T07:48:37.610810+00:00",
+      "event": {
+        "event_title": "SK Hynix Begins Mass Production Of Next-Gen HBM4E DRAM For AI Ahead Of Schedule - Nasdaq",
+        "event_key": "sk_hynix_PRODUCTION_0e043fae4c04",
+        "event_subject_key": "sk_hynix_PRODUCTION",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "PRODUCTION",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 정책·생산 행동 확인",
+        "event_score": 75,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "SK Hynix Begins Mass Production Of Next-Gen HBM4E DRAM For AI Ahead Of Schedule - Nasdaq",
+            "summary": "SK Hynix Begins Mass Production Of Next-Gen HBM4E DRAM For AI Ahead Of Schedule Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbW1oTmR5WVE2SGJ1RWtVVGF3SGFScDg1d0RfWnZGRmVmdnJWVVZwQVYzTGZRb2Q3ckpyNnBsUnhpZGFpMFFsLThqeDhpREFyOHJvZEZVc3o4Vm0wb2o4bVRuR0dZZEVDeEszak5UVVVpeHdhYlh3SGdtalBkTWRXc3htREtuNTlNQlRqM0JXMjlpQVdjc3dxUUFJd3BMUDRhMW5j?oc=5",
+            "market": "US",
+            "source": "Nasdaq_GoogleRSS",
+            "origin_publisher": "Nasdaq",
+            "published_at": "2026-12-28T07:12:00+00:00",
+            "event_score_raw": 75,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:PRODUCTION",
+              "실제 생산·양산 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:PRODUCTION",
+          "실제 생산·양산 변화",
+          "US"
+        ],
+        "money_flow": [
+          "AI",
+          "HBM",
+          "반도체"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-28T07:48:37.610810+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-28T07:48:37.610810+00:00"
+      }
     }
   ],
   "activation": {
