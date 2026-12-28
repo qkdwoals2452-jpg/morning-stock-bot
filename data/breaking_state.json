@@ -1626,9 +1626,10 @@
         "money_flow": []
       },
       "notice": {
-        "phase": "sending",
-        "phase_at": "2026-12-28T08:14:47.606636+00:00",
-        "delivery_key": "23edf6171e6fcaaad43f"
+        "phase": "sent",
+        "phase_at": "2026-12-28T08:14:49.286716+00:00",
+        "delivery_key": "23edf6171e6fcaaad43f",
+        "message_id": 3142
       },
       "analysis": {
         "phase": "ready",
