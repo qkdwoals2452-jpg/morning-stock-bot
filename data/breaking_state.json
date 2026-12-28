@@ -1782,9 +1782,10 @@
         "money_flow": []
       },
       "notice": {
-        "phase": "sending",
-        "phase_at": "2026-12-28T20:47:11.304866+00:00",
-        "delivery_key": "29e42d92be4a9465799c"
+        "phase": "sent",
+        "phase_at": "2026-12-28T20:47:13.282448+00:00",
+        "delivery_key": "29e42d92be4a9465799c",
+        "message_id": 3146
       },
       "analysis": {
         "phase": "ready",
