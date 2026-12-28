@@ -1391,9 +1391,10 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "phase_at": "2026-12-28T06:38:37.956354+00:00",
-        "delivery_key": "cf6a5feea9b02d743d4c"
+        "phase": "sent",
+        "phase_at": "2026-12-28T06:38:39.683610+00:00",
+        "delivery_key": "cf6a5feea9b02d743d4c",
+        "message_id": 3136
       },
       "analysis": {
         "phase": "ready",
