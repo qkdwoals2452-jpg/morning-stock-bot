@@ -1480,6 +1480,80 @@
         "delivery_key": "0ec23638d7f9e17b9932",
         "message_id": 3139
       }
+    },
+    {
+      "id": "b58813dd02963b38",
+      "seen_at": "2026-12-28T08:09:45.645798+00:00",
+      "event": {
+        "event_title": "누보이엔지, 전남 27홀 골프장 관리 컨설팅 계약 체결",
+        "event_key": "누보이엔지_CONTRACT_e44a22a267ab",
+        "event_subject_key": "누보이엔지_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "누보이엔지, 전남 27홀 골프장 관리 컨설팅 계약 체결",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "누보이엔지, 전남 27홀 골프장 관리 컨설팅 계약 체결",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/2026122857556",
+            "market": "KR",
+            "source": "한국경제_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-28T14:09:41+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-28T08:09:45.645798+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-28T08:09:45.645798+00:00"
+      }
     }
   ],
   "activation": {
