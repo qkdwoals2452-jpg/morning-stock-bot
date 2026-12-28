@@ -2776,5 +2776,62 @@
       "interpretation": "exclusion_audit_not_tradable_return",
       "checkpoints": {}
     }
+  },
+  {
+    "key": [
+      "2026-12-28",
+      "272210",
+      "chart",
+      "52주 고점 대비 -60% 이하"
+    ],
+    "name": "한화시스템",
+    "code": "272210",
+    "decision_at": "2026-12-28T11:41:49.997982+09:00",
+    "recorded_at": "2026-12-28T11:41:49.997982+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "52주 고점 대비 -60% 이하",
+    "evidence": {
+      "price_date": "2026-12-24",
+      "price_source": "YAHOO_REGULAR_CLOSE",
+      "current": 70800.0,
+      "ma120": 67436.25,
+      "high_52w": 184000.0,
+      "high_52w_gap": -61.52
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-28",
+      "000660",
+      "connection",
+      "기업명·키워드 언급만으로 사건 당사자 관계를 확인할 수 없음"
+    ],
+    "name": "SK하이닉스",
+    "code": "000660",
+    "decision_at": "2026-12-28T11:41:49.997982+09:00",
+    "recorded_at": "2026-12-28T11:41:49.997982+09:00",
+    "decision": "rejected_or_held",
+    "stage": "connection",
+    "reason": "기업명·키워드 언급만으로 사건 당사자 관계를 확인할 수 없음",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
   }
 ]
