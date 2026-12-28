@@ -1795,6 +1795,86 @@
         "delivery_key": "bc40be4aa669eba1bcb3",
         "message_id": 3147
       }
+    },
+    {
+      "id": "dbd217f84512eb3c",
+      "seen_at": "2026-12-28T23:52:11.247638+00:00",
+      "event": {
+        "event_title": "현대로템, 해병대 첫 K2 전차 공급…3729억원 규모 수주",
+        "event_key": "현대로템_CONTRACT_318be208e65b",
+        "event_subject_key": "현대로템_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:372900000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "현대로템, 해병대 첫 K2 전차 공급…3729억원 규모 수주",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "이번 수주로 해병대의 기갑전력 현대화를 뒷받침하는 동시에 K2 전차 사업의 안정적인 성장 기반을 강화하게 됐다.현대로템 K2 전차 (사진=현대로템)현대로템은 지난 28일 방위사업청과 3729억원 규모의 해병대용 K2 전차 양산 계약을 체결했다고 29일 밝혔다.이번 계약에 따라 현대로템은 2030년까지 해병대용...",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "현대로템, 해병대 첫 K2 전차 공급…3729억원 규모 수주",
+            "summary": "현대로템이 해병대에 첫 K2 전차를 공급한다. 이번 수주로 해병대의 기갑전력 현대화를 뒷받침하는 동시에 K2 전차 사업의 안정적인 성장 기반을 강화하게 됐다.현대로템 K2 전차 (사진=현대로템)현대로템은 지난 28일 방위사업청과 3729억원 규모의 해병대용 K2 전차 양산 계약을 체결했다고 29일 밝혔다.이번 계약에 따라 현대로템은 2030년까지 해병대용...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02640406645683440",
+            "market": "KR",
+            "source": "이데일리_기업",
+            "origin_publisher": "",
+            "published_at": "2026-12-29T08:44:38+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-28T23:52:11.247638+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-28T23:52:11.247638+00:00"
+      }
     }
   ],
   "activation": {
