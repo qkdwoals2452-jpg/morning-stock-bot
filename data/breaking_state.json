@@ -1329,6 +1329,77 @@
         "delivery_key": "4857ee5618e0f138a7e2",
         "message_id": 3132
       }
+    },
+    {
+      "id": "506cd0f724ca9e1a",
+      "seen_at": "2026-12-28T00:07:21.808639+00:00",
+      "event": {
+        "event_title": "한화시스템, 차세대 군 전술통신 핵심기술 과제 3건 수주",
+        "event_key": "한화시스템_CONTRACT_9497d87decff",
+        "event_subject_key": "한화시스템_CONTRACT",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "한화시스템, 차세대 군 전술통신 핵심기술 과제 3건 수주",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "한화시스템, 차세대 군 전술통신 핵심기술 과제 3건 수주",
+            "summary": "한화시스템이 드론·무인기 등 공중 플랫폼에 5G 기지국을 실어 통신 음영을 없애고, 여러 무인기를 이어 원거리 부대까지 대용량 전장 정보를 실시간으로 보내는 차세대 군 전술통신 기술 개발에 나선다. 흩어져 있던 통신장비를 표준 모듈로 묶어 한 대에 통합하는 기술도 함께 개발해, 2030년까지 우리 군의 차세대 기동형 통합통신체계(TICN-II)에 필요한 ...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02089366645683112",
+            "market": "KR",
+            "source": "이데일리_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-28T09:02:11+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "제목에서 실제 신규 수주 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "제목에서 실제 신규 수주 행동 확인"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-28T00:07:21.808639+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-28T00:07:21.808639+00:00"
+      }
     }
   ],
   "activation": {
