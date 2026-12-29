@@ -1883,6 +1883,92 @@
         "delivery_key": "4d3855ab7a92b331d41d",
         "message_id": 3155
       }
+    },
+    {
+      "id": "d9c569c22661ac51",
+      "seen_at": "2026-12-29T05:59:22.291307+00:00",
+      "event": {
+        "event_title": "에스오에스랩, 9억 규모 양자통신 라이다 장치 공급 계약",
+        "event_key": "에스오에스랩_CONTRACT_6ed6d40d7ac8",
+        "event_subject_key": "에스오에스랩_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:900000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "에스오에스랩, 9억 규모 양자통신 라이다 장치 공급 계약",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "에스오에스랩(464080)은 국방과학연구소와 8억 9091만원 규모의 양자통신 정렬용 라이다 장치 공급 계약을 체결했다고 29일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약금액은 최근 매출액 대비 14.64%에 해당한다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "에스오에스랩, 9억 규모 양자통신 라이다 장치 공급 계약",
+            "summary": "에스오에스랩(464080)은 국방과학연구소와 8억 9091만원 규모의 양자통신 정렬용 라이다 장치 공급 계약을 체결했다고 29일 공시했다. 계약금액은 최근 매출액 대비 14.64%에 해당한다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03949126645683440",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-29T14:55:57+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-29T05:59:22.291307+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-29T05:59:22.291307+00:00"
+      }
     }
   ],
   "activation": {
