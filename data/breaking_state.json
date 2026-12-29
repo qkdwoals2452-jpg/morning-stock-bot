@@ -1961,9 +1961,10 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "phase_at": "2026-12-29T05:59:24.093255+00:00",
-        "delivery_key": "1888ca0aa9fc4a36fe36"
+        "phase": "sent",
+        "phase_at": "2026-12-29T05:59:25.900735+00:00",
+        "delivery_key": "1888ca0aa9fc4a36fe36",
+        "message_id": 3157
       },
       "analysis": {
         "phase": "ready",
