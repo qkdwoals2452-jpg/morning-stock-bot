@@ -1974,6 +1974,92 @@
         "delivery_key": "48c692a5680b839cc634",
         "message_id": 3158
       }
+    },
+    {
+      "id": "b9d5ae49f531874b",
+      "seen_at": "2026-12-29T08:39:23.620294+00:00",
+      "event": {
+        "event_title": "나라스페이스테크놀로지, 100억 규모 우주감시위성 개발 계약 체결",
+        "event_key": "나라스페이스테크놀로지_CONTRACT_85e14df3ec0c",
+        "event_subject_key": "나라스페이스테크놀로지_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:10000000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "나라스페이스테크놀로지, 100억 규모 우주감시위성 개발 계약 체결",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "나라스페이스테크놀로지(478340)는 한화시스템과 100억원 규모의 우주기반 우주감시위성 및 지상연계 우주상황인식체계 개발 계약을 체결했다고 29일 공시했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약금은 최근 매출액 대비 75.55%에 해당한다.",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "나라스페이스테크놀로지, 100억 규모 우주감시위성 개발 계약 체결",
+            "summary": "나라스페이스테크놀로지(478340)는 한화시스템과 100억원 규모의 우주기반 우주감시위성 및 지상연계 우주상황인식체계 개발 계약을 체결했다고 29일 공시했다. 계약금은 최근 매출액 대비 75.55%에 해당한다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04775686645683440",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-29T17:37:48+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-29T08:39:23.620294+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-29T08:39:23.620294+00:00"
+      }
     }
   ],
   "activation": {
