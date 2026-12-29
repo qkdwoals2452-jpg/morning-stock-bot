@@ -5,6 +5,7 @@ from theme_engine import (
     CYBER_SECURITY_EN_KEYWORDS,
     CYBER_SECURITY_EXCLUDE_TITLE_TERMS,
     CYBER_SECURITY_INCIDENT_KEYWORDS,
+    DEFENSE_DRONE_EXCLUDE_TITLE_TERMS,
 )
 
 _LOGGED_ARTICLE_ROLES = set()
@@ -185,6 +186,163 @@ def detect_cyber_incident(title, summary=""):
     if not _INCIDENT_TITLE_CONTEXT_PATTERN.search(title_text):
         return False
     return _matches_incident_evidence(summary_evidence)
+
+
+# ---------------------------------------------------------------- 방산·지정학 사건 판별
+# 2026-12-29 Morning Stock Bot run 52449372349: 美 쿠바 아바나항 군사시설 공습 보도,
+# 한화시스템 차세대 전술통신망 3건 총괄주관기관 선정, 233억 자율전투체계 AI 협약이
+# "확인 가능한 실제 행동·변화 없음" / EXPLAINER로 0점 폐기됐다.
+# 사이버 INCIDENT(60점 상한, 레이더 관측용)와 같은 방식으로 군사 공습·국방 협약을
+# 60점 관측 사건(GEOPOLITICAL / DEFENSE_ORDER)으로 잡고, 의견·칼럼·시황·회고·제품
+# 광고·MOU는 노이즈 필터로 거른다.
+
+_DEFENSE_CONSUMER_NOISE_PATTERNS = (
+    r"\b(?:best|top)\s+(?:\d+\s+)?(?:drones?|quadcopters?|cameras?)\b",
+    r"\bdrone\s+(?:review|reviews|deal|deals|coupon|sale|gift|toy|for\s+(?:kids|beginners|photography))\b",
+    r"\b(?:buy|shop|order)\s+(?:a\s+)?(?:drone|quadcopter|toy)\b",
+    r"\b(?:drone|quadcopter)\s+(?:racing|show|light\s+show)\b",
+    r"\btoy\s+(?:drone|rocket)s?\b",
+    r"드론\s*(?:쇼|라이트쇼|축제|체험|교육|아카데미|자격증|동호회)",
+)
+_DEFENSE_OPINION_OR_RETRO_PATTERNS = (
+    r"^\s*(?:why|how|what|when|where)\b",
+    r"\b(?:explainer|opinion|editorial|column|analysis|recap|revisit|flashback)\b",
+    r"\[[^\]]*(?:칼럼|시론|논단|리포트|인사이트|줌인|포커스)[^\]]*\]",
+    r"\b(?:mou|memorandum\s+of\s+understanding)\b",
+    r"업무\s*협약|양해\s*각서",
+)
+
+
+def is_defense_event_noise_title(title):
+    """군사·국방 사건으로 세지 않을 제목(시황·의견·칼럼·전망·회고·MOU·소비자 제품)인지."""
+    title_text = normalize_text(title)
+    if not title_text:
+        return False
+    if contains_any(title_text, DEFENSE_DRONE_EXCLUDE_TITLE_TERMS):
+        return True
+    if any(re.search(pattern, title_text) for pattern in _DEFENSE_CONSUMER_NOISE_PATTERNS):
+        return True
+    if any(re.search(pattern, title_text) for pattern in _DEFENSE_OPINION_OR_RETRO_PATTERNS):
+        return True
+    return False
+
+
+# 군사 공습·정밀타격·미사일/드론 공격 문맥 패턴. 한국어는 공백을 제거한 본문에 적용한다.
+_GEOPOLITICAL_KO_PATTERNS = (
+    r"공습",
+    r"공중폭격|폭격|포격",
+    r"정밀타격|군사타격|군사시설.{0,6}(?:공습|타격|공격)|해군(?:기지|조선소).{0,8}(?:공습|타격|공격)",
+    r"미사일(?:공격|발사|타격)|드론(?:공격|타격)|무인기(?:공격|타격)",
+    r"군사(?:공격|개입|충돌)|무력(?:공격|사용)|선제타격",
+)
+_GEOPOLITICAL_EN_PATTERNS = (
+    r"\b(?:u\.?s\.?|us|american|israeli|russian|ukrainian|chinese|nato|coalition|military|naval|air|precision|targeted|missile|drone|rocket|airstrike|air[- ]strike)s?\s+(?:strikes?|attacks?|bombings?|bombardments?|raids?)\b",
+    r"\b(?:strikes?|struck|hits?|hit|bombed|shelled)\s+(?:on\s+)?(?:cuba|iran|russia|ukraine|israel|gaza|lebanon|syria|yemen|houthis?|taiwan|venezuela|north\s+korea|iraq|kyiv|moscow|tehran|beirut|havana)\b",
+    r"\b(?:cuba|iran|russia|ukraine|israel|gaza|lebanon|syria|yemen|houthis?|taiwan|venezuela|north\s+korea|iraq)\s+(?:strikes?|attacks?|bombings?|missile\s+launch\w*)\b",
+    r"\b(?:after|amid|before|following|over|against|opposes?|condemns?|backs?|responds?\s+to)\s+(?:the\s+)?(?:u\.?s\.?|us|american|israeli|russian|military)?\s*(?:airstrikes?|air[- ]strikes?|strikes?|missile\s+attacks?|drone\s+attacks?|attacks?)\b",
+    r"\b(?:airstrikes?|air[- ]strikes?|missile\s+(?:strike|attack)s?|drone\s+(?:strike|attack)s?|precision\s+strikes?|naval\s+(?:strike|blockade)s?|military\s+(?:strike|operation|action|conflict|attack)s?)\b",
+    r"\b(?:fires?|launches?|launched|fired)\s+(?:\w+\s+){0,2}missiles?\b",
+    r"\b(?:troops|forces)\s+(?:invade|invaded|enter|entered|cross|crossed|seize[ds]?)\b",
+)
+_GEOPOLITICAL_TITLE_CONTEXT_PATTERN = re.compile(
+    r"공습|폭격|포격|타격|미사일|드론|무인기|군사|전쟁|교전|공격"
+    r"|invasion|war|military|troops|missile|drone|airstrike|strike|attack|conflict|defense|navy|naval|bomb"
+)
+
+
+def _matches_geopolitical_strike(text):
+    """텍스트 하나에서 군사 공습·정밀타격·미사일/드론 공격 신호를 찾는다."""
+    spaced = normalize_text(text)
+    if not spaced:
+        return False
+    compact = re.sub(r"\s+", "", spaced)
+    if any(re.search(pattern, compact) for pattern in _GEOPOLITICAL_KO_PATTERNS):
+        return True
+    return any(re.search(pattern, spaced) for pattern in _GEOPOLITICAL_EN_PATTERNS)
+
+
+def detect_geopolitical_strike(title, summary=""):
+    """군사 공습·정밀타격·미사일/드론 공격 보도인지 판별한다(GEOPOLITICAL 60점 촉매).
+
+    시황·정치 테마·의견·칼럼·전망·회고 제목은 제외한다.
+    제목에서 사건이 확인되면 인정하고, 요약에서만 잡히면 제목이 같은 사건 주제일 때만 인정한다.
+    """
+    title_text = normalize_text(title)
+    if not title_text:
+        return False
+    if contains_any(title_text, CYBER_SECURITY_EXCLUDE_TITLE_TERMS):
+        return False
+    if is_defense_event_noise_title(title_text):
+        return False
+    if _matches_geopolitical_strike(title_text):
+        return True
+    summary_text = strip_newsletter_addendum(summary)
+    if not summary_text:
+        return False
+    if not _GEOPOLITICAL_TITLE_CONTEXT_PATTERN.search(title_text):
+        return False
+    return _matches_geopolitical_strike(summary_text)
+
+
+# 국방 R&D·전술통신망·자율전투체계 협약·수주 문맥: 국방 맥락 + 실제 행동(협약·수주·선정·개발).
+_DEFENSE_ORDER_KO_CONTEXT = (
+    "국방", "방위사업청", "방위산업", "방산", "전술통신", "전술 통신", "자율전투",
+    "자율 전투", "전투체계", "무인체계", "무인기", "드론", "대드론", "미사일",
+    "국방기술진흥연구소", "군수", "함정", "레이더",
+)
+_DEFENSE_ORDER_KO_ACTIONS = (
+    "협약", "계약", "수주", "발주", "선정", "낙찰", "체결", "양산", "납품", "공급",
+    "개발 착수", "개발착수", "개발", "도입",
+)
+_DEFENSE_ORDER_EN_CONTEXT = re.compile(
+    r"\b(?:defense\s+(?:ministry|contract|contractor|order|deal|firm|company|ai|r&d|budget|industry)"
+    r"|pentagon|dapa|defense\s+acquisition|military\s+contract|arms\s+deal|weapons\s+deal"
+    r"|missile\s+defense|air\s+defen[cs]e|counter[- ]drone|drone\s+(?:contract|deal|order)"
+    r"|tactical\s+network|autonomous\s+combat)\b"
+)
+_DEFENSE_ORDER_EN_ACTION = re.compile(
+    r"\b(?:wins?|won|awarded|signs?|signed|secures?|secured|lands?|landed|receives?|received"
+    r"|contract|contracts|order|orders|agreement|deal)\b"
+)
+_DEFENSE_ORDER_TITLE_CONTEXT_PATTERN = re.compile(
+    r"국방|방산|방위|전술\s*통신|자율\s*전투|전투체계|무인|드론|미사일|군수|함정|레이더"
+    r"|defense|defence|military|pentagon|drone|missile|weapon|arms|navy|naval|combat|tactical"
+)
+
+
+def _matches_defense_order_text(text):
+    spaced = normalize_text(text)
+    if not spaced:
+        return False
+    compact = re.sub(r"\s+", "", spaced)
+    has_ko_context = any(term.replace(" ", "") in compact for term in _DEFENSE_ORDER_KO_CONTEXT)
+    has_ko_action = any(term.replace(" ", "") in compact for term in _DEFENSE_ORDER_KO_ACTIONS)
+    if has_ko_context and has_ko_action:
+        return True
+    return bool(_DEFENSE_ORDER_EN_CONTEXT.search(spaced) and _DEFENSE_ORDER_EN_ACTION.search(spaced))
+
+
+def detect_defense_order(title, summary=""):
+    """국방 R&D·전술통신망·자율전투체계 협약·수주 보도인지 판별한다(DEFENSE_ORDER 60점 촉매).
+
+    국방 맥락(국방·방산·전술통신·자율전투·드론·미사일 등)과 실제 행동(협약·수주·선정·
+    개발 착수 등)이 함께 있어야 한다. 시황·의견·전망·회고·업무협약(MOU)은 제외한다.
+    """
+    title_text = normalize_text(title)
+    if not title_text:
+        return False
+    if contains_any(title_text, CYBER_SECURITY_EXCLUDE_TITLE_TERMS):
+        return False
+    if is_defense_event_noise_title(title_text):
+        return False
+    if _matches_defense_order_text(title_text):
+        return True
+    summary_text = strip_newsletter_addendum(summary)
+    if not summary_text:
+        return False
+    if not _DEFENSE_ORDER_TITLE_CONTEXT_PATTERN.search(title_text):
+        return False
+    return _matches_defense_order_text(summary_text)
 
 
 # ---------------------------------------------------------
@@ -1103,6 +1261,19 @@ def assess_event_evidence(article, event_info):
         return {
             "evidence_strength": "MEDIUM",
             "evidence_reason": "침해사고·유출·보안규제 보도(촉매 관측용, 추천 문턱 미만)"
+        }
+
+    # 군사 공습·국방 R&D 협약·수주: 촉매 관측용이며 추천 문턱 미만으로 고정한다.
+    if event_type == "GEOPOLITICAL":
+        return {
+            "evidence_strength": "MEDIUM",
+            "evidence_reason": "군사 공습·정밀타격·미사일/드론 공격 보도(지정학 촉매 관측용, 추천 문턱 미만)"
+        }
+
+    if event_type == "DEFENSE_ORDER":
+        return {
+            "evidence_strength": "MEDIUM",
+            "evidence_reason": "국방 R&D·전술통신망·자율전투체계 협약·수주 보도(촉매 관측용, 추천 문턱 미만)"
         }
 
     return {
@@ -2568,7 +2739,30 @@ def understand_event(article):
         }
 
     # =====================================================
-    # 8. 어느 조건에도 해당하지 않으면 사건으로 만들지 않는다.
+    # 8. 군사 공습·정밀타격·미사일/드론 공격 → GEOPOLITICAL
+    # 9. 국방 R&D·전술통신망·자율전투체계 협약·수주 → DEFENSE_ORDER
+    #
+    # INCIDENT와 같이 추천 문턱(70) 미만 60점 관측 촉매로만 인정한다.
+    # =====================================================
+
+    if detect_geopolitical_strike(title, summary):
+        return {
+            "is_real_event": True,
+            "event_type": "GEOPOLITICAL",
+            "article_role": article_role,
+            "reason": "군사 공습·정밀타격·미사일/드론 공격(지정학 촉매 관측용, 추천 문턱 미만)"
+        }
+
+    if detect_defense_order(title, summary):
+        return {
+            "is_real_event": True,
+            "event_type": "DEFENSE_ORDER",
+            "article_role": article_role,
+            "reason": "국방 R&D·전술통신망·자율전투체계 협약·수주(촉매 관측용, 추천 문턱 미만)"
+        }
+
+    # =====================================================
+    # 10. 어느 조건에도 해당하지 않으면 사건으로 만들지 않는다.
     # =====================================================
 
     return {

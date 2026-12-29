@@ -199,6 +199,50 @@ CYBER_SECURITY_INCIDENT_KEYWORDS = (
     "보안의무화", "망분리", "불법침입",
 )
 
+# ---------------------------------------------------------------- 방산·드론 공용 사전
+# 섹터 레이더 촉매(defense_drone) · 지정학 공습/국방 협약 사건 판별
+# (event_understanding_engine)이 같은 단어를 공유한다. 사이버보안처럼 관측·촉매 라인에서만
+# 쓰고 단독 추천 문턱(70)과 무관하다.
+DEFENSE_DRONE_KO_KEYWORDS = (
+    "방산", "방위산업", "방위사업청", "국방", "군사", "K방산", "K-방산",
+    "드론", "무인기", "무인체계", "대드론", "미사일", "공습", "정밀타격",
+    "전술통신", "전술 통신", "자율전투", "자율 전투", "전투체계",
+    "국방기술진흥연구소", "방산수출", "방산 수출",
+)
+
+# 'strike' 단독은 파업 등과 섞이므로 공습·타격을 가리키는 사건 표현만 넣는다.
+DEFENSE_DRONE_EN_KEYWORDS = (
+    "defense", "defence", "military", "airstrike", "air strike", "air-strike",
+    "missile", "drone", "drones", "radar", "warship", "naval", "submarine",
+    "fighter jet", "weapons", "artillery", "troops", "pentagon",
+    "counter-drone", "air defense", "air defence", "autonomous combat",
+    "tactical network", "defense ministry",
+    "strikes on", "after strikes", "cuba strikes", "u.s. strikes", "us strikes",
+    "military strike", "missile strike", "drone strike", "precision strike",
+    "missile attack", "drone attack", "military attack", "armed conflict",
+    "military conflict",
+)
+
+# 섹터 레이더 촉매 뉴스 키워드(제목 + 요약 스니펫에서 찾는다).
+DEFENSE_DRONE_CATALYST_KEYWORDS = DEFENSE_DRONE_KO_KEYWORDS + DEFENSE_DRONE_EN_KEYWORDS
+
+# 시황·칼럼·전망·회고·소비자 제품 기사 제목은 촉매도 사건도 아니다.
+DEFENSE_DRONE_EXCLUDE_TITLE_TERMS = (
+    "특징주", "급등", "급락", "상한가", "하한가", "강세", "약세", "수혜주", "관련주",
+    "들썩", "주가", "주식", "매수", "매도", "추천주", "목표주가", "리포트",
+    "전망", "예상", "분석", "칼럼", "기고", "사설", "논평", "인터뷰", "토론",
+    "이유", "왜 ", "무슨", "어떻게", "총정리", "한눈에", "재조명", "돌아보", "회고",
+    "지난해", "작년", "과거", "사례", "역사", "월스트리트나우",
+    "끝?", "될까", "오를까", "달릴까", "사야", "살까", "검토", "가능성", "업무협약",
+    "양해각서",
+    "stocks to buy", "stocks to watch", "should you buy", "best stocks", "top stocks",
+    "stock pick", "price target", "outlook", "forecast", "prediction", "preview",
+    "opinion", "column", "editorial", "explainer", "what it means", "here's why",
+    "here’s why", "why ", "analysis", "recap", "revisit", "flashback", "last year",
+    "years ago", "previously", "anniversary", "investors", "buy the dip",
+    "rally", "surge", "soar", "plunge", "jumps", "slides", "shares", "stocks",
+)
+
 
 THEME_ARTICLE_KEYWORDS = {
     "바이오": ["바이오", "치료제", "의약품", "신약", "임상", "biopharma", "therapeutic"],

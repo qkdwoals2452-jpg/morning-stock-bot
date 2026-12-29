@@ -15,6 +15,17 @@ CONTRACT_UNSIGNED_CAP = 40
 # 교차보도 가산(source_bonus)으로도 70을 넘지 못하게 한다.
 INCIDENT_SCORE_CAP = 60
 
+# 군사 공습·지정학(GEOPOLITICAL)과 국방 R&D·협약·수주(DEFENSE_ORDER)도
+# INCIDENT와 같은 관측 전용(60점 상한, 단독 추천·속보 미발송) 유형이다.
+GEOPOLITICAL_SCORE_CAP = 60
+DEFENSE_ORDER_SCORE_CAP = 60
+RADAR_OBSERVED_EVENT_TYPES = frozenset({"INCIDENT", "GEOPOLITICAL", "DEFENSE_ORDER"})
+RADAR_OBSERVED_SCORE_CAPS = {
+    "INCIDENT": INCIDENT_SCORE_CAP,
+    "GEOPOLITICAL": GEOPOLITICAL_SCORE_CAP,
+    "DEFENSE_ORDER": DEFENSE_ORDER_SCORE_CAP,
+}
+
 # 한국어 제목의 '업체에 … 6조 공급'은 체결 보도 관행이다. 금액과 상대가 함께
 # 확인된 경우에만 체결로 인정한다(공급 과잉·대출 공급은 앞단에서 이미 차단).
 KOREAN_SUPPLY_WITH_AMOUNT = re.compile(
@@ -830,6 +841,8 @@ def calc_event_score(article):
         "FED_REGULATION": 55,
         # 추천 문턱(70) 미만 촉매 — 단독 추천·속보 금지
         "INCIDENT": 60,
+        "GEOPOLITICAL": 60,
+        "DEFENSE_ORDER": 60,
     }
 
     score = importance.get(event_type, 70)
@@ -871,10 +884,11 @@ def calc_event_score(article):
                 reasons[0] = '사건신분:PRELIMINARY'
                 reasons.append('확정 체결 문장 없음: 계약 점수 상한 %d' % CONTRACT_UNSIGNED_CAP)
             score = min(score, CONTRACT_UNSIGNED_CAP)
-    if event_type == 'INCIDENT':
-        # 해킹·유출·보안 규제 뉴스만으로는 추천 문턱(70)을 넘지 못한다.
-        score = min(score, INCIDENT_SCORE_CAP)
-        reasons.append('INCIDENT 상한 %d: 단독 추천·속보 미발송' % INCIDENT_SCORE_CAP)
+    if event_type in RADAR_OBSERVED_EVENT_TYPES:
+        # 해킹·유출·보안 규제, 군사 공습, 국방 R&D 협약 뉴스만으로는 추천 문턱(70)을 넘지 못한다.
+        cap = RADAR_OBSERVED_SCORE_CAPS[event_type]
+        score = min(score, cap)
+        reasons.append('%s 상한 %d: 단독 추천·속보 미발송' % (event_type, cap))
     return min(score, 100), reasons
 
 
@@ -1298,9 +1312,10 @@ def merge_same_events(news, decisions=None):
         source_bonus = corroboration_bonus(articles)
         score += source_bonus
 
-        # INCIDENT는 교차보도 가산으로도 추천 문턱(70) 미만 60점 고정을 넘지 못한다.
-        if event_info.get('event_type') == 'INCIDENT':
-            score = min(score, INCIDENT_SCORE_CAP)
+        # INCIDENT·GEOPOLITICAL·DEFENSE_ORDER는 교차보도 가산으로도 추천 문턱(70) 미만
+        # 60점 고정을 넘지 못한다.
+        if event_info.get('event_type') in RADAR_OBSERVED_EVENT_TYPES:
+            score = min(score, RADAR_OBSERVED_SCORE_CAPS[event_info.get('event_type')])
 
         # 교차보도 가산으로 예비계약 점수 상한을 우회하지 못하게 한다.
         cap = contract_score_cap(best, event_info.get('event_type'))

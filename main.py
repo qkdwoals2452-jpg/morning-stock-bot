@@ -574,7 +574,9 @@ def run(news_override=None, notify=True, track_history=True):
 
     # =====================================================
     # ORION 섹터 쏠림 레이더 — '어제의 쏠림' 카드
-    # 추천 점수·원장과 분리된 별도 라인. 실패해도 본 브리핑은 그대로 나간다.
+    # 추천 점수·원장과 분리된 별도 라인. THEME_UNIVERSES의 모든 테마
+    # (cyber_security·defense_drone)를 평가해 발화한 테마만 카드로 붙인다.
+    # 실패해도 본 브리핑은 그대로 나간다.
     # =====================================================
     project_status['sector_radar'] = None
     if sector_radar_enabled():

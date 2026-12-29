@@ -24,9 +24,10 @@ from company_identity_engine import COMPANY_ALIASES, has_company_mention
 UTC = timezone.utc
 KST = ZoneInfo('Asia/Seoul')
 ALERT_TYPES = {'CAPEX', 'CONTRACT', 'M&A', 'EARNINGS', 'PRODUCTION', 'POLICY', 'FOMC'}
-# INCIDENT(해킹·유출·보안 규제, 점수 60 상한)는 단독 즉시 발송 대상이 아니라
+# INCIDENT(해킹·유출·보안 규제, 점수 60 상한) · GEOPOLITICAL(군사 공습·타격) ·
+# DEFENSE_ORDER(국방 R&D·전술통신·자율전투 협약·수주)는 단독 즉시 발송 대상이 아니라
 # 섹터 레이더 촉매로만 쓰는 관측용 유형이다. 5분 속보로 보내지 않는다.
-RADAR_OBSERVED_TYPES = {'INCIDENT'}
+RADAR_OBSERVED_TYPES = {'INCIDENT', 'GEOPOLITICAL', 'DEFENSE_ORDER'}
 TYPES = ALERT_TYPES | RADAR_OBSERVED_TYPES
 BOOTSTRAP_MINUTES = 30
 RETENTION_DAYS = 7
@@ -111,7 +112,8 @@ def article_time(article):
 
 def qualified(event):
     event_type = event.get('event_type')
-    # INCIDENT는 점수와 무관하게 단독 속보로 발송하지 않는다(레이더 관측용).
+    # 레이더 관측 전용 유형(INCIDENT·GEOPOLITICAL·DEFENSE_ORDER)은 점수와 무관하게
+    # 단독 속보로 발송하지 않는다.
     if event_type in RADAR_OBSERVED_TYPES:
         return False
     return (event.get('event_score', 0) >= 70 and event_type in ALERT_TYPES
@@ -395,7 +397,7 @@ def scan(state, news, now):
     added = baseline = 0
     for event in build_events(dated):
         if event.get('event_type') in RADAR_OBSERVED_TYPES:
-            # INCIDENT는 단독 속보로 보내지 않고 섹터 레이더 촉매로만 관측한다.
+            # 레이더 관측 전용 유형은 단독 속보로 보내지 않고 섹터 레이더 촉매로만 관측한다.
             print('BREAKING RADAR-ONLY OBSERVE:', event.get('event_type'),
                   event.get('event_score'), event.get('event_title', '')[:200])
             continue

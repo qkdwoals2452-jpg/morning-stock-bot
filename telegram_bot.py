@@ -117,7 +117,9 @@ def split_message(
             max_length
         )
 
-        if pos == -1:
+        # 줄바꿈이 조각 맨 앞(0)에 있으면 잘라도 진행하지 못해 무한 반복이 된다.
+        # 그런 경우는 줄바꿈 대신 max_length에서 자른다.
+        if pos <= 0:
             pos = max_length
 
         result.append(
@@ -125,6 +127,10 @@ def split_message(
         )
 
         message = message[pos:]
+
+        # 조각 경계에 남은 줄바꿈은 빈 줄이 따로 보내지지 않도록 넘긴다.
+        if message.startswith("\n"):
+            message = message[1:]
 
     result.append(message)
 

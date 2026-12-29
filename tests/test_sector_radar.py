@@ -523,7 +523,8 @@ class SectorRadarBuildTests(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()):
             radars = build_sector_radar(now=NOW_1126, news=NEWS_1125,
                                         history_fetcher=failing_history,
-                                        supply_fetcher=lambda code: [])
+                                        supply_fetcher=lambda code: [],
+                                        theme_keys=["cyber_security"])
         self.assertEqual(len(radars), 1)
         self.assertEqual(radars[0]["status"], "insufficient_data")
         self.assertFalse(radars[0]["triggered"])

@@ -498,7 +498,8 @@ class BotResilienceTests(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()):
             radars = build_sector_radar(now=NOW_1126, news=NEWS_1125,
                                         history_fetcher=lambda code: histories.get(code, []),
-                                        supply_fetcher=failing_supply)
+                                        supply_fetcher=failing_supply,
+                                        theme_keys=["cyber_security"])
             summary = build_sector_radar_summary(radars)
         self.assertEqual(len(radars), 1)
         radar = radars[0]

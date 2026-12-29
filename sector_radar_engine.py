@@ -1,8 +1,8 @@
 """섹터 쏠림 레이더 — 08:00 KST 아침 브리핑에 붙는 '어제의 쏠림' 카드.
 
 기존 추천 점수·순위·원장(data/history.json, data/rejected_candidates.json)과 완전히
-분리된 관측 라인이다(score_effect = 0). 테마 유니버스(첫 세트: 사이버보안 23종목)의
-어제 정규장 일봉·거래대금·외국인/기관 수급·촉매 뉴스를 모아, 아래 6개 발화 조건을
+분리된 관측 라인이다(score_effect = 0). 테마 유니버스(사이버보안 23종목, 방산·드론
+21종목)의 어제 정규장 일봉·거래대금·외국인/기관 수급·촉매 뉴스를 모아, 아래 6개 발화 조건을
 모두 만족할 때만 카드 한 장을 만든다. 조건을 하나라도 못 채우면 카드 대신 로그 요약만
 남기고 아침 브리핑은 건드리지 않는다.
 
@@ -52,12 +52,15 @@ from chart_engine import (
 )
 from event_understanding_engine import (
     is_cyber_incident_noise_title,
+    is_defense_event_noise_title,
     strip_newsletter_addendum,
 )
 from pre_news_activity_engine import parse_timestamp
 from theme_engine import (
     CYBER_SECURITY_CATALYST_KEYWORDS,
     CYBER_SECURITY_EXCLUDE_TITLE_TERMS,
+    DEFENSE_DRONE_CATALYST_KEYWORDS,
+    DEFENSE_DRONE_EXCLUDE_TITLE_TERMS,
 )
 
 SEOUL = ZoneInfo("Asia/Seoul")
@@ -161,6 +164,42 @@ THEME_UNIVERSES: dict[str, dict] = {
         "catalyst_keywords": CYBER_SECURITY_CATALYST_KEYWORDS,
         # 시황 기사('특징주', '급등' 등)와 정치 테마는 촉매로 세지 않는다.
         "catalyst_exclude_title_terms": CYBER_SECURITY_EXCLUDE_TITLE_TERMS,
+        # 투자경고·투자주의 지정 관련 기사 제목에서 추격 주의 배지를 띄운다.
+        "chase_warning_terms": ("투자경고", "투자주의종목", "투자경고종목"),
+    },
+    "defense_drone": {
+        "name": "방산·드론",
+        # 2026-12-29 기준 data/krx_stocks.json에 존재하는 종목코드·종목명만 수록했다.
+        # 방산 대장주 + 드론·대드론·우주·국방 R&D 핵심 바스켓 21종목.
+        "stocks": [
+            {"name": "한화시스템", "code": "272210"},
+            {"name": "한화에어로스페이스", "code": "012450"},
+            {"name": "현대로템", "code": "064350"},
+            {"name": "한국항공우주", "code": "047810"},
+            {"name": "LIG디펜스앤에어로스페이스", "code": "079550"},
+            {"name": "한화오션", "code": "042660"},
+            {"name": "풍산", "code": "103140"},
+            {"name": "SNT다이내믹스", "code": "003570"},
+            {"name": "빅텍", "code": "065450"},
+            {"name": "스페코", "code": "013810"},
+            {"name": "퍼스텍", "code": "010820"},
+            {"name": "코츠테크놀로지", "code": "448710"},
+            {"name": "제노코", "code": "361390"},
+            {"name": "쎄트렉아이", "code": "099320"},
+            {"name": "RFHIC", "code": "218410"},
+            {"name": "아이쓰리시스템", "code": "214430"},
+            {"name": "AP위성", "code": "211270"},
+            {"name": "인텔리안테크", "code": "189300"},
+            {"name": "켄코아에어로스페이스", "code": "274090"},
+            {"name": "휴니드테크놀러지스", "code": "005870"},
+            {"name": "니어스랩", "code": "417030"},
+        ],
+        # 촉매 뉴스 키워드(제목 + 요약 스니펫에서 찾는다). theme_engine 공용 사전을 그대로 쓴다.
+        "catalyst_keywords": DEFENSE_DRONE_CATALYST_KEYWORDS,
+        # 시황('특징주', '급등')·칼럼·전망·회고·소비자 드론 제품 기사는 촉매로 세지 않는다.
+        "catalyst_exclude_title_terms": DEFENSE_DRONE_EXCLUDE_TITLE_TERMS,
+        # 군사·국방 사건 판별과 같은 노이즈 필터(의견·칼럼·MOU·소비자 제품·해설 제외).
+        "catalyst_noise_filter": is_defense_event_noise_title,
         # 투자경고·투자주의 지정 관련 기사 제목에서 추격 주의 배지를 띄운다.
         "chase_warning_terms": ("투자경고", "투자주의종목", "투자경고종목"),
     },
@@ -568,7 +607,9 @@ def match_catalyst_news(news, theme, now, window_hours=CATALYST_WINDOW_HOURS):
 
     - 시황 기사('특징주', '급등' 등)와 정치 테마 제목은 촉매로 세지 않는다(제목 기준).
     - 보안 제품 광고·홍보와 기부·시상·대회(CSR·행사) 제목도 촉매로 세지 않는다
-      (INCIDENT 판별과 같은 노이즈 필터 is_cyber_incident_noise_title 재사용).
+      (INCIDENT 판별과 같은 노이즈 필터 is_cyber_incident_noise_title).
+    - 테마에 catalyst_noise_filter가 있으면 그것도 적용한다(defense_drone은
+      is_defense_event_noise_title: 의견·칼럼·해설·전망·회고·MOU·소비자 드론 제품 제외).
     - 본문 대신 RSS 요약(summary)만 있으므로 제목 + 요약 스니펫에서 키워드를 찾는다.
       다만 뉴스레터 곁가지 문장("Plus, ...")은 요약 근거에서 빼고 본다.
     - 게시 시각을 해석할 수 없거나 창 밖이면 세지 않는다.
@@ -576,6 +617,7 @@ def match_catalyst_news(news, theme, now, window_hours=CATALYST_WINDOW_HOURS):
     """
     keywords = theme.get("catalyst_keywords") or ()
     exclude_terms = theme.get("catalyst_exclude_title_terms") or ()
+    noise_filter = theme.get("catalyst_noise_filter")
     end = now
     start = now - timedelta(hours=window_hours)
     matched, seen = [], set()
@@ -591,6 +633,8 @@ def match_catalyst_news(news, theme, now, window_hours=CATALYST_WINDOW_HOURS):
         if _title_has_any(title, exclude_terms):
             continue
         if is_cyber_incident_noise_title(title):
+            continue
+        if noise_filter is not None and noise_filter(title):
             continue
         summary = strip_newsletter_addendum(article.get("summary") or "")
         hits = _catalyst_keyword_hits(title + " " + summary, keywords)
