@@ -2,7 +2,7 @@
 
 기존 추천 점수·순위·원장(data/history.json, data/rejected_candidates.json)과 완전히
 분리된 관측 라인이다(score_effect = 0). 테마 유니버스(사이버보안 23종목, 방산·드론
-21종목)의 어제 정규장 일봉·거래대금·외국인/기관 수급·촉매 뉴스를 모아, 아래 6개 발화 조건을
+21종목, 반도체·HBM 20종목, 전력 인프라 20종목, 바이오·신약 20종목)의 어제 정규장 일봉·거래대금·외국인/기관 수급·촉매 뉴스를 모아, 아래 6개 발화 조건을
 모두 만족할 때만 카드 한 장을 만든다. 조건을 하나라도 못 채우면 카드 대신 로그 요약만
 남기고 아침 브리핑은 건드리지 않는다.
 
@@ -57,10 +57,16 @@ from event_understanding_engine import (
 )
 from pre_news_activity_engine import parse_timestamp
 from theme_engine import (
+    BIO_CATALYST_KEYWORDS,
+    BIO_EXCLUDE_TITLE_TERMS,
     CYBER_SECURITY_CATALYST_KEYWORDS,
     CYBER_SECURITY_EXCLUDE_TITLE_TERMS,
     DEFENSE_DRONE_CATALYST_KEYWORDS,
     DEFENSE_DRONE_EXCLUDE_TITLE_TERMS,
+    POWER_INFRA_CATALYST_KEYWORDS,
+    POWER_INFRA_EXCLUDE_TITLE_TERMS,
+    SEMICONDUCTOR_CATALYST_KEYWORDS,
+    SEMICONDUCTOR_EXCLUDE_TITLE_TERMS,
 )
 
 SEOUL = ZoneInfo("Asia/Seoul")
@@ -201,6 +207,106 @@ THEME_UNIVERSES: dict[str, dict] = {
         # 군사·국방 사건 판별과 같은 노이즈 필터(의견·칼럼·MOU·소비자 제품·해설 제외).
         "catalyst_noise_filter": is_defense_event_noise_title,
         # 투자경고·투자주의 지정 관련 기사 제목에서 추격 주의 배지를 띄운다.
+        "chase_warning_terms": ("투자경고", "투자주의종목", "투자경고종목"),
+    },
+    "semiconductor": {
+        "name": "반도체·HBM",
+        # 2026-12-30 기준 data/krx_stocks.json에 존재하는 종목코드·종목명만 수록했다.
+        # ★ 삼성전자(005930)·SK하이닉스(000660)는 바스켓에서 제외한다(초대형주 제외 규칙).
+        #   두 종목 뉴스는 촉매(신호탄) 키워드로만 쓰고, 실제로 띄우는 건 HBM·소부장
+        #   중소형·섹터 대장주 20종목이다.
+        "stocks": [
+            {"name": "한미반도체", "code": "042700"},
+            {"name": "이수페타시스", "code": "007660"},
+            {"name": "리노공업", "code": "058470"},
+            {"name": "HPSP", "code": "403870"},
+            {"name": "가온칩스", "code": "399720"},
+            {"name": "주성엔지니어링", "code": "036930"},
+            {"name": "원익IPS", "code": "240810"},
+            {"name": "테스", "code": "095610"},
+            {"name": "유진테크", "code": "084370"},
+            {"name": "피에스케이", "code": "319660"},
+            {"name": "디아이", "code": "003160"},
+            {"name": "하나마이크론", "code": "067310"},
+            {"name": "두산테스나", "code": "131970"},
+            {"name": "파두", "code": "440110"},
+            {"name": "오픈엣지테크놀로지", "code": "394280"},
+            {"name": "제주반도체", "code": "080220"},
+            {"name": "동진쎄미켐", "code": "005290"},
+            {"name": "솔브레인", "code": "357780"},
+            {"name": "에스티아이", "code": "039440"},
+            {"name": "와이씨", "code": "232140"},
+        ],
+        # 촉매 뉴스 키워드(제목 + 요약 스니펫에서 찾는다). theme_engine 공용 사전을 그대로 쓴다.
+        # HBM4E·SK Hynix·삼성전자·Nvidia 같은 대형주 뉴스가 소부장 쏠림의 신호탄이 된다.
+        "catalyst_keywords": SEMICONDUCTOR_CATALYST_KEYWORDS,
+        # 시황·칼럼·전망·추천·회고 + 스마트폰·가전(삼성전자 소비자 제품) 기사는 촉매로 세지 않는다.
+        "catalyst_exclude_title_terms": SEMICONDUCTOR_EXCLUDE_TITLE_TERMS,
+        # 투자경고·투자주의 지정 관련 기사 제목에서 추격 주의 배지를 띄운다.
+        "chase_warning_terms": ("투자경고", "투자주의종목", "투자경고종목"),
+    },
+    "power_infra": {
+        "name": "전력 인프라",
+        # 2026-12-30 기준 data/krx_stocks.json에 존재하는 종목코드·종목명만 수록했다.
+        # 변압기·전선·전력기기·원전및원자력설비 20종목(한국전력공사·삼성전자·SK하이닉스 제외).
+        "stocks": [
+            {"name": "HD현대일렉트릭", "code": "267260"},
+            {"name": "효성중공업", "code": "298040"},
+            {"name": "엘에스일렉트릭", "code": "010120"},
+            {"name": "LS", "code": "006260"},
+            {"name": "대한전선", "code": "001440"},
+            {"name": "제룡전기", "code": "033100"},
+            {"name": "산일전기", "code": "062040"},
+            {"name": "일진전기", "code": "103590"},
+            {"name": "가온전선", "code": "000500"},
+            {"name": "대원전선", "code": "006340"},
+            {"name": "두산에너빌리티", "code": "034020"},
+            {"name": "한전기술", "code": "052690"},
+            {"name": "한전KPS", "code": "051600"},
+            {"name": "우진", "code": "105840"},
+            {"name": "보성파워텍", "code": "006910"},
+            {"name": "서전기전", "code": "189860"},
+            {"name": "일진파워", "code": "094820"},
+            {"name": "광명전기", "code": "017040"},
+            {"name": "한전산업", "code": "130660"},
+            {"name": "피앤씨테크", "code": "237750"},
+        ],
+        # 촉매 뉴스 키워드. 변압기·초고압·전력망·HVDC·SMR·원전·수주·북미·한전 등.
+        "catalyst_keywords": POWER_INFRA_CATALYST_KEYWORDS,
+        # 시황·칼럼·전망·추천·회고 기사는 촉매로 세지 않는다.
+        "catalyst_exclude_title_terms": POWER_INFRA_EXCLUDE_TITLE_TERMS,
+        "chase_warning_terms": ("투자경고", "투자주의종목", "투자경고종목"),
+    },
+    "bio": {
+        "name": "바이오·신약",
+        # 2026-12-30 기준 data/krx_stocks.json에 존재하는 종목코드·종목명만 수록했다.
+        # 바이오 플랫폼·항암·비만(GLP-1)·기술수출 20종목.
+        "stocks": [
+            {"name": "알테오젠", "code": "196170"},
+            {"name": "리가켐바이오", "code": "141080"},
+            {"name": "에이비엘바이오", "code": "298380"},
+            {"name": "한미약품", "code": "128940"},
+            {"name": "유한양행", "code": "000100"},
+            {"name": "HLB", "code": "028300"},
+            {"name": "보로노이", "code": "310210"},
+            {"name": "올릭스", "code": "226950"},
+            {"name": "펩트론", "code": "087010"},
+            {"name": "디앤디파마텍", "code": "347850"},
+            {"name": "삼천당제약", "code": "000250"},
+            {"name": "오스코텍", "code": "039200"},
+            {"name": "에이프릴바이오", "code": "397030"},
+            {"name": "지아이이노베이션", "code": "358570"},
+            {"name": "HK이노엔", "code": "195940"},
+            {"name": "에스케이바이오팜", "code": "326030"},
+            {"name": "지투지바이오", "code": "456160"},
+            {"name": "인벤티지랩", "code": "389470"},
+            {"name": "에스티팜", "code": "237690"},
+            {"name": "차바이오텍", "code": "085660"},
+        ],
+        # 촉매 뉴스 키워드. 기술수출·라이선스 아웃·임상·FDA/EMA 허가·비만·GLP-1·ADC·항암 등.
+        "catalyst_keywords": BIO_CATALYST_KEYWORDS,
+        # 시황·칼럼·전망·추천·회고 + 미용·건강기능식품 제목은 촉매로 세지 않는다.
+        "catalyst_exclude_title_terms": BIO_EXCLUDE_TITLE_TERMS,
         "chase_warning_terms": ("투자경고", "투자주의종목", "투자경고종목"),
     },
 }

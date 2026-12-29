@@ -520,7 +520,7 @@ class GeopoliticalAndDefenseOrderEventTests(unittest.TestCase):
 
 
 class DefenseDroneBuildAndReportingTests(unittest.TestCase):
-    def test_build_sector_radar_default_evaluates_both_themes_and_logs(self):
+    def test_build_sector_radar_evaluates_both_themes_and_logs(self):
         cyber_histories = fixture_histories()
         defense_histories = defense_fixture_histories()
 
@@ -534,7 +534,8 @@ class DefenseDroneBuildAndReportingTests(unittest.TestCase):
 
         with contextlib.redirect_stdout(io.StringIO()) as output:
             radars = build_sector_radar(now=NOW_1229, news=NEWS_1125 + news_1229(),
-                                        history_fetcher=histories, supply_fetcher=supply)
+                                        history_fetcher=histories, supply_fetcher=supply,
+                                        theme_keys=["cyber_security", "defense_drone"])
         self.assertEqual([radar["theme_key"] for radar in radars],
                          ["cyber_security", "defense_drone"])
         by_key = {radar["theme_key"]: radar for radar in radars}

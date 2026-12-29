@@ -11,6 +11,7 @@ on:
       - telegram_bot.py
       - tests/test_sector_radar.py
       - tests/test_defense_drone_radar.py
+      - tests/test_phase3_sector_radars.py
       - fixtures/sector_radar_cyber_security.json
       - fixtures/sector_radar_defense_drone.json
       - .github/workflows/sector-radar-check.yml
@@ -23,6 +24,7 @@ on:
       - telegram_bot.py
       - tests/test_sector_radar.py
       - tests/test_defense_drone_radar.py
+      - tests/test_phase3_sector_radars.py
       - fixtures/sector_radar_cyber_security.json
       - fixtures/sector_radar_defense_drone.json
       - .github/workflows/sector-radar-check.yml
@@ -42,6 +44,6 @@ jobs:
           python-version: '3.10'
       - run: pip install -r requirements.txt
       - name: Sector radar fixtures and ORION main/telegram regressions
-        run: python -m unittest -v tests.test_sector_radar tests.test_defense_drone_radar tests.test_chase_stage_and_supply tests.test_incident_event_type test_drawdown_watch test_event_analysis_route test_krx_startup test_supply_chain_bridge test_supply_order_evidence test_score_history
+        run: python -m unittest -v tests.test_sector_radar tests.test_defense_drone_radar tests.test_phase3_sector_radars tests.test_chase_stage_and_supply tests.test_incident_event_type test_drawdown_watch test_event_analysis_route test_krx_startup test_supply_chain_bridge test_supply_order_evidence test_score_history
       - name: Full unittest discovery (all suites)
         run: python -m unittest discover

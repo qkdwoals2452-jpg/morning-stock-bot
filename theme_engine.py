@@ -227,7 +227,8 @@ DEFENSE_DRONE_EN_KEYWORDS = (
 DEFENSE_DRONE_CATALYST_KEYWORDS = DEFENSE_DRONE_KO_KEYWORDS + DEFENSE_DRONE_EN_KEYWORDS
 
 # 시황·칼럼·전망·회고·소비자 제품 기사 제목은 촉매도 사건도 아니다.
-DEFENSE_DRONE_EXCLUDE_TITLE_TERMS = (
+# 방산·드론과 3단계 반도체·전력·바이오 섹터 레이더가 같은 목록을 공유한다.
+SECTOR_NOISE_TITLE_TERMS = (
     "특징주", "급등", "급락", "상한가", "하한가", "강세", "약세", "수혜주", "관련주",
     "들썩", "주가", "주식", "매수", "매도", "추천주", "목표주가", "리포트",
     "전망", "예상", "분석", "칼럼", "기고", "사설", "논평", "인터뷰", "토론",
@@ -241,6 +242,85 @@ DEFENSE_DRONE_EXCLUDE_TITLE_TERMS = (
     "here’s why", "why ", "analysis", "recap", "revisit", "flashback", "last year",
     "years ago", "previously", "anniversary", "investors", "buy the dip",
     "rally", "surge", "soar", "plunge", "jumps", "slides", "shares", "stocks",
+)
+DEFENSE_DRONE_EXCLUDE_TITLE_TERMS = SECTOR_NOISE_TITLE_TERMS
+
+# ---------------------------------------------------------------- 3단계 반도체·전력·바이오 공용 사전
+# 섹터 레이더 촉매 전용. 단독 추천 문턱(70)·추천 점수와 무관한 관측 라인
+# (score_effect=0)에서만 쓴다. 촉매 키워드는 제목 + 요약 스니펫에서 찾는다.
+#
+# 반도체(HBM·소부장): 삼성전자·SK하이닉스 같은 초대형주는 '신호탄' 촉매로만 쓰고,
+# 실제 레이더 바스켓(sector_radar_engine.THEME_UNIVERSES)에서는 제외한다.
+SEMICONDUCTOR_KO_KEYWORDS = (
+    "반도체", "HBM", "HBM3E", "HBM4", "HBM4E", "HBM5", "고대역폭메모리",
+    "D램", "DRAM", "낸드", "파운드리", "CoWoS", "첨단패키징", "패키징",
+    "TC본더", "TC 본더", "하이브리드본딩", "하이브리드 본딩", "유리기판",
+    "소부장", "웨이퍼", "EUV", "노광", "식각", "증착", "테스트소켓",
+    "삼성전자", "SK하이닉스", "하이닉스", "마이크론", "엔비디아", "TSMC",
+)
+
+SEMICONDUCTOR_EN_KEYWORDS = (
+    "semiconductor", "semiconductors", "HBM", "HBM3E", "HBM4", "HBM4E", "HBM5",
+    "DRAM", "NAND", "foundry", "CoWoS", "advanced packaging", "TC bonder",
+    "hybrid bonding", "glass substrate", "EUV", "wafer", "chipmaker",
+    "SK Hynix", "Samsung Electronics", "Samsung", "Nvidia", "TSMC", "Micron",
+    "ASML", "Applied Materials", "Lam Research", "KLA",
+)
+
+SEMICONDUCTOR_CATALYST_KEYWORDS = SEMICONDUCTOR_KO_KEYWORDS + SEMICONDUCTOR_EN_KEYWORDS
+
+# 삼성전자·Samsung 키워드가 갤럭시·가전 기사에 걸리지 않도록 소비자 제품 제목은 뺀다.
+SEMICONDUCTOR_EXCLUDE_TITLE_TERMS = SECTOR_NOISE_TITLE_TERMS + (
+    "스마트폰", "갤럭시", "가전",
+)
+
+# 전력·변압기·전선·원전: AI 데이터센터 전력 수요와 송배전·원전 수주가 촉매다.
+POWER_INFRA_KO_KEYWORDS = (
+    "변압기", "초고압", "전력망", "전력기기", "전력 인프라", "전력인프라",
+    "AI 데이터센터 전력", "데이터센터 전력", "전력 수요", "전력수요",
+    "전력 계통", "전력계통", "전선", "케이블", "차단기", "개폐기",
+    "배전", "송전", "송변전", "변전소", "스위치기어", "HVDC", "직류송전",
+    "SMR", "소형모듈원전", "원전", "원자력", "수주", "북미", "한전", "한국전력",
+    "전력구", "지중화", "ESS",
+)
+
+# 'nuclear' 단독은 핵무기 기사와 섞이므로 원전 발전을 가리키는 표현만 넣는다.
+POWER_INFRA_EN_KEYWORDS = (
+    "transformer", "transformers", "high-voltage", "high voltage", "power grid",
+    "electric grid", "grid", "substation", "switchgear", "circuit breaker",
+    "HVDC", "power cable", "power cables", "SMR", "small modular reactor",
+    "nuclear power", "nuclear reactor", "nuclear plant", "nuclear energy",
+    "power infrastructure", "data center power", "electricity demand", "power demand",
+    "transmission line", "GE Vernova", "Siemens Energy", "Hitachi Energy",
+    "Westinghouse", "Constellation Energy", "Vistra", "Oklo", "NuScale",
+)
+
+POWER_INFRA_CATALYST_KEYWORDS = POWER_INFRA_KO_KEYWORDS + POWER_INFRA_EN_KEYWORDS
+POWER_INFRA_EXCLUDE_TITLE_TERMS = SECTOR_NOISE_TITLE_TERMS
+
+# 바이오·신약·플랫폼: 기술수출(라이선스 아웃)·임상·허가·비만(GLP-1)·항암(ADC) 촉매.
+BIO_KO_KEYWORDS = (
+    "기술수출", "기술 수출", "라이선스아웃", "라이선스 아웃", "L/O",
+    "기술이전", "기술 이전", "임상", "임상시험", "FDA", "EMA", "식약처", "허가",
+    "품목허가", "신약", "신약후보", "비만", "비만치료제", "GLP-1", "GLP1",
+    "항암", "ADC", "항체약물접합체", "SC제형", "SC 제형", "피하주사",
+    "이중항체", "판권", "표적치료", "세포치료", "유전자치료", "mRNA", "당뇨",
+)
+
+BIO_EN_KEYWORDS = (
+    "license out", "license-out", "licensing deal", "license agreement",
+    "tech transfer", "technology transfer", "clinical trial", "clinical data",
+    "phase 1", "phase 2", "phase 3", "FDA approval", "FDA clears", "FDA nod",
+    "EMA approval", "drug approval", "obesity", "GLP-1", "GLP1", "ADC",
+    "antibody-drug conjugate", "subcutaneous", "oncology", "cancer drug", "biotech",
+    "breakthrough therapy", "weight loss drug", "anticancer", "antitumor",
+)
+
+BIO_CATALYST_KEYWORDS = BIO_KO_KEYWORDS + BIO_EN_KEYWORDS
+
+# '비만'·'다이어트' 키워드가 미용·건강기능식품 기사에 걸리지 않도록 소비자 제품 제목은 뺀다.
+BIO_EXCLUDE_TITLE_TERMS = SECTOR_NOISE_TITLE_TERMS + (
+    "다이어트", "화장품", "미용", "성형", "건강기능식품",
 )
 
 
