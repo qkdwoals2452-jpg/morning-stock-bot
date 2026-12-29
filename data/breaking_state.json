@@ -1959,9 +1959,10 @@
         "money_flow": []
       },
       "notice": {
-        "phase": "sending",
-        "phase_at": "2026-12-29T02:13:15.445564+00:00",
-        "delivery_key": "61fbc6edfc7a4a89b8a6"
+        "phase": "sent",
+        "phase_at": "2026-12-29T02:13:17.735780+00:00",
+        "delivery_key": "61fbc6edfc7a4a89b8a6",
+        "message_id": 3152
       },
       "analysis": {
         "phase": "ready",
