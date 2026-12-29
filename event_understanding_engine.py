@@ -7,6 +7,7 @@ from theme_engine import (
     CYBER_SECURITY_INCIDENT_KEYWORDS,
     DEFENSE_DRONE_EXCLUDE_TITLE_TERMS,
 )
+from company_identity_engine import mentions_korean_company_english
 
 _LOGGED_ARTICLE_ROLES = set()
 
@@ -421,6 +422,92 @@ def has_signed_acquisition_agreement(text):
         if match['kind'] or corporate_target or transaction_terms:
             return True
     return False
+
+
+# ---------------------------------------------------------------- 2단계 오탐 필터
+# 2026-12-29 실전 A등급 오탐: 인물 인터뷰·경고·전망의 '설비투자'를 확정 CAPEX로,
+# 임원 근로계약 수정을 상업 CONTRACT로, 국내 상장사와 무관한 해외 내수 M&A를
+# 핵심 사건으로 올렸다. 실제 행동 기사는 그대로 통과시키는 최소 규칙만 둔다.
+_CAPEX_COMMENTARY_PATTERN = re.compile(
+    r"거품|정점|경고|우려|전망|예측|가능성"
+    r"|(?:을|를|ㄹ)\s*수\s*도"
+    r"|(?:될|할)\s*수\s*(?:도|있다|있어|있지만)"
+    r"|\b(?:bubble|peak(?:ing|ed)?|warning|warns?|warned|outlook|forecast|expected\s+to)\b"
+)
+_CAPEX_QUOTE_FORECAST = re.compile(
+    r'["“][^"”]*(?:것(?:으로|이|다|이다)?|수\s*있|수\s*도|줄\s*것|전망|예상|우려|경고|거품)[^"”]*["”]'
+)
+
+
+def is_capex_commentary_context(title):
+    """확정 투자 발표가 아닌 인터뷰·의견·거품 경고·정점 전망인지 판별한다."""
+    title_text = normalize_text(title)
+    return bool(_CAPEX_COMMENTARY_PATTERN.search(title_text)
+                or _CAPEX_QUOTE_FORECAST.search(title_text))
+
+
+_EMPLOYMENT_AGREEMENT_PATTERN = re.compile(
+    r"\bemployment\s+(?:agreement|contract)\b"
+    r"|\b(?:separation|severance|retention)\s+(?:agreement|plan)\b"
+    r"|\b(?:separation|severance|offer)\s+letter\b"
+    r"|\bexecutive\s+(?:compensation|severance|employment)\b"
+    r"|\bcompensation\s+(?:agreement|plan|package|arrangement)\b"
+    r"|\b(?:amendment|amended|amends)\s+to\s+(?:the\s+)?employment\b"
+    r"|근로\s*계약|고용\s*계약|임원\s*보상|퇴직\s*급여|퇴직금|연봉\s*계약|성과급\s*계약"
+)
+_EXECUTIVE_ROLE_PATTERN = re.compile(
+    r"\b(?:CEO|CFO|COO|CTO|CMO|CIO|CHRO|Chief\s+(?:Executive|Financial|Operating|Technology|Marketing|Information|Human\s+Resources)\s+Officer)\b"
+    r"|최고경영자|최고재무책임자|최고기술책임자|대표이사|임원"
+)
+_EXECUTIVE_PAY_PATTERN = re.compile(
+    r"\b(?:employment|compensation|salary|bonus|severance|equity\s+award|stock\s+options?|amendment|amended|amends)\b"
+    r"|연봉|보상|근로|퇴직"
+)
+
+
+def is_executive_employment_agreement_context(title, summary=""):
+    """임원 고용·연봉·근로계약(수정)을 상업 수주·공급 CONTRACT로 보지 않는다."""
+    text = f"{normalize_text(title)} {normalize_text(summary)}".strip()
+    if _EMPLOYMENT_AGREEMENT_PATTERN.search(text):
+        return True
+    for sentence in re.split(r"(?<=[.!?。])\s+|[\n;]", text):
+        if (_EXECUTIVE_ROLE_PATTERN.search(sentence)
+                and _EXECUTIVE_PAY_PATTERN.search(sentence)):
+            return True
+    return False
+
+
+# 해외 내수 M&A(병원·리테일·보험 등) 중 국내 상장사와 연결이 없는 사건을 거른다.
+# 반도체·AI·방산·빅테크 등 전략 섹터와 한국 기업 당사자 M&A는 그대로 둔다.
+_FOREIGN_DOMESTIC_MA_SECTOR = re.compile(
+    r"health|\bsurg\w*|\bmedical\b|\bhospital\w*|\bclinic\w*|\bdental\b|\bphysician\w*"
+    r"|\binsur\w*|\bretail\w*|\bsupermarket\w*|\bgrocer\w*|\brestaurant\w*"
+    r"|\bpharmac\w*|\bhotel\w*|\bresort\w*|\bcasino\w*",
+    re.I,
+)
+_STRATEGIC_MA_SECTOR = re.compile(
+    r"\b(?:semiconductor\w*|chips?|chipmaker\w*|foundry\w*|wafers?|hbm\w*|dram|nand|"
+    r"artificial\s+intelligence|ai|machine\s+learning|data\s+cent(?:er|re)\w*|cloud\w*|"
+    r"defen[cs]e|aerospace|drone\w*|missile\w*|weapons?|batter\w*|electric\s+vehicle\w*|ev|"
+    r"nuclear|smr|hydrogen|power\s+grid|transformer\w*|biotech\w*|biologics?|pharma\w*|"
+    r"cdmo|genomic\w*|nvidia|microsoft|alphabet|google|amazon|apple|meta|tesla|broadcom|"
+    r"amd|intel|tsmc|openai|oracle|salesforce|palantir|qualcomm|micron|asml|samsung|"
+    r"sk\s+hynix|hanwha|hyundai|lg\s+energy|posco|celltrion)\b",
+    re.I,
+)
+
+
+def is_unlinked_foreign_domestic_ma(title, summary=""):
+    """국내 상장사와 연결 없는 해외 내수 M&A인지 판별한다(영문 제목 기준)."""
+    title_text = normalize_text(title)
+    if not title_text or re.search(r"[가-힣]", title_text):
+        return False
+    summary_text = normalize_text(summary)
+    text = f"{title_text} {summary_text}".strip()
+    if _STRATEGIC_MA_SECTOR.search(title_text) or mentions_korean_company_english(text):
+        return False
+    return bool(_FOREIGN_DOMESTIC_MA_SECTOR.search(title_text)
+                or _FOREIGN_DOMESTIC_MA_SECTOR.search(summary_text))
 
 
 def has_speculative_context(text):
@@ -1788,6 +1875,16 @@ def understand_event(article):
     # 실제 인수가 확정됐다는 것은 다르다.
     # =====================================================
 
+    def ma_event(reason):
+        if is_unlinked_foreign_domestic_ma(title, summary):
+            return {
+                "is_real_event": False,
+                "event_type": "NO_EVENT",
+                "article_role": article_role,
+                "reason": "국내 상장사 연결이 없는 해외 내수 M&A",
+            }
+        return {"is_real_event": True, "event_type": "M&A", "reason": reason}
+
     ma_confirmed_en = [
         "agrees to buy",
         "agreed to buy",
@@ -1804,18 +1901,10 @@ def understand_event(article):
     ]
 
     if has_signed_acquisition_agreement(title) or has_signed_acquisition_agreement(summary):
-        return {
-            "is_real_event": True,
-            "event_type": "M&A",
-            "reason": "기업 인수·합병 거래 계약 체결 확인(거래 종결은 별도)",
-        }
+        return ma_event("기업 인수·합병 거래 계약 체결 확인(거래 종결은 별도)")
 
     if contains_any(text, ma_confirmed_en):
-        return {
-            "is_real_event": True,
-            "event_type": "M&A",
-            "reason": "실제 인수·합병 사건"
-        }
+        return ma_event("실제 인수·합병 사건")
 
     # -----------------------------------------------------
     # 한국어 M&A
@@ -1911,22 +2000,14 @@ def understand_event(article):
         korean_ma_transaction_signed
         and not korean_ma_explainer
     ):
-        return {
-            "is_real_event": True,
-            "event_type": "M&A",
-            "reason": "인수·매각 관련 실제 거래계약 체결 확인"
-        }
+        return ma_event("인수·매각 관련 실제 거래계약 체결 확인")
 
     if (
         korean_ma_confirmed
         and not korean_ma_uncertain
         and not korean_ma_explainer
     ):
-        return {
-            "is_real_event": True,
-            "event_type": "M&A",
-            "reason": "확정된 한국어 인수·합병 행동 확인"
-        }
+        return ma_event("확정된 한국어 인수·합병 행동 확인")
 
     # -----------------------------------------------------
     # 짧고 직접적인 확정형 제목
@@ -1950,15 +2031,19 @@ def understand_event(article):
         and not korean_ma_uncertain
         and not korean_ma_explainer
     ):
-        return {
-            "is_real_event": True,
-            "event_type": "M&A",
-            "reason": "제목에서 직접 확인된 확정 인수·합병"
-        }
+        return ma_event("제목에서 직접 확인된 확정 인수·합병")
 
     # =====================================================
     # 3. 계약 / 수주 / 공급
     # =====================================================
+
+    if is_executive_employment_agreement_context(title, summary):
+        return {
+            "is_real_event": False,
+            "event_type": "NO_EVENT",
+            "article_role": article_role,
+            "reason": "임원 근로·보상 계약 문맥이며 상업 수주·공급 계약이 아님",
+        }
 
     contract_patterns = [
         "wins contract",
@@ -2282,12 +2367,12 @@ def understand_event(article):
 
     if contains_any(capex_text, capex_patterns):
 
-        # 향후 투자·증설 전망은 실제 신규 CAPEX 사건이 아니다.
-        if has_speculative_context(capex_text):
+        # 향후 투자·증설 전망·인터뷰·경고는 실제 신규 CAPEX 사건이 아니다.
+        if has_speculative_context(capex_text) or is_capex_commentary_context(capex_text):
             return {
                 "is_real_event": False,
                 "event_type": "NO_EVENT",
-                "reason": "투자·증설 전망이며 실제 확정 CAPEX가 아님"
+                "reason": "투자·증설 전망·인터뷰 문맥이며 실제 확정 CAPEX가 아님"
             }
 
         return {
@@ -2405,11 +2490,11 @@ def understand_event(article):
         capex_text
     ):
 
-        if has_speculative_context(capex_text):
+        if has_speculative_context(capex_text) or is_capex_commentary_context(capex_text):
             return {
                 "is_real_event": False,
                 "event_type": "NO_EVENT",
-                "reason": "투자 전망이며 실제 확정 CAPEX가 아님"
+                "reason": "투자 전망·인터뷰 문맥이며 실제 확정 CAPEX가 아님"
             }
 
         return {

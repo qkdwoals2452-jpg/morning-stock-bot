@@ -1,6 +1,7 @@
 import re
 from event_understanding_engine import understand_event
-from company_identity_engine import COMPANY_ALIASES, has_company_mention, joint_subject_end, NEWS_LABEL_PREFIX
+from company_identity_engine import (has_company_mention, joint_subject_end,
+                                     NEWS_LABEL_PREFIX, company_identity_terms)
 
 
 def assess_company_event_relation(stock, articles):
@@ -9,8 +10,7 @@ def assess_company_event_relation(stock, articles):
     if not name:
         return {"pass": False, "role": "UNVERIFIED", "evidence": [],
                 "reason": "기업명 확인불가"}
-    names = (name,) + COMPANY_ALIASES.get(name, ())
-    boundary = r"(?<![가-힣A-Za-z0-9])(?:" + "|".join(re.escape(n) for n in names) + r")"
+    boundary = r"(?<![가-힣A-Za-z0-9])" + company_identity_terms(name)
     # 원익을 원익IPS로, 이닉스를 SK하이닉스로 오인하지 않는다.
     boundary += r"(?=(?:은|는|이|가|와|과|에|의|으로부터|로부터)?(?:[^가-힣A-Za-z0-9]|$))"
     identity_flags = 0 if re.fullmatch(r'[A-Za-z][A-Za-z0-9& .-]*', name) else re.I
