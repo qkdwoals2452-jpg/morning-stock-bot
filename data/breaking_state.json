@@ -2120,7 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "13ebf4b6c0b1825c36b20ea265a54a531669f94672f9927216390707c1270b24",
       "df5ea6d5affc309cf1f67162f15cad779df99480392959ebc16456f322a881be",
       "9c617c027dcd838f82a0333584cde49a830d3d6613fda02de0d790a9653d1bd4",
       "bd828291d1d61c3ca1d824d5b53e9e66d0ef20f5fe8cd1ee758237fc746257e3",
@@ -4325,8 +4324,8 @@
       "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/": 1,
       "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/": 1,
       "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/": 1,
-      "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/": 0,
-      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/": 0,
+      "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/": 1,
+      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/": 1,
       "https://www.reuters.com/business/us-equity-funds-record-their-largest-weekly-inflow-five-weeks-2026-12-28/": 0
     }
   }
