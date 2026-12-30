@@ -446,6 +446,42 @@ def is_capex_commentary_context(title):
                 or _CAPEX_QUOTE_FORECAST.search(title_text))
 
 
+# ---------------------------------------------------------------- 투자 유치·펀딩 라운드
+# 2026-12-30 실전 오탐: "취침 전 음료 만든 로맨시브, 올해 40억원 투자 유치...누적 51억원".
+# 비상장 스타트업·벤처가 자금을 '투자 유치'하는 펀딩·라운드 기사는 상장사의
+# 설비투자(공장·장비 지출, CAPEX)가 아니므로 사건으로 보지 않는다.
+_FUNDING_ROUND_KO_PATTERN = re.compile(
+    r"투자\s*유치|투자유치|투자\s*받"
+    r"|(?:시드|프리\s*[A-D](?![A-Za-z])|엔젤|벤처)\s*(?:라운드|투자|펀딩)"
+    r"|(?:투자|유치|펀딩)\s*라운드"
+    r"|펀딩\s*(?:라운드|유치|완료|성공)"
+    r"|시리즈\s*[A-Ea-e](?![A-Za-z]).{0,25}(?:투자|유치|라운드|펀딩)"
+    r"|(?:투자|유치|라운드|펀딩).{0,25}시리즈\s*[A-Ea-e](?![A-Za-z])"
+    r"|(?:프리\s*[A-D](?![A-Za-z])|프리시드).{0,20}(?:투자|유치|라운드|펀딩)"
+    r"|(?:투자|유치|라운드|펀딩).{0,20}(?:프리\s*[A-D](?![A-Za-z])|프리시드)"
+    r"|기업가치.{0,20}(?:투자\s*유치|펀딩|라운드)"
+)
+_FUNDING_ROUND_EN_PATTERN = re.compile(
+    r"\b(?:seed|pre[-\s]?seed|pre[-\s]?series\s+[a-e]|series\s+[a-e])\b"
+    r".{0,30}\b(?:funding|round|investment|financing|raises?|raised|capital)\b"
+    r"|\b(?:funding|financing|seed|early[-\s]stage)\s+round\b"
+    r"|\b(?:raises?|raised|raising|secures?|secured|closes?|closed)\b"
+    r".{0,40}(?:\$|€|£|₩|usd|krw)\s?[\d,.]+\s*(?:m|mn|million|b|bn|billion|k)?\b"
+    r".{0,50}\b(?:funding|round|series\s+[a-e]|seed|valuation)\b"
+    r"|\b(?:raises?|raised|raising|secures?|secured|closes?|closed)\b"
+    r".{0,30}(?:\$|€|£|₩|usd|krw)\s?[\d,.]+\s*(?:m|mn|million|b|bn|billion|k)\b"
+)
+
+
+def is_funding_round_context(title):
+    """비상장 스타트업·벤처의 투자 유치·펀딩 라운드 제목인지 판별한다."""
+    title_text = normalize_text(title)
+    if not title_text:
+        return False
+    return bool(_FUNDING_ROUND_KO_PATTERN.search(title_text)
+                or _FUNDING_ROUND_EN_PATTERN.search(title_text))
+
+
 _EMPLOYMENT_AGREEMENT_PATTERN = re.compile(
     r"\bemployment\s+(?:agreement|contract)\b"
     r"|\b(?:separation|severance|retention)\s+(?:agreement|plan)\b"
@@ -2321,6 +2357,14 @@ def understand_event(article):
     # 4. CAPEX / 투자 / 증설
     # =====================================================
 
+    # 비상장 스타트업·벤처의 투자 유치·펀딩 라운드는 상장사 설비투자(CAPEX)가 아니다.
+    if is_funding_round_context(title):
+        return {
+            "is_real_event": False,
+            "event_type": "NO_EVENT",
+            "reason": "투자 유치·펀딩 라운드 문맥이며 상장사 설비투자(CAPEX)가 아님"
+        }
+
     capex_patterns = [
         "to invest",
         "will invest",
@@ -2342,6 +2386,8 @@ def understand_event(article):
         "투자 계획",
         "설비투자",
         "설비투자",
+        "시설투자",
+        "신공장",
         "증설한다",
         "증설하기로",
         "증설 결정",

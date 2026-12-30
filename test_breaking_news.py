@@ -14,7 +14,8 @@ NOW = datetime(2026, 10, 23, 3, 0, tzinfo=timezone.utc)
 
 
 def article(minutes=2, **changes):
-    return dict({'title': '검증기업, 신규 공장에 150억원 투자 결정', 'summary': '',
+    # 국내 상장사 직접 매칭(앵커) 게이트를 통과하는 기사가 기본 픽스처다.
+    return dict({'title': '삼성전기, 신규 공장에 150억원 투자 결정', 'summary': '',
                  'market': 'KR', 'source': '한국경제_경제',
                  'link': 'https://example.com/news/1',
                  'published_at': (NOW - timedelta(minutes=minutes)).isoformat()}, **changes)
@@ -26,7 +27,7 @@ def empty_state():
 
 def analysis(event):
     return [], {'analysis_status': {'analyzed_count': 1, 'selected_count': 0,
-                                    'excluded': [{'name': '검증기업', 'code': '123456',
+                                    'excluded': [{'name': '삼성전기', 'code': '009150',
                                                   'reason': '120일선 아래'}]}}
 
 
@@ -64,7 +65,7 @@ class BreakingTests(unittest.TestCase):
 
     def test_initial_history_is_baseline_but_recent_article_alerts(self):
         state = empty_state()
-        old = article(40, link='https://example.com/old', title='다른기업, 신규 공장에 250억원 투자 결정')
+        old = article(40, link='https://example.com/old', title='LG디스플레이, 신규 공장에 250억원 투자 결정')
         send = Mock()
         result = process(state, Mock(), [old, article()], NOW, send, analysis)
         self.assertEqual((result['new'], result['baseline'], result['notices'], result['analyses']), (1, 1, 1, 1))
@@ -86,7 +87,7 @@ class BreakingTests(unittest.TestCase):
     def test_changed_amount_same_url_is_new_event(self):
         state = empty_state()
         process(state, Mock(), [article()], NOW, Mock(), analysis)
-        result = process(state, Mock(), [article(title='검증기업, 신규 공장에 250억원 투자 결정')],
+        result = process(state, Mock(), [article(title='삼성전기, 신규 공장에 250억원 투자 결정')],
                          NOW + timedelta(minutes=5), Mock(), analysis)
         self.assertEqual(result['notices'], 1)
 
@@ -145,7 +146,7 @@ class BreakingTests(unittest.TestCase):
         old['notice']['phase'] = 'sending'
         state['activation']['phase'] = 'sent'
         send, save = Mock(), Mock()
-        new = article(title='다른기업, 신규 공장에 250억원 투자 결정',
+        new = article(title='LG디스플레이, 신규 공장에 250억원 투자 결정',
                       link='https://example.com/another')
         report = process(state, save, [new], NOW, send, analysis)
         self.assertEqual(report['uncertain'], 1)
@@ -239,8 +240,10 @@ class BreakingTests(unittest.TestCase):
     def test_first_notices_all_precede_analysis_and_queue_limits_survive_restart(self):
         state = empty_state()
         calls = []
-        news = [article(title=f'기업{i}, 신규 공장에 {i+100}억원 투자 결정',
-                        link=f'https://example.com/{i}') for i in range(7)]
+        news = [article(title=f'{name}, 신규 공장에 {i+100}억원 투자 결정',
+                        link=f'https://example.com/{i}')
+                for i, name in enumerate(['삼성전기', 'LG디스플레이', '대덕전자', '현대건설',
+                                          '두산에너빌리티', '한화시스템', '기아'])]
         def send(message):
             calls.append('notice' if '· 1차' in message else 'other')
         def analyze(event):

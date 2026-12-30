@@ -19,7 +19,7 @@ from event_identity_engine import canonical_link, same_event
 from news_engine import get_us_news, get_korea_news
 from telegram_bot import send_message
 from breaking_event_gate import headline_action
-from company_identity_engine import COMPANY_ALIASES, has_company_mention
+from company_identity_engine import COMPANY_ALIASES, EN_COMPANY_ALIASES, has_company_mention
 
 UTC = timezone.utc
 KST = ZoneInfo('Asia/Seoul')
@@ -40,6 +40,126 @@ HANGUL = re.compile(r'[가-힣]')
 
 # 국내 영향 판단용 작은 별칭표(영문 기사에 등장하는 한국 상장사).
 _KR_TERMS = None
+
+# 국내 상장사 직접 연결(candidate_codes)이나 의도된 촉매가 없어
+# '분석 종목 0개' 후속 알림만 낳는 1차 속보를 막는 사전 점검.
+# 거시(FOMC·POLICY)와 레이더 관측 유형(INCIDENT·GEOPOLITICAL·DEFENSE_ORDER)은 예외다.
+_LINK_EXCEPTION_TYPES = frozenset(
+    {'FOMC', 'POLICY', 'INCIDENT', 'GEOPOLITICAL', 'DEFENSE_ORDER'})
+_LINK_STOCKS = None
+
+
+def link_stocks():
+    """직접 연결 점검용 KRX 종목 목록(저장 스냅샷). 네트워크 조회는 하지 않는다."""
+    global _LINK_STOCKS
+    if _LINK_STOCKS is not None:
+        return _LINK_STOCKS
+    stocks = []
+    try:
+        from stock_engine import load_cached_stocks
+        stocks = load_cached_stocks() or []
+    except Exception:
+        stocks = []
+    if not stocks:
+        try:
+            from stock_engine import cache_path
+            payload = json.loads(cache_path().read_text())
+            raw = payload.get('stocks') if isinstance(payload, dict) else None
+            if isinstance(raw, list):
+                stocks = raw
+        except (OSError, ValueError, TypeError, AttributeError):
+            stocks = []
+    entries = []
+    for stock in stocks:
+        if not isinstance(stock, dict):
+            continue
+        name = str(stock.get('name') or '').strip()
+        code = str(stock.get('code') or '').strip()
+        if not name or not code:
+            continue
+        terms = {name.casefold()}
+        terms.update(str(alias).casefold() for alias in COMPANY_ALIASES.get(name, ()))
+        terms.update(str(alias).casefold() for alias in EN_COMPANY_ALIASES.get(name, ()))
+        entries.append(({'name': name, 'code': code,
+                         'sector': str(stock.get('sector') or '')},
+                        tuple(term for term in terms if term)))
+    _LINK_STOCKS = entries
+    return entries
+
+
+def _quick_stock_candidates(articles):
+    """문자열 사전 필터로 후보 종목만 추린다(정확한 판정은 find_direct_mentions)."""
+    text = ' '.join(
+        f"{article.get('title', '')} {article.get('summary', '')}"
+        for article in articles).casefold()
+    return [stock for stock, terms in link_stocks()
+            if any(term in text for term in terms)]
+
+
+def domestic_listed_codes(event):
+    """사건 기사에 직접 등장하는 국내 상장사 후보 종목코드.
+
+    main.run 분석 경로의 candidate_codes와 같은 기준이다.
+    1) 기사 당사자 관계가 확인된 6자리 종목코드(DIRECT_EVENT 경로)
+    2) 명시 분석 테마 기사에 직접 언급된 상장사(테마 경로)
+    """
+    articles = [article for article in (event.get('articles') or [])
+                if isinstance(article, dict)]
+    if not articles:
+        return []
+    candidates = _quick_stock_candidates(articles)
+    if not candidates:
+        return []
+    from stock_engine import find_direct_mentions
+    from impact_engine import assess_company_event_relation
+    from theme_engine import THEME_ARTICLE_KEYWORDS, article_matches_theme
+
+    mentions = find_direct_mentions({'articles': articles}, candidates, articles)
+    codes = set()
+    for stock in candidates:
+        if stock['name'] not in mentions:
+            continue
+        if re.fullmatch(r'[0-9]{6}', stock['code']) and any(
+                assess_company_event_relation(stock, [article]).get('pass')
+                for article in articles):
+            codes.add(stock['code'])
+    for article in articles:
+        if not any(article_matches_theme(name, article)
+                   for name in THEME_ARTICLE_KEYWORDS):
+            continue
+        found = find_direct_mentions({'articles': [article]}, candidates, [article])
+        codes.update(stock['code'] for stock in candidates if stock['name'] in found)
+    return sorted(codes)
+
+
+def radar_catalyst(event, now=None):
+    """사건 기사가 섹터 레이더(5개 테마) 촉매 뉴스에 해당하는지 확인한다."""
+    articles = [article for article in (event.get('articles') or [])
+                if isinstance(article, dict)]
+    if not articles:
+        return False
+    try:
+        from sector_radar_engine import THEME_UNIVERSES, match_catalyst_news
+    except Exception:
+        return False
+    now = now or datetime.now(UTC)
+    return any(match_catalyst_news(articles, theme, now)
+               for theme in THEME_UNIVERSES.values())
+
+
+def alert_anchor(event, now=None):
+    """1차·2차 알림 자격의 최소 연결 근거.
+
+    국내 상장사 직접 매칭(candidate_codes)이나 의도된 예외(거시 FOMC·POLICY,
+    지정학·국방 레이더 유형, 섹터 레이더 촉매)가 없으면 ''을 돌려준다.
+    """
+    if event.get('event_type') in _LINK_EXCEPTION_TYPES:
+        return 'EXCEPTION_TYPE'
+    if radar_catalyst(event, now):
+        return 'RADAR_CATALYST'
+    if domestic_listed_codes(event):
+        return 'DOMESTIC_LISTED'
+    return ''
 
 
 def korean_company_terms():
@@ -410,6 +530,12 @@ def scan(state, news, now):
             continue
         if any(equivalent(event, r['event']) for r in state['records']):
             continue
+        anchor = alert_anchor(event, now)
+        if not anchor:
+            # 국내 상장사 직접 연결·의도된 촉매가 없으면 1차·2차 알림을 보내지 않는다.
+            print('BREAKING NO-LINK SKIP:', event.get('event_type'),
+                  event.get('event_score'), event.get('event_title', '')[:200])
+            continue
         latest = max(article_time(a) for a in event['articles'])
         old = not initialized and now - latest > timedelta(minutes=BOOTSTRAP_MINUTES)
         record = {'id': hashlib.sha256(event['event_key'].encode()).hexdigest()[:16],
@@ -438,11 +564,18 @@ def process(state, save, news, now=None, send=send_message, analyze_event=analyz
     now = now or datetime.now(UTC)
     recovery = recover_stalled(state, now)
     for record in state['records']:
-        if record['notice']['phase'] == 'ready' and not qualified(record['event']):
-            record['notice']['phase'] = 'suppressed'
-            record['notice']['phase_at'] = now.isoformat()
-            record['analysis']['phase'] = 'suppressed'
-            record['analysis']['phase_at'] = now.isoformat()
+        if record['notice']['phase'] != 'ready':
+            continue
+        qualified_event = qualified(record['event'])
+        if qualified_event and alert_anchor(record['event'], now):
+            continue
+        record['notice']['phase'] = 'suppressed'
+        record['notice']['phase_at'] = now.isoformat()
+        record['analysis']['phase'] = 'suppressed'
+        record['analysis']['phase_at'] = now.isoformat()
+        if qualified_event:
+            print('BREAKING NO-LINK SUPPRESS:', record.get('id'),
+                  record['event'].get('event_title', '')[:200])
     added, baseline = scan(state, news, now)
     save(state)
     deliver(state['activation'],
@@ -460,6 +593,13 @@ def process(state, save, news, now=None, send=send_message, analyze_event=analyz
     for record in state['records']:
         slot = record['analysis']
         if analyses >= 2 or record['notice']['phase'] != 'sent' or slot['phase'] != 'ready':
+            continue
+        if not alert_anchor(record['event'], now):
+            # 이미 1차가 나간 기존 대기 건도 '분석 종목 0개' 2차 알림을 보내지 않는다.
+            slot['phase'] = 'suppressed'
+            slot['phase_at'] = now.isoformat()
+            print('BREAKING NO-LINK FOLLOWUP SKIP:', record.get('id'),
+                  record['event'].get('event_title', '')[:200])
             continue
         analyses += 1
         if 'message' not in slot:

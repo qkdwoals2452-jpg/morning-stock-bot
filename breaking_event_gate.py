@@ -5,7 +5,7 @@ They must not turn a lifestyle/explainer headline into a breaking event.
 """
 import html
 import re
-from event_understanding_engine import is_personal_investment_explainer
+from event_understanding_engine import is_personal_investment_explainer, is_funding_round_context
 
 ACTION = {
     'CAPEX': r'\b(?:invest(?:s|ed)?|to invest|announces? investment|commits? .{0,40}(?:billion|million)|builds?|to build|opens? .{0,30}(?:plant|factory)|expands? .{0,30}(?:plant|factory|capacity))\b|(?:투자|증설|공장.{0,8}(?:신설|건설)).{0,10}(?:결정|확정|착수|발표)|\d[\d,.]*\s*(?:조|억|만).{0,15}(?:투자|증설)',
@@ -30,6 +30,9 @@ def headline_action(event):
     if re.search(r'\b(?:stocktwits|stocks? (?:plunges?|surges?|jumps?|falls?|rises?)|st(?:icks?|aying) to .{0,20}strategy|without permission)\b', title):
         return False
     if kind not in ACTION or not re.search(ACTION[kind], title):
+        return False
+    # 스타트업 투자 유치·펀딩 라운드는 CAPEX(설비투자)가 아니다.
+    if kind == 'CAPEX' and is_funding_round_context(title):
         return False
     if kind == 'EARNINGS':
         return bool(re.search(r'\d', title) and re.search(r'\b(?:reports?|posts?|announces?|beats?|misses?|rise|fall|up|down|growth)\b|분기|실적|증가|감소|흑자|적자', title))
