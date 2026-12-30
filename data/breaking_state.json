@@ -2120,8 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "3d4069157cbab0467e5c6d19867c0cc8cc439771ab97f062c98d796972df1b7f",
-      "6c3688ee443ea2b8ede9c7faf83d5c4b9cd24ac973dccc47a026c09b999abdb4",
       "a4cdd6596e3003fffe5be15dfadfd97d35248386fb3c15b99c0c042fbf265013",
       "2305f7e91be7f489905134cd3685bcb90cd452a6981f36bb9952b6441c3f42eb",
       "ef13700fe38520c7cf26b0f1669d0e0cca3a605e93766835746b7eb7563c7a3c",
@@ -2556,11 +2554,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "e786641743032301a628c486d64f9e36efde676ae56d3cc97bbe01e5fa587785",
-        "posted_at": "2026-12-29T20:25:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "a348ee843543df236e159fa7e9a9f1b623b41a70a45306bbf349d76589abaad7",
         "posted_at": "2026-12-29T20:33:00+09:00",
@@ -3322,15 +3315,15 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 149,
+      "pending_unverified": 148,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 41,
-      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 40,
-      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 40,
+      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 41,
+      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 41,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 40,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 40,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 40,
