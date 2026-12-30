@@ -2120,12 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "8bb7f0fe93dbae85a7f84fb44274d69bea1bad4ed2f04e70af02192626f0779b",
-      "1bbb178c13d3ecece8b735c12a855e2581eab94e9dc3fda22f20d25aaccee8e0",
-      "e9cfa5533397eb2a021e0591878fdc90f4771732a707d31838a1990e6823aa7c",
-      "fc1f2af84fce8142936691e25571c7b3692f551d7e7de546176ef0de721cc1bf",
-      "617b2bb233954763171e2f3048ba3baad71ec8f97ad5ccbee24dc0960e8b666e",
-      "504e9879ffbf2806608a12aec9a8de6b16403abc8919ebc36efcc00e6278fc67",
       "f1343d0e2eb0b03b9657ee48896ccbd1d4aad4df83bcce2f6ecee2c6bff94612",
       "4f4033b9cb95279c06d84564d8d0540f2ad84e4e3b159a4137fb9426bd0267e1",
       "392bc36e0add7788189fe7b6c5b7723e58e83896c0251312440e60e1439ae05c",
@@ -2601,16 +2595,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "bb3f40e5a568ffe23908069e6c79e0ed9119d81ca5f53a5fb0bf14e98bd81210",
-        "posted_at": "2026-12-29T18:58:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "056a4ad236ffa842c110adc05af554b449b98bc09ce6acc2af5663dd30484a03",
-        "posted_at": "2026-12-29T18:58:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "ed2fdbcdb1d0baa2c0530619e00958c461803361309b8d641f9c0a8b42aa7f64",
         "posted_at": "2026-12-29T19:03:00+09:00",
@@ -3427,20 +3411,20 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 161,
+      "pending_unverified": 159,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 36,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 37,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 36,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 36,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 36,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 36,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 36,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 36,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 35
+      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 36
     }
   }
 }
