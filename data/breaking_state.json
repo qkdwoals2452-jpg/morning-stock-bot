@@ -2120,12 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "bf9ff78e36fec2d8a6ba07181cad7d1dfa9f74c766c25a9f19f341163dc2869a",
-      "da46973de8b7e9211b968a3c185d39daf963af4b72e3bb28dff013621b812e32",
-      "ba8e44742a6463d18e3dfbe9fa256a0a61952d9a6bd82705be312ae29add13ed",
-      "1f785dad6c65a1dc40fec210bd3b9ed08019cc8b769c2dd91b52786fc4ad95d1",
-      "e1cf502cdddc7ba2a573405c7d9eba09bd275c81c251c2a19af4f1d5755a747f",
-      "3d28ba15f2d31b6f69409a8ac53891987f12aaae3a26afd1f7bfbe495b45984d",
       "eea8001233bd9ab7da543a361feb44200132136a45456b33089b7ab9a10fe802",
       "e394e6c3cae394caa6712d06a119e0f4a9dc01f96cedff575165baa54aa2a2d8",
       "05fc2192e60d8bce827900e332cbc4084ab479e78ee81e981194c09ae37a8dc9",
@@ -3405,14 +3399,14 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 37,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 38,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 37,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 37,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 37,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 37,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 37,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 37,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 36
+      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 37
     }
   }
 }
