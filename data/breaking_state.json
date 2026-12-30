@@ -1983,9 +1983,10 @@
         ]
       },
       "notice": {
-        "phase": "sending",
-        "phase_at": "2026-12-30T02:05:07.765744+00:00",
-        "delivery_key": "9a7b4eccedb6c57418eb"
+        "phase": "sent",
+        "phase_at": "2026-12-30T02:05:10.218105+00:00",
+        "delivery_key": "9a7b4eccedb6c57418eb",
+        "message_id": 3163
       },
       "analysis": {
         "phase": "ready",
