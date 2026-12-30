@@ -2680,11 +2680,6 @@
     ],
     "pending": [
       {
-        "message_id": "3d4069157cbab0467e5c6d19867c0cc8cc439771ab97f062c98d796972df1b7f",
-        "posted_at": "2026-12-29T08:24:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "a4cdd6596e3003fffe5be15dfadfd97d35248386fb3c15b99c0c042fbf265013",
         "posted_at": "2026-12-29T08:28:00+09:00",
         "urls": []
@@ -4132,7 +4127,7 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 286,
+      "pending_unverified": 285,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4142,8 +4137,8 @@
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 5,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 5,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 5,
-      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 4,
-      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 4,
+      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 5,
+      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 5,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 4,
       "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 4,
       "https://www.reuters.com/world/asia-pacific/thailand-approves-400-million-new-investment-by-delta-electronics-2026-12-28/": 4
