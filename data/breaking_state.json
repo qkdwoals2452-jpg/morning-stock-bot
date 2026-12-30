@@ -2120,13 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "3608aef29ada14b01ffb64c553416d6938f2b78a530343d982b522005c577574",
-      "cfbf8d58c321616ef35667d8d4f6c7bf7c2891d1859cb56ddace9d5acf324f54",
-      "7c68d0c6dd5da7cd16a9f6fb889c61a4e8639152a704e734ba8a9328d97976a4",
-      "8603e0683a1145a42ff5d7302b070dd0de1ae179bbe31ba1d0340b1d086dcaa5",
-      "ae25cda078ab51433360ace97c359755b87e0951d144bb0ecc29dbc34a59f983",
-      "d014f9931ac74bee2e15af1c3b6db2640a991a550ef3da291d582e6f6662a615",
-      "d1688a87c6a704f0e603400e91fc1287421f2c52074ceafb2c41991656a3c3db",
       "ae137e350f6f2462be644680736fed8cd29b3009661b6bfe8dbb8e00d734b6bb",
       "adb20e8f1dc0fab13b1ea03523b93cdad6b882d903283f34a0631b6d25b3ec67",
       "7dc2a2287f4c6c19cfff4590462df43647ac58ec91f0ef7f9b6fd3d2f92cd6b0",
@@ -3370,8 +3363,8 @@
     },
     "original_attempt_counts": {
       "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 39,
-      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 38,
-      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 38,
+      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 39,
+      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 39,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 38,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 38,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 38,
