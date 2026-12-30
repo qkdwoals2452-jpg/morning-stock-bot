@@ -47,4 +47,4 @@ jobs:
         run: python -m unittest discover
       - name: 실제 2026-11~12 DART 공시 리플레이 (읽기 전용)
         run: |
-          python -u replay_dart_disclosures.py --bgn 20261101 --end 20261230 --codes 272210,064350,100840,323280,353200
+          python -u replay_dart_disclosures.py --dates 20261230,20261228,20261223,20261222,20261218,20261102
