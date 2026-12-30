@@ -2120,7 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "a2f9fc5e293b79ce351ac531000c24d29515c88d2560f236dafafd289dae1b34",
       "bea12ea8d0637b1edc8e63067735f707899354373c1e0ab8bb667e87cecf0dcb",
       "5f7ce986fb38cc708a7da85687b87255531b371a00bda2936bb70ccb69ce0b8d",
       "a4ecc80e2246a5c1c5260bac114aca08f18f284f08463e6a9b6560b1d8e142c1",
@@ -2665,11 +2664,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "f2f865adf5c4f7d3798dad612f25f83f4a28f06ed12e89ffb81ddc8e55dbd9de",
-        "posted_at": "2026-12-29T09:42:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "29d62f7ca330775f0a375ada4770bda73ec8630a22ba10236863e2364d7c532b",
         "posted_at": "2026-12-29T09:49:00+09:00",
@@ -3998,14 +3992,14 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 262,
+      "pending_unverified": 261,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 8,
-      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 8,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 9,
+      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 9,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 8,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 8,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 8,
