@@ -1983,8 +1983,9 @@
         ]
       },
       "notice": {
-        "phase": "ready",
-        "phase_at": "2026-12-30T02:05:05.916986+00:00"
+        "phase": "sending",
+        "phase_at": "2026-12-30T02:05:07.765744+00:00",
+        "delivery_key": "9a7b4eccedb6c57418eb"
       },
       "analysis": {
         "phase": "ready",
