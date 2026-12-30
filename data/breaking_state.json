@@ -2120,8 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "0630939047ba11f69958ab5793871dba7be363b7e274f14df39dd49b7f538e49",
-      "2794ccc03fd3a1aeaf05daece52e62f2fe86e348a20cff461e3eccd3adfd211f",
       "7544625984e1853c013ec7560864a59d64d06edbe0687c31fa25e2f561a4641f",
       "ca05907f3c1c82cd2f2627a88bad9d032c16c8461a261c990c2986a2fedd0992",
       "bfe9719ae0a88e9c1afb45e6cff0e1541b61f3c66c25a7b1dc4ebf9a6e2bc71d",
@@ -4096,8 +4094,8 @@
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 6,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 6,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 6,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 5,
-      "https://www.reuters.com/world/asia-pacific/thailand-approves-400-million-new-investment-by-delta-electronics-2026-12-28/": 5
+      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 6,
+      "https://www.reuters.com/world/asia-pacific/thailand-approves-400-million-new-investment-by-delta-electronics-2026-12-28/": 6
     }
   }
 }
