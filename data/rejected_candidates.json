@@ -2695,6 +2695,11 @@
           "date": "2026-12-24",
           "close": 24050.0,
           "return_pct": -12.5455
+        },
+        "3": {
+          "date": "2026-12-29",
+          "close": 25500.0,
+          "return_pct": -7.2727
         }
       },
       "base_date": "2026-12-23",
@@ -2822,7 +2827,13 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-29",
+          "close": 79300.0,
+          "return_pct": 13.1241
+        }
+      },
       "base_date": "2026-12-28",
       "base_close": 70100.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
@@ -2850,10 +2861,512 @@
       "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {},
+      "checkpoints": {
+        "1": {
+          "date": "2026-12-29",
+          "close": 1157000.0,
+          "return_pct": 2.0282
+        }
+      },
       "base_date": "2026-12-28",
       "base_close": 1134000.0,
       "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "047040",
+      "chart",
+      "52주 고점 대비 -60% 이하"
+    ],
+    "name": "대우건설",
+    "code": "047040",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "52주 고점 대비 -60% 이하",
+    "evidence": {
+      "price_date": "2026-12-29",
+      "price_source": "YAHOO_REGULAR_CLOSE",
+      "current": 11970.0,
+      "ma120": 14672.33,
+      "high_52w": 40350.0,
+      "high_52w_gap": -70.33
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "004960",
+      "market",
+      "거래대금 30억 미만"
+    ],
+    "name": "한신공영",
+    "code": "004960",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "market",
+    "reason": "거래대금 30억 미만",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "097230",
+      "chart",
+      "52주 고점 대비 -60% 이하"
+    ],
+    "name": "HJ중공업",
+    "code": "097230",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "52주 고점 대비 -60% 이하",
+    "evidence": {
+      "price_date": "2026-12-29",
+      "price_source": "YAHOO_REGULAR_CLOSE",
+      "current": 12550.0,
+      "ma120": 14045.92,
+      "high_52w": 33800.0,
+      "high_52w_gap": -62.87
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "071320",
+      "market",
+      "거래대금 30억 미만"
+    ],
+    "name": "지역난방공사",
+    "code": "071320",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "market",
+    "reason": "거래대금 30억 미만",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "060980",
+      "finance_model",
+      "금융업 전용 재무 검증 미지원으로 보류"
+    ],
+    "name": "HL홀딩스",
+    "code": "060980",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance_model",
+    "reason": "금융업 전용 재무 검증 미지원으로 보류",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "014790",
+      "market",
+      "거래대금 30억 미만"
+    ],
+    "name": "HL D&I",
+    "code": "014790",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "market",
+    "reason": "거래대금 30억 미만",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "011150",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "CJ씨푸드",
+    "code": "011150",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "003480",
+      "market",
+      "거래대금 30억 미만"
+    ],
+    "name": "한진중공업홀딩스",
+    "code": "003480",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "market",
+    "reason": "거래대금 30억 미만",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "348350",
+      "market",
+      "거래대금 30억 미만"
+    ],
+    "name": "위드텍",
+    "code": "348350",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "market",
+    "reason": "거래대금 30억 미만",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "417860",
+      "market",
+      "거래대금 30억 미만"
+    ],
+    "name": "오브젠",
+    "code": "417860",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "market",
+    "reason": "거래대금 30억 미만",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "347860",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "알체라",
+    "code": "347860",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "486990",
+      "finance",
+      "PBR 과도 제외"
+    ],
+    "name": "노타",
+    "code": "486990",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "PBR 과도 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "319660",
+      "chart",
+      "52주 고점 대비 -60% 이하"
+    ],
+    "name": "피에스케이",
+    "code": "319660",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "chart",
+    "reason": "52주 고점 대비 -60% 이하",
+    "evidence": {
+      "price_date": "2026-12-29",
+      "price_source": "YAHOO_REGULAR_CLOSE",
+      "current": 83300.0,
+      "ma120": 119942.5,
+      "high_52w": 219500.0,
+      "high_52w_gap": -62.05
+    },
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "321370",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "센서뷰",
+    "code": "321370",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "450330",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "하스",
+    "code": "450330",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "189860",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "서전기전",
+    "code": "189860",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "478340",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "나라스페이스테크놀로지",
+    "code": "478340",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "464080",
+      "finance",
+      "PBR 과도 제외"
+    ],
+    "name": "에스오에스랩",
+    "code": "464080",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "PBR 과도 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2026-12-30",
+      "036540",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "SFA반도체",
+    "code": "036540",
+    "decision_at": "2026-12-30T12:34:51.204847+09:00",
+    "recorded_at": "2026-12-30T12:34:51.204847+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
     }
   }
 ]
