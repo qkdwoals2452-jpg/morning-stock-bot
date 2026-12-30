@@ -2120,8 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "7544625984e1853c013ec7560864a59d64d06edbe0687c31fa25e2f561a4641f",
-      "ca05907f3c1c82cd2f2627a88bad9d032c16c8461a261c990c2986a2fedd0992",
       "bfe9719ae0a88e9c1afb45e6cff0e1541b61f3c66c25a7b1dc4ebf9a6e2bc71d",
       "7d806935873b4340fcb6c683e58b761a94c956a3437601fb72176a4003c08a77",
       "5ddda0636ff415a70a8f474ea740ec4c68f1e9eb84302f35416d4d045000965a",
@@ -2673,26 +2671,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "2158ef2f275db18faeb86a57fa7c4cd04e60ad1eeeac674c718d08113e045e44",
-        "posted_at": "2026-12-29T08:57:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "e5d8333cfb7e33e7789116ce70bd4018a5cf8928d29306cd3dc1f1b2d5bcb0bd",
-        "posted_at": "2026-12-29T08:57:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "9f0c288ad76a36973356823d549be91a19c3402707129840ac550bc2e8f0b25d",
-        "posted_at": "2026-12-29T08:58:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "afedce02f121c3e6beab50fa71627c6983f5758b92c299af85aa410af13fef1e",
-        "posted_at": "2026-12-29T09:00:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "e515e3078ec35ce7a22cd3c37852cd8f24cd57d5169cbbcb767c11b7175c8133",
         "posted_at": "2026-12-29T09:02:00+09:00",
@@ -4081,14 +4059,14 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 277,
+      "pending_unverified": 273,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 6,
-      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 6,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 7,
+      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 7,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 6,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 6,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 6,
