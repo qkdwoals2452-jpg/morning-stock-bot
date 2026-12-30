@@ -642,7 +642,9 @@ class SectorRadarMainIntegrationTests(unittest.TestCase):
                     calls["build_sector_radar"] = Mock(side_effect=radar_error)
                 else:
                     calls["build_sector_radar"] = Mock(return_value=radar_result or [])
-                with patch.multiple(main, **calls), contextlib.redirect_stdout(io.StringIO()):
+                with patch.multiple(main, **calls), \
+                        patch.dict(os.environ, {"ORION_DART_DISCLOSURES": "0"}), \
+                        contextlib.redirect_stdout(io.StringIO()):
                     results, status = main.run(track_history=False, notify=notify)
                 return results, status, sender
             finally:

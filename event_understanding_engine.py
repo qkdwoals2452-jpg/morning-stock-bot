@@ -8,6 +8,7 @@ from theme_engine import (
     DEFENSE_DRONE_EXCLUDE_TITLE_TERMS,
 )
 from company_identity_engine import mentions_korean_company_english
+from dart_disclosure_scanner import dart_disclosure_event_type, DART_EVENT_REASONS
 
 _LOGGED_ARTICLE_ROLES = set()
 
@@ -1466,6 +1467,21 @@ def understand_event(article):
                 "article_role": article_role,
                 "reason": f"{article_role} 성격의 기사이며 신규 확정 사건이 아님"
             }
+    # =====================================================
+    # 0. DART 원문 공시(단일판매ㆍ공급계약체결·영업(잠정)실적·신규시설투자등)
+    #
+    #    공시 원문 자체가 확정 사건 근거다. source='DART'이고 공시명이
+    #    엄선 3대 공시로 분류될 때만 인정하며, 일반 기사 규칙으로 확대하지 않는다.
+    # =====================================================
+
+    dart_event_type = dart_disclosure_event_type(article)
+    if dart_event_type:
+        return {
+            "is_real_event": True,
+            "event_type": dart_event_type,
+            "article_role": article_role,
+            "reason": DART_EVENT_REASONS[dart_event_type],
+        }
     # =====================================================
     # 1. 명백한 비사건 콘텐츠
     # 가장 먼저 제거한다.

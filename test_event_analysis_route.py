@@ -180,7 +180,7 @@ class EventAnalysisRouteTests(unittest.TestCase):
                     calls['assess_company_event_relation'] = Mock(return_value={
                         'pass': False, 'reason': '사건 당사자 관계 미확인'})
                 with patch.multiple(main, **calls), patch.object(finance_module, 'get_finance_score', finance), \
-                        patch.dict(os.environ, {'ORION_SECTOR_RADAR_ENABLED': '0'}), \
+                        patch.dict(os.environ, {'ORION_SECTOR_RADAR_ENABLED': '0', 'ORION_DART_DISCLOSURES': '0'}), \
                         contextlib.redirect_stdout(io.StringIO()):
                     if breaking:
                         results, status = main.run(news_override=[dict(article or ARTICLE)],

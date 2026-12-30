@@ -24,6 +24,7 @@ from telegram_bot import send_telegram
 from pre_news_activity_engine import get_pre_news_activity
 from supply_chain_engine import build_supply_chain_watch
 from sector_radar_engine import build_sector_radar, build_sector_radar_summary, sector_radar_enabled
+from dart_disclosure_scanner import dart_disclosures_enabled, merge_dart_disclosures
 
 
 def _finite_number(value):
@@ -91,6 +92,19 @@ def run(news_override=None, notify=True, track_history=True):
 
     us_news = get_us_news() if news_override is None else [a for a in news_override if a.get('market') != 'KR']
     kr_news = get_korea_news() if news_override is None else [a for a in news_override if a.get('market') == 'KR']
+
+    # DART 주요 공시(수주·잠정실적·신규시설투자)를 국내 뉴스 입력에 합친다.
+    # 실패·키 없음이면 빈 목록이며, news_override 실행과 기존 검증 게이트는 그대로다.
+    # 이 입력도 다른 기사와 같은 사건 판정·DIRECT_EVENT 하드 게이트를 통과해야 한다.
+    dart_disclosure_count = 0
+    if news_override is None and dart_disclosures_enabled():
+        try:
+            rss_kr_count = len(kr_news)
+            kr_news = merge_dart_disclosures(kr_news)
+            dart_disclosure_count = len(kr_news) - rss_kr_count
+        except Exception as exc:
+            print('DART 공시 입력 결합 실패:', type(exc).__name__)
+    print("DART 공시 입력 수:", dart_disclosure_count)
 
     news = us_news + kr_news
 
@@ -168,6 +182,7 @@ def run(news_override=None, notify=True, track_history=True):
     ]
     analysis_status = {'news_count': len(news), 'event_count': len(events),
                        'strong_event_count': len(important_events), 'excluded': [],
+                       'dart_disclosure_count': dart_disclosure_count,
                        'drawdown_watch': []}
     analyzed_codes = set()
 

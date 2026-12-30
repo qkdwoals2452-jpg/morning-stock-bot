@@ -1,0 +1,50 @@
+name: ORION DART Disclosure Check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - dart_disclosure_scanner.py
+      - replay_dart_disclosures.py
+      - event_understanding_engine.py
+      - impact_engine.py
+      - main.py
+      - tests/test_dart_disclosure_scanner.py
+      - .github/workflows/dart-disclosure-check.yml
+  pull_request:
+    paths:
+      - dart_disclosure_scanner.py
+      - replay_dart_disclosures.py
+      - event_understanding_engine.py
+      - impact_engine.py
+      - main.py
+      - tests/test_dart_disclosure_scanner.py
+      - .github/workflows/dart-disclosure-check.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  ORION_TELEGRAM_BOT_TOKEN: ${{ secrets.ORION_TELEGRAM_BOT_TOKEN }}
+  ORION_TELEGRAM_CHAT_ID: ${{ secrets.ORION_TELEGRAM_CHAT_ID }}
+  ORION_DART_API_KEY: ${{ secrets.ORION_DART_API_KEY }}
+  ORION_OPENAI_API_KEY: ${{ secrets.ORION_OPENAI_API_KEY }}
+
+jobs:
+  dart-disclosure-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: pip install -r requirements.txt
+      - name: DART 공시 스캐너 회귀 테스트
+        run: python -m unittest -v tests.test_dart_disclosure_scanner
+      - name: 전체 회귀 테스트
+        run: python -m unittest discover
+      - name: 실제 2026-12 DART 공시 리플레이 (읽기 전용)
+        run: |
+          python -u replay_dart_disclosures.py --bgn 20261201 --end 20261230 --codes 272210,064350,100840,323280,353200

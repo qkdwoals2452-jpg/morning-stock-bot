@@ -34,7 +34,12 @@ def assess_company_event_relation(stock, articles):
                 opinion_text = re.sub(r'(?:단일\s*)?(?:세포|유전체|유전자|검체|혈액|영상|데이터)\s*분석', '', sentence)
                 if re.search(r"지난해|작년|과거|\d+년\s*전|당시|previously|last year|전망|예상|기대|검토|분석|평가|목표주가|애널리스트|analyst|expects?|could|might|주가|급등|급락|수혜주|관련주|투자자\s*관심|부인|미체결|취소|불발|체결하지|denied|\bnot\b|\bnever\b", opinion_text, re.I):
                     continue
-                event = understand_event({"title": sentence, "summary": ""})
+                # 문장만 판정하되 공시 출처(DART)가 있으면 그 표지도 그대로 넘긴다.
+                # 일반 기사에는 source가 DART가 아니므로 기존 판정과 동일하다.
+                event = understand_event({"title": sentence, "summary": "",
+                                          "source": article.get("source", ""),
+                                          "report_name": article.get("report_name", ""),
+                                          "disclosure_kind": article.get("disclosure_kind", "")})
                 if not event.get("is_real_event"):
                     continue
                 actor_match = actor.search(sentence)
