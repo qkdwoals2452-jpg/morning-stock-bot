@@ -2120,9 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "dc6d3fd03b61cd3d593549c8d0d58a036cb026d2f213cbd7e540f19d5a2a53de",
-      "6a33b45027e5820225701190cbdd0343bb64c60d17f593a2210850b40a28f0bb",
-      "1351157498ea2af105617ca6ae99cf23c2b177717a5aefe530c01ac5e1180eb7",
       "756e15eb56bd9225ebb0ac9ca3f81773a4dd7d4165be5e4015ef4284655ef66d",
       "8ddb72600ac0241f9a7e90990cb183b39c4eab1eae8cc072eefea07472a581e6",
       "bbb1bc1f48de06a132e0d2f87791681f8bc3fa9a356dd35c9110d56ab81222eb",
@@ -2648,16 +2645,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "502343d344f0065fa910ead948044c007e7f91feb3ad5c96764c70e7179152d6",
-        "posted_at": "2026-12-29T11:10:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "4480ee470ddafe832fc16449d24ea5bd01239a5659be4bf859391adb5e0e3806",
-        "posted_at": "2026-12-29T11:10:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "6f8903986bba36d22491971ab831fe6af0c1c243a0dbd5cead4ed55d17fe825b",
         "posted_at": "2026-12-29T11:18:00+09:00",
@@ -3919,20 +3906,20 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 250,
+      "pending_unverified": 248,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 12,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 13,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 12,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 12,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 12,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 12,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 12,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 12,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 11
+      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 12
     }
   }
 }
