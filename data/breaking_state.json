@@ -2120,8 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "5ca154bb07aff8232d3ad31046e50e5f6c1ff56ffd982f7a9549c91a6a99d2ff",
-      "4aa4c30ff2b6c9d3d0baa3862d5108048cc8fc48c6deda4ccfa2749b93030787",
       "056dea360f88fc661b27b85fce27e90c00fd50dbfb38b2d4e68242e3757d3ac2",
       "73883e7c0c1a49280e4ae164c4685e06a3fd27eb25a6c8e609f647b4f399fa86",
       "bc3c655ed6a13dd92290f3638e95cfe101466f2b888e67464f819f0f39a9f8dd",
@@ -2690,16 +2688,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "e1cf502cdddc7ba2a573405c7d9eba09bd275c81c251c2a19af4f1d5755a747f",
-        "posted_at": "2026-12-29T07:22:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "eea8001233bd9ab7da543a361feb44200132136a45456b33089b7ab9a10fe802",
-        "posted_at": "2026-12-29T07:25:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "e394e6c3cae394caa6712d06a119e0f4a9dc01f96cedff575165baa54aa2a2d8",
         "posted_at": "2026-12-29T07:28:00+09:00",
@@ -4237,7 +4225,7 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 303,
+      "pending_unverified": 301,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4258,8 +4246,8 @@
       "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/": 2,
       "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/": 2,
       "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/": 2,
-      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/": 1,
-      "https://www.reuters.com/business/us-equity-funds-record-their-largest-weekly-inflow-five-weeks-2026-12-28/": 1
+      "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/": 2,
+      "https://www.reuters.com/business/us-equity-funds-record-their-largest-weekly-inflow-five-weeks-2026-12-28/": 2
     }
   }
 }
