@@ -1996,6 +1996,88 @@
         "delivery_key": "160c68350a059dd20f50",
         "message_id": 3164
       }
+    },
+    {
+      "id": "d81636b5fa62e93f",
+      "seen_at": "2026-12-30T05:44:25.743652+00:00",
+      "event": {
+        "event_title": "노타, 131억 규모 AI 소프트웨어 개발 계약 체결",
+        "event_key": "노타_CONTRACT_6832b04cc526",
+        "event_subject_key": "노타_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:13100000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "노타, 131억 규모 AI 소프트웨어 개발 계약 체결",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "노타(486990)는 삼성전자(005930)와 131억원 규모의 인공지능(AI) 소프트웨어 개발 공급 계약을 체결했다고 30일 공시했다.",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "노타, 131억 규모 AI 소프트웨어 개발 계약 체결",
+            "summary": "노타(486990)는 삼성전자(005930)와 131억원 규모의 인공지능(AI) 소프트웨어 개발 공급 계약을 체결했다고 30일 공시했다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03837606645683768",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-30T14:40:57+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "AI",
+          "계약",
+          "공급망"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-30T05:44:25.743652+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-30T05:44:25.743652+00:00"
+      }
     }
   ],
   "activation": {
