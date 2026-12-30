@@ -2559,21 +2559,6 @@
     ],
     "pending": [
       {
-        "message_id": "0bf8223fb1a25feb45d85605c83c3c37315b5127a45c0ccbd4dfcf99cb06186f",
-        "posted_at": "2026-12-29T20:03:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "948b00377431d80ac2bb40861b0aff7757f2beb98377de030891834ca4569e62",
-        "posted_at": "2026-12-29T20:03:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "cc3b057de2b27c01d7f6b339aab595c66795a1296a418c42f8fbf81702ebd6ab",
-        "posted_at": "2026-12-29T20:07:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "2d8c4624a6037f2c2cc591ee3f4e4baec4aa0d61240be6ffbe2d4a2b2ce4933b",
         "posted_at": "2026-12-29T20:16:00+09:00",
         "urls": []
@@ -3344,15 +3329,15 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 153,
+      "pending_unverified": 150,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
       "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 40,
-      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 39,
-      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 39,
+      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 40,
+      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 40,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 39,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 39,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 39,
