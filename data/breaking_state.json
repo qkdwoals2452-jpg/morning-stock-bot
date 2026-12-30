@@ -2120,7 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "97f2678c5a836073dedf663a22621e1e86e75930db726b24c8d4c1c74b10c9ea",
       "f9433bdd4dd5ac40f001e140ca17a4a2d3c69b92311237b42d77ce8296963284",
       "5ca154bb07aff8232d3ad31046e50e5f6c1ff56ffd982f7a9549c91a6a99d2ff",
       "4aa4c30ff2b6c9d3d0baa3862d5108048cc8fc48c6deda4ccfa2749b93030787",
@@ -2692,11 +2691,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "e16f7b378ce999dce585ae6bc31e43456dc5d77d08e3317cd9db9b61adc4b60b",
-        "posted_at": "2026-12-29T07:12:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "bf9ff78e36fec2d8a6ba07181cad7d1dfa9f74c766c25a9f19f341163dc2869a",
         "posted_at": "2026-12-29T07:19:00+09:00",
@@ -4259,7 +4253,7 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 307,
+      "pending_unverified": 306,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4276,8 +4270,8 @@
       "https://www.reuters.com/world/asia-pacific/thailand-approves-400-million-new-investment-by-delta-electronics-2026-12-28/": 2,
       "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/": 2,
       "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/": 2,
-      "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/": 1,
-      "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/": 1,
+      "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/": 2,
+      "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/": 2,
       "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/": 1,
       "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/": 1,
       "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/": 1,
