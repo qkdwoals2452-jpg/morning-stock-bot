@@ -2120,7 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "056dea360f88fc661b27b85fce27e90c00fd50dbfb38b2d4e68242e3757d3ac2",
       "73883e7c0c1a49280e4ae164c4685e06a3fd27eb25a6c8e609f647b4f399fa86",
       "bc3c655ed6a13dd92290f3638e95cfe101466f2b888e67464f819f0f39a9f8dd",
       "88d1c2d2f7b63d12f18b636a075bd98725d846b677f504d97b612b26d9f4fca3",
@@ -2688,11 +2687,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "05e0f92ca051b3e87159adafa5c822aa1bb6245501b0a3a406541ffc01a023f1",
-        "posted_at": "2026-12-29T07:36:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "666f6fd5f8109f16dd91464f336e7e8eec28339804c26a4571f639623d8d78da",
         "posted_at": "2026-12-29T07:42:00+09:00",
@@ -4181,7 +4175,7 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 294,
+      "pending_unverified": 293,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4191,8 +4185,8 @@
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 3,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 3,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 3,
-      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 2,
-      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 2,
+      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 3,
+      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 3,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 2,
       "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 2,
       "https://www.reuters.com/world/asia-pacific/thailand-approves-400-million-new-investment-by-delta-electronics-2026-12-28/": 2
