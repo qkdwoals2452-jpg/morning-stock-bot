@@ -2120,13 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "a4cdd6596e3003fffe5be15dfadfd97d35248386fb3c15b99c0c042fbf265013",
-      "2305f7e91be7f489905134cd3685bcb90cd452a6981f36bb9952b6441c3f42eb",
-      "ef13700fe38520c7cf26b0f1669d0e0cca3a605e93766835746b7eb7563c7a3c",
-      "ae21b521fea60408655b851f43427d3cb5a3bf47a6ed4764aecda2a533aacda1",
-      "1b48683a7cae754f12d820f039c3f802ae82da6a5adac087277d26a69c7383cc",
-      "60c2569e291423caeb2013b1c92929082715a04437e4cfa5c4e4e599df011ecd",
-      "99cde535726b8b8bb3f64992c89badbd063a5f38abe04ff4928f6bdda2a4efaf",
       "aba15e59505d3af603427e8f7d9e9acbcc41e341dcd319982acc92807b05942e",
       "dc93710b2020154df981acf245451aa684cb1d5450058a8396b736ce97e8f2e0",
       "aff0d57fdf694f1d1634997b5bd3ff5838c3589e6fe0676c717c5402888af9df",
@@ -3324,8 +3317,8 @@
       "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 41,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 41,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 41,
-      "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 40,
-      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 40,
+      "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 41,
+      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 41,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 40,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 40,
       "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 40
