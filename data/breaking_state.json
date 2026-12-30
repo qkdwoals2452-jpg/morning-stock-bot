@@ -2618,26 +2618,6 @@
     ],
     "pending": [
       {
-        "message_id": "e530e03c80ac289955e0bb2405bfbd9b97d0a8dbfe6efe40f504ceb5c14dc0d0",
-        "posted_at": "2026-12-29T15:57:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d892723844a1a267d2e63db0488a70f8381569d6ea731d1664f6c5b1bba2f448",
-        "posted_at": "2026-12-29T15:57:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "73a18fbc6486a1181e5383b411e171813984612df294285bc3b4ef3ef5c70fdb",
-        "posted_at": "2026-12-29T15:59:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "7b43e2e6b44f65f793fc73d7a128c0cb01c65dbb3c6187ac74eb02f2617ffcc4",
-        "posted_at": "2026-12-29T15:59:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "a10ce22257e55e57a69f723c7b45ff16a4167383c8ed13c5b2d4ba569e4169f0",
         "posted_at": "2026-12-29T16:02:00+09:00",
         "urls": []
@@ -3668,7 +3648,7 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 206,
+      "pending_unverified": 202,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3679,8 +3659,8 @@
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 27,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 27,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 27,
-      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 26,
-      "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 26,
+      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 27,
+      "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 27,
       "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 26
     }
   }
