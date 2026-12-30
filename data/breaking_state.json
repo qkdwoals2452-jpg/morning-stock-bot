@@ -1920,6 +1920,77 @@
         "delivery_key": "0fcdf89d3ae58ee004e6",
         "message_id": 3162
       }
+    },
+    {
+      "id": "0011f8ce88387c0f",
+      "seen_at": "2026-12-30T02:05:05.916986+00:00",
+      "event": {
+        "event_title": "취침 전 음료 만든 로맨시브, 올해 40억원 투자 유치…누적 51억원",
+        "event_key": "40억원_CAPEX_f48d79b5a0f2",
+        "event_subject_key": "40억원_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "KRW:4000000000",
+            "KRW:5100000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "취침 전 음료 만든 로맨시브, 올해 40억원 투자 유치…누적 51억원",
+            "summary": "산조인과 복숭아꽃 등 식물 유래 원료를 연구해 취침 전 섭취용 음료와 젤리를 개발한 벤처기업 로맨시브가 올해 40억원의 투자를 유치했다. 국내에선 편의점과 약국, 면세점으로 판매처를 넓혔다. 미국에서는 아마존과 올리브영을 통해 제품을 판매하고 있으며 일본과 중국 진출도 추진한다. 농림축산식품부는 30일 로맨시브를 제92호 ‘이달의 에이(A)-벤처스’ 기업...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03142246645683768",
+            "market": "KR",
+            "source": "이데일리_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-30T11:00:03+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "구체적 투자 금액과 확정 투자 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "구체적 투자 금액과 확정 투자 행동 확인"
+        ],
+        "money_flow": [
+          "투자",
+          "CAPEX"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-30T02:05:05.916986+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-30T02:05:05.916986+00:00"
+      }
     }
   ],
   "activation": {
