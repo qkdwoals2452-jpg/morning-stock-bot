@@ -2120,10 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "9144e6e21d6b75f42efe2984bee91540af92b5d21ada607f7460e50bc42b29af",
-      "e5605fd4b718635d6660806b7488e99c8a796115b79d66757510c99e92384614",
-      "2411604ce8ceb514fa2c45edf8910f065a94953217a67eacc6f7528d23f1b16e",
-      "303095e0f434a7324cea5dfa5b546a6a8af61e8cd3b4ef447c1bf7529fa7155e",
       "189d29150d698b0d380016265651eafe899230bae7b6a7985de8f6c520cfb647",
       "33b73187e1c7d76d9fecc487f90a8277bd61b65d07c868674ab6ae6101d0d08c",
       "02baab5dc6c9cb7b2ab562a14acfde3ce7f9b17dc73b478863e1f8b529e52da2",
@@ -3971,8 +3967,8 @@
     },
     "original_attempt_counts": {
       "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 10,
-      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 9,
-      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 9,
+      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 10,
+      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 10,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 9,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 9,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 9,
