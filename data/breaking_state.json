@@ -2083,6 +2083,90 @@
         "delivery_key": "00bf761a53051e196de8",
         "message_id": 3168
       }
+    },
+    {
+      "id": "a91b24787c4895a1",
+      "seen_at": "2026-12-30T05:49:25.644915+00:00",
+      "event": {
+        "event_title": "지엔씨에너지, 1307억 규모 데이터센터 발전기 공급 계약",
+        "event_key": "지엔씨에너지_CONTRACT_a0eb2c4040a4",
+        "event_subject_key": "지엔씨에너지_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:130700000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "지엔씨에너지, 1307억 규모 데이터센터 발전기 공급 계약",
+              "state": "unknown"
+            },
+            {
+              "field": "summary",
+              "text": "지엔씨에너지(119850)는 구미데이터인프라솔루션과 1306억 9028만원 규모의 구미 인공지능(AI) 클러스터(Cluster) 데이터센터 발전기 공급 계약을 체결했다고 30일 공시했다.계약금액은 최근 매출액 대비 49.8%에 해당하며, 계약 수주는 29일 확정했다.",
+              "state": "signed"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "지엔씨에너지, 1307억 규모 데이터센터 발전기 공급 계약",
+            "summary": "지엔씨에너지(119850)는 구미데이터인프라솔루션과 1306억 9028만원 규모의 구미 인공지능(AI) 클러스터(Cluster) 데이터센터 발전기 공급 계약을 체결했다고 30일 공시했다.계약금액은 최근 매출액 대비 49.8%에 해당하며, 계약 수주는 29일 확정했다.",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03867126645683768",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-30T14:47:03+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": [
+          "계약",
+          "공급망",
+          "데이터센터",
+          "전력",
+          "냉각"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-30T05:49:25.644915+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-30T05:49:25.644915+00:00"
+      }
     }
   ],
   "activation": {
