@@ -2,10 +2,11 @@
 
 실제 OpenDART list.json을 상장사 corp_code별로 조회해
   collect_disclosures → build_events → build_analysis_routes(DIRECT_EVENT)
-까지 기존 엔진 그대로 태우고, 2026-12 실제 공시 예시가 잡히는지 확인한다.
+까지 기존 엔진 그대로 태우고, 2026-11~12 실제 공시 예시가 잡히는지 확인한다.
+(SNT에너지 잠정실적 공시는 2026-11-02, 나머지 수주·시설투자는 2026-12.)
 
 예시:
-  python replay_dart_disclosures.py --bgn 20261201 --end 20261230 \\
+  python replay_dart_disclosures.py --bgn 20261101 --end 20261230 \\
       --codes 272210,064350,100840,323280,353200
 
 - corp_code.csv가 없으면 build_corp_db()로 현재 기업코드 목록을 받는다(API 키 필요).
@@ -29,7 +30,7 @@ EXPECTED = [
     ('100840', 'CONTRACT', 'SNT에너지 용인 열병합 HRSG·복수기 1,173억'),
     ('323280', 'CONTRACT', '태성 PCB 부품 생산라인 137억·SOCAMM HDI WET 133억'),
     ('353200', 'CAPEX', '대덕전자 신규시설투자 5,040억'),
-    ('100840', 'EARNINGS', 'SNT에너지 연결 영업(잠정)실적(공정공시)'),
+    ('100840', 'EARNINGS', 'SNT에너지 연결 영업(잠정)실적(공정공시, 2026-11-02)'),
 ]
 
 
@@ -64,7 +65,7 @@ def fetch_rows_for_codes(codes, corp_index, bgn_de, end_de, api_key=None):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--bgn', default='20261201', help='조회 시작일 YYYYMMDD')
+    parser.add_argument('--bgn', default='20261101', help='조회 시작일 YYYYMMDD')
     parser.add_argument('--end', default='20261230', help='조회 종료일 YYYYMMDD')
     parser.add_argument('--codes', default=DEFAULT_CODES, help='쉼표로 구분한 6자리 종목코드')
     parser.add_argument('--api-key', default=None, help='기본값: ORION_DART_API_KEY/DART_API_KEY')
