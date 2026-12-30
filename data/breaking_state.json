@@ -2693,21 +2693,6 @@
     ],
     "pending": [
       {
-        "message_id": "f1343d0e2eb0b03b9657ee48896ccbd1d4aad4df83bcce2f6ecee2c6bff94612",
-        "posted_at": "2026-12-29T07:07:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "392bc36e0add7788189fe7b6c5b7723e58e83896c0251312440e60e1439ae05c",
-        "posted_at": "2026-12-29T07:10:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "d8d9f6492cf5854328199c17ec7daa1924dcde1de7fe9d5bb78e634874e06969",
-        "posted_at": "2026-12-29T07:10:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "e16f7b378ce999dce585ae6bc31e43456dc5d77d08e3317cd9db9b61adc4b60b",
         "posted_at": "2026-12-29T07:12:00+09:00",
         "urls": []
@@ -4274,7 +4259,7 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 310,
+      "pending_unverified": 307,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -4289,8 +4274,8 @@
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 2,
       "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 2,
       "https://www.reuters.com/world/asia-pacific/thailand-approves-400-million-new-investment-by-delta-electronics-2026-12-28/": 2,
-      "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/": 1,
-      "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/": 1,
+      "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/": 2,
+      "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/": 2,
       "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/": 1,
       "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/": 1,
       "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/": 1,
