@@ -2092,6 +2092,91 @@
         "delivery_key": "5bde380a5fd08b7e3d6a",
         "message_id": 3170
       }
+    },
+    {
+      "id": "0d01d94b38bae9ba",
+      "seen_at": "2026-12-31T01:54:28.312026+00:00",
+      "event": {
+        "event_title": "싸이버원, EBS 정보보안 사업 재수주…3년간 39억원 규모",
+        "event_key": "싸이버원_CONTRACT_579034db568d",
+        "event_subject_key": "싸이버원_CONTRACT",
+        "event_facts": {
+          "amounts": [
+            "KRW:3900000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [
+            "3"
+          ],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [
+            {
+              "field": "title",
+              "text": "싸이버원, EBS 정보보안 사업 재수주…3년간 39억원 규모",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "싸이버원(356890)이 한국교육방송공사(EBS)의 정보보안 관리체계 개선 사업을 다시 맡는다.싸이버원 CI.(사진=싸이버원)31일 금융감독원 전자공시시스템에 따르면 싸이버원은 EBS와 39억 521만원 규모의 ‘EBS ISMS-P 인증 대응 및 정보보안 거버넌스 개선 사업’ 공급계약을 체결했다.",
+              "state": "signed"
+            },
+            {
+              "field": "summary",
+              "text": "계약금액은 부가가치세를 제외한 금액으로, 지난해 매출액 3...",
+              "state": "unknown"
+            }
+          ],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CONTRACT",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "계약 체결·확정 수주 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "싸이버원, EBS 정보보안 사업 재수주…3년간 39억원 규모",
+            "summary": "싸이버원(356890)이 한국교육방송공사(EBS)의 정보보안 관리체계 개선 사업을 다시 맡는다.싸이버원 CI.(사진=싸이버원)31일 금융감독원 전자공시시스템에 따르면 싸이버원은 EBS와 39억 521만원 규모의 ‘EBS ISMS-P 인증 대응 및 정보보안 거버넌스 개선 사업’ 공급계약을 체결했다. 계약금액은 부가가치세를 제외한 금액으로, 지난해 매출액 3...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02482966645684096",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-31T10:49:39+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CONTRACT",
+              "실제 계약·수주·공급 변화"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CONTRACT",
+          "실제 계약·수주·공급 변화"
+        ],
+        "money_flow": []
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-31T01:54:28.312026+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-31T01:54:28.312026+00:00"
+      }
     }
   ],
   "activation": {
@@ -3149,8 +3234,8 @@
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 48,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 48,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 48,
-      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 47,
-      "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 47,
+      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 48,
+      "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 48,
       "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 47
     }
   }
