@@ -2267,11 +2267,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "d182727280d9bf2e0b2e31433c681b6041159599649c458703a38fe0db601faf",
-      "c87c9cd262fb94548fddc19d83ec5984d6cded876176644e8eb5b4a5ad9f1b2c",
-      "ca02bff7e66d626d910049f203c74f61aced29ba188ac2937f314f0d98bd52d3",
-      "378a21e46ac3f881211a00ff80309e056ccef519649463027d42403946d8815d",
-      "bd4bfedca05ab880aafbac06c1dc5cd2d73e54905f257f002370c30f465461f1",
       "062d63c21bd53bf65007b055c47950acc3007d33fa3383025c580ff5909236a6",
       "959ee2e097eb315b9fb555f3affe8dea37087515f7ee0529af1de5e702afc614",
       "b8c1935075a08d38e16cdfc4b9c50b78a187ab52bc614842e154084f4365e352",
@@ -3063,14 +3058,14 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 64,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 65,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 64,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 64,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 64,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 64,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 64,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 64,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 63
+      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 64
     }
   }
 }
