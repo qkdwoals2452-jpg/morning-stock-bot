@@ -2278,8 +2278,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "596b702517f94a2e035c66f09eb35297d926d07dfd2e0b98953a80ed21d30580",
-      "228cc6ab73bff97323e3db80b69f195126bdafc3da08b2fa99e06f9209eae328",
       "25bc2c16be0081bcc8869741fe750d112cce13a7893207656b0a827b6aced203",
       "46ec0e7d58f42d140edb2885faffef33d9b0612aa70b0de4bc7ad4789fb2d752",
       "07af498cb5cfd2f901a5d1997407c6ef1da7751b492ffa8653ede6ad1e29a1c6",
@@ -3118,8 +3116,8 @@
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 59,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 59,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 59,
-      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 58,
-      "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 58,
+      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 59,
+      "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 59,
       "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 58
     }
   }
