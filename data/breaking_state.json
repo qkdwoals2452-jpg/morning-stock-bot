@@ -2087,11 +2087,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "78f3fec44b6483f2634ecd8aa8b72f36b48a923c1ec47f563cc9b031c85c9cb2",
-      "02a540a72275a1237dbc7c8a1be7a7c9b7c51bdd49584a4d5d6d24e258f81a2c",
-      "051247d7e7ee4486ca0e757498a69af3d7ac512ca558e6fccebe3b7dada6fcc6",
-      "10efeecb8e4e4a55d8cbec2983ad8bcd4e3cab927bc65b90781f2b34c7e251a4",
-      "454faae8032e60afa4737e50f447249309732f72b1574c80dd57ed473c60e46d",
       "3b717d51542569ade95e39a2138567179a5ea8c0a8169b89051e96785f2ef62d",
       "20108c8f61995a629e4652250d8eb439e66a82b4cc8c72b518e5946282f8bee2",
       "543b9b5e404588c638b62ded224939d1c89ab14094b88b30b259e37211268c2b",
@@ -2313,21 +2308,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "7b15b77063f770b40f9cd1b5e856f166a7ff663229ddbf08d3f4f3211918d7b2",
-        "posted_at": "2026-12-30T08:42:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "57f65a07139655358c2adc26c62ad509dec52b5e2beec88606bf6e767441a680",
-        "posted_at": "2026-12-30T08:43:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "a9513ade87b8e9351f204fca6342d8f2cc48aeb45ba1ca737260ef02be64db20",
-        "posted_at": "2026-12-30T08:46:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "65b86d1dc2efa3ffb9977486f048643b61563da741671386afa1c2e6a9f7badb",
         "posted_at": "2026-12-30T08:48:00+09:00",
@@ -2563,13 +2543,13 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 48,
+      "pending_unverified": 45,
       "original_urls_attempted": 1,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 89
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 90
     }
   }
 }
