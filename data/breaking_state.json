@@ -2059,6 +2059,76 @@
         "delivery_key": "c1f912ac37ca8a49683f",
         "message_id": 3181
       }
+    },
+    {
+      "id": "050382fcedc4b71a",
+      "seen_at": "2026-12-31T16:32:55.670403+00:00",
+      "event": {
+        "event_title": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers",
+        "event_key": "top_midday_POLICY_1fde37705214",
+        "event_subject_key": "top_midday_POLICY",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "POLICY",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 정책·생산 행동 확인",
+        "event_score": 90,
+        "event_grade": "S",
+        "articles": [
+          {
+            "title": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers",
+            "summary": "All three major US stock indexes were down in late-morning trading on the last day of the year, whil",
+            "link": "https://finance.yahoo.com/economy/policy/articles/top-midday-stories-trump-signs-162340324.html?.tsrc=rss",
+            "market": "US",
+            "source": "YahooFinance",
+            "origin_publisher": "",
+            "published_at": "2026-12-31T16:23:40+00:00",
+            "event_score_raw": 90,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:POLICY",
+              "실제 정부 정책·관세·수출규제 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:POLICY",
+          "실제 정부 정책·관세·수출규제 변화",
+          "US"
+        ],
+        "money_flow": [
+          "관세",
+          "수출입"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-31T16:32:55.670403+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-31T16:32:55.670403+00:00"
+      }
     }
   ],
   "activation": {
@@ -2087,9 +2157,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "35d59e872a677aee5f2135a89c7f97c7356cb97930ae2c8bdfa2c0f63fd9015e",
-      "7c1393e88d475d2f9d299f7f66d782b8b7fb60f41e4b0f5ffe448f8c658bdbaa",
-      "6bfadca59f2abc36292acd05bf6fd43871dbe6cbe7e6c45dc9c1f0f578f8a323",
       "8579611ea82fa07d4abac38f887d9201b1b1a4265f30ce4bd79960bc051ffae6",
       "e2dff9d286af21dfb547fad2401087ac42d066492b55c1c4acb6e8c36c16be5c",
       "bda677dc1a5dc20c37c4c09f5ee414de4512c3ede0d0c185109a5712740d7f02",
