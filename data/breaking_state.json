@@ -2087,7 +2087,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "543b9b5e404588c638b62ded224939d1c89ab14094b88b30b259e37211268c2b",
       "7e3540c3c45f370a32f966d858d1afc17175b342f1a67b524c64cba3a273aad0",
       "9d62afad4ad75cdeee1af48d045065188feb83fce8d000b4fc8b9d70216d3ea1",
       "33307c1c7aaa497b242f7910e6264f59bc14534fb9e10c79b33bcae60aee0675",
@@ -2307,11 +2306,6 @@
     ],
     "pending": [
       {
-        "message_id": "72c726d72fb87a9e6d40f98ad195f9c4846e6dcad95677e09985632e52da7e5a",
-        "posted_at": "2026-12-30T09:24:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "b5b4ff720aa1b3a830f217ae463d430453b430ddfc959dbfe6e39369f5773643",
         "posted_at": "2026-12-30T09:28:00+09:00",
         "urls": []
@@ -2526,13 +2520,13 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 42,
+      "pending_unverified": 41,
       "original_urls_attempted": 1,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 97
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 98
     }
   }
 }
