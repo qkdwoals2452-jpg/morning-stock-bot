@@ -2087,9 +2087,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "efd9e0d4f0e2befdeb1295d7c4dbdd06cd2757249c73d67d57653caea1cae9fe",
-      "62737e7d4bcb4473ffe5a925a52bca83f9293ddca840293833725c81028dfb01",
-      "b10f1024d8cd311ad10a5d4d167cab11ef233ef7bedcf4f4b28ad2b74e41d7aa",
       "56a27119fb3d430bd4d1353e7c25d0c7f54dcb45f9f45f2376950c86604cb979",
       "09843fdf6147a636d9f255a3804ef75c3a1b0289c8ccf46731818b2e20fbc7fb",
       "d0040f46a7cb13a5632ce79ea69690fde7dea199f044b505b405f883bf865779",
@@ -2296,11 +2293,6 @@
     ],
     "pending": [
       {
-        "message_id": "73cf42828bf8386c09bf791aa7c7e34b8021aa22dfb2eec6dfc71be6b1d20262",
-        "posted_at": "2026-12-30T09:49:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "ec77396fbfd1c921ef21b8840b92a95c4579de446217c4117688827c7979b926",
         "posted_at": "2026-12-30T10:06:00+09:00",
         "urls": []
@@ -2483,7 +2475,7 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 36,
+      "pending_unverified": 35,
       "original_urls_attempted": 0,
       "original_pages_verified": 0,
       "file_stale": true
