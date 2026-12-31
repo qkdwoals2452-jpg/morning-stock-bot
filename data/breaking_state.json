@@ -2,105 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "2a17f5e2e8caf20a",
-      "seen_at": "2026-12-24T07:17:39.080744+00:00",
-      "event": {
-        "event_title": "제이티, SK하이닉스와 47억 규모 반도체 장비 공급계약",
-        "event_key": "제이티_CONTRACT_6290ccca9370",
-        "event_subject_key": "제이티_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:4700000000"
-          ],
-          "counterparties": [
-            "sk하이닉스"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "제이티, SK하이닉스와 47억 규모 반도체 장비 공급계약",
-              "state": "unknown"
-            },
-            {
-              "field": "summary",
-              "text": "제이티(089790)는 SK하이닉스(000660)와 46억8000만원 규모의 반도체 검사·분류 장비(Sorter) 공급계약을 체결했다고 24일 공시했다.",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "계약금액은 지난해 매출액의 12.19%에 해당한다.",
-              "state": "unknown"
-            },
-            {
-              "field": "summary",
-              "text": "계약기간은 지난 23일부터 내년 9월 30일까지다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "제이티, SK하이닉스와 47억 규모 반도체 장비 공급계약",
-            "summary": "제이티(089790)는 SK하이닉스(000660)와 46억8000만원 규모의 반도체 검사·분류 장비(Sorter) 공급계약을 체결했다고 24일 공시했다. 계약금액은 지난해 매출액의 12.19%에 해당한다. 계약기간은 지난 23일부터 내년 9월 30일까지다.",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04214806645681800",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-24T16:09:23+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "실제 계약·수주·공급 변화"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "실제 계약·수주·공급 변화"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망",
-          "반도체"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-24T07:17:42.911196+00:00",
-        "delivery_key": "6156735237d34c275de5",
-        "message_id": 3120
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-24T07:19:45.061520+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n제이티, SK하이닉스와 47억 규모 반도체 장비 공급계약\n\n분석 종목 2개 / 검증 통과 0개\n연결 근거: SK하이닉스 (000660) · 기사상 거래 상대방\n기사 기재 금액: 47억\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=04214806645681800\">사건 당사자 근거 원문</a>\n연결 근거: 제이티 (089790) · 기사상 사건 주체\n기사 기재 금액: 47억\n<a href=\"http://www.edaily.co.kr/news/newspath.asp?newsid=04214806645681800\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• SK하이닉스 (000660): 대형주·지주사 참고용 제외\n• 제이티 (089790): 거래대금 30억 미만\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "7be2e9dcd22cf063664a",
-        "message_id": 3121
-      }
-    },
-    {
       "id": "70a05c5aaf59bfd5",
       "seen_at": "2026-12-24T09:32:41.089117+00:00",
       "event": {
@@ -2267,8 +2168,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "062d63c21bd53bf65007b055c47950acc3007d33fa3383025c580ff5909236a6",
-      "959ee2e097eb315b9fb555f3affe8dea37087515f7ee0529af1de5e702afc614",
       "b8c1935075a08d38e16cdfc4b9c50b78a187ab52bc614842e154084f4365e352",
       "432f3dce7329556688d60a0cd453b6bbd980d5484650f82843ab87d2244c71c3",
       "303bc0761ea49fe79f44f50e9e146be2e0a1ad937c2574737251a91b1fe23ec1",
@@ -3059,8 +2958,8 @@
     },
     "original_attempt_counts": {
       "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 65,
-      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 64,
-      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 64,
+      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 65,
+      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 65,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 64,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 64,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 64,
