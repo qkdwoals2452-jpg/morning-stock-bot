@@ -2120,10 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "688091e8077e8708cdb3948640593c3bc49b975430ed0be8ac3b9449e2a011da",
-      "97cf559fb01ad139e3fcf74ba2dd5b1ecb0be21687f127a19c2e782250e9ba0c",
-      "a3e0d059924add9c93efa9cf20e83bd24803d71e1995ec742007dce4900e09b5",
-      "18a20cedf0f76b1f09563fa763b68d512c9daad30b767c16ed02720b1f5eb3ff",
       "f2f865adf5c4f7d3798dad612f25f83f4a28f06ed12e89ffb81ddc8e55dbd9de",
       "29d62f7ca330775f0a375ada4770bda73ec8630a22ba10236863e2364d7c532b",
       "cb65b9338ecc0e8bf8cbca2bb044d6e708428038e137e1449df8e59a6f7a07cd",
@@ -2521,16 +2517,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "af2cb0571a846701f37d5e9182e2ca6a7f17f559f370cec6c23e0d1e2295bdff",
-        "posted_at": "2026-12-29T21:34:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "194963bff4a1325023db8bc368ecd4f4053759c64a202cd7ced3e1a9402b82d0",
-        "posted_at": "2026-12-29T21:37:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "efd9e0d4f0e2befdeb1295d7c4dbdd06cd2757249c73d67d57653caea1cae9fe",
         "posted_at": "2026-12-29T21:49:00+09:00",
@@ -3232,7 +3218,7 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 138,
+      "pending_unverified": 136,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3243,8 +3229,8 @@
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 44,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 44,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 44,
-      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 43,
-      "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 43,
+      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 44,
+      "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 44,
       "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 43
     }
   }
