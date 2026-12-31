@@ -2,89 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "dec397ebd652c6f7",
-      "seen_at": "2026-12-24T05:40:26.939388+00:00",
-      "event": {
-        "event_title": "‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박",
-        "event_key": "949억_CONTRACT_aa2a6b6758d8",
-        "event_subject_key": "949억_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:94900000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박",
-              "state": "signed"
-            },
-            {
-              "field": "summary",
-              "text": "동아쏘시오그룹의 바이오의약품 위탁생산(CMO) 전문기업 비티젠(옛 에스티젠바이오)이 올해 950억원에 육박하는 위탁생산 계약을 확보했다.",
-              "state": "unknown"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박",
-            "summary": "동아쏘시오그룹의 바이오의약품 위탁생산(CMO) 전문기업 비티젠(옛 에스티젠바이오)이 올해 950억원에 육박하는 위탁생산 계약을 확보했다. 그룹 계열사 물량을 소화하며 쌓아온 상업 생산 경험과 품질 경쟁력을 토대로 국내외 고객사를 다변화하며 독자적인 성장 기반을 다지고 있다.비티젠 (사진=비티젠)동아제약(옛 동아쏘시오홀딩스(000640))은 자회사 비티젠이...",
-            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03896646645681800",
-            "market": "KR",
-            "source": "이데일리_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-24T14:35:03+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-24T05:40:30.357289+00:00",
-        "delivery_key": "eb83f505a44b1d03177e",
-        "message_id": 3116
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-24T05:40:53.884746+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "ecc6073b9063d7bc2bbe",
-        "message_id": 3117
-      }
-    },
-    {
       "id": "dc0a1ab94041c28d",
       "seen_at": "2026-12-24T06:17:38.167379+00:00",
       "event": {
@@ -2250,6 +2167,76 @@
         "delivery_key": "cb95dca9ae47dceba0c0",
         "message_id": 3177
       }
+    },
+    {
+      "id": "ec0a00fe992adfba",
+      "seen_at": "2026-12-31T05:45:25.387586+00:00",
+      "event": {
+        "event_title": "US to Impose 15% Tariff on Refined Copper Imports",
+        "event_key": "us_to_POLICY_9781af83a957",
+        "event_subject_key": "us_to_POLICY",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "POLICY",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 정책·생산 행동 확인",
+        "event_score": 90,
+        "event_grade": "S",
+        "articles": [
+          {
+            "title": "US to Impose 15% Tariff on Refined Copper Imports",
+            "summary": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1. The tariff, which includes copper alloys, is set to rise to 30% a year later on Jan. 1, 2028, the White House said in a fact sheet. (Source: Bloomberg)",
+            "link": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
+            "market": "US",
+            "source": "Bloomberg_Markets",
+            "origin_publisher": "",
+            "published_at": "2026-12-31T05:40:29+00:00",
+            "event_score_raw": 90,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:POLICY",
+              "실제 정부 정책·관세·수출규제 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:POLICY",
+          "실제 정부 정책·관세·수출규제 변화",
+          "US"
+        ],
+        "money_flow": [
+          "관세",
+          "수출입"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-31T05:45:25.387586+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-31T05:45:25.387586+00:00"
+      }
     }
   ],
   "activation": {
@@ -3112,8 +3099,8 @@
       "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 60,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 60,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 60,
-      "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 59,
-      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 59,
+      "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 60,
+      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 60,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 59,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 59,
       "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 59
