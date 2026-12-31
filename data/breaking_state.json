@@ -2242,6 +2242,78 @@
         "delivery_key": "a23c3e17ae4148bf334a",
         "message_id": 3179
       }
+    },
+    {
+      "id": "7cb211bddd38ed76",
+      "seen_at": "2026-12-31T06:05:26.276221+00:00",
+      "event": {
+        "event_title": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
+        "event_key": "9조_CAPEX_0972ff3174aa",
+        "event_subject_key": "9조_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "UNKNOWN:9000000000000"
+          ],
+          "counterparties": [
+            "설비"
+          ],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
+            "summary": "",
+            "link": "https://www.hankyung.com/article/202612313542i",
+            "market": "KR",
+            "source": "한국경제_경제",
+            "origin_publisher": "",
+            "published_at": "2026-12-31T14:14:37+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "구체적 투자 금액과 확정 투자 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "구체적 투자 금액과 확정 투자 행동 확인"
+        ],
+        "money_flow": [
+          "투자",
+          "CAPEX"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-31T06:05:26.276221+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-31T06:05:26.276221+00:00"
+      }
     }
   ],
   "activation": {
@@ -2270,7 +2342,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "30e18ec805c2489d12840ace8547526310ddd53f5c9fde98c43f3f38efc29ead",
       "f3406cf923cf1f48dc3725091669256362843b9fd037e98bbc94cf8c26890122",
       "a535e937c7539b6557f69af065296eb86b8b16f5a4749d51a76705c5758b1497",
       "96b72767d3650423da12f7835ace7aac345182b02b5a62d8b7c248a302a23426",
@@ -2593,11 +2664,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "e87a69343ffe295633ccfa7b73ca7ec6af623179a29f6c494303490d7110d2d4",
-        "posted_at": "2026-12-30T03:01:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "a1939d85519855b7ff5907b2f60d947074adc93e722ba241be6e8bd0e8720fad",
         "posted_at": "2026-12-30T03:06:00+09:00",
@@ -3094,7 +3160,7 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 96,
+      "pending_unverified": 95,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
@@ -3103,8 +3169,8 @@
       "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 61,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 61,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 61,
-      "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 60,
-      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 60,
+      "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 61,
+      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 61,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 60,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 60,
       "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 60
