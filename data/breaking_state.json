@@ -2134,6 +2134,76 @@
         "delivery_key": "1c8f4f007a52b71ae9e0",
         "message_id": 3183
       }
+    },
+    {
+      "id": "036c5d57de042d78",
+      "seen_at": "2026-12-31T16:52:55.829365+00:00",
+      "event": {
+        "event_title": "Trump Announces 15% Tariff on Refined Copper",
+        "event_key": "trump_POLICY_8d7b21d3febe",
+        "event_subject_key": "trump_POLICY",
+        "event_facts": {
+          "amounts": [],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "POLICY",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "확정 정책·생산 행동 확인",
+        "event_score": 90,
+        "event_grade": "S",
+        "articles": [
+          {
+            "title": "Trump Announces 15% Tariff on Refined Copper",
+            "summary": "The Trump administration announced a 15% tariff on imports of refined copper from Jan. 1, ending more than a year of uncertainty that has upended global metal flows, and raising the prospect of a renewed scramble for copper outside of the US. The announcement caps a turbulent 18 months that have seen huge quantities of copper drawn to the US in anticipation of tariffs, creating squeezes elsewhere. However, the prolonged wait had led some traders to start focusing instead on a global market that would be comfortably supplied if the levies didn’t arrive after all and the stash of copper sitting in the US started flowing out. Robert Friedland, Ivanhoe Electric executive chair, says tariffs could support efforts to rebuild domestic processing capacity, (Source: Bloomberg)",
+            "link": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video",
+            "market": "US",
+            "source": "Bloomberg_Markets",
+            "origin_publisher": "",
+            "published_at": "2026-12-31T16:43:12+00:00",
+            "event_score_raw": 90,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:POLICY",
+              "실제 정부 정책·관세·수출규제 변화",
+              "US"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "US",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:POLICY",
+          "실제 정부 정책·관세·수출규제 변화",
+          "US"
+        ],
+        "money_flow": [
+          "관세",
+          "수출입"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-31T16:52:55.829365+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-31T16:52:55.829365+00:00"
+      }
     }
   ],
   "activation": {
