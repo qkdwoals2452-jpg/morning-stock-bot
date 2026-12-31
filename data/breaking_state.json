@@ -2175,6 +2175,76 @@
         "delivery_key": "a47e45a90fa2c5116965",
         "message_id": 3174
       }
+    },
+    {
+      "id": "01c8f4d4004633f6",
+      "seen_at": "2026-12-31T04:55:23.728436+00:00",
+      "event": {
+        "event_title": "힘스, 평택 브레인시티 토지 매입 철회…162억원 투자 무산",
+        "event_key": "힘스_CAPEX_c209e81a9f04",
+        "event_subject_key": "힘스_CAPEX",
+        "event_facts": {
+          "amounts": [
+            "KRW:16200000000"
+          ],
+          "counterparties": [],
+          "products": [],
+          "event_dates": [],
+          "contract_years": [],
+          "locations": []
+        },
+        "financial_states": {
+          "contract_claims": [],
+          "cash_claims": [],
+          "revenue_claims": [],
+          "verification": "article_text_only",
+          "cash_is_revenue": false,
+          "score_bonus": 0
+        },
+        "event_type": "CAPEX",
+        "evidence_strength": "STRONG",
+        "evidence_reason": "구체적 투자·시설 확정 근거 확인",
+        "event_score": 80,
+        "event_grade": "A",
+        "articles": [
+          {
+            "title": "힘스, 평택 브레인시티 토지 매입 철회…162억원 투자 무산",
+            "summary": "힘스(238490)가 생산시설 이전을 위해 추진했던 경기도 평택 브레인시티 산업단지 토지 매입을 철회했다. 업황 부진과 건축비 상승으로 이전에 필요한 자금을 확보하지 못하면서 162억원 규모의 부동산 투자 계획을 접었다.힘스 CI.(사진=힘스)31일 금융감독원 전자공시시스템에 따르면 힘스는 2023년 4월 10일 이사회에서 결의한 유형자산 양수 결정을 철...",
+            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02827366645684096",
+            "market": "KR",
+            "source": "이데일리_증권",
+            "origin_publisher": "",
+            "published_at": "2026-12-31T13:50:19+09:00",
+            "event_score_raw": 80,
+            "event_reasons": [
+              "사건신분:CONFIRMED",
+              "사건유형:CAPEX",
+              "구체적 투자 금액과 확정 투자 행동 확인"
+            ]
+          }
+        ],
+        "source_count": 1,
+        "source_bonus": 0,
+        "market": "KR",
+        "reason": [
+          "사건신분:CONFIRMED",
+          "사건유형:CAPEX",
+          "구체적 투자 금액과 확정 투자 행동 확인"
+        ],
+        "money_flow": [
+          "투자",
+          "CAPEX"
+        ]
+      },
+      "notice": {
+        "phase": "ready",
+        "phase_at": "2026-12-31T04:55:23.728436+00:00"
+      },
+      "analysis": {
+        "phase": "ready",
+        "attempts": 0,
+        "phase_at": "2026-12-31T04:55:23.728436+00:00"
+      }
     }
   ],
   "activation": {
@@ -3056,14 +3126,14 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 57,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 58,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 57,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 57,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 57,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 57,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 57,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 57,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 56
+      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 57
     }
   }
 }
