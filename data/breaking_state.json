@@ -2,87 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "70a05c5aaf59bfd5",
-      "seen_at": "2026-12-24T09:32:41.089117+00:00",
-      "event": {
-        "event_title": "LIG D&A, 방사청서 총 3200억 계약 수주",
-        "event_key": "계약_CONTRACT_1ff84174a28f",
-        "event_subject_key": "계약_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:320000000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "LIG D&A, 방사청서 총 3200억 계약 수주",
-              "state": "signed"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "LIG D&A, 방사청서 총 3200억 계약 수주",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/2026122414241",
-            "market": "KR",
-            "source": "한국경제_경제",
-            "origin_publisher": "",
-            "published_at": "2026-12-24T18:12:26+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": [
-          "계약",
-          "공급망"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-24T09:32:44.834812+00:00",
-        "delivery_key": "e05582d456e57d00d95a",
-        "message_id": 3122
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-24T09:33:10.358377+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\nLIG D&amp;A, 방사청서 총 3200억 계약 수주\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "bd54ba575567301a3f9b",
-        "message_id": 3123
-      }
-    },
-    {
       "id": "c4481d14909f3fd8",
       "seen_at": "2026-12-25T08:23:51.933267+00:00",
       "event": {
@@ -2168,11 +2087,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "bfc6c2772884e62558d16c4a84909314710d8157d33bd6c41bfc32e23081ada0",
-      "4a5fb38c8ed9b06386e4021ffbafb347795ae09beba335eb3efff819426e1e52",
-      "c4547a73fa08b6fd80b8e07552058d89ee63ebe17a1e8c15b6b20017f0813469",
-      "8fe4ddcca7dfde8ac90e36d9ee7f383eab856054601ebc4f7b294e559a402bb3",
-      "d3699db21256c6c0771bfb2078374712e634afa38ce9246ea6f9ac82d679dc4c",
       "b0975e4600f72888069690dd183ee980f460728301550e6ec7916abf56c87103",
       "4db0c7d390e5fe143bcb4cf9f482bc8ef4e9442470ebfd2023353e0b261e31f9",
       "0cbeb2ce2d28edb8e2e9d9713bfe49fe0a06b6a9e7529dcaafcc2dd156c9cbc6",
@@ -2894,8 +2808,8 @@
     },
     "original_attempt_counts": {
       "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 72,
-      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 71,
-      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 71,
+      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 72,
+      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 72,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 71,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 71,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 71,
