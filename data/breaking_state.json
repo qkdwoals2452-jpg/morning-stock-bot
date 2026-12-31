@@ -2120,7 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "f2f865adf5c4f7d3798dad612f25f83f4a28f06ed12e89ffb81ddc8e55dbd9de",
       "29d62f7ca330775f0a375ada4770bda73ec8630a22ba10236863e2364d7c532b",
       "cb65b9338ecc0e8bf8cbca2bb044d6e708428038e137e1449df8e59a6f7a07cd",
       "71d9b23874b6689ccb3f3613f65e3a3d106c4319e8edc28013ffc59bdc69e35c",
@@ -3224,14 +3223,14 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 44,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 45,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 44,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 44,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 44,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 44,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 44,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 44,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 43
+      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 44
     }
   }
 }
