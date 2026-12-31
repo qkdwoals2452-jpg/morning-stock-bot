@@ -2120,9 +2120,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "4ed1350ce2d8d15dd4d27c58da408d60d4c42ab51e705d4148a766a0a7f61b65",
-      "0b72676b79a240190b77d0b17427131e7669e334005878dc18109b1602676f51",
-      "125e01237d7cfc66e98515ff8547abb4aae6798a19e98da3da5b6f279c0e4960",
       "0a63640f2d84c1d8aa61f79cd8b0eafbddd277a5b0de235421981121a26b3d4b",
       "94b3f003dd09349fccb15dcf83a940e041b2b7ca8d170e1c1154e3a5528f1481",
       "688091e8077e8708cdb3948640593c3bc49b975430ed0be8ac3b9449e2a011da",
@@ -3263,14 +3260,14 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 43,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 44,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 43,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 43,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 43,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 43,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 43,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 43,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 42
+      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 43
     }
   }
 }
