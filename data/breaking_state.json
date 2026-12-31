@@ -2087,12 +2087,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "7e3540c3c45f370a32f966d858d1afc17175b342f1a67b524c64cba3a273aad0",
-      "9d62afad4ad75cdeee1af48d045065188feb83fce8d000b4fc8b9d70216d3ea1",
-      "33307c1c7aaa497b242f7910e6264f59bc14534fb9e10c79b33bcae60aee0675",
-      "0356c7f8d1f054b40d6e604a27c60c8421b1114101726b28be1d2938631a60f5",
-      "e5f36cf4fdcdcd9012b5d0c438018ca7db7309d0d5c7693c5d0754204f3fe9aa",
-      "c829eda2df0554ee87c7f395e3245fc4b9719abd3246d40a0af4c6ff46a61dd6",
       "af2cb0571a846701f37d5e9182e2ca6a7f17f559f370cec6c23e0d1e2295bdff",
       "e74b40febe0a13e7c401d5862e7224d8a299b3abcdc3a7d0c15ca19e87ab9a25",
       "194963bff4a1325023db8bc368ecd4f4053759c64a202cd7ced3e1a9402b82d0",
@@ -2306,23 +2300,6 @@
     ],
     "pending": [
       {
-        "message_id": "b5b4ff720aa1b3a830f217ae463d430453b430ddfc959dbfe6e39369f5773643",
-        "posted_at": "2026-12-30T09:28:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "daedbd5c7e00b4a87ee28034e57e155eea3e4239fa09d067c626b0937a2f5621",
-        "posted_at": "2026-12-30T09:28:00+09:00",
-        "urls": [
-          "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
-        ]
-      },
-      {
-        "message_id": "52b7a6aec1c3a926818891481e8fcc4e80968d2a95c471bcce9b0e8995584d0f",
-        "posted_at": "2026-12-30T09:28:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "90e922905d7ca7239059ff7a3f57ceca020f79ec7c12a137529e8b0194b9a165",
         "posted_at": "2026-12-30T09:33:00+09:00",
         "urls": []
@@ -2520,13 +2497,11 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 41,
-      "original_urls_attempted": 1,
+      "pending_unverified": 38,
+      "original_urls_attempted": 0,
       "original_pages_verified": 0,
       "file_stale": true
     },
-    "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 98
-    }
+    "original_attempt_counts": {}
   }
 }
