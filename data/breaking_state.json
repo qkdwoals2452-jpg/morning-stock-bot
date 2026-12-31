@@ -2,86 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "dc0a1ab94041c28d",
-      "seen_at": "2026-12-24T06:17:38.167379+00:00",
-      "event": {
-        "event_title": "상폐 몰렸던 파두, 이젠 한번에 472억 수주 '잭팟'…상대는",
-        "event_key": "472억_CONTRACT_c51e11ad9fda",
-        "event_subject_key": "472억_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:47200000000"
-          ],
-          "counterparties": [
-            "한번"
-          ],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "상폐 몰렸던 파두, 이젠 한번에 472억 수주 '잭팟'…상대는",
-              "state": "signed"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "상폐 몰렸던 파두, 이젠 한번에 472억 수주 '잭팟'…상대는",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/202612240792i",
-            "market": "KR",
-            "source": "한국경제_경제",
-            "origin_publisher": "",
-            "published_at": "2026-12-24T14:30:27+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": []
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-24T06:17:41.876891+00:00",
-        "delivery_key": "30d12d411744a9af5076",
-        "message_id": 3118
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-24T06:18:07.491962+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n상폐 몰렸던 파두, 이젠 한번에 472억 수주 &#x27;잭팟&#x27;…상대는\n\n분석 종목 0개 / 검증 통과 0개\n국내 직접 분석 후보가 연결되지 않았습니다.\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "a9ab2ac1bc9fd85e11c8",
-        "message_id": 3119
-      }
-    },
-    {
       "id": "2a17f5e2e8caf20a",
       "seen_at": "2026-12-24T07:17:39.080744+00:00",
       "event": {
@@ -3162,8 +3082,8 @@
     },
     "original_attempt_counts": {
       "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 62,
-      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 61,
-      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 61,
+      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 62,
+      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 62,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 61,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 61,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 61,
