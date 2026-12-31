@@ -2087,11 +2087,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "3e8dc05da425d4959d395e5869396df6129e4e65eb7e26c687debfcb569e9f19",
-      "80963801a5179758eefaa4ba89359e39c0f1c81d5565d4411be7510914e48a48",
-      "53e794a5409b4d4423191bdf007117f720720f8e01f042bbf4c1ca1c0106d424",
-      "82fbfe4ed20f4af3cb39d757c2332df4d8c68febed3980d50121e523c2cab28f",
-      "c35580f3ade85e6e070fbbd6927d1e7f5bc6f1535447a8d23990094808320828",
       "0e32d5f9739f59f06cc9c4f618e1ccb3639991fa62c498ae495f80268dfa026d",
       "dab8f5c92fdaec8def2cf711953419b950ad99f1f25e934583f45981f9b2d192",
       "f6775792f0b8e38c6d7d3c6af1a4363a8b0ee82a48c8f7d492e59db84f76c6b9",
@@ -2329,35 +2324,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "e7685b24d982dd2830b126598cca830629d6ea493f6199b881f2b8e550989824",
-        "posted_at": "2026-12-30T07:33:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "74df0b75d6529d653746439139cf862385c2b4c035c025c4f6c5d617f3b6582a",
-        "posted_at": "2026-12-30T07:33:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "f98ffb8fd3c4f369b387bb2c1fc4fb4aa48649207b4f8b24543b10ab8c840fd0",
-        "posted_at": "2026-12-30T07:34:00+09:00",
-        "urls": [
-          "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
-          "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/",
-          "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
-          "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
-          "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/",
-          "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
-          "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/",
-          "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/"
-        ]
-      },
-      {
-        "message_id": "ee84004524b5dce1dd3213cb38790a7f3aa6eafb80c800d980d10d072316a954",
-        "posted_at": "2026-12-30T07:34:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "2a1dab9ee626b2eba6ea0021eef09a6c133e579bf05d07da4ce10c5be3510135",
         "posted_at": "2026-12-30T07:37:00+09:00",
@@ -2710,20 +2676,13 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 72,
-      "original_urls_attempted": 2,
+      "pending_unverified": 68,
+      "original_urls_attempted": 1,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 75,
-      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 74,
-      "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 74,
-      "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 74,
-      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 74,
-      "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 74,
-      "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 74,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 74
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 76
     }
   }
 }
