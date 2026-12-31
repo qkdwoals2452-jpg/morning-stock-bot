@@ -2087,7 +2087,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "20108c8f61995a629e4652250d8eb439e66a82b4cc8c72b518e5946282f8bee2",
       "543b9b5e404588c638b62ded224939d1c89ab14094b88b30b259e37211268c2b",
       "7e3540c3c45f370a32f966d858d1afc17175b342f1a67b524c64cba3a273aad0",
       "9d62afad4ad75cdeee1af48d045065188feb83fce8d000b4fc8b9d70216d3ea1",
@@ -2307,11 +2306,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "eb63770a3f84bc609c0d3fbaef48bc2fd0a343ffe166d4e635501f651ffb64dc",
-        "posted_at": "2026-12-30T09:06:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "9d7fdb2bbdc090da26e97678bd0dbc8573177bfdd0b7d0d1ca21fb21509ff6ce",
         "posted_at": "2026-12-30T09:07:00+09:00",
@@ -2537,13 +2531,13 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 44,
+      "pending_unverified": 43,
       "original_urls_attempted": 1,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 93
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 94
     }
   }
 }
