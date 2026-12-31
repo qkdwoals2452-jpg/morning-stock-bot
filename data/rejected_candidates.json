@@ -2622,6 +2622,11 @@
           "date": "2026-12-28",
           "close": 7810.0,
           "return_pct": -0.6361
+        },
+        "5": {
+          "date": "2026-12-30",
+          "close": 8280.0,
+          "return_pct": 5.3435
         }
       },
       "base_date": "2026-12-22",
@@ -2661,6 +2666,11 @@
           "date": "2026-12-28",
           "close": 4235.0,
           "return_pct": 54.8446
+        },
+        "5": {
+          "date": "2026-12-30",
+          "close": 6000.0,
+          "return_pct": 119.3784
         }
       },
       "base_date": "2026-12-22",
@@ -2734,6 +2744,11 @@
           "date": "2026-12-28",
           "close": 178700.0,
           "return_pct": -2.7218
+        },
+        "3": {
+          "date": "2026-12-30",
+          "close": 176100.0,
+          "return_pct": -4.1372
         }
       },
       "base_date": "2026-12-24",
@@ -2899,10 +2914,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 11720.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -2924,10 +2942,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 12820.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -2956,10 +2977,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 12500.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -2981,10 +3005,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 67700.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3006,10 +3033,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 38150.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3031,10 +3061,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 2575.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3056,10 +3089,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 1764.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3081,10 +3117,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 4825.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3106,10 +3145,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 8350.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3131,10 +3173,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 7860.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3156,10 +3201,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 1479.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3181,10 +3229,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 23550.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3213,10 +3264,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 81800.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3238,10 +3292,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 1409.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3263,10 +3320,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 4300.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3288,10 +3348,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 4100.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3313,10 +3376,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 10300.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3338,10 +3404,13 @@
       "source": "runtime_analysis"
     },
     "evaluation": {
-      "status": "missing_decision_close",
+      "status": "tracking",
       "reference": "decision_day_close",
       "interpretation": "exclusion_audit_not_tradable_return",
-      "checkpoints": {}
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 11090.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
     }
   },
   {
@@ -3359,6 +3428,50 @@
     "stage": "finance",
     "reason": "영업적자 제외",
     "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "tracking",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {},
+      "base_date": "2026-12-30",
+      "base_close": 9320.0,
+      "price_source": "YAHOO_REGULAR_CLOSE"
+    }
+  },
+  {
+    "key": [
+      "2026-12-31",
+      "356890",
+      "finance",
+      "핵심 재무 데이터 확인불가"
+    ],
+    "name": "싸이버원",
+    "code": "356890",
+    "decision_at": "2026-12-31T12:27:09.224754+09:00",
+    "recorded_at": "2026-12-31T12:27:09.224754+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "핵심 재무 데이터 확인불가",
+    "evidence": {
+      "report": {
+        "status": "transport_error",
+        "attempts": [
+          {
+            "year": 2026,
+            "report_code": "11014",
+            "fs_div": "CFS",
+            "status": "ConnectTimeout"
+          }
+        ]
+      },
+      "missing_fields": [
+        "op_margin",
+        "debt_ratio"
+      ]
+    },
     "provenance": {
       "source": "runtime_analysis"
     },
