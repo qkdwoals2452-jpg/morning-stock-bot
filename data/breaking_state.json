@@ -2087,8 +2087,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "82a95136497d93675af8d762272d943a8e8bce84b9b34e834071818944c0eb33",
-      "98590b4eabc884d8eea3bd9fa6bbeb03d15926ae5c8c95d0f655e1394e19d06e",
       "bb3f40e5a568ffe23908069e6c79e0ed9119d81ca5f53a5fb0bf14e98bd81210",
       "ff0dd613701fbffe838bffbfac93a1b792f94cf2186413ab06b5297e15553db9",
       "056a4ad236ffa842c110adc05af554b449b98bc09ce6acc2af5663dd30484a03",
@@ -2335,11 +2333,6 @@
       "1a1f993f1cbcd04b343eb2839a5747d215df32255279f65a687b99fa48558962"
     ],
     "pending": [
-      {
-        "message_id": "f0110979a55e150ff127a64f97c70cca2275a3671bffa6d9930813870dd9f0d0",
-        "posted_at": "2026-12-30T06:47:00+09:00",
-        "urls": []
-      },
       {
         "message_id": "1a9f8a34872aa3fa8a16432d44adba83081b0d9760d287ea4e74bb3697654abb",
         "posted_at": "2026-12-30T06:53:00+09:00",
@@ -2796,20 +2789,20 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 88,
+      "pending_unverified": 87,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 72,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 73,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 72,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 72,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 72,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 72,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 72,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 72,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 71
+      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 72
     }
   }
 }
