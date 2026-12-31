@@ -2203,8 +2203,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "4a5e245995c3b2aeac21d986ee81bd0458fa4785b8e2bb1dd7800ec422f4cb2c",
-      "26a14167fa4a860a655f4f46235dfbbbf6f859e0a19b546689316429be278237",
       "9f71bcebc175397824d9f5777b9854e70f497713d117555ed6cc3e9d35c7c9f1",
       "0a262cbf28780824424564c6aa8fb79df2ebd666882b92763ee754dd5277a3d4",
       "f38fe0e164d159caf7298a9b88a61e28ca617a9910e7a304608a9401b4948cf7",
@@ -3087,8 +3085,8 @@
       "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 56,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 56,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 56,
-      "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 55,
-      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 55,
+      "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 56,
+      "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 56,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 55,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 55,
       "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 55
