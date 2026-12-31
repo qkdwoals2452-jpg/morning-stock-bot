@@ -2510,16 +2510,6 @@
     ],
     "pending": [
       {
-        "message_id": "e07d8a5a40100c7fbb879675aa58e12ae01e1500042a9fdbeffba816f9f4bc28",
-        "posted_at": "2026-12-29T22:37:00+09:00",
-        "urls": []
-      },
-      {
-        "message_id": "67933199975fd302d6bd061cd903b03204443c0a3d21537663381838cb17cbc5",
-        "posted_at": "2026-12-29T22:38:00+09:00",
-        "urls": []
-      },
-      {
         "message_id": "1b196a6505d008297844fa41e6a4b6c5f2f79c9cdae4b6e507011d25a9696d6c",
         "posted_at": "2026-12-29T22:43:00+09:00",
         "urls": []
@@ -3155,20 +3145,20 @@
       "last_posted_at": "2026-12-30T12:07:00+09:00",
       "new_leads": 0,
       "verified_articles": 0,
-      "pending_unverified": 125,
+      "pending_unverified": 123,
       "original_urls_attempted": 2,
       "original_pages_verified": 0,
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 47,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 48,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 47,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 47,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 47,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 47,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 47,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 47,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 46
+      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 47
     }
   }
 }
