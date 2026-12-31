@@ -2,88 +2,6 @@
   "version": 1,
   "records": [
     {
-      "id": "75883e2ece045838",
-      "seen_at": "2026-12-24T02:56:57.067892+00:00",
-      "event": {
-        "event_title": "삼성전자 180조 투자…AI 인프라 수주 쓸어담을 '이곳' 뜬다",
-        "event_key": "180조_CONTRACT_3f8d0ac553a7",
-        "event_subject_key": "180조_CONTRACT",
-        "event_facts": {
-          "amounts": [
-            "UNKNOWN:180000000000000"
-          ],
-          "counterparties": [],
-          "products": [],
-          "event_dates": [],
-          "contract_years": [],
-          "locations": []
-        },
-        "financial_states": {
-          "contract_claims": [
-            {
-              "field": "title",
-              "text": "삼성전자 180조 투자…AI 인프라 수주 쓸어담을 '이곳' 뜬다",
-              "state": "signed"
-            }
-          ],
-          "cash_claims": [],
-          "revenue_claims": [],
-          "verification": "article_text_only",
-          "cash_is_revenue": false,
-          "score_bonus": 0
-        },
-        "event_type": "CONTRACT",
-        "evidence_strength": "STRONG",
-        "evidence_reason": "계약 체결·확정 수주 근거 확인",
-        "event_score": 80,
-        "event_grade": "A",
-        "articles": [
-          {
-            "title": "삼성전자 180조 투자…AI 인프라 수주 쓸어담을 '이곳' 뜬다",
-            "summary": "",
-            "link": "https://www.hankyung.com/article/202612240157i",
-            "market": "KR",
-            "source": "한국경제_증권",
-            "origin_publisher": "",
-            "published_at": "2026-12-24T10:28:04+09:00",
-            "event_score_raw": 80,
-            "event_reasons": [
-              "사건신분:CONFIRMED",
-              "사건유형:CONTRACT",
-              "제목에서 실제 신규 수주 행동 확인"
-            ]
-          }
-        ],
-        "source_count": 1,
-        "source_bonus": 0,
-        "market": "KR",
-        "reason": [
-          "사건신분:CONFIRMED",
-          "사건유형:CONTRACT",
-          "제목에서 실제 신규 수주 행동 확인"
-        ],
-        "money_flow": [
-          "AI",
-          "투자",
-          "CAPEX"
-        ]
-      },
-      "notice": {
-        "phase": "sent",
-        "phase_at": "2026-12-24T02:57:00.888429+00:00",
-        "delivery_key": "450fda30de0f45d164d5",
-        "message_id": 3113
-      },
-      "analysis": {
-        "phase": "sent",
-        "attempts": 0,
-        "phase_at": "2026-12-24T02:58:03.209510+00:00",
-        "message": "🔎 ORION 후속 검증 · 2차\n\n삼성전자 180조 투자…AI 인프라 수주 쓸어담을 &#x27;이곳&#x27; 뜬다\n\n분석 종목 1개 / 검증 통과 0개\n연결 근거: 삼성전자 (005930) · 기사상 사건 주체\n기사 기재 금액: 180조\n<a href=\"https://www.hankyung.com/article/202612240157i\">사건 당사자 근거 원문</a>\n기사상 거래 연결이며 계약별 매출 인식·이익 효과는 별도 검증이 필요합니다.\n최종 검증 조건을 통과한 종목이 없습니다.\n• 삼성전자 (005930): 대형주·지주사 참고용 제외\n\n가격 조건은 최근 정규장 일봉 기준이며 실시간 체결가 검증은 아닙니다.",
-        "delivery_key": "fa45f00823a47ebb688f",
-        "message_id": 3114
-      }
-    },
-    {
       "id": "dec397ebd652c6f7",
       "seen_at": "2026-12-24T05:40:26.939388+00:00",
       "event": {
@@ -2210,10 +2128,6 @@
   "kakao_source": {
     "initialized": true,
     "known_ids": [
-      "c3061a046c69b5d1ef3104c24df6e7326da7dd4d8a761c96c12e42b5fb9baad0",
-      "17ed717db9fe5fb1c1750f13924597985c9060bdc88fec8a0d8961293bbe8323",
-      "47aa52121277eb3be8a7d141779066227d2b36fe24c46ba854a34c2a2110c482",
-      "3c0d2327fe91efdaa03e052cacdb3b399e3f430127f370060c156358a96ce202",
       "bee6eced763de7dd0c597d69cf9cd41f24059ffdae71c24664c9c1641ea32f90",
       "d8db8334076e1ac49455971b47a80197875a602ad0b232388dabb5c9b6de3c97",
       "a63c5455d302a62e58ae2646aa562ec50e0c4c822b51c5964bcc94a8a198ca3a",
@@ -3169,14 +3083,14 @@
       "file_stale": true
     },
     "original_attempt_counts": {
-      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 51,
+      "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/": 52,
       "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/": 51,
       "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/": 51,
       "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/": 51,
       "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/": 51,
       "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/": 51,
       "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/": 51,
-      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 50
+      "https://www.reuters.com/business/retail-consumer/tj-maxx-ross-vie-rural-america-wave-small-town-retail-investment-2026-12-29/": 51
     }
   }
 }
