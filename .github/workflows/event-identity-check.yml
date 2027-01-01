@@ -2,7 +2,8 @@ name: ORION Event Identity Check
 
 on:
   push:
-    branches: [orion-event-merge-fix]
+    branches: [main, orion-event-merge-fix]
+    paths: [event_identity_engine.py, test_event_identity.py, .github/workflows/event-identity-check.yml]
   pull_request:
     paths: [test_investment_cancellation.py, event_understanding_engine.py, test_policy_capex_context.py, event_identity_engine.py, event_engine.py, event_audit_engine.py, news_engine.py, test_event_identity.py, test_event_audit.py, test_money_flow_tokens.py, test_orion_event_subject.py, .github/workflows/event-identity-check.yml]
   workflow_dispatch:

@@ -106,6 +106,36 @@ class EventIdentityTests(unittest.TestCase):
         self.assertEqual(event_facts(article(TITLE.replace('111억원', '111억')))['amounts'], ['UNKNOWN:11100000000'])
         self.assertEqual(event_facts(article('Company signs $2 billion deal with Nvidia'))['amounts'], ['USD:2000000000'])
 
+    def test_compact_currency_scales_keep_their_magnitude(self):
+        for amount, expected in [('$3.2B', 'USD:3200000000'),
+                                 ('$3.2M', 'USD:3200000'),
+                                 ('USD 3.2bn', 'USD:3200000000'),
+                                 ('$3.2mn', 'USD:3200000'),
+                                 ('$1.5T', 'USD:1500000000000'),
+                                 ('€3.2m', 'EUR:3200000'),
+                                 ('KRW 3.2b', 'KRW:3200000000')]:
+            with self.subTest(amount=amount):
+                self.assertEqual(event_facts(article(f'Company signs {amount} deal with Acme'))['amounts'], [expected])
+
+    def test_compact_million_and_billion_do_not_merge_or_corroborate(self):
+        a = article('기가비스, Acme와 $3.2B 검사장비 공급계약 체결', summary='첫 번째 합성 계약')
+        b = article('기가비스, Acme와 검사장비 $3.2M 공급계약 확정',
+                    '매일경제_기업', 'https://www.mk.co.kr/news/business/synthetic', summary='두 번째 합성 계약')
+        original = copy.deepcopy([a, b])
+        self.assertFalse(same_event(a, b))
+        events = self.events(a, b)
+        self.assertEqual(len(events), 2)
+        self.assertTrue(all(event['source_bonus'] == 0 for event in events))
+        self.assertEqual([a, b], original)
+
+    def test_compact_and_spelled_scales_agree_without_consuming_word_prefix(self):
+        for compact, spelled in [('$3.2B', '$3.2 billion'), ('$3.2M', '$3.2 million'),
+                                 ('$1.5T', '$1.5 trillion')]:
+            with self.subTest(compact=compact):
+                self.assertEqual(event_facts(article(f'Company signs {compact} deal with Acme'))['amounts'],
+                                 event_facts(article(f'Company signs {spelled} deal with Acme'))['amounts'])
+        self.assertEqual(event_facts(article('Company signs $3.2 bond deal with Acme'))['amounts'], ['USD:3.2'])
+
     def test_anonymous_counterparty_does_not_establish_same_contract(self):
         a = article(TITLE.replace('삼성전자', '중국 업체'))
         b = article(TITLE.replace('삼성전자', '중국 업체'), '매일경제_기업', 'https://www.mk.co.kr/news/business/2')

@@ -117,9 +117,13 @@ def event_facts(article):
             value += Decimal(m[3].replace(",", "")) * scale[m[4]]
         currency = {"원": "KRW", "달러": "USD"}.get(m[5], "UNKNOWN")
         amounts.add(f"{currency}:{value.normalize():f}")
-    for m in re.finditer(r"(us\$|\$|usd|€|eur|₩|krw)\s*" + number + r"(?:\s*(million|billion|trillion))?", title):
+    # Financial headlines abbreviate scales; B and M must not both become dollars.
+    currency_scales = {None: 1, "million": 10 ** 6, "mn": 10 ** 6, "m": 10 ** 6,
+                       "billion": 10 ** 9, "bn": 10 ** 9, "b": 10 ** 9,
+                       "trillion": 10 ** 12, "t": 10 ** 12}
+    for m in re.finditer(r"(us\$|\$|usd|€|eur|₩|krw)\s*" + number + r"(?:\s*(million|billion|trillion|mn|bn|m|b|t)(?![a-z0-9]))?", title):
         currency = "USD" if m[1] in ("us$", "$", "usd") else "EUR" if m[1] in ("€", "eur") else "KRW"
-        value = Decimal(m[2].replace(",", "")) * {None: 1, "million": 10 ** 6, "billion": 10 ** 9, "trillion": 10 ** 12}[m[3]]
+        value = Decimal(m[2].replace(",", "")) * currency_scales[m[3]]
         amounts.add(f"{currency}:{value.normalize():f}")
     parties = set()
     for m in re.finditer(r"([가-힣A-Za-z0-9&.]+)\s*(?:에게|으로부터|로부터|와|과|에)(?=\s)", title):
