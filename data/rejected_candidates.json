@@ -3481,5 +3481,105 @@
       "interpretation": "exclusion_audit_not_tradable_return",
       "checkpoints": {}
     }
+  },
+  {
+    "key": [
+      "2027-01-01",
+      "051980",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "중앙첨단소재",
+    "code": "051980",
+    "decision_at": "2027-01-01T12:37:56.067590+09:00",
+    "recorded_at": "2027-01-01T12:37:56.067590+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2027-01-01",
+      "238490",
+      "finance",
+      "영업적자 제외"
+    ],
+    "name": "힘스",
+    "code": "238490",
+    "decision_at": "2027-01-01T12:37:56.067590+09:00",
+    "recorded_at": "2027-01-01T12:37:56.067590+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "영업적자 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2027-01-01",
+      "013580",
+      "market",
+      "거래대금 30억 미만"
+    ],
+    "name": "계룡건설산업",
+    "code": "013580",
+    "decision_at": "2027-01-01T12:37:56.067590+09:00",
+    "recorded_at": "2027-01-01T12:37:56.067590+09:00",
+    "decision": "rejected_or_held",
+    "stage": "market",
+    "reason": "거래대금 30억 미만",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
+  },
+  {
+    "key": [
+      "2027-01-01",
+      "336260",
+      "finance",
+      "부채비율 과다 제외"
+    ],
+    "name": "두산퓨얼셀",
+    "code": "336260",
+    "decision_at": "2027-01-01T12:37:56.067590+09:00",
+    "recorded_at": "2027-01-01T12:37:56.067590+09:00",
+    "decision": "rejected_or_held",
+    "stage": "finance",
+    "reason": "부채비율 과다 제외",
+    "evidence": {},
+    "provenance": {
+      "source": "runtime_analysis"
+    },
+    "evaluation": {
+      "status": "missing_decision_close",
+      "reference": "decision_day_close",
+      "interpretation": "exclusion_audit_not_tradable_return",
+      "checkpoints": {}
+    }
   }
 ]

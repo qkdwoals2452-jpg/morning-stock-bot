@@ -3668,5 +3668,1425 @@
         "recorded_at": "2026-12-31T12:27:08.742457+09:00",
         "date_timezone": "Asia/Seoul",
         "results": []
+    },
+    {
+        "date": "2027-01-01",
+        "recorded_at": "2027-01-01T12:37:55.364505+09:00",
+        "date_timezone": "Asia/Seoul",
+        "results": [
+            {
+                "theme": {
+                    "name": "기업 직접사건",
+                    "analysis_route": "DIRECT_EVENT",
+                    "candidate_codes": [
+                        "356890"
+                    ],
+                    "articles": [
+                        {
+                            "title": "싸이버원, EBS 정보보안 사업 재수주…3년간 39억원 규모",
+                            "summary": "싸이버원(356890)이 한국교육방송공사(EBS)의 정보보안 관리체계 개선 사업을 다시 맡는다.싸이버원 CI.(사진=싸이버원)31일 금융감독원 전자공시시스템에 따르면 싸이버원은 EBS와 39억 521만원 규모의 ‘EBS ISMS-P 인증 대응 및 정보보안 거버넌스 개선 사업’ 공급계약을 체결했다. 계약금액은 부가가치세를 제외한 금액으로, 지난해 매출액 3...",
+                            "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02482966645684096",
+                            "market": "KR",
+                            "source": "이데일리_증권",
+                            "origin_publisher": "",
+                            "published_at": "2026-12-31T10:49:39+09:00",
+                            "event_score_raw": 80,
+                            "event_reasons": [
+                                "사건신분:CONFIRMED",
+                                "사건유형:CONTRACT",
+                                "실제 계약·수주·공급 변화"
+                            ]
+                        }
+                    ],
+                    "score": 80,
+                    "event_score": 80,
+                    "frequency_score": 0,
+                    "event_keys": [
+                        "싸이버원_CONTRACT_579034db568d"
+                    ],
+                    "reason": "기사에 확인된 국내 상장사 직접사건 검증"
+                },
+                "ranked": [
+                    {
+                        "name": "싸이버원",
+                        "code": "356890",
+                        "sector": "소프트웨어 개발 및 공급업",
+                        "theme_score": 0,
+                        "event_score": 80,
+                        "relation_score": 100,
+                        "finance": {
+                            "score": 22,
+                            "memo": "PBR 보통, 흑자, 부채 안정, Champion 16점",
+                            "per": null,
+                            "pbr": 1.11,
+                            "op_margin": 5.24,
+                            "debt_ratio": 13.68,
+                            "quality": {
+                                "score": 16,
+                                "grade": "D",
+                                "sales_growth": 48.22,
+                                "profit_growth": -77.83,
+                                "roe_avg": 9.07,
+                                "roe_min": -2.67,
+                                "op_margin": 1.23,
+                                "debt_ratio": 10.3,
+                                "memo": "Champion Score 16점",
+                                "records": [
+                                    {
+                                        "year": 2022,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2022,
+                                            "report_code": "11011",
+                                            "fs_div": "OFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20230323000751"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2022,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "013"
+                                                },
+                                                {
+                                                    "year": 2022,
+                                                    "report_code": "11011",
+                                                    "fs_div": "OFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 22753888786,
+                                        "op": 1868663188,
+                                        "net_income": 2087240063,
+                                        "equity": 28729917724,
+                                        "roe": 7.27,
+                                        "op_margin": 8.21,
+                                        "debt_ratio": 13.56
+                                    },
+                                    {
+                                        "year": 2023,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2023,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20240321001797"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2023,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 24675744970,
+                                        "op": 1276134767,
+                                        "net_income": 2433817647,
+                                        "equity": 38643780207,
+                                        "roe": 6.3,
+                                        "op_margin": 5.17,
+                                        "debt_ratio": 15.16
+                                    },
+                                    {
+                                        "year": 2024,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2024,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20250320001072"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2024,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 47855112752,
+                                        "op": 11331960375,
+                                        "net_income": 12459821420,
+                                        "equity": 49064059412,
+                                        "roe": 25.4,
+                                        "op_margin": 23.68,
+                                        "debt_ratio": 14.81
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2025,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20260323000912"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2025,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 33726070959,
+                                        "op": 414314485,
+                                        "net_income": -1269215199,
+                                        "equity": 47563213726,
+                                        "roe": -2.67,
+                                        "op_margin": 1.23,
+                                        "debt_ratio": 10.3
+                                    }
+                                ],
+                                "reason": [
+                                    "5년 매출 성장 양호",
+                                    "5년 영업이익 감소",
+                                    "5년 평균 ROE 낮음 9.07%",
+                                    "ROE 변동성 주의",
+                                    "최근 흑자",
+                                    "부채비율 안정"
+                                ]
+                            },
+                            "report": {
+                                "status": "ok",
+                                "year": 2026,
+                                "report_code": "11014",
+                                "fs_div": "CFS",
+                                "basis": "year_to_date",
+                                "receipt_numbers": [
+                                    "20261113000450"
+                                ],
+                                "attempts": [
+                                    {
+                                        "year": 2026,
+                                        "report_code": "11011",
+                                        "fs_div": "CFS",
+                                        "status": "013"
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "report_code": "11011",
+                                        "fs_div": "OFS",
+                                        "status": "013"
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "report_code": "11014",
+                                        "fs_div": "CFS",
+                                        "status": "000"
+                                    }
+                                ]
+                            },
+                            "exclude": false,
+                            "exclude_reason": ""
+                        },
+                        "market": {
+                            "score": 17,
+                            "memo": "급등 강세, 거래대금 약함",
+                            "change_rate": 8.95,
+                            "volume": 1332516,
+                            "trading_value": 5110198860,
+                            "trading_date": "20261230",
+                            "trading_value_is_estimate": true,
+                            "close_price": 3835.0,
+                            "price_date": "2026-12-30",
+                            "price_source": "YAHOO_REGULAR_CLOSE",
+                            "volume_ratio_20d": 2.41,
+                            "value_ratio_20d": 2.84,
+                            "foreign_net": 25785,
+                            "institution_net": 0,
+                            "individual_net": -54921,
+                            "supply_available": true
+                        },
+                        "verify": {
+                            "pass": true,
+                            "score": 0,
+                            "stage": "connection",
+                            "memo": "KRX 등록 업종·기사 직접 사건 당사자 확인(산업 수혜 미확정)",
+                            "matched": [
+                                "소프트웨어 개발 및 공급업"
+                            ],
+                            "source": "KRX_LIST_AND_EVENT_ARTICLE",
+                            "sector": "소프트웨어 개발 및 공급업",
+                            "event_connection": {
+                                "pass": true,
+                                "role": "EVENT_ACTOR",
+                                "evidence": [
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CONTRACT",
+                                        "text": "싸이버원, EBS 정보보안 사업 재수주…3년간 39억원 규모",
+                                        "source": "이데일리_증권",
+                                        "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02482966645684096",
+                                        "published_at": "2026-12-31T10:49:39+09:00",
+                                        "amount_text": [
+                                            "39억원"
+                                        ]
+                                    },
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CONTRACT",
+                                        "text": "싸이버원, EBS 정보보안 사업 재수주",
+                                        "source": "이데일리_증권",
+                                        "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02482966645684096",
+                                        "published_at": "2026-12-31T10:49:39+09:00",
+                                        "amount_text": []
+                                    }
+                                ],
+                                "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                            }
+                        },
+                        "company": {
+                            "score": 0,
+                            "exclude": false,
+                            "memo": "KRX 등록 업종·기사 직접 사건 당사자 확인(산업 수혜 미확정)",
+                            "matched": {
+                                "business": [
+                                    "소프트웨어 개발 및 공급업"
+                                ]
+                            },
+                            "source": "KRX_LIST_AND_EVENT_ARTICLE"
+                        },
+                        "chart": {
+                            "score": 37,
+                            "memo": "20일선 위, 60일선 위, 120일선 위, 고점 대비 적당한 조정, 20일 신고가 돌파",
+                            "details": {
+                                "current": 3835.0,
+                                "price_date": "2026-12-30",
+                                "price_source": "YAHOO_REGULAR_CLOSE",
+                                "ma20": 3180.25,
+                                "ma60": 2614.42,
+                                "ma120": 2472.58,
+                                "high_52w": 4840.0,
+                                "high_52w_start_exclusive": "2025-12-31",
+                                "high_52w_end": "2026-12-30",
+                                "high_52w_invalid_dates": [],
+                                "high_52w_gap": -20.76,
+                                "price_corrections": []
+                            }
+                        },
+                        "learning": {
+                            "score": 0,
+                            "memo": "검증 표본 부족",
+                            "sample_count": 0,
+                            "status": "no_verified_outcomes",
+                            "minimum_samples": 5,
+                            "horizon": 5,
+                            "average_return": null,
+                            "excluded": {},
+                            "source": "completed_trading_checkpoints"
+                        },
+                        "impact": {
+                            "score": 90,
+                            "raw_score": 90,
+                            "event_connection": {
+                                "pass": true,
+                                "role": "EVENT_ACTOR",
+                                "evidence": [
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CONTRACT",
+                                        "text": "싸이버원, EBS 정보보안 사업 재수주…3년간 39억원 규모",
+                                        "source": "이데일리_증권",
+                                        "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02482966645684096",
+                                        "published_at": "2026-12-31T10:49:39+09:00",
+                                        "amount_text": [
+                                            "39억원"
+                                        ]
+                                    },
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CONTRACT",
+                                        "text": "싸이버원, EBS 정보보안 사업 재수주",
+                                        "source": "이데일리_증권",
+                                        "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02482966645684096",
+                                        "published_at": "2026-12-31T10:49:39+09:00",
+                                        "amount_text": []
+                                    }
+                                ],
+                                "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                            },
+                            "memo": "뉴스 사건 당사자 연결 확인(이익 효과 미확인)",
+                            "matched": [],
+                            "strong_matched": [],
+                            "customer_matched": [],
+                            "reasons": [
+                                "기사의 사건 당사자 기업명 확인",
+                                "기사에 종목코드 등장"
+                            ],
+                            "exclude": false,
+                            "exclude_reason": ""
+                        },
+                        "final_score": 103.0,
+                        "score_version": "evidence_dedup_v3",
+                        "score_breakdown": {
+                            "finance": 22.0,
+                            "market": 17.0,
+                            "business": 0,
+                            "chart": 37.0,
+                            "learning": 0.0,
+                            "impact": 27
+                        },
+                        "score_excluded": {
+                            "article_frequency": 0.0,
+                            "direct_mention": 100.0
+                        },
+                        "score_policy": "impact_included_capped_30pct",
+                        "score_unit": "heuristic_ranking_points_not_probability",
+                        "grade_status": "uncalibrated",
+                        "grade": "🧪 검증중",
+                        "reason": [
+                            "사건 신호 80점",
+                            "사업영역 후보",
+                            "재무 우수",
+                            "시장 반응",
+                            "20일선 위, 60일선 위, 120일선 위, 고점 대비 적당한 조정, 20일 신고가 돌파",
+                            "뉴스 사건 당사자 연결 확인(이익 효과 미확인)"
+                        ],
+                        "event_connection": {
+                            "pass": true,
+                            "role": "EVENT_ACTOR",
+                            "evidence": [
+                                {
+                                    "role": "EVENT_ACTOR",
+                                    "event_type": "CONTRACT",
+                                    "text": "싸이버원, EBS 정보보안 사업 재수주…3년간 39억원 규모",
+                                    "source": "이데일리_증권",
+                                    "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02482966645684096",
+                                    "published_at": "2026-12-31T10:49:39+09:00",
+                                    "amount_text": [
+                                        "39억원"
+                                    ]
+                                },
+                                {
+                                    "role": "EVENT_ACTOR",
+                                    "event_type": "CONTRACT",
+                                    "text": "싸이버원, EBS 정보보안 사업 재수주",
+                                    "source": "이데일리_증권",
+                                    "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02482966645684096",
+                                    "published_at": "2026-12-31T10:49:39+09:00",
+                                    "amount_text": []
+                                }
+                            ],
+                            "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                        },
+                        "pre_news_activity": {
+                            "status": "ok",
+                            "volume_ratio": 1.031,
+                            "estimated_value_ratio": 1.1551,
+                            "score_effect": 0,
+                            "cutoff_policy": "strict_prior_calendar_day",
+                            "value_method": "close_x_volume_estimate",
+                            "reference_at": "2026-12-31T10:49:39+09:00",
+                            "analysis_as_of": "2027-01-01T12:35:20.116049+09:00",
+                            "observed_sessions": 25,
+                            "required_sessions": 25,
+                            "session_dates": [
+                                "2026-11-25",
+                                "2026-11-26",
+                                "2026-11-27",
+                                "2026-11-30",
+                                "2026-12-01",
+                                "2026-12-02",
+                                "2026-12-03",
+                                "2026-12-04",
+                                "2026-12-07",
+                                "2026-12-08",
+                                "2026-12-09",
+                                "2026-12-10",
+                                "2026-12-11",
+                                "2026-12-14",
+                                "2026-12-15",
+                                "2026-12-16",
+                                "2026-12-17",
+                                "2026-12-18",
+                                "2026-12-21",
+                                "2026-12-22",
+                                "2026-12-23",
+                                "2026-12-24",
+                                "2026-12-28",
+                                "2026-12-29",
+                                "2026-12-30"
+                            ],
+                            "baseline_sessions": 20,
+                            "recent_sessions": 5,
+                            "baseline_dates": [
+                                "2026-11-25",
+                                "2026-11-26",
+                                "2026-11-27",
+                                "2026-11-30",
+                                "2026-12-01",
+                                "2026-12-02",
+                                "2026-12-03",
+                                "2026-12-04",
+                                "2026-12-07",
+                                "2026-12-08",
+                                "2026-12-09",
+                                "2026-12-10",
+                                "2026-12-11",
+                                "2026-12-14",
+                                "2026-12-15",
+                                "2026-12-16",
+                                "2026-12-17",
+                                "2026-12-18",
+                                "2026-12-21",
+                                "2026-12-22"
+                            ],
+                            "recent_dates": [
+                                "2026-12-23",
+                                "2026-12-24",
+                                "2026-12-28",
+                                "2026-12-29",
+                                "2026-12-30"
+                            ],
+                            "baseline_avg_volume": 506800.7,
+                            "recent_avg_volume": 522496.6,
+                            "baseline_avg_estimated_value": 1650966634.75,
+                            "recent_avg_estimated_value": 1907016268.0,
+                            "last_session_date": "2026-12-30",
+                            "reference_scope": "earliest_available_linked_article",
+                            "news_link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02482966645684096",
+                            "news_source": "이데일리_증권",
+                            "news_timezone_assumed_kst": false,
+                            "data_source": "NAVER_daily_chart",
+                            "observation_recorded_at": "2027-01-01T03:35:20.955060+00:00"
+                        }
+                    }
+                ]
+            },
+            {
+                "theme": {
+                    "name": "기업 직접사건",
+                    "analysis_route": "DIRECT_EVENT",
+                    "candidate_codes": [
+                        "005960"
+                    ],
+                    "articles": [
+                        {
+                            "title": "동부건설, 단일판매ㆍ공급계약체결",
+                            "summary": "DART 공시 원문: 단일판매ㆍ공급계약체결. 접수번호 20261231800558. 접수일 2026-12-31. 제출인 동부건설.",
+                            "source": "DART",
+                            "market": "KR",
+                            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800558",
+                            "published": "2026-12-31",
+                            "published_at": "2026-12-31T00:00:00+09:00",
+                            "corp_code": "00115612",
+                            "stock_code": "005960",
+                            "corp_name": "동부건설",
+                            "rcept_no": "20261231800558",
+                            "report_name": "단일판매ㆍ공급계약체결",
+                            "disclosure_kind": "CONTRACT",
+                            "score_effect": 0,
+                            "event_score_raw": 80,
+                            "event_reasons": [
+                                "사건신분:CONFIRMED",
+                                "사건유형:CONTRACT",
+                                "DART 공시 원문(단일판매ㆍ공급계약체결) 확인"
+                            ]
+                        }
+                    ],
+                    "score": 80,
+                    "event_score": 80,
+                    "frequency_score": 0,
+                    "event_keys": [
+                        "동부건설_CONTRACT_85ca3ccfd276"
+                    ],
+                    "reason": "기사에 확인된 국내 상장사 직접사건 검증"
+                },
+                "ranked": [
+                    {
+                        "name": "동부건설",
+                        "code": "005960",
+                        "sector": "토목 건설업",
+                        "theme_score": 0,
+                        "event_score": 80,
+                        "relation_score": 100,
+                        "finance": {
+                            "score": 26,
+                            "memo": "PER 저평가, PBR 저평가, 흑자, 부채 보통",
+                            "per": 2.32,
+                            "pbr": 0.28,
+                            "op_margin": 2.68,
+                            "debt_ratio": 193.7,
+                            "quality": {
+                                "score": 0,
+                                "grade": "D",
+                                "sales_growth": 20.35,
+                                "profit_growth": 3.33,
+                                "roe_avg": -2.44,
+                                "roe_min": -23.74,
+                                "op_margin": 2.42,
+                                "debt_ratio": 206.43,
+                                "memo": "Champion Score 0점",
+                                "records": [
+                                    {
+                                        "year": 2022,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2022,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20230314001212"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2022,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 1461208947333,
+                                        "op": 41253381219,
+                                        "net_income": 39355378983,
+                                        "equity": 583588347208,
+                                        "roe": 6.74,
+                                        "op_margin": 2.82,
+                                        "debt_ratio": 171.03
+                                    },
+                                    {
+                                        "year": 2023,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2023,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20240318000506"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2023,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 1899979526270,
+                                        "op": 30156163241,
+                                        "net_income": -4854316016,
+                                        "equity": 580558728890,
+                                        "roe": -0.84,
+                                        "op_margin": 1.59,
+                                        "debt_ratio": 211.34
+                                    },
+                                    {
+                                        "year": 2024,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2024,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20250812000691"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2024,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 1688369156822,
+                                        "op": -96940269971,
+                                        "net_income": -107507005059,
+                                        "equity": 452761664688,
+                                        "roe": -23.74,
+                                        "op_margin": -5.74,
+                                        "debt_ratio": 264.67
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2025,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20260316001362"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2025,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 1758625710036,
+                                        "op": 42628317835,
+                                        "net_income": 44513030968,
+                                        "equity": 550820451851,
+                                        "roe": 8.08,
+                                        "op_margin": 2.42,
+                                        "debt_ratio": 206.43
+                                    }
+                                ],
+                                "reason": [
+                                    "5년 매출 성장 양호",
+                                    "5년 영업이익 유지",
+                                    "5년 평균 ROE 적자",
+                                    "ROE 변동성 주의",
+                                    "최근 흑자",
+                                    "부채비율 높음"
+                                ]
+                            },
+                            "report": {
+                                "status": "ok",
+                                "year": 2026,
+                                "report_code": "11014",
+                                "fs_div": "CFS",
+                                "basis": "year_to_date",
+                                "receipt_numbers": [
+                                    "20261116002160"
+                                ],
+                                "attempts": [
+                                    {
+                                        "year": 2026,
+                                        "report_code": "11011",
+                                        "fs_div": "CFS",
+                                        "status": "013"
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "report_code": "11011",
+                                        "fs_div": "OFS",
+                                        "status": "013"
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "report_code": "11014",
+                                        "fs_div": "CFS",
+                                        "status": "000"
+                                    }
+                                ]
+                            },
+                            "exclude": false,
+                            "exclude_reason": ""
+                        },
+                        "market": {
+                            "score": 7,
+                            "memo": "상승 반응, 거래대금 약함",
+                            "change_rate": 3.97,
+                            "volume": 559573,
+                            "trading_value": 3956181110,
+                            "trading_date": "20261230",
+                            "trading_value_is_estimate": true,
+                            "close_price": 7070.0,
+                            "price_date": "2026-12-30",
+                            "price_source": "YAHOO_REGULAR_CLOSE",
+                            "volume_ratio_20d": 5.9,
+                            "value_ratio_20d": 6.27,
+                            "foreign_net": -43690,
+                            "institution_net": -2515,
+                            "individual_net": 46205,
+                            "supply_available": true
+                        },
+                        "verify": {
+                            "pass": true,
+                            "score": 0,
+                            "stage": "connection",
+                            "memo": "KRX 등록 업종·기사 직접 사건 당사자 확인(산업 수혜 미확정)",
+                            "matched": [
+                                "토목 건설업"
+                            ],
+                            "source": "KRX_LIST_AND_EVENT_ARTICLE",
+                            "sector": "토목 건설업",
+                            "event_connection": {
+                                "pass": true,
+                                "role": "EVENT_ACTOR",
+                                "evidence": [
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CONTRACT",
+                                        "text": "동부건설, 단일판매ㆍ공급계약체결",
+                                        "source": "DART",
+                                        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800558",
+                                        "published_at": "2026-12-31T00:00:00+09:00",
+                                        "amount_text": []
+                                    }
+                                ],
+                                "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                            }
+                        },
+                        "company": {
+                            "score": 0,
+                            "exclude": false,
+                            "memo": "KRX 등록 업종·기사 직접 사건 당사자 확인(산업 수혜 미확정)",
+                            "matched": {
+                                "business": [
+                                    "토목 건설업"
+                                ]
+                            },
+                            "source": "KRX_LIST_AND_EVENT_ARTICLE"
+                        },
+                        "chart": {
+                            "score": -5,
+                            "memo": "20일선 위, 60일선 아래, 120일선 아래, 120일선 아래(감점)",
+                            "details": {
+                                "current": 7070.0,
+                                "price_date": "2026-12-30",
+                                "price_source": "YAHOO_REGULAR_CLOSE",
+                                "ma20": 6525.0,
+                                "ma60": 7086.83,
+                                "ma120": 7248.17,
+                                "high_52w": 10610.0,
+                                "high_52w_start_exclusive": "2025-12-31",
+                                "high_52w_end": "2026-12-30",
+                                "high_52w_invalid_dates": [],
+                                "high_52w_gap": -33.36,
+                                "price_corrections": []
+                            },
+                            "trend_below_ma120": true
+                        },
+                        "learning": {
+                            "score": 0,
+                            "memo": "검증 표본 부족",
+                            "sample_count": 0,
+                            "status": "no_verified_outcomes",
+                            "minimum_samples": 5,
+                            "horizon": 5,
+                            "average_return": null,
+                            "excluded": {},
+                            "source": "completed_trading_checkpoints"
+                        },
+                        "impact": {
+                            "score": 70,
+                            "raw_score": 70,
+                            "event_connection": {
+                                "pass": true,
+                                "role": "EVENT_ACTOR",
+                                "evidence": [
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CONTRACT",
+                                        "text": "동부건설, 단일판매ㆍ공급계약체결",
+                                        "source": "DART",
+                                        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800558",
+                                        "published_at": "2026-12-31T00:00:00+09:00",
+                                        "amount_text": []
+                                    }
+                                ],
+                                "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                            },
+                            "memo": "뉴스 사건 당사자 연결 확인(이익 효과 미확인)",
+                            "matched": [],
+                            "strong_matched": [],
+                            "customer_matched": [],
+                            "reasons": [
+                                "기사의 사건 당사자 기업명 확인"
+                            ],
+                            "exclude": false,
+                            "exclude_reason": ""
+                        },
+                        "final_score": 49.0,
+                        "score_version": "evidence_dedup_v3",
+                        "score_breakdown": {
+                            "finance": 26.0,
+                            "market": 7.0,
+                            "business": 0,
+                            "chart": -5.0,
+                            "learning": 0.0,
+                            "impact": 21
+                        },
+                        "score_excluded": {
+                            "article_frequency": 0.0,
+                            "direct_mention": 100.0
+                        },
+                        "score_policy": "impact_included_capped_30pct",
+                        "score_unit": "heuristic_ranking_points_not_probability",
+                        "grade_status": "uncalibrated",
+                        "grade": "🧪 검증중",
+                        "reason": [
+                            "사건 신호 80점",
+                            "사업영역 후보",
+                            "재무 우수",
+                            "20일선 위, 60일선 아래, 120일선 아래, 120일선 아래(감점)",
+                            "뉴스 사건 당사자 연결 확인(이익 효과 미확인)"
+                        ],
+                        "event_connection": {
+                            "pass": true,
+                            "role": "EVENT_ACTOR",
+                            "evidence": [
+                                {
+                                    "role": "EVENT_ACTOR",
+                                    "event_type": "CONTRACT",
+                                    "text": "동부건설, 단일판매ㆍ공급계약체결",
+                                    "source": "DART",
+                                    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800558",
+                                    "published_at": "2026-12-31T00:00:00+09:00",
+                                    "amount_text": []
+                                }
+                            ],
+                            "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                        },
+                        "pre_news_activity": {
+                            "status": "ok",
+                            "volume_ratio": 3.4453,
+                            "estimated_value_ratio": 3.8637,
+                            "score_effect": 0,
+                            "cutoff_policy": "strict_prior_calendar_day",
+                            "value_method": "close_x_volume_estimate",
+                            "reference_at": "2026-12-31T00:00:00+09:00",
+                            "analysis_as_of": "2027-01-01T12:36:14.924714+09:00",
+                            "observed_sessions": 25,
+                            "required_sessions": 25,
+                            "session_dates": [
+                                "2026-11-25",
+                                "2026-11-26",
+                                "2026-11-27",
+                                "2026-11-30",
+                                "2026-12-01",
+                                "2026-12-02",
+                                "2026-12-03",
+                                "2026-12-04",
+                                "2026-12-07",
+                                "2026-12-08",
+                                "2026-12-09",
+                                "2026-12-10",
+                                "2026-12-11",
+                                "2026-12-14",
+                                "2026-12-15",
+                                "2026-12-16",
+                                "2026-12-17",
+                                "2026-12-18",
+                                "2026-12-21",
+                                "2026-12-22",
+                                "2026-12-23",
+                                "2026-12-24",
+                                "2026-12-28",
+                                "2026-12-29",
+                                "2026-12-30"
+                            ],
+                            "baseline_sessions": 20,
+                            "recent_sessions": 5,
+                            "baseline_dates": [
+                                "2026-11-25",
+                                "2026-11-26",
+                                "2026-11-27",
+                                "2026-11-30",
+                                "2026-12-01",
+                                "2026-12-02",
+                                "2026-12-03",
+                                "2026-12-04",
+                                "2026-12-07",
+                                "2026-12-08",
+                                "2026-12-09",
+                                "2026-12-10",
+                                "2026-12-11",
+                                "2026-12-14",
+                                "2026-12-15",
+                                "2026-12-16",
+                                "2026-12-17",
+                                "2026-12-18",
+                                "2026-12-21",
+                                "2026-12-22"
+                            ],
+                            "recent_dates": [
+                                "2026-12-23",
+                                "2026-12-24",
+                                "2026-12-28",
+                                "2026-12-29",
+                                "2026-12-30"
+                            ],
+                            "baseline_avg_volume": 72052.45,
+                            "recent_avg_volume": 248241.6,
+                            "baseline_avg_estimated_value": 459266840.0,
+                            "recent_avg_estimated_value": 1774491902.0,
+                            "last_session_date": "2026-12-30",
+                            "reference_scope": "earliest_available_linked_article",
+                            "news_link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800558",
+                            "news_source": "DART",
+                            "news_timezone_assumed_kst": false,
+                            "data_source": "NAVER_daily_chart",
+                            "observation_recorded_at": "2027-01-01T03:36:15.417310+00:00"
+                        }
+                    }
+                ]
+            },
+            {
+                "theme": {
+                    "name": "기업 직접사건",
+                    "analysis_route": "DIRECT_EVENT",
+                    "candidate_codes": [
+                        "022100"
+                    ],
+                    "articles": [
+                        {
+                            "title": "포스코DX, 단일판매ㆍ공급계약체결",
+                            "summary": "DART 공시 원문: 단일판매ㆍ공급계약체결. 접수번호 20261231800053. 접수일 2026-12-31. 제출인 포스코DX.",
+                            "source": "DART",
+                            "market": "KR",
+                            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800053",
+                            "published": "2026-12-31",
+                            "published_at": "2026-12-31T00:00:00+09:00",
+                            "corp_code": "00155212",
+                            "stock_code": "022100",
+                            "corp_name": "포스코DX",
+                            "rcept_no": "20261231800053",
+                            "report_name": "단일판매ㆍ공급계약체결",
+                            "disclosure_kind": "CONTRACT",
+                            "score_effect": 0,
+                            "event_score_raw": 80,
+                            "event_reasons": [
+                                "사건신분:CONFIRMED",
+                                "사건유형:CONTRACT",
+                                "DART 공시 원문(단일판매ㆍ공급계약체결) 확인"
+                            ]
+                        }
+                    ],
+                    "score": 80,
+                    "event_score": 80,
+                    "frequency_score": 0,
+                    "event_keys": [
+                        "포스코DX_CONTRACT_e072d5e4fc2f"
+                    ],
+                    "reason": "기사에 확인된 국내 상장사 직접사건 검증"
+                },
+                "ranked": [
+                    {
+                        "name": "포스코DX",
+                        "code": "022100",
+                        "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업",
+                        "theme_score": 0,
+                        "event_score": 80,
+                        "relation_score": 100,
+                        "finance": {
+                            "score": 5,
+                            "memo": "PER 고평가, PBR 높음, 흑자, 부채 안정, Champion 8점",
+                            "per": 121.75,
+                            "pbr": 6.36,
+                            "op_margin": 4.11,
+                            "debt_ratio": 41.47,
+                            "quality": {
+                                "score": 8,
+                                "grade": "D",
+                                "sales_growth": -6.72,
+                                "profit_growth": -6.62,
+                                "roe_avg": 14.27,
+                                "roe_min": 9.19,
+                                "op_margin": 5.62,
+                                "debt_ratio": 45.73,
+                                "memo": "Champion Score 8점",
+                                "records": [
+                                    {
+                                        "year": 2022,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2022,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20230310000806"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2022,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 1152680199426,
+                                        "op": 64668494002,
+                                        "net_income": 45850938928,
+                                        "equity": 413992509859,
+                                        "roe": 11.08,
+                                        "op_margin": 5.61,
+                                        "debt_ratio": 105.7
+                                    },
+                                    {
+                                        "year": 2023,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2023,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20240618000197"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2023,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 1485875620930,
+                                        "op": 110563784581,
+                                        "net_income": 92128228460,
+                                        "equity": 461449382203,
+                                        "roe": 19.96,
+                                        "op_margin": 7.44,
+                                        "debt_ratio": 92.83
+                                    },
+                                    {
+                                        "year": 2024,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2024,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20250314001261"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2024,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 1473290670631,
+                                        "op": 108991969223,
+                                        "net_income": 88599060003,
+                                        "equity": 525897500876,
+                                        "roe": 16.85,
+                                        "op_margin": 7.4,
+                                        "debt_ratio": 69.7
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "report": {
+                                            "status": "ok",
+                                            "year": 2025,
+                                            "report_code": "11011",
+                                            "fs_div": "CFS",
+                                            "basis": "annual",
+                                            "receipt_numbers": [
+                                                "20260417000431"
+                                            ],
+                                            "attempts": [
+                                                {
+                                                    "year": 2025,
+                                                    "report_code": "11011",
+                                                    "fs_div": "CFS",
+                                                    "status": "000"
+                                                }
+                                            ]
+                                        },
+                                        "sales": 1075175363044,
+                                        "op": 60388586087,
+                                        "net_income": 52623905401,
+                                        "equity": 572559763845,
+                                        "roe": 9.19,
+                                        "op_margin": 5.62,
+                                        "debt_ratio": 45.73
+                                    }
+                                ],
+                                "reason": [
+                                    "5년 매출 감소",
+                                    "5년 영업이익 감소",
+                                    "5년 평균 ROE 보통 14.27%",
+                                    "ROE 안정성 보통",
+                                    "최근 흑자",
+                                    "부채비율 안정"
+                                ]
+                            },
+                            "report": {
+                                "status": "ok",
+                                "year": 2026,
+                                "report_code": "11014",
+                                "fs_div": "CFS",
+                                "basis": "year_to_date",
+                                "receipt_numbers": [
+                                    "20261113000526"
+                                ],
+                                "attempts": [
+                                    {
+                                        "year": 2026,
+                                        "report_code": "11011",
+                                        "fs_div": "CFS",
+                                        "status": "013"
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "report_code": "11011",
+                                        "fs_div": "OFS",
+                                        "status": "013"
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "report_code": "11014",
+                                        "fs_div": "CFS",
+                                        "status": "000"
+                                    }
+                                ]
+                            },
+                            "exclude": false,
+                            "exclude_reason": ""
+                        },
+                        "market": {
+                            "score": 2,
+                            "memo": "초기 반응, 거래대금 약함",
+                            "change_rate": 1.04,
+                            "volume": 278355,
+                            "trading_value": 6791862000,
+                            "trading_date": "20261230",
+                            "trading_value_is_estimate": true,
+                            "close_price": 24400.0,
+                            "price_date": "2026-12-30",
+                            "price_source": "YAHOO_REGULAR_CLOSE",
+                            "volume_ratio_20d": 0.6,
+                            "value_ratio_20d": 0.59,
+                            "foreign_net": 18861,
+                            "institution_net": -5168,
+                            "individual_net": -7788,
+                            "supply_available": true
+                        },
+                        "verify": {
+                            "pass": true,
+                            "score": 0,
+                            "stage": "connection",
+                            "memo": "KRX 등록 업종·기사 직접 사건 당사자 확인(산업 수혜 미확정)",
+                            "matched": [
+                                "건축기술, 엔지니어링 및 관련 기술 서비스업"
+                            ],
+                            "source": "KRX_LIST_AND_EVENT_ARTICLE",
+                            "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업",
+                            "event_connection": {
+                                "pass": true,
+                                "role": "EVENT_ACTOR",
+                                "evidence": [
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CONTRACT",
+                                        "text": "포스코DX, 단일판매ㆍ공급계약체결",
+                                        "source": "DART",
+                                        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800053",
+                                        "published_at": "2026-12-31T00:00:00+09:00",
+                                        "amount_text": []
+                                    }
+                                ],
+                                "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                            }
+                        },
+                        "company": {
+                            "score": 0,
+                            "exclude": false,
+                            "memo": "KRX 등록 업종·기사 직접 사건 당사자 확인(산업 수혜 미확정)",
+                            "matched": {
+                                "business": [
+                                    "건축기술, 엔지니어링 및 관련 기술 서비스업"
+                                ]
+                            },
+                            "source": "KRX_LIST_AND_EVENT_ARTICLE"
+                        },
+                        "chart": {
+                            "score": 12,
+                            "memo": "20일선 위, 60일선 위, 120일선 위, 장기 약세 주의",
+                            "details": {
+                                "current": 24400.0,
+                                "price_date": "2026-12-30",
+                                "price_source": "YAHOO_REGULAR_CLOSE",
+                                "ma20": 24325.0,
+                                "ma60": 21788.67,
+                                "ma120": 21053.0,
+                                "high_52w": 45600.0,
+                                "high_52w_start_exclusive": "2025-12-31",
+                                "high_52w_end": "2026-12-30",
+                                "high_52w_invalid_dates": [],
+                                "high_52w_gap": -46.49,
+                                "price_corrections": []
+                            }
+                        },
+                        "learning": {
+                            "score": 0,
+                            "memo": "검증 표본 부족",
+                            "sample_count": 1,
+                            "status": "available",
+                            "minimum_samples": 5,
+                            "horizon": 5,
+                            "average_return": 3.23,
+                            "excluded": {
+                                "duplicate_rows": 0
+                            },
+                            "source": "completed_trading_checkpoints"
+                        },
+                        "impact": {
+                            "score": 70,
+                            "raw_score": 70,
+                            "event_connection": {
+                                "pass": true,
+                                "role": "EVENT_ACTOR",
+                                "evidence": [
+                                    {
+                                        "role": "EVENT_ACTOR",
+                                        "event_type": "CONTRACT",
+                                        "text": "포스코DX, 단일판매ㆍ공급계약체결",
+                                        "source": "DART",
+                                        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800053",
+                                        "published_at": "2026-12-31T00:00:00+09:00",
+                                        "amount_text": []
+                                    }
+                                ],
+                                "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                            },
+                            "memo": "뉴스 사건 당사자 연결 확인(이익 효과 미확인)",
+                            "matched": [],
+                            "strong_matched": [],
+                            "customer_matched": [],
+                            "reasons": [
+                                "기사의 사건 당사자 기업명 확인"
+                            ],
+                            "exclude": false,
+                            "exclude_reason": ""
+                        },
+                        "final_score": 40.0,
+                        "score_version": "evidence_dedup_v3",
+                        "score_breakdown": {
+                            "finance": 5.0,
+                            "market": 2.0,
+                            "business": 0,
+                            "chart": 12.0,
+                            "learning": 0.0,
+                            "impact": 21
+                        },
+                        "score_excluded": {
+                            "article_frequency": 0.0,
+                            "direct_mention": 100.0
+                        },
+                        "score_policy": "impact_included_capped_30pct",
+                        "score_unit": "heuristic_ranking_points_not_probability",
+                        "grade_status": "uncalibrated",
+                        "grade": "🧪 검증중",
+                        "reason": [
+                            "사건 신호 80점",
+                            "사업영역 후보",
+                            "20일선 위, 60일선 위, 120일선 위, 장기 약세 주의",
+                            "뉴스 사건 당사자 연결 확인(이익 효과 미확인)"
+                        ],
+                        "event_connection": {
+                            "pass": true,
+                            "role": "EVENT_ACTOR",
+                            "evidence": [
+                                {
+                                    "role": "EVENT_ACTOR",
+                                    "event_type": "CONTRACT",
+                                    "text": "포스코DX, 단일판매ㆍ공급계약체결",
+                                    "source": "DART",
+                                    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800053",
+                                    "published_at": "2026-12-31T00:00:00+09:00",
+                                    "amount_text": []
+                                }
+                            ],
+                            "reason": "기사에 명시된 사건 당사자(매출 귀속·이익 효과는 별도 검증)"
+                        },
+                        "pre_news_activity": {
+                            "status": "ok",
+                            "volume_ratio": 0.4949,
+                            "estimated_value_ratio": 0.486,
+                            "score_effect": 0,
+                            "cutoff_policy": "strict_prior_calendar_day",
+                            "value_method": "close_x_volume_estimate",
+                            "reference_at": "2026-12-31T00:00:00+09:00",
+                            "analysis_as_of": "2027-01-01T12:37:37.829517+09:00",
+                            "observed_sessions": 25,
+                            "required_sessions": 25,
+                            "session_dates": [
+                                "2026-11-25",
+                                "2026-11-26",
+                                "2026-11-27",
+                                "2026-11-30",
+                                "2026-12-01",
+                                "2026-12-02",
+                                "2026-12-03",
+                                "2026-12-04",
+                                "2026-12-07",
+                                "2026-12-08",
+                                "2026-12-09",
+                                "2026-12-10",
+                                "2026-12-11",
+                                "2026-12-14",
+                                "2026-12-15",
+                                "2026-12-16",
+                                "2026-12-17",
+                                "2026-12-18",
+                                "2026-12-21",
+                                "2026-12-22",
+                                "2026-12-23",
+                                "2026-12-24",
+                                "2026-12-28",
+                                "2026-12-29",
+                                "2026-12-30"
+                            ],
+                            "baseline_sessions": 20,
+                            "recent_sessions": 5,
+                            "baseline_dates": [
+                                "2026-11-25",
+                                "2026-11-26",
+                                "2026-11-27",
+                                "2026-11-30",
+                                "2026-12-01",
+                                "2026-12-02",
+                                "2026-12-03",
+                                "2026-12-04",
+                                "2026-12-07",
+                                "2026-12-08",
+                                "2026-12-09",
+                                "2026-12-10",
+                                "2026-12-11",
+                                "2026-12-14",
+                                "2026-12-15",
+                                "2026-12-16",
+                                "2026-12-17",
+                                "2026-12-18",
+                                "2026-12-21",
+                                "2026-12-22"
+                            ],
+                            "recent_dates": [
+                                "2026-12-23",
+                                "2026-12-24",
+                                "2026-12-28",
+                                "2026-12-29",
+                                "2026-12-30"
+                            ],
+                            "baseline_avg_volume": 465347.9,
+                            "recent_avg_volume": 230297.2,
+                            "baseline_avg_estimated_value": 11430617145.0,
+                            "recent_avg_estimated_value": 5554890410.0,
+                            "last_session_date": "2026-12-30",
+                            "reference_scope": "earliest_available_linked_article",
+                            "news_link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800053",
+                            "news_source": "DART",
+                            "news_timezone_assumed_kst": false,
+                            "data_source": "NAVER_daily_chart",
+                            "observation_recorded_at": "2027-01-01T03:37:38.657862+00:00"
+                        }
+                    }
+                ]
+            }
+        ]
     }
 ]
