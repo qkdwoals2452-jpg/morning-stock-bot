@@ -60,6 +60,11 @@ MIN_TRADING_VALUE = 10_000_000_000
 DRAWDOWN_WATCH_GAP = -60
 # 텔레그램에 표시할 관찰 종목 최대 개수(전체는 analysis_status에 보존)
 DRAWDOWN_WATCH_LIMIT = 5
+# 추격매수 필터: 발송(평가) 시점 등락률이 이 값(%) 이상이면 정식 추천 대신
+# '이미 급등 · 관찰'로 분리한다(market_engine의 '급등 강세' +7% 기준과 같은 선).
+CHASE_FILTER_CHANGE_RATE = 7.0
+# 텔레그램에 표시할 '이미 급등 · 관찰' 종목 최대 개수
+CHASE_WATCH_LIMIT = 5
 # 거래대금 하드 게이트 기준(원)
 MARKET_MIN_TRADING_VALUE = 30_0000_0000
 

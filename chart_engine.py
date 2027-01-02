@@ -102,7 +102,14 @@ def _normalize_price_history(data, start, cutoff, source, max_rows=260, allow_mi
         if volume_value is not None and (isinstance(volume_value, bool) or volume is None
                                          or not math.isfinite(volume) or volume < 0):
             volume = None
-        item = {"date": day.isoformat(), "close": close, "high": high,
+        # 시가는 다음 거래일 시가 기준가(next_open_price)에만 쓰인다. 고가·저가 범위를
+        # 벗어난 시가는 시세 출처가 모호하므로 None으로 둔다(종가 계산·기존 품질 플래그에
+        # 영향을 주지 않도록 quality_issues는 건드리지 않는다).
+        opening = _optional_price(row.get("openPrice", row.get("open")))
+        if opening is not None and ((high is not None and opening > high)
+                                    or (low is not None and opening < low)):
+            opening = None
+        item = {"date": day.isoformat(), "open": opening, "close": close, "high": high,
                 "low": low, "volume": volume, "source": source}
         if issues:
             item["quality_issues"] = issues
@@ -139,12 +146,16 @@ def _regular_session_rows(payload, symbol):
         for field in fields
     ):
         raise ValueError("일봉 날짜와 가격 개수 불일치")
+    # 시가는 선택 필드다(없거나 길이가 다르면 openPrice=None).
+    opens = quote.get("open")
+    open_ok = isinstance(opens, list) and len(opens) == len(stamps)
     rows = []
     for index, stamp in enumerate(stamps):
         if isinstance(stamp, bool) or not isinstance(stamp, (int, float)) or not math.isfinite(stamp):
             raise ValueError("일봉 timestamp 확인불가")
         day = datetime.fromtimestamp(stamp, ZoneInfo("Asia/Seoul")).strftime("%Y%m%d")
-        rows.append({"localDate": day, **{field: quote[field][index] for field in fields}})
+        rows.append({"localDate": day, "openPrice": opens[index] if open_ok else None,
+                     **{field: quote[field][index] for field in fields}})
     return rows
 
 

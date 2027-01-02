@@ -141,12 +141,16 @@ def _resolve_api_key(api_key=None):
 
 
 def fetch_dart_rows(bgn_de=None, end_de=None, api_key=None, today=None,
-                    max_pages=MAX_PAGES, corp_code=None):
+                    max_pages=MAX_PAGES, corp_code=None, status=None):
     """OpenDART list.json에서 유가증권(Y)·코스닥(K) 공시 원시 행을 모은다.
 
     corp_code(8자리)를 주면 그 회사의 공시만 조회한다(리플레이·검증용).
     실패해도 예외를 던지지 않고 그때까지 모은 행(없으면 [])을 돌려준다.
+    status dict를 주면 {'ok', 'calls', 'failures', 'rows'} 진단을 채운다(감시 워처가
+    '공시 없음'과 '조회 실패'를 구분하는 데 쓴다).
     """
+    diagnostics = status if isinstance(status, dict) else {}
+    diagnostics.update({'ok': False, 'calls': 0, 'failures': 0, 'rows': 0})
     key = _resolve_api_key(api_key)
     if not key:
         print('DART 공시 스캔 생략: API 키 없음')
@@ -181,23 +185,27 @@ def fetch_dart_rows(bgn_de=None, end_de=None, api_key=None, today=None,
                 params['corp_cls'] = corp_cls
             try:
                 response = requests.get(DART_LIST_URL, params=params, timeout=TIMEOUT)
+                diagnostics['calls'] = diagnostics.get('calls', 0) + 1
                 response.raise_for_status()
                 payload = response.json()
             except Exception as exc:
                 # 예외 메시지에는 API 키가 든 요청 URL이 섞일 수 있어 유형만 남긴다.
+                diagnostics['failures'] = diagnostics.get('failures', 0) + 1
                 print('DART 공시 목록 조회 실패(%s, page %d): %s' % (
                     corp_cls, page, type(exc).__name__))
                 break
             if not isinstance(payload, dict):
+                diagnostics['failures'] = diagnostics.get('failures', 0) + 1
                 print('DART 공시 목록 응답 형식 오류(%s)' % corp_cls)
                 break
-            status = str(payload.get('status', ''))
-            if status == '013':  # 조회 결과 없음
+            status_code = str(payload.get('status', ''))
+            if status_code == '013':  # 조회 결과 없음
                 break
-            if status != '000':
+            if status_code != '000':
+                diagnostics['failures'] = diagnostics.get('failures', 0) + 1
                 message = re.sub(r'\s+', ' ', str(payload.get('message') or ''))[:120]
                 print('DART 공시 목록 API 오류(%s): status=%s message=%s' % (
-                    corp_cls, status, message))
+                    corp_cls, status_code, message))
                 break
             batch = payload.get('list') or []
             if not isinstance(batch, list) or not batch:
@@ -212,6 +220,8 @@ def fetch_dart_rows(bgn_de=None, end_de=None, api_key=None, today=None,
             page += 1
         else:
             print('DART 공시 목록 페이지 상한(%d) 도달: %s' % (max_pages, corp_cls))
+    diagnostics.update({'ok': bool(diagnostics.get('calls')) and not diagnostics.get('failures'),
+                        'rows': len(rows)})
     print('DART 공시 원시 목록:', len(rows))
     return rows
 

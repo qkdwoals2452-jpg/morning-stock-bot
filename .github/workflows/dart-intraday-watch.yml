@@ -1,0 +1,62 @@
+name: ORION DART Intraday Watch
+
+on:
+  schedule:
+    # 장중 DART 공시 감시(평일 08:00~17:50 KST). UTC=KST-9.
+    # 정각(:00분)은 GitHub Actions 혼잡 시간대라 :04분부터 10분 간격으로 돌린다.
+    # UTC 일~목 23:04~23:54 = KST 월~금 08:04~08:54
+    - cron: '4-54/10 23 * * 0-4'
+    # UTC 월~금 00:04~08:54 = KST 월~금 09:04~17:54
+    - cron: '4-54/10 0-8 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: orion-dart-intraday
+  cancel-in-progress: false
+
+env:
+  ORION_TELEGRAM_BOT_TOKEN: ${{ secrets.ORION_TELEGRAM_BOT_TOKEN }}
+  ORION_TELEGRAM_CHAT_ID: ${{ secrets.ORION_TELEGRAM_CHAT_ID }}
+  ORION_DART_API_KEY: ${{ secrets.ORION_DART_API_KEY }}
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: 코드 가져오기
+        uses: actions/checkout@v4
+
+      - name: 파이썬 설치
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: 라이브러리 설치
+        run: pip install requests
+
+      - name: 장중 DART 공시 감시
+        run: python -u dart_intraday_watch.py
+
+      # 새 공시를 알렸거나 하루 기준선을 세운 날에만 상태 파일이 바뀐다.
+      - name: 감시 상태 저장
+        if: always()
+        run: |
+          if [ ! -f data/dart_intraday_state.json ]; then
+            echo "감시 상태 파일 없음: 저장할 변경 없음"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/dart_intraday_state.json
+          if git diff --cached --quiet; then
+            echo "감시 상태 변경 없음"
+            exit 0
+          fi
+          git commit -m "chore: persist ORION DART intraday watch state [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main

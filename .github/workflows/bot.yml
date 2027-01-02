@@ -2,7 +2,10 @@ name: Morning Stock Bot
 
 on:
   schedule:
-    - cron: '0 23 * * *'
+    # 장 전 스캔: 평일 08:20 KST (UTC 일~목 23:20).
+    # 예전 '0 23 * * *'(UTC 정각 = KST 08:00)는 GitHub Actions 정각 혼잡으로 실제 실행이
+    # 11:00~13:30 KST로 밀리고 주말에도 돌았으므로, 정각을 피한 평일 장 전 슬롯 하나로 바꿨다.
+    - cron: '20 23 * * 0-4'
   workflow_dispatch:
 
 permissions:

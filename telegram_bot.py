@@ -6,6 +6,8 @@ from config import (
     TELEGRAM_TOKEN,
     TELEGRAM_CHAT_ID,
     DRAWDOWN_WATCH_LIMIT,
+    CHASE_WATCH_LIMIT,
+    CHASE_FILTER_CHANGE_RATE,
 
 )
 
@@ -99,6 +101,39 @@ def format_drawdown_watch(items):
             msg += '   테마: ' + html.escape(', '.join(themes[:3])) + '\n'
     if low_trading_value:
         msg += '30억 미만 거래대금은 유동성 부족 참고\n'
+    return msg
+
+
+def format_chase_watch(items):
+    """발송 시점 이미 급등한 종목 → 텔레그램 문단. 대상이 없으면 빈 문자열."""
+    items = items or []
+    if not items:
+        return ''
+    msg = (f"🚀 이미 급등 · 관찰 (발송 시점 +{CHASE_FILTER_CHANGE_RATE:g}% 이상 · 정식 추천 제외)\n")
+    shown = items[:CHASE_WATCH_LIMIT]
+    if len(items) > len(shown):
+        msg += f"관찰 {len(items)}종목 중 {len(shown)}개 표시\n"
+    else:
+        msg += f"관찰 {len(items)}종목\n"
+    for item in shown:
+        name = html.escape(str(item.get('name') or item.get('code') or '이름 미확인'))
+        code = html.escape(str(item.get('code') or '') or '코드 미확인')
+        parts = []
+        rate = item.get('change_rate')
+        if isinstance(rate, (int, float)) and not isinstance(rate, bool):
+            if item.get('change_rate_basis') == 'live_intraday':
+                parts.append(f"발송 시점 당일 {rate:+.1f}%")
+            else:
+                parts.append(f"직전 정규장 {rate:+.1f}% (장전·실시간 시세 없음)")
+        else:
+            parts.append('등락률 확인불가')
+        price = item.get('price')
+        if isinstance(price, (int, float)) and not isinstance(price, bool) and price > 0:
+            parts.append(f"현재가 {price:,.0f}원")
+        msg += f"• {name} ({code}) " + ' · '.join(parts) + '\n'
+        themes = [str(theme) for theme in (item.get('themes') or []) if theme]
+        if themes:
+            msg += '   테마: ' + html.escape(', '.join(themes[:3])) + '\n'
     return msg
 
 
@@ -196,6 +231,11 @@ def send_telegram(
     if drawdown_watch:
         msg += drawdown_watch + '\n'
 
+    chase_watch = format_chase_watch(
+        (analysis or {}).get('chase_watch') or project_status.get('chase_watch'))
+    if chase_watch:
+        msg += chase_watch + '\n'
+
     # 섹터 쏠림 레이더는 발화한 날에만('어제의 쏠림' 카드) 붙는다.
     sector_radar = project_status.get('sector_radar') or {}
     for card in sector_radar.get('cards') or []:
@@ -267,6 +307,18 @@ def send_telegram(
                 f"   정렬점수(수익확률 아님) "
                 f"{stock['final_score']}\n"
             )
+
+            quote = stock.get('signal_quote') if isinstance(stock, dict) else None
+            if isinstance(quote, dict) and isinstance(quote.get('price'), (int, float)) \
+                    and not isinstance(quote.get('price'), bool):
+                line = f"   발송 시점가 {quote['price']:,.0f}원"
+                rate = quote.get('change_rate')
+                if isinstance(rate, (int, float)) and not isinstance(rate, bool):
+                    line += f" (당일 {rate:+.2f}%)"
+                msg += line + '\n'
+            elif isinstance(quote, dict) and quote.get('reason') in (
+                    'pre_market_before_open', 'no_today_trade'):
+                msg += "   장전·휴장 발송 · 실시간 체결가 없음(당일 시가 기준 평가)\n"
 
             if stock["reason"]:
 

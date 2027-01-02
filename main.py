@@ -17,7 +17,7 @@ from market_engine import get_market_score
 from chart_engine import get_chart_score, pass_long_term_trend, chart_rejection_evidence
 from scoring_engine import make_stock_result, sort_results, make_grade
 from memory_engine import save_today_result, get_project_status
-from backtest_engine import save_recommendations, update_backtest_prices
+from backtest_engine import save_recommendations, update_backtest_prices, fetch_live_quote
 from rejected_candidate_engine import track_rejections
 from memory_learning_engine import get_learning_score, save_prediction
 from telegram_bot import send_telegram
@@ -68,6 +68,56 @@ def sort_drawdown_watch(items):
         gap = _finite_number(item.get('high_52w_gap'))
         return (gap is None, gap if gap is not None else 0)
     return sorted(items, key=key)
+
+
+CHASE_BASIS_LABELS = {
+    'live_intraday': '발송 시점 실시간',
+    'previous_session_close': '직전 정규장',
+}
+
+
+def evaluation_change_rate(market, live_quote):
+    """발송(평가) 시점 등락률과 그 근거.
+
+    당일 실시간 체결가가 있으면 그 등락률(당일 기준), 없으면(장전·휴장)
+    직전 정규장 종가 등락률을 돌려준다. 데이터가 없으면 (None, None).
+    """
+    quote = live_quote if isinstance(live_quote, dict) else {}
+    if quote.get('price') is not None:
+        rate = _finite_number(quote.get('change_rate'))
+        if rate is not None:
+            return rate, 'live_intraday'
+    rate = _finite_number((market or {}).get('change_rate'))
+    if rate is not None:
+        return rate, 'previous_session_close'
+    return None, None
+
+
+def record_chase_watch(analysis_status, stock, theme_name, change_rate, basis, live_quote=None):
+    """발송 시점 이미 급등해 정식 추천에서 분리한 종목을 관찰 목록에 기록한다.
+
+    추천·점수·selected_count와는 분리된 참고 기록이다. 같은 종목코드가 여러 테마에서
+    발견되면 행을 늘리지 않고 테마명만 합친다.
+    """
+    quote = live_quote if isinstance(live_quote, dict) else {}
+    item = {
+        'name': stock.get('name'),
+        'code': stock.get('code'),
+        'themes': [theme_name] if theme_name else [],
+        'change_rate': _finite_number(change_rate),
+        'change_rate_basis': basis,
+        'price': _finite_number(quote.get('price')),
+        'price_at': quote.get('traded_at'),
+        'threshold': CHASE_FILTER_CHANGE_RATE,
+    }
+    watch = analysis_status.setdefault('chase_watch', [])
+    for existing in watch:
+        if existing.get('code') == item['code']:
+            if theme_name and theme_name not in existing['themes']:
+                existing['themes'].append(theme_name)
+            return existing
+    watch.append(item)
+    return item
 
 
 def run(news_override=None, notify=True, track_history=True):
@@ -183,8 +233,9 @@ def run(news_override=None, notify=True, track_history=True):
     analysis_status = {'news_count': len(news), 'event_count': len(events),
                        'strong_event_count': len(important_events), 'excluded': [],
                        'dart_disclosure_count': dart_disclosure_count,
-                       'drawdown_watch': []}
+                       'drawdown_watch': [], 'chase_watch': []}
     analyzed_codes = set()
+    live_quote_cache = {}
 
     def reject(stock, stage, reason, evidence=None):
         reason = reason or '검증 기준 미달'
@@ -510,6 +561,19 @@ def run(news_override=None, notify=True, track_history=True):
                 if market["trading_value"] < MARKET_MIN_TRADING_VALUE:
                     reject(stock, 'market', '거래대금 30억 미만')
                     continue
+            # 추격매수 필터: 발송 시점 등락률이 기준 이상이면 정식 추천에서 분리한다.
+            # 'change_rate' 키가 없는 시세(확인불가·목 데이터)에는 실시간 조회를 하지 않는다.
+            live_quote = None
+            if isinstance(market, dict) and 'change_rate' in market:
+                live_quote = fetch_live_quote(stock['code'], cache=live_quote_cache)
+                chase_rate, chase_basis = evaluation_change_rate(market, live_quote)
+                if chase_rate is not None and chase_rate >= CHASE_FILTER_CHANGE_RATE:
+                    record_chase_watch(analysis_status, stock, theme.get('name'),
+                                       chase_rate, chase_basis, live_quote)
+                    reject(stock, 'chase', (
+                        f"이미 급등(발송 시점 {chase_rate:+.1f}% · "
+                        f"{CHASE_BASIS_LABELS.get(chase_basis, chase_basis)}) · 관찰"))
+                    continue
             result = make_stock_result(
                 stock=stock,
                 # 사건 점수는 분석 진입·우선순위에 사용한다.
@@ -525,6 +589,9 @@ def run(news_override=None, notify=True, track_history=True):
                 event_score=theme["event_score"]
             )
             result["event_connection"] = connection
+            if live_quote is not None:
+                # 저장(save_recommendations)과 텔레그램이 같은 발송 시점 시세를 쓴다.
+                result["signal_quote"] = dict(live_quote)
             ranked.append(result)
         ranked = sort_results(ranked)
 

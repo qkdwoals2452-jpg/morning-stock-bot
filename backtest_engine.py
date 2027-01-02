@@ -14,6 +14,15 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0"
 }
 
+# 새 추천 기록의 가격 기준 스키마 표식. 이 표식이 없는 과거 기록은
+# start_price(전일 종가) 기준의 기존 계산을 그대로 유지한다.
+ENTRY_PRICE_SCHEMA = "executable_v2"
+LIVE_QUOTE_SOURCE = "NAVER_POLLING_REALTIME"
+LIVE_QUOTE_URL = "https://polling.finance.naver.com/api/realtime/domestic/stock/{code}"
+NEXT_OPEN_SOURCE = "YAHOO_REGULAR_OPEN"
+MARKET_OPEN = time(9, 0)
+MARKET_CLOSE = time(15, 30)
+
 
 def to_float(value):
     """쉼표, %, 문자열이 포함된 숫자를 float로 변환한다."""
@@ -52,6 +61,145 @@ def get_current_price(code):
     return quote["price"] if quote else None
 
 
+def _valid_price(value):
+    if isinstance(value, bool):
+        return None
+    number = to_float(value)
+    if number is None or not math.isfinite(number) or number <= 0:
+        return None
+    return number
+
+
+def _unavailable_live_quote(reason, *, market_status=None, traded_at=None):
+    return {"price": None, "change_rate": None, "source": None,
+            "traded_at": traded_at, "market_status": market_status,
+            "status": "unavailable", "reason": reason}
+
+
+def _naver_live_quote(code, now, timeout):
+    """네이버 모바일 실시간 시세에서 '지금 체결된 정규장 가격'만 꺼낸다.
+
+    장전·휴장·거래정지처럼 당일 정규장 체결가가 없으면 전일 종가로 대신하지 않고
+    price=None과 사유를 돌려준다.
+    """
+    try:
+        res = requests.get(LIVE_QUOTE_URL.format(code=code), headers=HEADERS, timeout=timeout)
+        res.raise_for_status()
+        payload = res.json()
+    except Exception as exc:
+        print("LIVE QUOTE ERROR:", code, type(exc).__name__)
+        return _unavailable_live_quote("quote_unavailable")
+    rows = payload.get("datas") if isinstance(payload, dict) else None
+    item = rows[0] if isinstance(rows, list) and rows and isinstance(rows[0], dict) else None
+    if item is None:
+        return _unavailable_live_quote("quote_unavailable")
+    price = _valid_price(item.get("closePrice"))
+    market_status = str(item.get("marketStatus") or "") or None
+    traded_at, traded_day = None, None
+    try:
+        parsed = datetime.fromisoformat(str(item.get("localTradedAt") or "").replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            raise ValueError("timezone required")
+        kst = parsed.astimezone(ZoneInfo("Asia/Seoul"))
+        traded_at, traded_day = kst.isoformat(), kst.date()
+    except (TypeError, ValueError):
+        traded_at, traded_day = None, None
+    if price is None:
+        return _unavailable_live_quote("quote_unavailable", market_status=market_status,
+                                       traded_at=traded_at)
+    if now.time() < MARKET_OPEN:
+        return _unavailable_live_quote("pre_market_before_open", market_status=market_status,
+                                       traded_at=traded_at)
+    if traded_day != now.date():
+        return _unavailable_live_quote("no_today_trade", market_status=market_status,
+                                       traded_at=traded_at)
+    if now.time() < MARKET_CLOSE:
+        if market_status != "OPEN":
+            return _unavailable_live_quote("not_regular_session", market_status=market_status,
+                                           traded_at=traded_at)
+        tradable = item.get("tradableStatus")
+        if tradable is not None and str(tradable).strip().lower() != "tradable":
+            return _unavailable_live_quote("not_tradable", market_status=market_status,
+                                           traded_at=traded_at)
+    change_rate = to_float(item.get("fluctuationsRatio"))
+    return {"price": price, "change_rate": change_rate, "source": LIVE_QUOTE_SOURCE,
+            "traded_at": traded_at, "market_status": market_status,
+            "status": "available", "reason": "ok"}
+
+
+def fetch_live_quote(code, *, now=None, cache=None, timeout=(3, 5)):
+    """텔레그램 발송(평가) 시점의 실시간 체결가. 한 실행 안에서는 cache로 1회만 조회한다."""
+    code = normalize_code(code)
+    if len(code) != 6 or not code.isdigit() or code == "000000":
+        return _unavailable_live_quote("invalid_code")
+    if cache is not None and code in cache:
+        return cache[code]
+    now = now or datetime.now(ZoneInfo("Asia/Seoul"))
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=ZoneInfo("Asia/Seoul"))
+    now = now.astimezone(ZoneInfo("Asia/Seoul"))
+    quote = _naver_live_quote(code, now, timeout)
+    if cache is not None:
+        cache[code] = quote
+    return quote
+
+
+def is_executable_price_item(item):
+    """signal_price/next_open_price 기준으로 기록된 새 스키마 추천인지 확인한다."""
+    return isinstance(item, dict) and item.get("entry_price_schema") == ENTRY_PRICE_SCHEMA
+
+
+def return_basis_price(item):
+    """수익률 계산 기준가. signal_price → next_open_price → (레거시) start_price.
+
+    새 스키마에서 아직 기준가가 정해지지 않았으면(장전 발송 후 시가 대기) None을 돌려주어
+    전일 종가로 수익률을 만들지 않는다.
+    """
+    if not isinstance(item, dict):
+        return None
+    if is_executable_price_item(item):
+        basis = item.get("return_basis")
+        if basis == "signal_price":
+            return _valid_price(item.get("signal_price"))
+        if basis == "next_open":
+            return _valid_price(item.get("next_open_price"))
+        return None
+    return _valid_price(item.get("start_price"))
+
+
+def return_basis_date(item):
+    """기준가를 관측한 거래일. 이 날짜보다 오래된 정규장 종가는 기준가를 덮어쓰지 못한다."""
+    if not is_executable_price_item(item):
+        return None
+    if item.get("return_basis") == "signal_price":
+        return item.get("date")
+    if item.get("return_basis") == "next_open":
+        return item.get("next_open_date") or item.get("date")
+    return None
+
+
+def _signal_price_fields(quote):
+    """발송 시점 시세 dict → 저장용 signal_price 필드 묶음."""
+    quote = quote if isinstance(quote, dict) else {}
+    price = _valid_price(quote.get("price")) if quote.get("status") == "available" else None
+    if price is not None:
+        return {"signal_price": price, "signal_price_source": quote.get("source"),
+                "signal_price_at": quote.get("traded_at"), "signal_price_status": "available",
+                "signal_price_reason": "ok",
+                "signal_change_rate": _finite_or_none(quote.get("change_rate"))}
+    reason = quote.get("reason") if quote else "not_collected"
+    return {"signal_price": None, "signal_price_source": None, "signal_price_at": quote.get("traded_at"),
+            "signal_price_status": "unavailable",
+            "signal_price_reason": str(reason or "quote_unavailable"),
+            "signal_change_rate": None}
+
+
+def _finite_or_none(value):
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    return float(value) if math.isfinite(value) else None
+
+
 def _valid_regular_quote(quote):
     if not isinstance(quote, dict) or quote.get("source") != "YAHOO_REGULAR_CLOSE":
         return False
@@ -69,7 +217,7 @@ def apply_regular_quote(item, quote):
     if not _valid_regular_quote(quote):
         return False
     candidate = copy.deepcopy(item)
-    if not candidate.get("current_price_source"):
+    if not candidate.get("current_price_source") and not is_executable_price_item(candidate):
         keys = ("price_history", "current_price", "current_return", "last_updated",
                 "highest_price", "highest_return", "lowest_price", "max_drawdown")
         candidate.setdefault("legacy_price_snapshot", {
@@ -218,6 +366,8 @@ def save_recommendations(final_results):
             if not _valid_regular_quote(quote):
                 quote = None
             start_price = to_float(quote["price"]) if quote else None
+            signal_fields = _signal_price_fields(stock.get("signal_quote"))
+            signal_price = signal_fields["signal_price"]
 
             score_breakdown = (
                 stock.get("score_breakdown")
@@ -246,16 +396,37 @@ def save_recommendations(final_results):
                 "start_price": start_price,
                 "start_price_date": quote["date"] if quote else None,
                 "start_price_source": quote["source"] if quote else None,
-                "return_basis": "reference_price_only",
+                "prev_close_price": start_price,
                 "reference_price_status": "available" if start_price is not None else "unavailable",
-                "current_price": start_price,
-                "current_return": 0.0 if start_price else None,
 
-                "highest_price": start_price,
-                "highest_return": 0.0 if start_price else None,
+                # 발송 시점에 실제로 체결된 가격(신규 스키마). 장전·휴장이면 null + 사유.
+                "entry_price_schema": ENTRY_PRICE_SCHEMA,
+                "signal_price": signal_price,
+                "signal_price_source": signal_fields["signal_price_source"],
+                "signal_price_at": signal_fields["signal_price_at"],
+                "signal_price_status": signal_fields["signal_price_status"],
+                "signal_price_reason": signal_fields["signal_price_reason"],
+                "signal_change_rate": signal_fields["signal_change_rate"],
+                "signal_checked_at": recommended_at,
 
-                "lowest_price": start_price,
-                "max_drawdown": 0.0 if start_price else None,
+                # 추천 이후 첫 정규장 시가. 다음 업데이트에서 채운다.
+                "next_open_price": None,
+                "next_open_date": None,
+                "next_open_source": None,
+                "next_open_status": "pending",
+
+                "return_basis": "signal_price" if signal_price else "next_open_pending",
+                "return_basis_price": signal_price,
+                "current_price": signal_price,
+                "current_return": 0.0 if signal_price else None,
+                "signal_return": 0.0 if signal_price else None,
+                "next_open_return": None,
+
+                "highest_price": signal_price,
+                "highest_return": 0.0 if signal_price else None,
+
+                "lowest_price": signal_price,
+                "max_drawdown": 0.0 if signal_price else None,
 
                 "result_1d": None,
                 "result_3d": None,
@@ -300,7 +471,7 @@ def update_result_by_day(item, elapsed_days, current_return):
 
 
 def update_single_item(item, current_price, update_date):
-    start_price = to_float(item.get("start_price"))
+    start_price = return_basis_price(item)
     current_price = to_float(current_price)
 
     if start_price is None or current_price is None:
@@ -313,6 +484,14 @@ def update_single_item(item, current_price, update_date):
         observed_day = date.fromisoformat(update_date)
     except (TypeError, ValueError):
         return False
+    if is_executable_price_item(item):
+        # 발송 시점 기준가보다 오래된 정규장 종가(직전 거래일 종가 등)는 기준가를 덮지 못한다.
+        try:
+            basis_day = date.fromisoformat(return_basis_date(item) or "")
+        except (TypeError, ValueError):
+            return False
+        if observed_day < basis_day:
+            return False
     history = item.get("price_history") or []
     dated_rows = []
     for row in history:
@@ -337,6 +516,12 @@ def update_single_item(item, current_price, update_date):
 
     item["current_price"] = current_price
     item["current_return"] = current_return
+    item["return_basis_price"] = start_price
+    if is_executable_price_item(item):
+        if item.get("return_basis") == "signal_price":
+            item["signal_return"] = current_return
+        elif item.get("return_basis") == "next_open":
+            item["next_open_return"] = current_return
     item["last_updated"] = update_date
 
     highest_price = to_float(item.get("highest_price"))
@@ -376,7 +561,9 @@ def last_completed_date(now=None):
 
 def fill_trading_checkpoints(item, daily_closes, as_of=None):
     """추천일 다음의 실제 거래일 종가로 D+1/3/5/10/20을 계산한다."""
-    start = to_float(item.get("start_price"))
+    start = return_basis_price(item)
+    if start is None and not is_executable_price_item(item):
+        start = to_float(item.get("start_price"))
     try:
         recommended = date.fromisoformat(item.get("date", ""))
         # Only omission selects the live clock; malformed replay cutoffs fail closed.
@@ -394,6 +581,8 @@ def fill_trading_checkpoints(item, daily_closes, as_of=None):
         for field in fields:
             item[field] = None
         item["checkpoint_method"] = "trading_sessions_v1"
+    item["checkpoint_basis"] = (item.get("return_basis") if is_executable_price_item(item)
+                                  else "start_price_reference")
 
     prices = {}
     for day, value in daily_closes:
@@ -453,6 +642,96 @@ def fetch_daily_closes(code, start_date=None, as_of=None):
     return []
 
 
+def fetch_daily_opens(code, start_date=None, as_of=None):
+    """차트와 같은 정규장 일봉의 시가를 날짜순으로 조회한다: [(date, open)].
+
+    시가가 없거나 비정상인 행은 None으로 남기고(다른 거래일을 당기지 않는다).
+    조회 실패·잘린 이력은 빈 목록을 돌려준다.
+    """
+    code = normalize_code(code)
+    if len(code) != 6 or not code.isdigit() or code == "000000":
+        return []
+    try:
+        cutoff = date.fromisoformat(as_of) if as_of is not None else last_completed_date()
+        anchor = date.fromisoformat(start_date) if start_date else cutoff - timedelta(days=100)
+    except (TypeError, ValueError):
+        return []
+    try:
+        raw = get_price_history(code, start_date=anchor.isoformat(), as_of=cutoff.isoformat(),
+                                max_rows=None, allow_missing_close=True)
+        rows = [(row["date"], row.get("open")) for row in raw]
+        if rows and (start_date is None or rows[0][0] <= anchor.isoformat()):
+            return rows
+    except (ValueError, TypeError, KeyError) as exc:
+        print("과거 시가 조회 실패:", code, type(exc).__name__)
+    return []
+
+
+def needs_next_open(item):
+    """새 스키마 추천 중 아직 다음 거래일 시가를 기록하지 않은 건."""
+    return (is_executable_price_item(item)
+            and item.get("next_open_status") == "pending"
+            and _valid_price(item.get("next_open_price")) is None)
+
+
+def fill_next_open(item, daily_opens, as_of=None):
+    """추천 이후 첫 정규장 시가를 next_open_price에 기록한다.
+
+    - 발송 시점 실시간가(signal_price)가 있으면: 다음 거래일(추천일 이후, day > date) 시가
+    - 실시간가가 없으면(장전·휴장 발송): 추천일 포함 첫 거래일(day >= date) 시가가
+      실제로 살 수 있었던 가격이므로 이를 수익률 기준가(return_basis='next_open')로 쓴다.
+    이력이 추천일을 포함하는지(추천일 이전 거래일이 보이는지) 확인되지 않으면 채우지 않는다.
+    """
+    if not needs_next_open(item):
+        return False
+    try:
+        recommended = date.fromisoformat(item.get("date", ""))
+        cutoff = date.fromisoformat(as_of) if as_of is not None else last_completed_date()
+    except (TypeError, ValueError):
+        return False
+    signal = _valid_price(item.get("signal_price"))
+    sessions, opens = [], {}
+    for day_text, open_value in daily_opens or []:
+        try:
+            day = date.fromisoformat(str(day_text))
+        except (TypeError, ValueError):
+            continue
+        if day > cutoff:
+            continue
+        sessions.append(day)
+        opens.setdefault(day, _valid_price(open_value))
+    # 이력이 추천일을 덮지 않으면(잘린 조회 등) 첫 거래일을 넘겨 짐작하지 않고 다음 기회로 미룬다.
+    if not any(day <= recommended for day in sessions):
+        return False
+    rule = (lambda day: day > recommended) if signal else (lambda day: day >= recommended)
+    eligible = [day for day in sorted(sessions) if rule(day)]
+    if not eligible:
+        return False
+    day = eligible[0]
+    price = opens.get(day)
+    if price is None:
+        # 첫 거래일의 시가가 비어 있으면 다음 거래일 시가로 대신하지 않고 기다린다.
+        return False
+    item["next_open_price"] = price
+    item["next_open_date"] = day.isoformat()
+    item["next_open_source"] = NEXT_OPEN_SOURCE
+    item["next_open_status"] = "filled"
+    if not signal:
+        item["return_basis"] = "next_open"
+        item["return_basis_price"] = price
+        if item.get("current_return") is None:
+            item["current_price"] = price
+            item["current_return"] = 0.0
+            item["next_open_return"] = 0.0
+            item["highest_price"] = price
+            item["highest_return"] = 0.0
+            item["lowest_price"] = price
+            item["max_drawdown"] = 0.0
+    print("BACKTEST NEXT OPEN:", item.get("code"), "basis:", item.get("return_basis"),
+          "next_open:", price, item["next_open_date"])
+    return True
+
+
 def update_backtest_prices(stocks=None, *, price_cache=None):
     """
     추천 종목 가격을 업데이트한다.
@@ -464,6 +743,27 @@ def update_backtest_prices(stocks=None, *, price_cache=None):
     if not data:
         print("백테스트 업데이트 대상 없음")
         return
+
+    # 1) 다음 거래일 시가를 먼저 채운다(장전 발송 건의 수익률 기준가).
+    #    기준가가 생기기 전에 직전 종가로 수익률을 만들지 않는다.
+    open_anchor = {}
+    for item in data:
+        if not needs_next_open(item):
+            continue
+        try:
+            day = date.fromisoformat(item.get("date", "")).isoformat()
+        except (TypeError, ValueError):
+            continue
+        code = normalize_code(item.get("code"))
+        open_anchor[code] = min(open_anchor.get(code, day), day)
+    open_cache = {code: fetch_daily_opens(code, day) for code, day in open_anchor.items()}
+    open_filled = 0
+    for item in data:
+        if needs_next_open(item) and fill_next_open(
+                item, open_cache.get(normalize_code(item.get("code")), [])):
+            open_filled += 1
+    if open_filled:
+        print("다음 거래일 시가 기록:", open_filled, "건")
 
     price_map = {}
 
